@@ -1,0 +1,8 @@
+# Cold boot past the logos and the opening movie to the title, then press Start.
+900 -
+6 start
+300 -
+6 a
+300 -
+6 start
+400 -

@@ -1,0 +1,10 @@
+# Skill gotchas met in this project
+
+One line each: the skill reference file it belongs in, then the fact.
+
+- platform-nds.md: Shift-JIS games can use the IBM extension codes `FA80`-`FA99` as macros (player name, quest title); Python's cp932 decodes them but encodes to `EDxx`, so extract raw bytes, never decode and re-encode.
+- platform-nds.md: BEC games may keep everything in one `BNRP` archive (`RBNL` hashes, `RBAC` offsets) with a CRC-32 path hash: MSB first, init 0, inverted. Paths inside the data name most entries.
+- platform-nds.md: LZ11 entries can lack the 4-byte header word; type and size then sit in the archive's index.
+- graphics.md: stage maps drawn without their tileset look like noise, and reviewers rightly refuse to call them text-free; find the tileset name in the stage's own parameters and assemble the maps before dispatching reviewers.
+- graphics.md: hash and PNG-encode in the worker processes when rendering thousands of pictures; with it in the parent one run needed 148 s and still crashed, in the workers the same set took 7 s.
+- emulator-qa.md: with other projects running, `emu.py` waits for a free slot, so a 20-second route can outlast a 2-minute foreground limit; run it in the background.
