@@ -74,7 +74,7 @@ sil(p, 1, 120, 4, 64, 16, [(f, 'Hard Mode') for f in ('menus_frame1', 'menus_har
     + [('menus_frame1', 'Hard'), ('menus_hard10', 'Hard')])
 
 p = M + 'menu4monster:PARAMWIN.NCER'
-sil(p, 0, 7, 10, 57, 15, [('menus_frame', 'Atk. Type')])  # "Attack Type" is 3 px too wide for the label object
+sil(p, 0, 7, 10, 57, 15, [('menus_frame', 'Attack')])  # "Attack Type" is 3 px too wide for the label object
 sil(p, 0, 7, 58, 57, 15, [('menus_frame', 'Weakness')])
 
 p = M + 'menu5achieve:ACHIEVETITLEWIN.NCER'

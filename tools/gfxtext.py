@@ -122,8 +122,12 @@ def layout_cells(cer, sheet):
         for k in range(cnt):
             a0, a1, a2 = struct.unpack_from("<HHH", s, off + n * step + oo + 6 * k)
             y, x = (a0 & 255) - (256 if a0 & 128 else 0), (a1 & 511) - (512 if a1 & 256 else 0)
-            objs.append((x, y, *gfx.SHAPES.get((a0 >> 14, a1 >> 14), (8, 8)), a1 >> 12 & 3 if not a0 & 0x100 else 0,
-                         a2 & 1023, a2 >> 12, bool(a0 & 0x2000)))
+            o = (x, y, *gfx.SHAPES.get((a0 >> 14, a1 >> 14), (8, 8)), a1 >> 12 & 3 if not a0 & 0x100 else 0,
+                 a2 & 1023, a2 >> 12, bool(a0 & 0x2000))
+            # Left out: a drop shadow, the same tiles again a few pixels off. It shows where the front copy is see-through,
+            # so words drawn there would land in the wrong pixels of the tiles (TALKWIN).
+            if not any(o[2:6] == f[2:6] and abs(x - f[0]) <= 4 and abs(y - f[1]) <= 4 for f in objs):
+                objs.append(o)
         if not objs:
             out.append(None)
             continue

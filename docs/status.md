@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. Phases 0 to 6 are done.
+- **Phase:** 8. QA in the emulator (not started). Phases 0 to 7 are done.
 - **Done:**
   - Archive, text blocks, control codes, font and field sizes are documented in `docs/re/`.
   - Debug tool (`docs/re/debug.md`): warps to every scene in `tools/debug/scenes.tsv` from a cold boot. It patches RAM only,
@@ -11,7 +11,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `script/unused.json` (370 developer labels) stays Japanese on purpose. The phase 6 review's findings (1477, 1DDA, 1B02,
     silent copies in `batches.py fix`) are fixed; chapters 05, 09 and 18 have new verdicts.
   - Graphics: every row of `docs/re/graphics.tsv` is drawn by `tools/gfxtext.py` from `gfx/*.tsv`.
-    `gfx/menus.tsv` is generated: edit `gfx/menus_gen.py`.
+    `gfx/menus.tsv` is generated: edit `gfx/menus_gen.py`. The second phase 6 review's findings (Contract Fee, Atk. Type,
+    five shop signs, leftover pixels) are fixed; `tests/test_gfx.py` checks the labels as composed and the signs' names.
   - Build: `tools/build.py` puts in text, font, graphics, one arm9 word (256 KB text blocks) and two Lua bytes (the name and
     message keyboards open on Letters).
   - Font: proportional ASCII by the font's own width table; full-width Latin letters, which the keyboard types, use the same glyphs.

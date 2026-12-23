@@ -1,19 +1,24 @@
 # group shops (generated once, edit by hand)
-menu/shopbuildship:EXTRAWIN.NCER	0,3	1	2	44	13	row	shops_tag	r Discount
+menu/shopbuildship:EXTRAWIN.NCER	0,3	1	2	44	13	row	shops_tag	r Sale
 menu/shopbuildship:EXTRAWIN.NCER	0,3	45	3	10	11	x-9	-	r 
-menu/shopbuildship:EXTRAWIN.NCER	1,4	1	2	44	13	row	shops_tag	r Discount
+menu/shopbuildship:EXTRAWIN.NCER	1,4	1	2	44	13	row	shops_tag	r Sale
 menu/shopbuildship:EXTRAWIN.NCER	1,4	45	3	18	11	x-9	-	r 
-menu/shopbuildship:EXTRAWIN.NCER	2,5	1	2	44	13	row	shops_tag	r Discount
+menu/shopbuildship:EXTRAWIN.NCER	2,5	1	2	44	13	row	shops_tag	r Sale
 menu/shopbuildship:EXTRAWIN.NCER	2,5	45	3	27	11	x-9	-	r 
-interface/interfacecommon:EXTRAWIN.NCER	0,3	9	2	32	13	row	shops_tag	c Sale
+interface/interfacecommon:EXTRAWIN.NCER	0,3	9	2	33	13	row	shops_tag	r Sale
 interface/interfacecommon:EXTRAWIN.NCER	1,4	48	3	5	3	keep	-	r 
-interface/interfacecommon:EXTRAWIN.NCER	1,4	9	2	32	13	row	shops_tag	c Sale
-interface/interfacecommon:EXTRAWIN.NCER	2,5	9	2	32	13	row	shops_tag	c Sale
-menu/shoplistmenu:EXTRAWIN.NCER	0,6	1	2	44	13	row	shops_tag	r Discount
+interface/interfacecommon:EXTRAWIN.NCER	1,4	9	2	33	13	row	shops_tag	r Sale
+interface/interfacecommon:EXTRAWIN.NCER	2,5	9	2	33	13	row	shops_tag	r Sale
+# the column where the Japanese touches the first star: background and star outline again
+interface/interfacecommon:EXTRAWIN.NCER	*	42	5	1	1	0	-	r
+interface/interfacecommon:EXTRAWIN.NCER	*	42	8	1	1	15	-	r
+interface/interfacecommon:EXTRAWIN.NCER	*	42	10	1	1	0	-	r
+interface/interfacecommon:EXTRAWIN.NCER	*	42	11	1	1	12	-	r
+menu/shoplistmenu:EXTRAWIN.NCER	0,6	1	2	44	13	row	shops_tag	r Sale
 menu/shoplistmenu:EXTRAWIN.NCER	0,6	45	3	10	11	x-9	-	r 
-menu/shoplistmenu:EXTRAWIN.NCER	1,7	1	2	44	13	row	shops_tag	r Discount
+menu/shoplistmenu:EXTRAWIN.NCER	1,7	1	2	44	13	row	shops_tag	r Sale
 menu/shoplistmenu:EXTRAWIN.NCER	1,7	45	3	18	11	x-9	-	r 
-menu/shoplistmenu:EXTRAWIN.NCER	2,8	1	2	44	13	row	shops_tag	r Discount
+menu/shoplistmenu:EXTRAWIN.NCER	2,8	1	2	44	13	row	shops_tag	r Sale
 menu/shoplistmenu:EXTRAWIN.NCER	2,8	45	3	27	11	x-9	-	r 
 menu/shoplistmenu:EXTRAWIN.NCER	3,9	1	2	44	13	row	shops_tag	r Markup
 menu/shoplistmenu:EXTRAWIN.NCER	3,9	45	3	10	11	x-9	-	r 
@@ -24,14 +29,13 @@ menu/shoplistmenu:EXTRAWIN.NCER	5,11	45	3	27	11	x-9	-	r
 menu/shopinfomation:EXTRAWIN.NCER	0,3	26	2	88	13	row	shops_tag	r Better Odds
 menu/shopinfomation:EXTRAWIN.NCER	1,4	17	2	88	13	row	shops_tag	r Better Odds
 menu/shopinfomation:EXTRAWIN.NCER	2,5	8	2	87	13	row	shops_tag	r Better Odds
-menu/shopbuildship:HAVEDATAWIN.NCER menu/shopcrewcontract:HAVEDATAWIN.NCER menu/shopinfomation:HAVEDATAWIN.NCER menu/shoplottery:HAVEDATAWIN.NCER menu/shopgame:HAVEDATAWIN.NCER	0	36	5	3	11	x-3	-	r
-menu/shopbuildship:HAVEDATAWIN.NCER menu/shopcrewcontract:HAVEDATAWIN.NCER menu/shopinfomation:HAVEDATAWIN.NCER menu/shoplottery:HAVEDATAWIN.NCER menu/shopgame:HAVEDATAWIN.NCER	0	6	5	30	11	15	shops_money	l+1,0 Money
-menu/shoplistmenu:HAVEDATAWIN.NCER	0	5	5	30	11	15	shops_money	c Owned
-menu/shoplistmenu:HAVEDATAWIN.NCER	0	70	5	33	11	15	shops_money	c Money
+menu/shopbuildship:HAVEDATAWIN.NCER menu/shopcrewcontract:HAVEDATAWIN.NCER menu/shopinfomation:HAVEDATAWIN.NCER menu/shoplottery:HAVEDATAWIN.NCER menu/shopgame:HAVEDATAWIN.NCER	0	5	1	34	15	right	shops_money	l Money
+menu/shoplistmenu:HAVEDATAWIN.NCER	0	4	1	34	15	right	shops_money	l Owned
+menu/shoplistmenu:HAVEDATAWIN.NCER	0	69	1	34	15	right	shops_money	l Money
 menu/shopcrewcontract:SHIPDATAWIN.NCER	0	15	18	70	15	row	shops_ship	l Your Ship
 menu/shopcrewcontract:SHIPDATAWIN.NCER	1	8	18	40	15	row	shops_ship	l Crew
-# nudged up to where the Japanese label was: the price the game prints starts right under it
-menu/shopcrewcontract:TALKWIN.NCER	0	168	8	72	26	row	shops_fee	r+0,-5 Contract Fee
+# no lower than the Japanese label was: the price the game prints starts right under it
+menu/shopcrewcontract:TALKWIN.NCER	0	168	10	77	15	row	shops_fee	r Contract Fee
 menu/shopgame:MISSIONWIN.NCER	*	16	3	52	13	row	shops_challenge	l Challenge
 menu/shopgame:MISSIONWIN.NCER	0	166	3	24	13	row	shops_challenge	c Fee
 menu/shopgame:REWARDWIN.NCER	0	24	1	56	14	row	shops_challenge	l Reward
@@ -73,12 +77,12 @@ menu/shopbuildship:BG_B.NSCR	0	152	17	80	30	row	shops_sign_s	r Shipyard
 menu/shopinfomation:BG_B.NSCR	0	152	17	80	30	row	shops_sign_s	r Info Shop
 menu/shopcrewcontract:BG_B.NSCR	0	128	17	120	30	row	shops_sign_s	r Crew Contracts
 menu/shoplistmenu:BG_B1.NSCR	0	128	17	124	30	row	shops_sign	r Weapon Shop
-menu/shoplistmenu:BG_B1.NSCR	0	384	17	124	30	row	shops_sign2	r One-Handed/Weapons
-menu/shoplistmenu:BG_B1.NSCR	0	128	273	124	30	row	shops_sign2	r Two-Handed/Weapons
+menu/shoplistmenu:BG_B1.NSCR	0	384	17	124	30	row	shops_sign	r One-Hand Shop
+menu/shoplistmenu:BG_B1.NSCR	0	128	273	124	30	row	shops_sign	r Two-Hand Shop
 menu/shoplistmenu:BG_B1.NSCR	0	384	273	124	30	row	shops_sign	r Gun Shop
-menu/shoplistmenu:BG_B2.NSCR	0	128	17	124	30	row	shops_sign	r Chemistry Books
-menu/shoplistmenu:BG_B2.NSCR	0	384	17	124	30	row	shops_sign	r Medical Books
-menu/shoplistmenu:BG_B2.NSCR	0	128	273	124	30	row	shops_sign_s	r Instrument Shop
+menu/shoplistmenu:BG_B2.NSCR	0	128	17	124	30	row	shops_sign	r Chemistry Shop
+menu/shoplistmenu:BG_B2.NSCR	0	384	17	124	30	row	shops_sign	r Medical Shop
+menu/shoplistmenu:BG_B2.NSCR	0	128	273	124	30	row	shops_sign	r Music Shop
 menu/shoplistmenu:BG_B2.NSCR	0	384	273	124	30	row	shops_sign	r Accessory Shop
 menu/shoplistmenu:BG_B3.NSCR	0	128	17	124	30	row	shops_sign	r Collar Shop
 menu/shoplistmenu:BG_B3.NSCR	0	384	17	124	30	row	shops_sign	r Bangle Shop

@@ -187,6 +187,8 @@ translated in `script/`; `batches.py` adds them to each batch's terms and checks
   かいぞく船 pirate ship; ヒゲパーマ Permstache; アイスクリームの人 the ice cream lady; ステノンのマジョ the Witch of Stenon;
   さいごの剣士 the Last Swordsman; もっとも強い者 the Strongest One; とくべつにんむ Special Mission; ひかえ (queens) spare;
   バケモン / バケモノ monster, beast or freak by tone; キセツ season; 素材 materials.
+- Shops with a sign (same name on the sign, in the ship details and for the clerk): 片手武器屋 One-Hand Shop;
+  両手武器屋 Two-Hand Shop; 化学書屋 Chemistry Shop; 医学書屋 Medical Shop; 楽器屋 Music Shop. Price tags: わりびき Sale; わりまし Markup.
 - Shops and play: 親機 host, 子機 guest; かいぞう remodel (a ship); けいやく contract, おろす let go; 調査 (Info Shop) search;
   ヒット (lottery) hit; ＜Ｅランク＞ ＜Rank E＞; ＤＳ本体 DS system; ＤＳカード DS Card; フレンドさくじょ delete a friend;
   入手情報：Ｘ他 Found: X & elsewhere; レポート交換 exchange reports; 情報屋さん the Info Shop people; 開拓局 Pioneer Bureau.

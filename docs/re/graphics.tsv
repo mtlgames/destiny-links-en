@@ -41,7 +41,7 @@ menu/menu2warehouse:TOPMENU.NCER	素材を見る / 武器を見る / アクセ�
 menu/menu3quest:STEPWIN.NCER	ステップ	quest step header	high	done
 menu/menu4monster:KILLNUMWIN.NCER	たおした数	window label	low	done
 menu/menu4monster:MATELISTWIN.NCER	落とすアイテム / ハードモード	list headers	high	done
-menu/menu4monster:PARAMWIN.NCER	two headers, unsure (~属性 or ~順位)	window headers	low	done
+menu/menu4monster:PARAMWIN.NCER	攻撃属性 / 弱点属性	window headers	high	done
 menu/menu5achieve:ACHIEVETITLEWIN.NCER	ポイント	gauge label	high	done
 menu/menu5achieve:PLAYERLISTWIN.NCER	自分 / フレンド	list tabs	high	done
 menu/menu5achieve:SCOREWIN.NCER	ポイント合計	window label	high	done
@@ -52,7 +52,7 @@ menu/menuitemparam:ICONAREA_B.NCER	no lettering: a canvas the game writes text i
 menu/menuitemparam:TEXTWIN.NCER	モンスターとうばつ数	window header	high	done
 menu/shopbuildship:BG_B.NSCR	造船所	shop header	high	done
 menu/shopbuildship:FONTAREA_A.NSCR menu/shopbuildship:FONTAREA_B.NSCR	no lettering: a canvas the game writes text into (the render pairs it with the wrong tiles)	shop header tiles	low	none
-menu/shopbuildship:EXTRAWIN.NCER menu/shoplistmenu:EXTRAWIN.NCER interface/interfacecommon:EXTRAWIN.NCER	クリア済☆ / ☆☆ / ☆☆☆ (0819 also クリアなし)	quest rank tags	low	done
+menu/shopbuildship:EXTRAWIN.NCER menu/shoplistmenu:EXTRAWIN.NCER interface/interfacecommon:EXTRAWIN.NCER	わりびき★ / ★★ / ★★★ (menu/shoplistmenu also わりまし★ / ★★ / ★★★)	price tags	high	done
 menu/shopinfomation:EXTRAWIN.NCER	発見かくりつアップ★ / ★★ / ★★★	effect tags	low	done
 menu/shopbuildship:HAVEDATAWIN.NCER menu/shopcrewcontract:HAVEDATAWIN.NCER menu/shopinfomation:HAVEDATAWIN.NCER menu/shoplottery:HAVEDATAWIN.NCER	所持金	window label	high	done
 menu/shopbuildship:TOPMENU.NCER	船をかいぞうする	menu button	high	done
@@ -60,7 +60,7 @@ menu/shopcrewcontract:BG_A.NSCR menu/shopcrewcontract:FONTAREA_A.NSCR menu/shopc
 menu/shopcrewcontract:BG_B.NSCR	船員けいやく	shop header	high	done
 menu/shopcrewcontract:SHIPDATAWIN.NCER	持っている船 / 船員数	window labels	high	done
 menu/shopcrewcontract:TALKWIN.NCER	けいやく金	window label	high	done
-menu/shopgame:MISSIONWIN.NCER	チャレンジ / 報酬	table headers	high / low	done
+menu/shopgame:MISSIONWIN.NCER	チャレンジ / 料金	table headers	high	done
 menu/shopgame:REWARDWIN.NCER	ほうしゅう	reward header	high	done
 menu/shopgame:TOPMENU.NCER	チャレンジをする	menu button	high	done
 menu/shopinfomation:BG_B.NSCR	情報屋	shop header	high	done
