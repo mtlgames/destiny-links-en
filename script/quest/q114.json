@@ -1,0 +1,170 @@
+[
+ {
+  "id": "19FE",
+  "jp": "クエストが追加されました！\n「ファレナのわがまま」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19FF",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A00",
+  "jp": "あなたに　おねがいしたいことがあるの\nそんなにタイヘンなことじゃないわ\nいっぺんには　いえないから\nひとつずつ　つたえていくわね？\n…まずは「骨」が２７コほしいの",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A01",
+  "jp": "モスマンのファレナより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A02",
+  "jp": "クエストクリア！\n「ファレナのわがまま」\nほうしゅう：イクサバナ＋５４００",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1AA9",
+  "jp": "ファレナのわがまま",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "24A2",
+  "jp": "「骨」を２７コ\nファレナにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "24A3",
+  "jp": "「強化スコップ」を９本\n作ってファレナにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "24A4",
+  "jp": "なんか用？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ファレナ"
+ },
+ {
+  "id": "24A5",
+  "jp": "そうね　用があるわ\n「骨」を２７コ　今すぐほしいの{page}…取ってきてくれる？",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "28FF",
+  "jp": "ファレナから\nおかしな友情を見せられた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "2903",
+  "jp": "骨入手…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ファレナ"
+ },
+ {
+  "id": "2904",
+  "jp": "ありがとう　{FA80}{page}じゃあ　集めた素材を　道具屋さんに\n持って行って　「強化スコップ」を\n９本　作ってきてほしいの{page}……おねがいね？",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2905",
+  "jp": "……えぇ～？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ファレナ"
+ },
+ {
+  "id": "2906",
+  "jp": "早く取ってきて{page}取ってきてくれなかったら\nわたしが自分で行くわ{page}……しかも　丸ゴシでね？{page}それで　わたしがモンスターに\n食べられちゃったりしたら　まいばん\nあなたの夢に出て　ウラミごというわよ？",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2907",
+  "jp": "…どうかした？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to スネたコチネラ"
+ },
+ {
+  "id": "2908",
+  "jp": "わたしは　どうもしないけど\nファレナが　よんでたわよ？{page}なんか用があるんだって",
+  "en": "",
+  "speaker": "スネたコチネラ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "2909",
+  "jp": "…どうかした？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to いかりのファルファラ"
+ },
+ {
+  "id": "290A",
+  "jp": "どうかしてんのは　いつものことよ\n…だって　モスマンだもの{page}そんなことより　ファレナが\nあなたを探してたみたいよ？{page}なんか用があるとかないとか\nよくわかんないけど　行ってみれば？",
+  "en": "",
+  "speaker": "いかりのファルファラ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "2917",
+  "jp": "強化スコップ入手…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ファレナ"
+ },
+ {
+  "id": "2918",
+  "jp": "そう？　どうもありがとう{page}その強化スコップは　あなたに\nエクメーネまで持って行ってほしいの\nきっと役に立ってくれるわ{page}わたしは　なんにも持ってないから\nこんなやり方しか　思いつかなかったの{page}…わがままいって　ごめんなさい{page}せめて　わたしがつんできた\nこの　もうどくを持ったこの島の植物\n「イクサバナ」を受け取ってもらえる？{page}なにに使うのかって…{page}生きてるのがツラくなったときにでも\n一気にモシャモシャ食べてみるとか？{page}……いちおう　いっとくけど\nモスマンズジョークだからね\nホントにやっちゃダメよ？",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "293B",
+  "jp": "……えぇ～？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ファレナ"
+ },
+ {
+  "id": "293C",
+  "jp": "「強化スコップ」が９本もあれば\n掘り出せる素材もケタちがいになるハズ{page}ステノン島で使っても　何年か\n遊んでくらせるくらいになるらしいわ{page}ねえ　{FA80}\nそういうのって　ワクワクしない？",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

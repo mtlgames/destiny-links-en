@@ -1,10 +1,14 @@
-"""build.py: build/destiny-links_en.nds from the dump. No edits yet, so the output equals the dump."""
+"""build.py: build/destiny-links_en.nds from the dump and script/. A line without English keeps its Japanese."""
 import hashlib
+import struct
 import sys
 
+import ndspy._common
 import ndspy.rom
 
 import brp
+import extract
+import mess
 import ndsrom
 from check_rom import ROOT, check
 
@@ -12,16 +16,58 @@ ROM = ROOT / "rom" / "Destiny Links (Japan).nds"
 OUT = ROOT / "build" / "destiny-links_en.nds"
 
 
-def build(orig, edits):
-    """The ROM image with the unpacked files.brp entries in edits = {path hash: bytes} replaced."""
+def build(orig, edits, entries=()):
+    """The ROM image with the unpacked files.brp entries in edits = {path hash: bytes} replaced, then the script's."""
     rom = ndspy.rom.NintendoDSRom(orig)
-    rom.setFileByName("files.brp", brp.rebuild(rom.getFileByName("files.brp"), edits))
+    archive = bytes(rom.getFileByName("files.brp"))
+    edits = dict(edits)
+    if any(e["en"] for e in entries):
+        texts = {int(e["id"], 16): mess.encode(e["en"] or e["jp"]) for e in entries if not e["id"].startswith("misc")}
+        for h, d in mess.files(archive):
+            d = edits.get(h, d)
+            if (new := mess.replace(d, texts)) != d:
+                edits[h] = new
+        for e in entries:
+            if e["id"].startswith("misc") and e["en"]:
+                misc(rom, archive, edits, e["box"], e["jp"], e["en"])
+    rom.setFileByName("files.brp", brp.rebuild(archive, edits))
     return ndsrom.save(rom, orig)
+
+
+def misc(rom, archive, edits, where, jp, en):
+    """One line of script/misc.json."""
+    if where == "banner":
+        b = bytearray(rom.iconBanner)
+        title = en.encode("utf-16le")
+        if len(title) > 0xFE:
+            raise ValueError(f"banner title too long: {en!r}")
+        for lang in range(6):
+            b[0x240 + lang * 0x100:0x340 + lang * 0x100] = title.ljust(0x100, b"\0")
+        struct.pack_into("<H", b, 2, ndspy._common.crc16(b[0x20:0x840]))
+        rom.iconBanner = bytes(b)
+    elif where == "arm9":
+        old, new = (s.encode("utf-16le").ljust(16, b"\0") for s in (jp, en))
+        if len(new) > 16 or new[-2:] != b"\0\0" or rom.arm9.count(old) != 1:
+            raise ValueError(f"arm9 text does not fit or is not there: {en!r}")
+        rom.arm9 = rom.arm9.replace(old, new)
+    else:
+        h = brp.name_hash(where)
+        _, off, end, kind, size = next(x for x in brp.entries(archive) if x[0] == h)
+        d = edits.get(h) or brp.unpack_one((h, archive[off:end], kind, size))[1]
+        if lua_string(jp) not in d:
+            raise ValueError(f"{where} has no constant {jp!r}")
+        edits[h] = d.replace(lua_string(jp), lua_string(en))
+
+
+def lua_string(s):
+    """A string constant in Lua 5.1 bytecode."""
+    raw = mess.encode(s)
+    return struct.pack("<BI", 4, len(raw) + 1) + raw + b"\0"
 
 
 def main():
     check()
-    out = build(ROM.read_bytes(), {})
+    out = build(ROM.read_bytes(), {}, extract.load())
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_bytes(out)
     print(OUT.relative_to(ROOT), len(out), "bytes, sha1", hashlib.sha1(out).hexdigest())

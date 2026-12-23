@@ -1,0 +1,92 @@
+[
+ {
+  "id": "27A8",
+  "jp": "斬属性の切りさき攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27A9",
+  "jp": "冷却属性のふぶき攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27AA",
+  "jp": "打属性のいん石攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27AB",
+  "jp": "電気属性のイナズマ攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27AC",
+  "jp": "突属性のれんしゃ攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27AD",
+  "jp": "燃焼属性のかえんほうしゃ攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27AE",
+  "jp": "燃焼属性の焼きはらい攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27AF",
+  "jp": "冷却属性の氷柱攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27B0",
+  "jp": "電気属性のスパーク攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27B1",
+  "jp": "冷却属性のフリーズ攻撃＆回復",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27B2",
+  "jp": "電気属性のカミナリ攻撃＆回復",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27B3",
+  "jp": "突属性のみだれバリ攻撃＆回復",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27B4",
+  "jp": "電気属性のメロディー攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27B5",
+  "jp": "突属性のサウンド攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ },
+ {
+  "id": "27B6",
+  "jp": "燃焼属性のえんそう攻撃",
+  "en": "",
+  "box": "MERCENARYACTION"
+ }
+]

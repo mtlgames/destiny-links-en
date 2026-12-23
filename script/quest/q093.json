@@ -1,0 +1,170 @@
+[
+ {
+  "id": "1956",
+  "jp": "クエストが追加されました！\n「キレイなモスマンきたないモスマン」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1957",
+  "jp": "よそ者の虫ケラめ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1958",
+  "jp": "「軽い小ぶくろ」を　この村の者に\nわたしてこい　たしか名前は…\n「リノニョラ」とかいったはずだ\nサッサと行け　虫ケラ！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1959",
+  "jp": "ウェトゥム",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "195A",
+  "jp": "クエストクリア！\n「キレイなモスマンきたないモスマン」\nほうしゅう：３２４０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A94",
+  "jp": "キレイなモスマンきたないモスマン",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1F67",
+  "jp": "小ぶくろを「リノニョラ」にわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1F68",
+  "jp": "ウェトゥムにほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1F69",
+  "jp": "キオチョラに\n兄からの手紙をとどけた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1F6A",
+  "jp": "モスマンへとどけもの",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to 黒服ウェトゥム"
+ },
+ {
+  "id": "1F6B",
+  "jp": "これを　この村の者にわたせ\n名前は…　たしか「リノニョラ」だ{page}サッサと行け　虫ケラ！",
+  "en": "",
+  "speaker": "黒服ウェトゥム",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1F6C",
+  "jp": "リノニョラへおとどけ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ネジ回しのキオチョラ"
+ },
+ {
+  "id": "1F6D",
+  "jp": "だれがリノニョラだよ\nマジョリノとまざってんのか？{page}…な～んだ　アニキからじゃねえか\nめずらしいこともあるもんだな{page}アニキはおれとちがって\n昔っから　すげぇアタマがよくてよ{page}今はエクメーネに入って\nラボで　はたらいてるんだ{page}おッ！　なんだよアニキ\n気がきくなァ　カネなんて入れて…{page}……{page}……「たっしゃでくらせ」！？\nオイ　なんだよこれ！{page}どういうことだよ　この手紙！？\nなあ　これじゃまるで…{page}……まるで　もう\n帰ってこないみてぇじゃねえか！？",
+  "en": "",
+  "speaker": "ネジ回しのキオチョラ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F6E",
+  "jp": "リノニョラへおとどけ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ネジ回しのマジョリノ"
+ },
+ {
+  "id": "1F6F",
+  "jp": "「リノニョラにわたせ」？{page}キオチョラとマジョリノで\nリノニョラってことか？\nじゃあ　半分もらっとくか…{page}…って　んなわけねえだろ！？\nいぇっふ～ッ♪{page}キオチョラあてじゃねーの？\nだいたい　おれエクメーネに\nしりあいとかいねえしさ",
+  "en": "",
+  "speaker": "ネジ回しのマジョリノ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F70",
+  "jp": "リノニョラへおとどけ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to どろんこフォルミカ"
+ },
+ {
+  "id": "1F71",
+  "jp": "リノニョラね…\nたぶん　あの大発条を動かしてる\nふたりのうちの　ひとりだよ{page}それか　ふたりともかな",
+  "en": "",
+  "speaker": "どろんこフォルミカ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F72",
+  "jp": "リノニョラ？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 黒服ウェトゥム"
+ },
+ {
+  "id": "1F73",
+  "jp": "エクメーネで手紙をわたされたときには\nリノニョラと　いっていたはずだ{page}正しいかどうかは　しらん\nあとは　おまえが自分で探せ",
+  "en": "",
+  "speaker": "黒服ウェトゥム",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F74",
+  "jp": "とどけてきた",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 黒服ウェトゥム"
+ },
+ {
+  "id": "1F75",
+  "jp": "そのていどの仕事は　できて当たり前だ\n……手紙？　なんだそれは{page}エクメーネの者から　この村の人間に\nわたせといわれただけだ\n中身はしらんし　しりたくもない{page}話はこれで終わりだ\nカネを受け取ってどこへでも行け",
+  "en": "",
+  "speaker": "黒服ウェトゥム",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1F76",
+  "jp": "…アニキ？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ネジ回しのキオチョラ"
+ },
+ {
+  "id": "1F77",
+  "jp": "いったい　なにがあったんだよ？\nエクメーネで　なにが起きてるんだよ！？",
+  "en": "",
+  "speaker": "ネジ回しのキオチョラ",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

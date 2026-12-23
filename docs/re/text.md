@@ -18,6 +18,28 @@ build must write every copy.
 0256), `Q308` and `Q259` (62,157 each), then `Q310` and `Q299` (51,028); the English text of the big quest blocks must stay under that, or the block's reader needs a patch.
 `LIST` order matters for the search; string order in `MESS` does not.
 
+**Writer** (`mess.pack`, `mess.replace`; verified: all 221 blocks rebuilt from `script/` are byte-identical,
+`tests/test_extract.py`). The game's tool wrote the strings in id order and stored equal texts once. When a block changes
+size, its `MESS` payload stays on a 32-byte boundary and `#` padding after the block moves the rest of the file by whole
+32s: 113 blocks are in files with no padding between records, where the next record sits on no boundary at all.
+
+## The script files (`tools/extract.py`)
+`script/` was written once from the dump and is now the source; the tool refuses to overwrite it. Each entry has `id`
+(hex), `jp`, `en`, `box` (`TALK`, `SELECT`, `NAME`, else its text block), and where known `speaker` and `note`. The text is
+plain, with `\n` for a new line, `{page}` for a page break and raw macro codes.
+
+Who says what comes from the game's own data (verified: every one of the 3,520 ids in the `Q<n>` blocks is named by a
+record, each with one speaker and at most one quest):
+- `NPCINFO` in a stage file: `NAME` id, and the four greetings `HELLO1`-`HELLO4`.
+- `QUESTINFO` in a stage file, per NPC: quest `NUMBER`, `STEP`, `SELECT` (the player's choice), `TEXT` (the reply),
+  `EVENTBAR`. Numbers from 1001 up are small talk, not quests.
+- `DBQUEST`: the number is `UNIQID`, not the row; `STEP1`-`STEP8` are 1-based rows of `DBQUESTSTEP` (`TITLE` goal, `TALK`,
+  `NPCNAME`). `EVENTBAR` n is row n-1 of `DBEVENTBAR` (all 120 "quest added" messages carry the right title).
+- Demos: `demotalkproc.lua` is called with (text id, name id).
+
+`script/unused.json` holds 370 developer labels (`…通常会話`, `タイトル`) from `QUESTTITLE` and `QUESTSTEP` that no table
+refers to (guess: never shown; they need no English unless the marker build shows one).
+
 Largest groups by id count: quest lines `Q<n>` 3,518, `EVENTBAR` 803, `QUESTSTEP` 674, `MATENAME`/`MATETEXT` 382 each,
 `STAGEDISPNAME` 319, `QUESTTITLE` 244, `ACTIVESKILL` 228, `WEAPONNAME`/`WEAPONTEXT` 210 each.
 
@@ -55,6 +77,11 @@ Text fields are `FONTINFO` records (`WIDTH`x`HEIGHT` in 8 px tiles, `ALIGN`): `T
 16x2. They are data, so a field can be widened without code if its window allows it.
 
 ## Text outside those blocks (verified by scanning every Lua constant, `.bxi`, arm9 and overlays)
+The lines to translate are in `script/misc.json`; `tests/test_extract.py` fails if a `.lua` or `.bxi` holds any other.
+- `lua/components/setreplacemessage.lua` and `shopmessageinput.lua` hold full-width numbers `０１`-`３１`, `４０`-`４９`: codes
+  of the message inserts, not text.
+- `setreplacemessage.lua` also cuts friends' texts by a `countryname` constant, `"JPN"`: name 8 characters, port and mercenary
+  16, talk 20. The branch for any other country allows twice that (16, 32, 40): a ready-made switch for English.
 - `lua/menu/charamake.lua` and `lua/menu/shopmessageinput.lua`: the name-entry characters (269 constants each: kana,
   full-width letters, digits), matching the drawn keyboard in graphics.tsv.
 - `lua/menu/shopnetwork.lua` ` 参加リスト `, `lua/menu/shopscoreboard.lua` `合計`, `lua/components/talkproc.lua`

@@ -1,0 +1,103 @@
+[
+ {
+  "id": "19F6",
+  "jp": "クエストが追加されました！\n「サーベルと神様」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19F7",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19F8",
+  "jp": "昔　われわれのサイダンをこわして\n神様を食ってしまった　にっくき敵\nスノーサーベルから「サーベルタスク」を\n５コ取ってきてもらえんか？\nそれを使ってサイダンを作り直したいのだ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19F9",
+  "jp": "ステラーのリーダー　イポより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19FA",
+  "jp": "クエストクリア！\n「サーベルと神様」\nほうしゅう：１０００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1AA8",
+  "jp": "サーベルと神様",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "2403",
+  "jp": "「サーベルタスク」を５コ\nイポにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "2404",
+  "jp": "ステラー族のサイダンを\n作る手助けをした",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "2405",
+  "jp": "神様のために",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to リーダーのイポ"
+ },
+ {
+  "id": "2406",
+  "jp": "ステラー族には　ず～っと\nしんじている神様がいるんだがな{page}その神様は　もう長いこと\nすがたを見せてくれんのだ{page}バチアタリなモンスターが　サイダンを\nこわして　神様を食ってしまったからな{page}ステラー族にとって長年のカタキだった\nそいつは　スノーサーベルというのだ{page}ここはなんとしても　ヤツのキバで\nサイダンを作り直さなくてはイカン{page}ヤツのキバ　「サーベルタスク」を\n５コ　取ってきてもらえんか",
+  "en": "",
+  "speaker": "リーダーのイポ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "2407",
+  "jp": "サーベルタスク入手！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to リーダーのイポ"
+ },
+ {
+  "id": "2408",
+  "jp": "よくやってくれた　{FA80}！{page}コレでサイダンを作って　今度こそ\nちゃんと　おむかえするのだ！{page}神様は名を　プランタというのだ\nそのうち会わせてやるからな～♪",
+  "en": "",
+  "speaker": "リーダーのイポ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2409",
+  "jp": "神様を食う…？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to リーダーのイポ"
+ },
+ {
+  "id": "240A",
+  "jp": "神様を食い荒らす　バチアタリな\nモンスターは　ものすごく多いのだ{page}むしろステラーのように　あがめ\nたてまつる方が　めずらしいくらいだな",
+  "en": "",
+  "speaker": "リーダーのイポ",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

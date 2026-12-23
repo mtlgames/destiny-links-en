@@ -1,0 +1,92 @@
+[
+ {
+  "id": "10F4",
+  "jp": "モンスターとうばつ数",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10F5",
+  "jp": "探検記録ポイント数",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10F6",
+  "jp": "クエストクリア数",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10F7",
+  "jp": "持っている素材数",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10F8",
+  "jp": "持っているお金",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10F9",
+  "jp": "プレイ時間合計",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10FA",
+  "jp": "みてい",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10FB",
+  "jp": "みてい",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "10FC",
+  "jp": "みてい",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "1105",
+  "jp": "みんなの合計",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "110D",
+  "jp": "見たいこうもくを　えらんでください",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "1443",
+  "jp": "{FA80}",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "1444",
+  "jp": "{FA81}",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "1445",
+  "jp": "{FA82}",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ },
+ {
+  "id": "1446",
+  "jp": "{FA83}",
+  "en": "",
+  "box": "SHOPSCOREBOARD"
+ }
+]

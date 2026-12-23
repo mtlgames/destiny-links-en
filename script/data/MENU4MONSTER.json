@@ -1,0 +1,56 @@
+[
+ {
+  "id": "242F",
+  "jp": "見たいモンスターを　えらんでください",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2430",
+  "jp": "たおしたモンスターの情報です",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2431",
+  "jp": "属性なし",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2432",
+  "jp": "斬属性",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2433",
+  "jp": "打属性",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2434",
+  "jp": "突属性",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2435",
+  "jp": "燃焼属性",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2436",
+  "jp": "電気属性",
+  "en": "",
+  "box": "MENU4MONSTER"
+ },
+ {
+  "id": "2437",
+  "jp": "冷却属性",
+  "en": "",
+  "box": "MENU4MONSTER"
+ }
+]

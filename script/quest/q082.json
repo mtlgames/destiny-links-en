@@ -1,0 +1,103 @@
+[
+ {
+  "id": "18FE",
+  "jp": "クエストが追加されました！\n「ナガザルのぎゃくしゅう」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18FF",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1900",
+  "jp": "ゼンブナガザルのボスである\nキングナガザルが　あなたをねらっています\nたおして「キングテイル」を持ち帰るなら\nファフネの村から礼金が出ますが…\n…さもなければ　すぐ　にげた方がいいです",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1901",
+  "jp": "ファフネ人のコラより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1902",
+  "jp": "クエストクリア！\n「ナガザルのぎゃくしゅう」\nほうしゅう：４０５０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A89",
+  "jp": "ナガザルのぎゃくしゅう",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1ECF",
+  "jp": "「キングテイル」を\nコラにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1ED0",
+  "jp": "キングナガザルを\nかえりうちにした！",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1ED1",
+  "jp": "キングナガザルの報復",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ひねくれのコラ"
+ },
+ {
+  "id": "1ED2",
+  "jp": "あなたがたおした　ゼンブナガザルの\nボスで　キングナガザルという\nモンスターがいるんですが{page}それが　なかまの報復をちかって\n森の中で　はげしくあばれているんです{page}その　きっかけを作ったのは　ぼくですが\nあのボスザルをたおすまで　あなたは\nいつまでも　つけねらわれますよ{page}ここは　対決するか　にげるか\n決めた方がいいんじゃないでしょうか？{page}ちなみに　「キングテイル」を持ち帰る\nことができたら　村から礼金が出ますが…{page}……どうします？",
+  "en": "",
+  "speaker": "ひねくれのコラ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1ED3",
+  "jp": "キングテイル入手",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ひねくれのコラ"
+ },
+ {
+  "id": "1ED4",
+  "jp": "…おどろきました{page}正直な話　あなたにキングナガザルが\nたおせると思っていたのは…{page}……メレくらいでしょうね{page}これは　やくそくの礼金です\n受け取ってください{page}いや　それにしても\n…おどろきました",
+  "en": "",
+  "speaker": "ひねくれのコラ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1ED5",
+  "jp": "対決する",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ひねくれのコラ"
+ },
+ {
+  "id": "1ED6",
+  "jp": "相手は　ナガザルの王ですよ\n島を　出るべきじゃないでしょうか？{page}それでも　やるというのであれば\n止めはしませんけどね",
+  "en": "",
+  "speaker": "ひねくれのコラ",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

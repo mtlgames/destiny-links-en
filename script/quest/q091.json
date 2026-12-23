@@ -1,0 +1,170 @@
+[
+ {
+  "id": "1946",
+  "jp": "クエストが追加されました！\n「きしむ機械」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1947",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1948",
+  "jp": "「アレ」がなくなっちまって\n部品がキーキーいいだしてんだよ\n悪いけど　フォルミカから\n「アレ」を５コ　もらってきてくれ\nんじゃ　たのむな！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1949",
+  "jp": "マッチョなキオチョラより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "194A",
+  "jp": "クエストクリア！\n「きしむ機械」\nほうしゅう：３０００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A92",
+  "jp": "きしむ機械",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1F4B",
+  "jp": "フォルミカから\n「アレ」を５コもらってくる？",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1F4C",
+  "jp": "「機械油」を５コ\nキオチョラにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1F4D",
+  "jp": "キオチョラに「機械油」をとどけた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1F4E",
+  "jp": "きしむ機械",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ネジ回しのキオチョラ"
+ },
+ {
+  "id": "1F4F",
+  "jp": "ちくしょう！\n部品がキーキーいいだしちまった{page}悪いけど　入り口のところにいる\nフォルミカから　「アレ」を５コ\nもらってきてくれねぇか？",
+  "en": "",
+  "speaker": "ネジ回しのキオチョラ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1F50",
+  "jp": "アレって何？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to どろんこフォルミカ"
+ },
+ {
+  "id": "1F51",
+  "jp": "…「アレ」？{page}部品がキーキーいいだして\nほしいものっていったら\n「機械油」のことだね{page}だけど　ぼくは１コも\n持ってないよ？{page}この前　ひろったやつは\nぜんぶ　キオチョラたちに\nあげちゃったからね{page}ほしいんだったら\n「サウンドマシーン」ってのを\nボコボコに　ぶんなぐってれば　落とすよ{page}……まあ　うんがよければね",
+  "en": "",
+  "speaker": "どろんこフォルミカ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F52",
+  "jp": "アレって何？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ネジ回しのキオチョラ"
+ },
+ {
+  "id": "1F53",
+  "jp": "「アレ」は　なんのことかって？\nそんなもん　決まってるだろう？{page}………………{page}うおおおおおおおおおおお！{page}べべべ　べつに「アレ」の名前を\nドわすれした　わけじゃねぇぞ！{page}おれがいわなくても\nフォルミカが　しっているから\nいわねぇだけだ！{page}ほら　さっさと\n「アレ」をもらってきてくれ\nたのんだぞ！",
+  "en": "",
+  "speaker": "ネジ回しのキオチョラ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F54",
+  "jp": "機械油入手！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ネジ回しのキオチョラ"
+ },
+ {
+  "id": "1F55",
+  "jp": "おお　それだそれ！{page}さすがに　このくらいは\nあっさりこなしてくれるじゃねえか\nありがとよ　助かったぜ！",
+  "en": "",
+  "speaker": "ネジ回しのキオチョラ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1F56",
+  "jp": "機械油だって",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ネジ回しのキオチョラ"
+ },
+ {
+  "id": "1F57",
+  "jp": "そうそう　「機械油」だ！{page}アブラがねえと　キーキーうるせえから\n耳がおかしくなっちまうんだよな{page}なるべく早くたのむぜ？",
+  "en": "",
+  "speaker": "ネジ回しのキオチョラ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1F58",
+  "jp": "機械油入手！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to どろんこフォルミカ"
+ },
+ {
+  "id": "1F59",
+  "jp": "「機械油」くらい用意しとけばいいのに\nいいかげんなんだよね　モスマンってさ{page}キオチョラが待ってるから\n早く持ってってあげてよ",
+  "en": "",
+  "speaker": "どろんこフォルミカ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "2481",
+  "jp": "アレって何？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ネジ回しのマジョリノ"
+ },
+ {
+  "id": "2482",
+  "jp": "「アレ」？{page}あぁ　それは　きっと\n「アレ」のことだな\nまちがいない！{page}……えっと\nなんて　名前だっけ？{page}……わすれちまったぜ！\nいぇっふ～ッ♪",
+  "en": "",
+  "speaker": "ネジ回しのマジョリノ",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

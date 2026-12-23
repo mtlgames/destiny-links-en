@@ -1,0 +1,170 @@
+[
+ {
+  "id": "196E",
+  "jp": "クエストが追加されました！\n「ふるえる島」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "196F",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1970",
+  "jp": "なあ　あんた　さいきん地面が\nよくゆれると思わないかね？\nなんだかイヤな予感がするんだよ\nなにが起きてるのか\n調べてきてもらえないかね？",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1971",
+  "jp": "真っ正直な商人のエフィメラだよ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1972",
+  "jp": "クエストクリア！\n「ふるえる島」\nほうしゅう：４７３０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A97",
+  "jp": "ふるえる島",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1F98",
+  "jp": "地面がゆれる理由を調べる",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1F99",
+  "jp": "エフィメラにほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1F9A",
+  "jp": "地面がゆれる理由を調べた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1F9B",
+  "jp": "ふるえる島",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ごうよくエフィメラ"
+ },
+ {
+  "id": "1F9C",
+  "jp": "なあ　あんた　さいきん地面が\nよくゆれると思わないかね？{page}なんだかイヤな予感がするんだよ{page}なにが起きてるのか\n調べてきてもらえないかね？",
+  "en": "",
+  "speaker": "ごうよくエフィメラ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1F9D",
+  "jp": "ゆれる理由は？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 黒服ウェトゥム"
+ },
+ {
+  "id": "1F9E",
+  "jp": "……ふん　バカども{page}これは島そのものの　ゆれじゃない\nついに　げんかいを　こえたということだ{page}オリがこわれたんだ…　ヤツが来るぞ\nサイアクの さつりくマシーンが{page}ステノンに　はりつくゴミを　すべて\nなにもかもコナゴナに　ふんさいする{page}エクメーネの　そうじ屋がな",
+  "en": "",
+  "speaker": "黒服ウェトゥム",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F9F",
+  "jp": "そうじ屋らしい",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ごうよくエフィメラ"
+ },
+ {
+  "id": "1FA0",
+  "jp": "……そうじ屋？　なんだいそりゃ？{page}なんだかよくわかんないけど\nエクメーネのバケモノかなんかだろ？{page}じゃあ　ステノンがしずむようなことが\n起こってるわけじゃないんだね？{page}……わかんない？{page}わかんないじゃこまるよ　あんた\nそこはハッキリしてくれないとさ{page}でもまあ　いいよ　後で\nリベリューにでも調べてもらおうかね",
+  "en": "",
+  "speaker": "ごうよくエフィメラ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1FA1",
+  "jp": "そうじ屋？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 黒服ウェトゥム"
+ },
+ {
+  "id": "1FA2",
+  "jp": "そうだ　ゴミはすべてふきとばす{page}止められるもんなら\n止めて見せろ　虫ケラども",
+  "en": "",
+  "speaker": "黒服ウェトゥム",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "25DD",
+  "jp": "ゆれる理由は？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to つわものリベリュー"
+ },
+ {
+  "id": "25DE",
+  "jp": "……確かに気になるな\nちょっと調べてみるか{page}その間に　エクメーネの黒服から\n話を聞いてみてくれんかな{page}あいつ　なにかをしっているようだ",
+  "en": "",
+  "speaker": "つわものリベリュー",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "25DF",
+  "jp": "ゆれる理由は？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 店番ラニョ"
+ },
+ {
+  "id": "25E0",
+  "jp": "なんべんか　ゆれたけどな\n理由なんて　わかるわけねえだろうが{page}この島にいちゃ　アブねぇって\nことだけは　わかるんだけどな{page}だからって　行くとこなんてねえんだよ",
+  "en": "",
+  "speaker": "店番ラニョ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "25E1",
+  "jp": "ゆれる理由は？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ネジ回しのキオチョラ"
+ },
+ {
+  "id": "25E2",
+  "jp": "村にいるより　こっちの方が　ゆれる\n回数も強さも　ずっとヒドいんだよな{page}ってことは…　島がゆれてんじゃないだろ？\nこの近くで　なんか　あばれてんだよ！",
+  "en": "",
+  "speaker": "ネジ回しのキオチョラ",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

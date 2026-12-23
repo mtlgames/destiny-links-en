@@ -1,0 +1,140 @@
+[
+ {
+  "id": "19DE",
+  "jp": "クエストが追加されました！\n「プランタをもとめて」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19DF",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19E0",
+  "jp": "プランタを探しに行くんだろ？\nそれには　まず情報を集めないとね\n海のどこかにある　ヒッソリと\nしずかな島だって話だよ\n昔の話だから　ファフネ人に聞いてみな",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19E1",
+  "jp": "真っ正直な商人のエフィメラだよ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "19E2",
+  "jp": "クエストクリア！\n「プランタをもとめて」\nほうしゅう：４５００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1AA5",
+  "jp": "プランタをもとめて",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "21CD",
+  "jp": "「プランタの島」について\nファフネ人に聞く",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "21CE",
+  "jp": "「アィディオン」について\nマルに話を聞く",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "21CF",
+  "jp": "プランタの島\nアィディオンをつきとめた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "21D0",
+  "jp": "プランタの島？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ごうよくエフィメラ"
+ },
+ {
+  "id": "21D1",
+  "jp": "ああ　この海のどこかに\nヒッソリと　うかんだ島って話だ{page}昔は　その島に人も　けっこう\n住んでたって聞いてるけどね{page}今じゃ　どこにあるかもわからない\nだれも行ったことはない島なのさ{page}昔の話だ　しってるとしたら…{page}……ファフネ人くらいかねえ？",
+  "en": "",
+  "speaker": "ごうよくエフィメラ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "21F6",
+  "jp": "プランタの島って？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "21F7",
+  "jp": "プランタの島…\nああ　アィディオンか{page}たしか　それはおまえに\n調べてもらったんだと思うがな{page}アィディオン島のくわしい場所は\nわしにもわからんのだが…{page}古い時代にはツミビトを流して\n死ぬまでとじこめる場所だったのだ{page}図書館には　なにかそのころの\n文書があるんではないか？{page}マルにでも聞いてみろ",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2228",
+  "jp": "アィディオンって？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 図書館長のマル"
+ },
+ {
+  "id": "2229",
+  "jp": "おまえは　なんでまた\nそんなところに行きたがるんだ？{page}アィディオンは　大昔にツミビトを流した\n「行ったら帰れない」ハナレ小島だぞ？{page}……なに？{page}今は　「みどりのひと」が\nそこでくらしてるのか{page}…ふむ　なるほど考えたな\nあそこなら　もう人は来ないだろうし\nしずかな　くらしができる{page}行くのなら　ここから西の方角だ{page}「みどりのひと」に会えたら\nよろしくつたえてくれよ",
+  "en": "",
+  "speaker": "図書館長のマル",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "28E0",
+  "jp": "プランタの島って？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "28E1",
+  "jp": "「みどりのひと」が住む島か{page}そんなものを　しっていたら\nわしがいちばん先に行っているさ{page}……わしが教えてほしいくらいだ",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "28E4",
+  "jp": "プランタの島って？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 図書館長のマル"
+ },
+ {
+  "id": "28E5",
+  "jp": "……島？{page}今「みどりのひと」が\nどこで　どうしているのかなど…{page}このヘーシュコンには　なにひとつ\nつたわってきていないぞ？{page}すがたを見たという話もなければ\nウワサでさえ聞こえてこないがな",
+  "en": "",
+  "speaker": "図書館長のマル",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

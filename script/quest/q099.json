@@ -1,0 +1,155 @@
+[
+ {
+  "id": "1986",
+  "jp": "クエストが追加されました！\n「みどりのひとから」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1987",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1988",
+  "jp": "ファフネの村にいる長老に\n「ぞうふく石」をわたしてほしいんだよ\nあまり楽しい使いにはならないと思うが\nたのめるかね？",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1989",
+  "jp": "プランタの長老コーリニより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "198A",
+  "jp": "クエストクリア！\n「みどりのひとから」\nほうしゅう：６０８０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A9A",
+  "jp": "みどりのひとから",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1FD4",
+  "jp": "ファフネ人にぞうふく石をわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1FD5",
+  "jp": "コーリニにほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1FD6",
+  "jp": "ファフネ人にぞうふく石をわたした",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1FD7",
+  "jp": "ふるえる石",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to 大木長老コーリニ"
+ },
+ {
+  "id": "1FD8",
+  "jp": "たしかキミは　ファフネの村を\n通って来たんだったな{page}すまないが　そこの長老に\nわたしてほしいものがあるんだよ{page}あまり楽しい使いには\nならないと思うが　たのめるかね？",
+  "en": "",
+  "speaker": "大木長老コーリニ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1FD9",
+  "jp": "ぞうふく石おとどけ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 図書館長のマル"
+ },
+ {
+  "id": "1FDA",
+  "jp": "……ふむ　しかたがないな\nここは　おれが　いったんあずかろう{page}プランタの長老につたえてくれ\nたしかに受け取ったが…{page}どうするかは\nわれわれ自身で決めるとな",
+  "en": "",
+  "speaker": "図書館長のマル",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1FDB",
+  "jp": "楽しい使いじゃない？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 大木長老コーリニ"
+ },
+ {
+  "id": "1FDC",
+  "jp": "これは　いわば「のろわれた石」だ{page}かれらも　すんなりと\n受け取ってはくれないだろうな{page}それは　わかるのだが…\nもう時間がないんだよ{page}長老でなくても　だれかにわたしてくれ\nそして　かれらに　つたえてほしい{page}アメイジアの民が　生きてゆくには\n大発条を動かさなくてはいけない{page}そして　それを動かしつづけるには\nファフネ人がいなければダメなんだと",
+  "en": "",
+  "speaker": "大木長老コーリニ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1FDD",
+  "jp": "受け取ってはもらった",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 大木長老コーリニ"
+ },
+ {
+  "id": "1FDE",
+  "jp": "ありがとう　{FA80}{page}「どうするかは　自分たちで決める」か\nそれは　そうだろうな{page}しかし　かれらなら　今が\nどういうときかも　わかっているハズだ{page}だとしたら　それでいい\n決めてもらおうじゃないか{page}……わたしが　そうしたようにな",
+  "en": "",
+  "speaker": "大木長老コーリニ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1FDF",
+  "jp": "のろわれた石？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 図書館長のマル"
+ },
+ {
+  "id": "1FE0",
+  "jp": "石が　のろわれてるかどうかは\nしらんが　大発条はのろわれてるな{page}なにしろ　１回のじこで\n２万をこえる民を　首都ごと…{page}…いや　ある意味ではアメイジアごと\nカンペキに消してしまったんだからな{page}少なくともファフネ人は　大発条に\nのろわれてるし　大発条をのろってるよ",
+  "en": "",
+  "speaker": "図書館長のマル",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "25DB",
+  "jp": "ぞうふく石おとどけ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "25DC",
+  "jp": "悪いが　それは受け取れんな{page}間もなく　アメイジアはしずむ\nそれは何千年も前から\n決まっていたことだ{page}わるあがきをした　けっかがこのザマだ\n今さら見苦しいマネをしようとは思わん\n……持って帰ってくれ",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

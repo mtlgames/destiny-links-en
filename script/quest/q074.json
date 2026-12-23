@@ -1,0 +1,118 @@
+[
+ {
+  "id": "18BE",
+  "jp": "クエストが追加されました！\n「ハーピーをたおせ」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18BF",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18C0",
+  "jp": "こんどこそ　イケるわ！\n「ハーピーズネイル」を５コ取ってきて\n長老のトコに　ドーンと持って行くのよ！\nこれで　あなたも　ハ・ア・ピー♪\n……のはず！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18C1",
+  "jp": "メレより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18C2",
+  "jp": "クエストクリア！\n「ハーピーをたおせ」\nほうしゅう：１９８０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A81",
+  "jp": "ハーピーをたおせ",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1E6D",
+  "jp": "「ハーピーズネイル」を５コ\n長老に持って行く",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1E6E",
+  "jp": "ハーピーたおしゾンだった",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1E6F",
+  "jp": "とっておきのワザ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "1E70",
+  "jp": "どうも　シーピジョンじゃ\nインパクトが弱かったみたいね{page}…それじゃ　こんどは\n「ハーピー」を　たおして\n「ハーピーズネイル」を５コ　取ってきて！{page}そしたら　また\n長老のトコに持って行くのよ！{page}シーピジョンよりは　強いからね？\nあれは　ファフネの天敵なの{page}少なくとも　わたしの敵ね{page}たおしてくれば　村のみんなも\nぜったい　かんしゃするようになるわ！",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1E71",
+  "jp": "ハーピーたおした！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "1E72",
+  "jp": "しったことか！{page}さっさと帰れ\nうすぎたないよそ者が！",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1E73",
+  "jp": "ハーピーズネイル入手",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "1E74",
+  "jp": "よし！　これで　しばらくは\n森が　しずかになるわ{page}じゃあ　それを長老のトコに\n持ってくのよ　サッサと行って！",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1E75",
+  "jp": "ハーピー？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "1E76",
+  "jp": "ハーピーっていうのは\nこの先の森にいる　性格の悪い鳥よ{page}どう悪いかは　見ればすぐわかるわ{page}いいから　行きなさい\n今度こそファフネの村に\nなじめるようにしてあげるから",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "1886",
+  "jp": "クエストが追加されました！\n「なかまにつたえて」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1887",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1888",
+  "jp": "プランタのなかまがいるっていう\n「アィディオン」に行くことがあったら\nぼくの手紙をとどけてもらえるかな？\n「なかまのところに行きたいな」って\n書いてあるんだ♪",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1889",
+  "jp": "オアシスのプラールより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "188A",
+  "jp": "クエストクリア！\n「なかまにつたえて」\nほうしゅう：４８６０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A7A",
+  "jp": "なかまにつたえて",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1DE6",
+  "jp": "アィディオンのなかまに\n手紙をとどける",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1DE9",
+  "jp": "なかまにつたえて",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ちっちゃなプラール"
+ },
+ {
+  "id": "1DEA",
+  "jp": "もし　アィディオンに行くことがあったら\nなかまに　この手紙をとどけてほしいんだ{page}とくべつ　いそいでいるわけじゃないから\n気がむいたときでいいから……ね？",
+  "en": "",
+  "speaker": "ちっちゃなプラール",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "2460",
+  "jp": "プラールにほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "2461",
+  "jp": "プラールの手紙を\nなかまのプランタにわたした",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "2462",
+  "jp": "手紙をわたしたよ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ちっちゃなプラール"
+ },
+ {
+  "id": "2463",
+  "jp": "わーい　ありがとう！\nそれで　なんていってた？{page}…ふ～ん\nもっと　大きくならないと\nいけないのかぁ…{page}まぁ　いつか会えるんだったら\nあわてることないね！{page}しばらくの間\nここで　のんびりしてるよ",
+  "en": "",
+  "speaker": "ちっちゃなプラール",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "2464",
+  "jp": "プラールからの手紙",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 大木長老コーリニ"
+ },
+ {
+  "id": "2465",
+  "jp": "プラール？\nああ　かれがどうかしたのか？\n…手紙をあずかっている？{page}ふむふむ…\nこの手紙には「なかまのところに行きたい」\nというようなことが書いてあるんだが…{page}かれは　まだ小さいから\n今すぐというのは　むずかしいだろうな{page}ここまで　運ぶにしても\nその前に　根がカレてしまうだろう{page}まぁ　…あと数百年もすれば\nかれも大きくなるだろうし\nいつか　この島にくることができるだろう{page}そのときまで　あわてずに\n待っていてくれと　つたえてくれたまえ",
+  "en": "",
+  "speaker": "大木長老コーリニ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2468",
+  "jp": "手紙って？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ちっちゃなプラール"
+ },
+ {
+  "id": "2469",
+  "jp": "そのうち\n会いに行きたいなーとか\nみんな元気？　とか…{page}そんなことが書いてある\nだけなんだけどね",
+  "en": "",
+  "speaker": "ちっちゃなプラール",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "246A",
+  "jp": "数百年も先なの？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 大木長老コーリニ"
+ },
+ {
+  "id": "246B",
+  "jp": "たしかに　キミたち人間からすれば\nとてつもない時間と感じるだろうが…{page}われわれプランタにとって\n数百年というのは\nそんなに長いものではないんだよ",
+  "en": "",
+  "speaker": "大木長老コーリニ",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

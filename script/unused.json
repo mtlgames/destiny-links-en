@@ -1,0 +1,2222 @@
+[
+ {
+  "id": "03FC",
+  "jp": "キオチョラ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "03FD",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "03FE",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "03FF",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "041C",
+  "jp": "コチネラ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "042B",
+  "jp": "マルテン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "042C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0433",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "043D",
+  "jp": "ルチル通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "043E",
+  "jp": "じこしょうかい",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0445",
+  "jp": "チェメント通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0446",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0470",
+  "jp": "パーリエ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0471",
+  "jp": "フォルミカ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0472",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0485",
+  "jp": "ミメット通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0486",
+  "jp": "エルバ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0487",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "049F",
+  "jp": "ピエモント通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "04A0",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04A6",
+  "jp": "リネア通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "04A7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04B0",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04B8",
+  "jp": "リンクフレンド３通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "04B9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04BC",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04D9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04E0",
+  "jp": "コーディエル通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "04E1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04EF",
+  "jp": "フラダル卿通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "04F0",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "04F7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0506",
+  "jp": "アニモーン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0507",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0535",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "055F",
+  "jp": "ナゾの遊牧民通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0560",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0575",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0626",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B36",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B39",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B4D",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B50",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B5A",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B5B",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B70",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0B77",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0D78",
+  "jp": "船員： 船大工Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0D87",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0E41",
+  "jp": "リンクフレンド１通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0E42",
+  "jp": "リンクフレンド２通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0E43",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0E48",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0E4F",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FC6",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FCD",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FD4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FDB",
+  "jp": "マジョリノ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0FDC",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FE3",
+  "jp": "クリサリデ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0FE4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FEB",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FEE",
+  "jp": "ファレナ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0FEF",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FF6",
+  "jp": "アルン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "0FF7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "0FFE",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1003",
+  "jp": "リベリュー通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1004",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "100B",
+  "jp": "ファルファラ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "100C",
+  "jp": "ゼッカ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "100D",
+  "jp": "ふくしゅう妹ファルファラ",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "100E",
+  "jp": "だつりょく妹ファルファラ",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "101B",
+  "jp": "のほほんゼッカ",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1020",
+  "jp": "おびえるゼッカ",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1027",
+  "jp": "ウェトゥム通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1028",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "102F",
+  "jp": "エフィメラ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1030",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1037",
+  "jp": "ラニョ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1038",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "103D",
+  "jp": "カバレタ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "103E",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1043",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1046",
+  "jp": "ピエモント（デモ１）通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1047",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "104E",
+  "jp": "ペルペトゥム通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "104F",
+  "jp": "ウルティムム通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1050",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1055",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "105A",
+  "jp": "チェルモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "105B",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1062",
+  "jp": "ペルモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1063",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1066",
+  "jp": "アルンの正体バレた後",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1071",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1076",
+  "jp": "エルウェルモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1077",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "107E",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1083",
+  "jp": "シュメールモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1084",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "108B",
+  "jp": "カレルモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "108C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1093",
+  "jp": "リエルモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1094",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "109B",
+  "jp": "アンセルモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "109C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10A3",
+  "jp": "フルル通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10A4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10A9",
+  "jp": "クー通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10AA",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10AF",
+  "jp": "ルートル通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10B0",
+  "jp": "イポ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10B1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10B6",
+  "jp": "クリニエ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10B7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10BC",
+  "jp": "デファン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10BD",
+  "jp": "ルカン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10BE",
+  "jp": "シュシュ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10BF",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10C4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10C9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10CE",
+  "jp": "ルッチョラ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10CF",
+  "jp": "プシケ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10D0",
+  "jp": "トリートゥム通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10D1",
+  "jp": "レケントゥム通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10D2",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10D7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10DC",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10E1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10E6",
+  "jp": "トリエルモン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10E7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "10FD",
+  "jp": "メレ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "10FE",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1101",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1104",
+  "jp": "メインゼル通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1106",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1110",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1113",
+  "jp": "コラ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1114",
+  "jp": "シュタプ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1115",
+  "jp": "ビン通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1116",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "111D",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1124",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "112B",
+  "jp": "シェーミア通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "112C",
+  "jp": "マル通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "112D",
+  "jp": "ビッチェニー通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "112E",
+  "jp": "リアースカ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "112F",
+  "jp": "コーリニ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1130",
+  "jp": "アミエーラ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1131",
+  "jp": "ストボー通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1132",
+  "jp": "ポーチカ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "119B",
+  "jp": "くわしい人に正体を聞く",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11A5",
+  "jp": "カジるモンスターについて調べた",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11AE",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11B1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11B4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11B7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11BA",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11C1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11E2",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11E5",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11E8",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11ED",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11EE",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11EF",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11F0",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "11F7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1221",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1222",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1223",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1224",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1229",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "122C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "122F",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1232",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1235",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1267",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "126C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1272",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "127A",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "12C1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1333",
+  "jp": "造船係員 （デモ１）通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1334",
+  "jp": "つうしん係員（男デモ１）通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1335",
+  "jp": "つうしん係員（女デモ１）通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1336",
+  "jp": "探検記録係員（デモ１）通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "133D",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1340",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1350",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1353",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1364",
+  "jp": "船乗り通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1365",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1448",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1455",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1458",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "147C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1503",
+  "jp": "プラール通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "150E",
+  "jp": "船員：片手しょくにんＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "150F",
+  "jp": "船員：両手しょくにん人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1510",
+  "jp": "船員：銃器しょくにんＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1511",
+  "jp": "船員：化学書しょくにんＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1512",
+  "jp": "船員：医学書しょくにんＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1513",
+  "jp": "船員：楽器しょくにんＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1514",
+  "jp": "船員：スカウトマンＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1515",
+  "jp": "船員：きゅうじょ隊員Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1516",
+  "jp": "船員：大ふごうＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1517",
+  "jp": "船員：記者Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1518",
+  "jp": "船員：ほきゅうかんＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1519",
+  "jp": "傭兵探検家通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "151A",
+  "jp": "傭兵かじや通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "151B",
+  "jp": "傭兵船長通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "151C",
+  "jp": "傭兵化学者通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "151D",
+  "jp": "傭兵医者通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "151E",
+  "jp": "傭兵音楽家通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "151F",
+  "jp": "船員：鉱石買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1520",
+  "jp": "船員：土買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1521",
+  "jp": "船員：木買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1522",
+  "jp": "船員：植物買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1523",
+  "jp": "船員：骨買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1524",
+  "jp": "船員：表皮買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1525",
+  "jp": "船員：体毛買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1526",
+  "jp": "船員：組織買い取り人Ａ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1527",
+  "jp": "スコアボード係員 （デモ１）通常",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1528",
+  "jp": "船員：かいぞくＡ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1529",
+  "jp": "船員：鉱石買い取り人 Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "152A",
+  "jp": "船員：片手しょくにんＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "152B",
+  "jp": "船員：両手しょくにんＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "152C",
+  "jp": "船員：土買い取り人Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "152D",
+  "jp": "船員：銃器しょくにんＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "152E",
+  "jp": "船員：化学書しょくにんＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "152F",
+  "jp": "船員：木買い取り人Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1530",
+  "jp": "船員：医学書しょくにんＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1531",
+  "jp": "船員：楽器しょくにんＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1532",
+  "jp": "船員：植物買い取り人Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1533",
+  "jp": "船員： 船大工Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1534",
+  "jp": "船員：スカウトマンＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1535",
+  "jp": "船員：骨買い取り人Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1536",
+  "jp": "船員：きゅうじょ隊員Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1537",
+  "jp": "船員：大ふごうＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1538",
+  "jp": "船員：表皮買い取り人Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1539",
+  "jp": "船員：記者Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "153A",
+  "jp": "船員：かいぞくＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "153B",
+  "jp": "船員：体毛買い取り人Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "153C",
+  "jp": "船員：ほきゅうかんＢ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "153D",
+  "jp": "※みしよう　つかってください",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "153E",
+  "jp": "船員：組織買い取り人Ｂ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "153F",
+  "jp": "探検記録係員通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1540",
+  "jp": "テフロ通常会話",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1541",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1544",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "154F",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1554",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1557",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "155A",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "155D",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1560",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1563",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1566",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1569",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "156C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "156F",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1572",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1575",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1578",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "157B",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "157E",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1581",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1584",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1587",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "158A",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "158D",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1590",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1593",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1596",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1599",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "159C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "159F",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15A2",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15A5",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15A8",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15AB",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15AE",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15B1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15B4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15B7",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15BA",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15BD",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15C0",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15C3",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15C6",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15C9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15CC",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15CF",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15D2",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15D5",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15D8",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15DB",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15DE",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15E1",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "15E4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1603",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1608",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "160B",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "160E",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1614",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1A3F",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1A52",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTTITLE"
+ },
+ {
+  "id": "1B98",
+  "jp": "新こうろ発見",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1CE9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1D1A",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1D54",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1D75",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1D80",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1DDF",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1DE7",
+  "jp": "モスマンの村でエフィメラに聞く",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1DE8",
+  "jp": "アィディオンで\nプラールの手紙をわたす",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "1FA6",
+  "jp": "パスをもらった",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2093",
+  "jp": "わかってしまったクリサリデ",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "20C8",
+  "jp": "ヘーシュコン島の話",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "20C9",
+  "jp": "ステノン島の話",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "20CA",
+  "jp": "アィディオン島の話",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "20CB",
+  "jp": "エクメーネの話",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2159",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "21B0",
+  "jp": "アルンを消すのに手をかした",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2297",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "22BB",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "22BC",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2497",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "24BA",
+  "jp": "メレと会う",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "24CD",
+  "jp": "長老ビンに会う",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "24E0",
+  "jp": "ファフネ人のウラ事情に\nさんざんふり回された",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "25E6",
+  "jp": "プランタの島について\nフラダル卿に話を聞く",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "25E7",
+  "jp": "プランタの島を見つけ出した",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "25F2",
+  "jp": "「強化スコップ」を９本\n作ってファレナにわたす",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "261C",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2771",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "27B9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "27BA",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "27BB",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AB2",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AB8",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2ABD",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AC4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2ACB",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AD0",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AD5",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2ADA",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2ADF",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AE4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AE9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AF4",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2AF9",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B00",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B10",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B16",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B1B",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B20",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B25",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B2A",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B39",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B3E",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B43",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B48",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B4D",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B54",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B59",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B5E",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B63",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B68",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ },
+ {
+  "id": "2B6D",
+  "jp": "タイトル",
+  "en": "",
+  "box": "QUESTSTEP"
+ }
+]

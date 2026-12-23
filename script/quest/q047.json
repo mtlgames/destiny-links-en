@@ -1,0 +1,103 @@
+[
+ {
+  "id": "17E6",
+  "jp": "クエストが追加されました！\n「とろけるカニ」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "17E7",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "17E8",
+  "jp": "ああカニ…　みっしりと　身がつまってて\nふわりとあまくて　とろけるようで\nかむと　じゅわりと…　あーもうたまらん！\n「ユキカニバサミ」取ってきてくれ！\n５コたのむ！　ゼヒとも　たのむ！！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "17E9",
+  "jp": "ステラー族のルカンさまである！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "17EA",
+  "jp": "クエストクリア！\n「とろけるカニ」\nほうしゅう：１０００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A66",
+  "jp": "とろけるカニ",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1C3D",
+  "jp": "「ユキカニバサミ」を５コ\nルカンにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1C3E",
+  "jp": "ルカンにカニをとどけた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1C3F",
+  "jp": "とろけるカニ！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to やんちゃなルカン"
+ },
+ {
+  "id": "1C40",
+  "jp": "なあ　{FA80}　カニすきか？\nちなみに　おれは　大スキだぞ！{page}とくに　スノーバサミガニのハサミ\n「ユキカニバサミ」は　ぜっぴんだ！{page}ステラーでもサイコーのごちそうなんだが\nおれたちの　ショボいモリじゃ…　な{page}なかなか　やっつけられないんで\nものすごく　たまにしか食えないんだ{page}そこで　サイソクするようで　なんだが\nというか　あきらかに　サイソクなんだが{page}カニを　取ってきてくれ！\n「ユキカニバサミ」を５コ　たのむ！",
+  "en": "",
+  "speaker": "やんちゃなルカン",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1C41",
+  "jp": "カニ取ってきた！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to やんちゃなルカン"
+ },
+ {
+  "id": "1C42",
+  "jp": "おお　ありがとう{FA80}{page}これは素晴らしいぞ…！\nなんという　いいカニだ！{page}たおし方が　いいせいか\n殻や身のクズレが少ないな{page}せんども状態も　バツグンだ！\nこれは　料理のしがいがありそうだ！{page}うっひょ～ッ　う～まそ～ッ♪",
+  "en": "",
+  "speaker": "やんちゃなルカン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1C43",
+  "jp": "そんなにカニすき…？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to やんちゃなルカン"
+ },
+ {
+  "id": "1C44",
+  "jp": "すきに決まっているではないか\nカニカニ～♪{page}いや　べつに　コレは…　アレだ\nサイソクしてる　ワケではない…{page}…こともないんだけどな！\n楽しみだな～　カニカニ～♪",
+  "en": "",
+  "speaker": "やんちゃなルカン",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

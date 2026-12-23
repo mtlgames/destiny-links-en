@@ -1,0 +1,185 @@
+[
+ {
+  "id": "1866",
+  "jp": "クエストが追加されました！\n「ともだちさがして（モーム）」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1867",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1868",
+  "jp": "すまないが「モニモニア」まで行って\n「ミマイエルモン」というモーム人を\n探してもらえないだろうか？\nかれに確認しなければいけないことが\nある…　ような気がするんだよ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1869",
+  "jp": "自分の名前を思い出せない遊牧民より",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "186A",
+  "jp": "クエストクリア！\n「ともだちさがして（モーム）」\nほうしゅう：１０００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A76",
+  "jp": "ともだちさがして（モーム）",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1DBD",
+  "jp": "モームの村で\nミマイエルモンを探す",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1DBE",
+  "jp": "ナゾの遊牧民にほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1DBF",
+  "jp": "ナゾの遊牧民にたのまれて\nともだちを探した",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1DC0",
+  "jp": "ともだちさがして",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ナゾの遊牧民"
+ },
+ {
+  "id": "1DC1",
+  "jp": "すまないが　たのみがあるんだ{page}古い友人に　どうしても\n確認しなければいけないことがある{page}モニモニアで　「ミマイエルモン」\nというモーム人を探してくれないかな？",
+  "en": "",
+  "speaker": "ナゾの遊牧民",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1DC2",
+  "jp": "ミマイエルモンって？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 実直なシュメールモン"
+ },
+ {
+  "id": "1DC3",
+  "jp": "ミマイエルモン…？{page}コワいひとだったかどうかは\nしらないんだけど…　あのね？{page}そのひとは　もう　ずいぶんまえに\nなくなってしまったよ{page}ざんねんだけど　ふるい　おハカを\nみたことがあるから　まちがいないとおもう",
+  "en": "",
+  "speaker": "実直なシュメールモン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DC4",
+  "jp": "ミマイエルモンは…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ナゾの遊牧民"
+ },
+ {
+  "id": "1DC5",
+  "jp": "なくなった…？\nそうか…　それは　ざんねんだな{page}わかった　それでは仕方がない\n他の友人を思い出すしかないようだ{page}…ありがとう　{FA80}",
+  "en": "",
+  "speaker": "ナゾの遊牧民",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "2452",
+  "jp": "ミマイエルモン？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ナゾの遊牧民"
+ },
+ {
+  "id": "2453",
+  "jp": "そうだよ　その名前が\nいきなりアタマにひらめいたんだ{page}どんなヒトだったかは思い出せないけど\nちょっとコワい人だったのかもしれない{page}だって…　その名前を聞いたとき\nなんだか少しドキッとしたからね",
+  "en": "",
+  "speaker": "ナゾの遊牧民",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2454",
+  "jp": "ミマイエルモンって？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to おっとりアンセルモン"
+ },
+ {
+  "id": "2455",
+  "jp": "ええ　しっております～\nあれは　おばあさんの　おばあさんの…{page}とにかくスゴく　むかしの\nおばあさんが　いっていたそうですが～{page}そのひとは　とっても　まじめで\nアタマがよくて　アメイジアの　みやこで\n「ケンキュー」を　していたそうです～{page}どうやら　そのひとがアメイジアで\nえらくなった　さいしょで　さいごの\nモームじん　みたいですね～？",
+  "en": "",
+  "speaker": "おっとりアンセルモン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2456",
+  "jp": "ミマイエルモンって？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to しっかりカレルモン"
+ },
+ {
+  "id": "2457",
+  "jp": "ミマイエルモン？{page}しらないし　そんなひと\nここには　いないとおもうけど…{page}…う～ん　でもそれ　どっかで\nきいたことあるような　なまえよね？{page}ハッキリ　おもいだせないんだけど\nどこできいたんだっけ…",
+  "en": "",
+  "speaker": "しっかりカレルモン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2458",
+  "jp": "ミマイエルモンって？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ちゃっかりリエルモン"
+ },
+ {
+  "id": "2459",
+  "jp": "このムラには　いないわね\nほかのシマに　ひっこしたひとなのかも{page}きになるんなら　シュメールモンにでも\nきいてみたら？",
+  "en": "",
+  "speaker": "ちゃっかりリエルモン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2721",
+  "jp": "モニモニアって？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 穴掘りメインゼル"
+ },
+ {
+  "id": "2722",
+  "jp": "ああ　今はモニモン島って\nよばれとるところのことだなや{page}大昔には　モニモニアっちゅう\n高山だっただよ",
+  "en": "",
+  "speaker": "穴掘りメインゼル",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

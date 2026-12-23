@@ -1,0 +1,140 @@
+[
+ {
+  "id": "18AE",
+  "jp": "クエストが追加されました！\n「オトナになりたいか」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18AF",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18B0",
+  "jp": "森にいる「シーピジョン」から\n「ピジョンフェザー」を３コ\n今すぐ取ってきて！\nわたしのいう通りやればマチガイないわ\nこれであなたも　オ・ト・ナ♪",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18B1",
+  "jp": "メレより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18B2",
+  "jp": "クエストクリア！\n「オトナになりたいか」\nほうしゅう：１８００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A7F",
+  "jp": "オトナになりたいか",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1E51",
+  "jp": "「ピジョンフェザー」を３コ\nメレに見せる",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1E52",
+  "jp": "長老ビンにほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1E53",
+  "jp": "ファフネてきな意味では\nオトナになった…？",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1E54",
+  "jp": "つめたいファフネ人…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "1E55",
+  "jp": "ね？　みんな　そっけないでしょ？{page}ファフネの人間は　おくびょうだから\nよそ者が来ると　ああなっちゃうのよね{page}ふつうに　つきあってたら\nたぶん　ずっとこのまんまね{page}それでも　べつにいいんだけど\nとっておきのワザがあるの{page}わかいファフネ人が「真のファフネ人」に\nなるための重大なギシキ　その名も…{page}「ファフネのオトナにんていシケン」よ！{page}モンスターの「シーピジョン」をたおして\n「ピジョンフェザー」を３コ　持ってくるの{page}これをやった人間とやらない人間は\nもンのすご～く　あつかいがかわるのよ{page}あの　ヘタレでヘナチョコのシュタプだって\nそれで　オトナあつかいになったんだから！{page}…ったくジョーダンじゃないわよ\nアタマも体力もドキョウもわたしの方が…{page}……あ　いや　とにかく！\nこれさえこなせばマチガイないわ！{page}{FA80}のことだって　みんな\nユウキを認めて　なかまにしてくれる{page}…さあ　行ってきなさい！",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1E56",
+  "jp": "ピジョンフェザー入手",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "1E57",
+  "jp": "あら？　思ったより　やるもんね\n小指の先くらいは　認めてあげてもいいわ{page}じゃあ　それ持って長老のトコに行くの！\nだいじょーぶよ　ドーンと行っちゃって！{page}ホラ　行った行った！",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1E58",
+  "jp": "…オトナにんてい…？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "1E59",
+  "jp": "なによ　おじけづいたの？{page}ダメねえ…　レイオンの人間って\nそんなにコシぬけぞろいなの？{page}もういいわ　ずっと　そのまま\nだれにも相手にされないでいなさい",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1E5A",
+  "jp": "オトナでしょ！？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "1E5B",
+  "jp": "……よそ者が　なんのマネだ\n手のこんだイヤがらせか？{page}さっさと自分の島へ帰れ！",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1E5C",
+  "jp": "オトナにんていって…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "1E5D",
+  "jp": "いいから行きなさいよ！",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

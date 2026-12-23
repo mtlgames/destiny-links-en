@@ -1,0 +1,125 @@
+[
+ {
+  "id": "16CE",
+  "jp": "クエストが追加されました！\n「フラダル卿にメタルなキバを！」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16CF",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16D0",
+  "jp": "わしがクールに生まれかわるため\nキミの助けが　ひつようなんじゃ\n「どうのはへん」を２コ\nクールにゲットしてきてくれ！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16D1",
+  "jp": "アメイジア調査団長　フラダルより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16D2",
+  "jp": "クエストクリア！\n「フラダル卿にメタルなキバを！」\nほうしゅう：２５０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A4B",
+  "jp": "フラダル卿にメタルなキバを！",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1BC8",
+  "jp": "「どうのはへん」を２コ\nフラダルにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1BC9",
+  "jp": "クールなフラダル",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to フラダル卿"
+ },
+ {
+  "id": "1BCA",
+  "jp": "……ああ　そういえば\n前にもらった　入れ歯用のキバの\n加工が終わったんだがな…{page}色はいい　形も　まあいい\n使った感じも悪くないし　安くて\nじょうぶで　いいことばかりじゃ{page}しかし…　たった　ひとつだけ\nもんだいがあってな{page}なんでか　しらんが　ヨダレが止まらん{page}これでは　ギャルにモテモテの\nチョイワル　フラダルどころか…{page}…ヨダレ　モレモレの\nちょいアタマワル　フラダルじゃ！{page}たのむ　今度はカンペキに\nうまくいくと思うのでな{page}鉱石の「どうのはへん」を\n２コ　手に入れてきてくれ{page}うまくいった　あかつきには…{page}……まあ　それは\nうまくいってからにしよう{page}たのむぞ！",
+  "en": "",
+  "speaker": "フラダル卿",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1BCB",
+  "jp": "コーディエルから礼金を受け取る",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1BD0",
+  "jp": "どうのはへん発見",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to フラダル卿"
+ },
+ {
+  "id": "1BD1",
+  "jp": "よし！　よくやってくれた！\n今度こそ　うまくいくハズじゃ{page}これは　モノがモノだけに\nちょっと時間が　かかるだろうな\nさっそく　加工に回さねば{page}まあ　期待して待っていてくれ\nわしは　やるときはやるというところを\n見せてやろうではないか{page}まだ　こちらの金庫はカラなのでな\n礼金は　またコーディエルくんから\n受け取っておいてくれ",
+  "en": "",
+  "speaker": "フラダル卿",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1BD2",
+  "jp": "どうのはへん？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to フラダル卿"
+ },
+ {
+  "id": "1BD3",
+  "jp": "ハヘンとはいえメタルはメタルじゃ\n入れ歯を作れば　それはもう\nカンペキに　カッチョいいだろうな{page}たのむぞ　{FA80}\nモノは　２コじゃ　急いでくれ！",
+  "en": "",
+  "speaker": "フラダル卿",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2167",
+  "jp": "フラダルに\n「どうのはへん」をとどけた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "2168",
+  "jp": "鉱石の礼金くださいな",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to コーディエル"
+ },
+ {
+  "id": "2169",
+  "jp": "おつかれさまです\nお礼金は用意してあります\nが…{page}その鉱石をなんに使うかは\nまたヒミツなんですか？{page}フラダル卿ったら　ぜったい\n教えてくれないんです…",
+  "en": "",
+  "speaker": "コーディエル",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

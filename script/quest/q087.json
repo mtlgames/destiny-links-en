@@ -1,0 +1,170 @@
+[
+ {
+  "id": "1926",
+  "jp": "クエストが追加されました！\n「かみつくファレナ」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1927",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1928",
+  "jp": "あなたに　たのみたいことは　まったく\nちっとも　なんにも　ミジンもないわ\nだから　今すぐこの島から消えてほしいの\nどこにも　だれにも　なんにもふれずに\nなにも見ず　聞かず　しゃべらずにね？",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1929",
+  "jp": "モスマンのファレナより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "192A",
+  "jp": "クエストクリア！\n「かみつくファレナ」\nほうしゅう：２７００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A8E",
+  "jp": "かみつくファレナ",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1F0E",
+  "jp": "なにが起きたのか調べる",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1F0F",
+  "jp": "ファレナと話す",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1F10",
+  "jp": "モスマン少女と\nかかわりあいになった",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1F11",
+  "jp": "…だいじょうぶ？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ファレナ"
+ },
+ {
+  "id": "1F12",
+  "jp": "……あなた　よそ者ね？\nもしかして　なにか見た？{page}ふ～ん…　見てないのね\nじゃあ　いいわ{page}わたしは　なにも見ていないし\n聞いていない　だから　なにもしらない{page}……もちろん　あなたもね？{page}もし　よけいなことをしたら…　あなたが\nだれだろうと　タダじゃおかないわ",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1F15",
+  "jp": "…なにごと？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to いかりのファルファラ"
+ },
+ {
+  "id": "1F16",
+  "jp": "ちょっと前に　ファレナの弟が\nさらわれたみたいなのよね{page}そしてファレナは　さらった男のひとりを\nたまたま見つけて　鉄骨でブンなぐったの{page}…ゴインて　すごい音がしたわね　アレ\nあの男　生きてるのがふしぎなくらい{page}よそ者がかかわっても　いいことないけど\nそれでもクビをつっこみたい？{page}じゃあ　ファレナにいってあげてよ\n「キミたちを助けたい」ってね",
+  "en": "",
+  "speaker": "いかりのファルファラ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F17",
+  "jp": "…なにごと？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 黒服ウェトゥム"
+ },
+ {
+  "id": "1F18",
+  "jp": "ああ…　くそッ！　なんだ　いったい！？{page}おい　おまえ！　おれを\nなぐりつけたヤツを見なかったか！？{page}…たしか　なにか\nさけびながら　ガーンと…",
+  "en": "",
+  "speaker": "黒服ウェトゥム",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F19",
+  "jp": "…なにごと？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ファレナ"
+ },
+ {
+  "id": "1F1A",
+  "jp": "しらないって　いったでしょ？{page}よそ者は　おとなしくどっかに\n行った方がいいんじゃないかしら？{page}……ケガしないうちにね",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1F1B",
+  "jp": "助けたい",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ファレナ"
+ },
+ {
+  "id": "1F1C",
+  "jp": "助けたいって…　よそ者がモスマンを？{page}言葉も服も顔も持ち物もヘンだけど\nあなたは　きっとアタマもヘンなのね{page}……ごめんなさい{page}あなたを　しんじられるかどうか\nしんじていいのか　まだわからないの{page}もう少し　待ってもらえるかしら？",
+  "en": "",
+  "speaker": "ファレナ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1F1D",
+  "jp": "……えぇ～？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to いかりのファルファラ"
+ },
+ {
+  "id": "1F1E",
+  "jp": "だいじょうぶ　アンタなら\nファレナのことを助けてあげられる\nきっと　うまくいくわ{page}……まあ　コンキョは\nまったくないんだけどね",
+  "en": "",
+  "speaker": "いかりのファルファラ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "2941",
+  "jp": "…なにしてんの？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ごうよくエフィメラ"
+ },
+ {
+  "id": "2942",
+  "jp": "ああ　なにしてんだろうね　まったく{page}あたしらモスマンは　アメイジアでも\n生き方をあやまったヤツらばかりだけどね{page}なかでも　たった今\n足をふみ外しちまったばかりなのが\nあのファレナってワケだ{page}面白半分に近づいたら\nあんたもイタい目にあうよ？",
+  "en": "",
+  "speaker": "ごうよくエフィメラ",
+  "box": "TALK",
+  "note": "step 0"
+ }
+]

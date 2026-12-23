@@ -1,0 +1,103 @@
+[
+ {
+  "id": "1806",
+  "jp": "クエストが追加されました！\n「チンミ！　トビコオリウオ」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1807",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1808",
+  "jp": "コリコリしたトビコオリウオのニク\n「トビコオリミート」を３コ\nとってきてくれ！\nウマくてクサいこの味は　通には\nコタえられん　ぜっぴんなのだ！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1809",
+  "jp": "ステラー族のルカンさまである！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "180A",
+  "jp": "クエストクリア！\n「チンミ！　トビコオリウオ」\nほうしゅう：９６０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A6A",
+  "jp": "チンミ！　トビコオリウオ",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1C8B",
+  "jp": "「トビコオリミート」を３コ\nルカンにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1C8C",
+  "jp": "ルカンに\n「トビコオリミート」をわたした",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1C8D",
+  "jp": "そらとぶチンミ！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to やんちゃなルカン"
+ },
+ {
+  "id": "1C8E",
+  "jp": "なあ　トビコオリウオっていう\n空とぶ魚　しってるか？{page}あいつは　ホネでもヒレでもウロコでも\nタマゴでも　なんでもウマいんだ！{page}でも　つかまえるのは　たいへんでな！\nちゃんと　れいは　はずむから…{page}「トビコオリミート」を３コ\n取ってきてくれ！　たのむ！",
+  "en": "",
+  "speaker": "やんちゃなルカン",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1C8F",
+  "jp": "トビコオリミート入手",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to やんちゃなルカン"
+ },
+ {
+  "id": "1C90",
+  "jp": "おぉ～！　たしかに\nトビコオリミートだ～♪{page}プリプリしたところを　ちょっと\nウスく切ってパクッといくのがもう…{page}サイコーだぞ　{FA80}！\nおれいを　うけとってくれ！",
+  "en": "",
+  "speaker": "やんちゃなルカン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1C91",
+  "jp": "トビコオリミート？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to やんちゃなルカン"
+ },
+ {
+  "id": "1C92",
+  "jp": "そう　カリコリしてシャキシャキして\nもうメチャクチャに　ウマいんだ！{page}……でも　じょせいとコドモには\nなぜか　ひょうばんがワルいんだよな{page}まるで　おれみたいじゃないか？{page}というワケで　その「トビコオリミート」を\n３コ　ゼヒとも　取ってきてくれ！",
+  "en": "",
+  "speaker": "やんちゃなルカン",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

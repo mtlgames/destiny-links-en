@@ -1,0 +1,288 @@
+[
+ {
+  "id": "1816",
+  "jp": "クエストが追加されました！\n「フルルのおねがい」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1817",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1818",
+  "jp": "ステラーのムラまで　ぼくの\n気持ちをとどけてほしいんだ！\nこの「トビコオリミート」を\nシュシュって子に…　え？　クサい？\nぼくの気持ちはクサくないよ！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1819",
+  "jp": "ステラー族のフルルだよ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "181A",
+  "jp": "クエストクリア！\n「フルルのおねがい」\nほうしゅう：１２００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A6C",
+  "jp": "フルルのおねがい",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1CB5",
+  "jp": "シュシュにおくりものをとどける",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1CB6",
+  "jp": "フルルにおかえしをとどける",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1CB7",
+  "jp": "またシュシュに\nおくりものをとどける",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1CB8",
+  "jp": "またフルルに\nおかえしをとどける",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 4 goal"
+ },
+ {
+  "id": "1CB9",
+  "jp": "またまたシュシュに\nおくりものをとどける",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 5 goal"
+ },
+ {
+  "id": "1CBA",
+  "jp": "フルルにほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 6 goal"
+ },
+ {
+  "id": "1CBB",
+  "jp": "長くてワケのわからない\nフルルのコクハクを助けた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 7 goal"
+ },
+ {
+  "id": "1CF1",
+  "jp": "おねがい！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to おとぼけフルル"
+ },
+ {
+  "id": "1CF2",
+  "jp": "あ！　あ…　あのね！{page}ステラーの　ムラまで　ちょッと\nとどけてほしいモノがあるんだッ！{page}きッ　きンちょーナんてしテないよッ！\nするわけないでショッ！？{page}シュシュって　コなんだけど…\nこの「トビコオリミート」{page}これは　ぼくの　きッ　ききき\n気持ちだって　いっといてねッ！{page}……ね！？",
+  "en": "",
+  "speaker": "おとぼけフルル",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1CF3",
+  "jp": "フルルからです",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to おすましシュシュ"
+ },
+ {
+  "id": "1CF4",
+  "jp": "……あら{page}お気づかいいただいて\nすみません{page}でも　いただけませんわ{page}しつれいですが　この「アオダケ」を\nほんの気持ちですと　おとどけください",
+  "en": "",
+  "speaker": "おすましシュシュ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1CFB",
+  "jp": "シュシュからだよ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to おとぼけフルル"
+ },
+ {
+  "id": "1CFC",
+  "jp": "……え？\n受け取ってもらえなかったの？{page}でもおかえしはくれた？　どゆこと？\nイエスなの？　ノーなの？{page}しかも　なんで「アオダケ」？\nぼくが青いってこと？　そうなの？{page}わかんないよ～ッ！？{page}……そうか！　これはきっと\nぼくの気持ちを　ためそうとしてるんだ{page}よぉ～し…　{FA80}！\nこの「ヒカリバナ」をとどけて！",
+  "en": "",
+  "speaker": "おとぼけフルル",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1CFF",
+  "jp": "またフルルからです",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 3, choice when talking to おすましシュシュ"
+ },
+ {
+  "id": "1D00",
+  "jp": "あらあら…\nこれは…　こまりましたね{page}キレイな花ですけれども\nいただくわけにはいきませんわ{page}かわりに　この「バーニングスキン」を\n持って行っていただけます？{page}それと　どうか　おかまいなくと\nおつたえください",
+  "en": "",
+  "speaker": "おすましシュシュ",
+  "box": "TALK",
+  "note": "step 3"
+ },
+ {
+  "id": "1D07",
+  "jp": "またシュシュからだよ",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 4, choice when talking to おとぼけフルル"
+ },
+ {
+  "id": "1D08",
+  "jp": "……？？？{page}なんで「ヒカリバナ」の　へんじが\n「バーニングスキン」なの？{page}それって「テレちゃうわ」ってこと？\nそれとも「アツくるしい」ってこと？{page}しかも「おかまいなく」って…\nぜんッぜん　わかんないよ～ッ！？{page}次でダメだったら　もうダメだ…{page}…でも　あきらめない！\nあきらめたくないよ～ッ！{page}ここは　ドーンと直球で…\n「おいしいサカナ」ッ！{page}{FA80}　おねがい\nこれで　さいごだから！",
+  "en": "",
+  "speaker": "おとぼけフルル",
+  "box": "TALK",
+  "note": "step 4"
+ },
+ {
+  "id": "1D0B",
+  "jp": "さいごにフルルから",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 5, choice when talking to おすましシュシュ"
+ },
+ {
+  "id": "1D0C",
+  "jp": "……う～ん……{page}もうお気持ちはつたわりました{page}このおサカナ　いっしょに\n食べましょうって　おつたえください",
+  "en": "",
+  "speaker": "おすましシュシュ",
+  "box": "TALK",
+  "note": "step 5"
+ },
+ {
+  "id": "1D13",
+  "jp": "気持ちはつたわった",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 6, choice when talking to おとぼけフルル"
+ },
+ {
+  "id": "1D14",
+  "jp": "ほ…　ホント！？\nやったああぁ～ッ！{page}ありがとう　{FA80}！\nうれしいなぁ…　ユメみたいだ！{page}……どういう意味なのかは\nいっこも　わかんなかったけど",
+  "en": "",
+  "speaker": "おとぼけフルル",
+  "box": "TALK",
+  "note": "step 6"
+ },
+ {
+  "id": "240B",
+  "jp": "なぜいきなり魚ニク？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to おとぼけフルル"
+ },
+ {
+  "id": "240C",
+  "jp": "なぜって…　おいしいから{page}……ヘンかな？",
+  "en": "",
+  "speaker": "おとぼけフルル",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "240D",
+  "jp": "なにゆえアオダケ？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to おすましシュシュ"
+ },
+ {
+  "id": "240E",
+  "jp": "うふふ…{page}それはヒミツですわ♪",
+  "en": "",
+  "speaker": "おすましシュシュ",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "240F",
+  "jp": "ヒカリバナ…？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 3, choice when talking to おとぼけフルル"
+ },
+ {
+  "id": "2410",
+  "jp": "今度は意味をよく考えたよ\nもう「青い」なんて思わせないッ！{page}まず「キミはマブしい」ってこと！\nそう「キミは　ぼくの光だ」ってこと！{page}そして　ヒカリバナがさいてる\nうす暗い　あのホラ穴みたいに…{page}「キミがいないと　ぼくの心は\n暗やみの　どうくチュだッ！」……{page}……って{page}…なんで　ぼく　こういう\n大事なトコで　カムかな…？",
+  "en": "",
+  "speaker": "おとぼけフルル",
+  "box": "TALK",
+  "note": "step 3"
+ },
+ {
+  "id": "2411",
+  "jp": "この皮の意味は？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 4, choice when talking to おすましシュシュ"
+ },
+ {
+  "id": "2412",
+  "jp": "うふふ…{page}そんなこと　いえませんわ♪",
+  "en": "",
+  "speaker": "おすましシュシュ",
+  "box": "TALK",
+  "note": "step 4"
+ },
+ {
+  "id": "2413",
+  "jp": "……これ直球？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 5, choice when talking to おとぼけフルル"
+ },
+ {
+  "id": "2414",
+  "jp": "もう　やめて！{page}今　つっこまれると\nなやんでヨレヨレになるから！{page}もう　いいの！　ぼくはあのコが\n美味しく食べてくれればそれでいいの！",
+  "en": "",
+  "speaker": "おとぼけフルル",
+  "box": "TALK",
+  "note": "step 5"
+ },
+ {
+  "id": "2415",
+  "jp": "…つたわったの！？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 6, choice when talking to おすましシュシュ"
+ },
+ {
+  "id": "2416",
+  "jp": "ええ　もちろんですわ♪{page}しっかり　つたわりました！",
+  "en": "",
+  "speaker": "おすましシュシュ",
+  "box": "TALK",
+  "note": "step 6"
+ }
+]

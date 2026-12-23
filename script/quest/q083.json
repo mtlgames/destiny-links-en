@@ -1,0 +1,140 @@
+[
+ {
+  "id": "1906",
+  "jp": "クエストが追加されました！\n「人食い花」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1907",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1908",
+  "jp": "マルのところにいって\n「夜草のエキス」という草のつゆの\nありかを聞いてきてくれ！\n村の者の命が　かかっているんだ\nたのむ　急いでくれ！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1909",
+  "jp": "ファフネの長老ビンネンメーア",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "190A",
+  "jp": "クエストクリア！\n「人食い花」\nほうしゅう：２４３０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A8A",
+  "jp": "人食い花",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1ED7",
+  "jp": "「夜草のエキス」について\nマルに聞く",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1ED8",
+  "jp": "「夜草のエキス」を５コ\nビンにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1ED9",
+  "jp": "人食い花におそわれた\nファフネ人を助けた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1EDA",
+  "jp": "たのみたいことって？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "1EDB",
+  "jp": "わ…　悪いが　話は後だ！{page}「夜草のエキス」という草のつゆを\n急いで取ってきてくれんか！{page}今　村の者がひとり\nどくで　死にかけてるんだ{page}くわしい事は　マルに聞いてくれ！",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1EDC",
+  "jp": "夜草のエキスはどこ？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 図書館長のマル"
+ },
+ {
+  "id": "1EDD",
+  "jp": "……夜草のエキス？{page}くそっ…　また　だれか\nギガントフラワーに　おそわれたのか{page}夜草のエキスは　ヨルオジギソウという\n植物モンスターから取れる{page}ちりょうに使うなら　「夜草のエキス」を\n５コはひつようだろうな{page}急いでくれ　おそわれたのが\nこどもだったら　長くは持たんし…{page}大人でも　ひどく苦しむことになる",
+  "en": "",
+  "speaker": "図書館長のマル",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1EDE",
+  "jp": "夜草のエキス？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "1EDF",
+  "jp": "こどもが　ギガントフラワーという\n植物モンスターに　おそわれたのだ{page}ちりょうには　夜草のエキスが\nひつようだが　ここでは　ほぞんができん{page}おそわれてから　取りに行くことになるので\n前にも　間に合わずに何人も死んでいる{page}礼ならする　たのむ　急いでくれ！\n今でも　かなり苦しんでいるのだ",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1EE0",
+  "jp": "夜草のエキス入手",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "1EE1",
+  "jp": "…よ　よくやってくれた！\nこれで村人の命が助かるぞ…！",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "1EE2",
+  "jp": "人食い花って…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "1EE3",
+  "jp": "…ダメだ　ふるえが出ている\nもう間に合わんかもしれん…",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

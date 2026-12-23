@@ -1,0 +1,170 @@
+[
+ {
+  "id": "171E",
+  "jp": "クエストが追加されました！\n「氷を取ってこよう！」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "171F",
+  "jp": "{FA80}～！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1720",
+  "jp": "氷がほしいの　今すぐほしいの\nなにがなんでも　ほしいのよ\n理由を聞いてるヒマがあったら\nサッサと行って　持ってきて！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1721",
+  "jp": "シェフ！　のミメットより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1722",
+  "jp": "クエストクリア！\n「氷を取ってこよう！」\nほうしゅう：９００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A4C",
+  "jp": "氷を取ってこよう！",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1D71",
+  "jp": "氷を手に入れる",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1D72",
+  "jp": "氷を探して",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "1D73",
+  "jp": "{FA80}！\n今すぐ氷がほしいの\n急ぎで悪いけど　おねがいね！{page}なんで…　って　ああもう！\nそんな話は後でいいから　ホラ早く！",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1D74",
+  "jp": "ミメットに氷をわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1DC6",
+  "jp": "氷ください",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to リーダーのイポ"
+ },
+ {
+  "id": "1DC7",
+  "jp": "……コオリ？\nそんなもの　すきなだけ\n持って行けばいいではないか{page}エンリョするな　どんどん持ってけ\nどうせプシュクロンなんて　ほとんど\n氷で　できてるようなモンだしな{page}リーダーとして　エンゼツするのに\nデカい台を　作ろうと思っていたのだが…{page}そのとき用意した「シカクい氷」を\nひとつ　わけてやろうではないか{page}もっとほしいなら　いくつでもやるぞ？",
+  "en": "",
+  "speaker": "リーダーのイポ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DC8",
+  "jp": "氷ください",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ちびっこチェルモン"
+ },
+ {
+  "id": "1DC9",
+  "jp": "こおり？{page}ここは　そんなにサムく\nならないから　みたことないけど…{page}もっとキタにあるシマにいけば\nきっと　いっぱいあるよ",
+  "en": "",
+  "speaker": "ちびっこチェルモン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DCA",
+  "jp": "氷ください",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 小りこうなクー"
+ },
+ {
+  "id": "1DCB",
+  "jp": "コオリがほしいの？{page}そこらじゅうが氷みたいなものだから\nぜんぜん　かまわないけど…{page}でも氷なんて　どうやって\n持って帰ればいいのかしら？{page}イポなら　なんとかしてくれるかも\nちょっと聞いてみてくれる？",
+  "en": "",
+  "speaker": "小りこうなクー",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DCC",
+  "jp": "氷ください",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to きどり屋デファン"
+ },
+ {
+  "id": "1DCD",
+  "jp": "ぜんぜん　かまわんけど\nどうやって持って帰るんだ？{page}海に　うかんでるのを　そのまま\n船で　引っぱってくとか　どうだ？{page}……ダメか{page}じゃあ　わからんな\nイポにきけ　イポに",
+  "en": "",
+  "speaker": "きどり屋デファン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DD0",
+  "jp": "氷はどこに？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "1DD1",
+  "jp": "どこにあるかって…\nう～ん…　そうね……{page}なんでも　北にある\nサム～い島に行けば　氷くらい\nそこらにゴロゴロしてるらしいわ{page}わかんなかったら　そこの島にいる\n先住民から買ってきて！{page}おねがい　時間がないの\n急いでね！",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DD2",
+  "jp": "ミメットに氷をとどけた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1DD3",
+  "jp": "氷を持ってきた！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "1DD4",
+  "jp": "待ってたわよ！{page}助かった…　アンタがいないと\nどうしようもないトコだったの\nこれで　あの子もひと安心ね{page}え？　だれのことかって？\nああ…　ええと……\nま　それは　そのうちわかるわ{page}とにかく　ありがと！",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

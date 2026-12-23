@@ -1,0 +1,103 @@
+[
+ {
+  "id": "1876",
+  "jp": "クエストが追加されました！\n「岩人の石」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1877",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1878",
+  "jp": "遺跡におる　けったいなバケモン\n「ウォールゴーレム」から\n「岩人石」ちゅう石を　１０コばかし\n取ってきてくれんだかね？\nいつもスマンだども　たのむだよ！",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1879",
+  "jp": "アインザ・穴掘り・メインゼルより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "187A",
+  "jp": "クエストクリア！\n「岩人の石」\nほうしゅう：２０００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A78",
+  "jp": "岩人の石",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1DB0",
+  "jp": "ウォールゴーレムの「岩人石」\nを１０コ　メインゼルにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1DB1",
+  "jp": "「岩人石」をメインゼルにわたした",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1DB2",
+  "jp": "岩人の石",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to 穴掘りメインゼル"
+ },
+ {
+  "id": "1DB3",
+  "jp": "おめさん　「岩人石」っちゅうのを\n見たことはあるだか？{page}ウォールゴーレムとよばれとる\nバケモンが落とす石なんだどもな{page}それをたっぷり１０コ\n手に入れてもらえんだか？{page}ガイコツが動くのも　まあ\nわからんには　わからんだども{page}石ッコロが動くのだけは\nもっと　わからんのだわ{page}発条とかんけいあるのか\nそれとも　他のなにかなのか…{page}キッチリ調べんことには　わしは\n先に行けんような気がするだよ",
+  "en": "",
+  "speaker": "穴掘りメインゼル",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1DB4",
+  "jp": "岩人石入手",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 穴掘りメインゼル"
+ },
+ {
+  "id": "1DB5",
+  "jp": "おぉ　助かっただよ！{page}おや…　これが岩人石だか\n思ってたのとは　ずいぶんちがうだな{page}もう少し　ガンズコアやら　ぞうふく石に\nにてるようなモンかと思ってただ{page}いや　スマンかっただな\nさっそく　こいつを調べてみるだよ",
+  "en": "",
+  "speaker": "穴掘りメインゼル",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DB6",
+  "jp": "岩人石って？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 穴掘りメインゼル"
+ },
+ {
+  "id": "1DB7",
+  "jp": "岩人石っちゅうのは…　つまり\nカンタンにいうと　岩人の石だなや{page}ほんなら　岩人がなにかっちゅうと\nそのまんまだけんども\n岩でできた人のことでな{page}岩が生きとるわけもないのに\n動いて　おそってくるのはなんでか…？{page}それがな　岩人石を調べることで\nわかるんでないかと思うだよ{page}そんなわけで「岩人石」を１０コ\nゼヒとも　たのむだ！",
+  "en": "",
+  "speaker": "穴掘りメインゼル",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

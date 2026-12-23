@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "0627",
+  "jp": "ショートソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0629",
+  "jp": "ドラゴノブレイド",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "063F",
+  "jp": "シェルサーベル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0644",
+  "jp": "ソードオブシザー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0646",
+  "jp": "雪の小太刀",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0648",
+  "jp": "死者の剣",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0684",
+  "jp": "アイアンサーベル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0686",
+  "jp": "ファーブレイド",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0688",
+  "jp": "フロストバスター",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "068A",
+  "jp": "モンキーエッジ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "068C",
+  "jp": "ゴリレイピア",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "068E",
+  "jp": "スナアゴバスター",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0690",
+  "jp": "グリーンソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0692",
+  "jp": "オークソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0694",
+  "jp": "ワニレイピア",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0696",
+  "jp": "メタルオブシザー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0698",
+  "jp": "アサシンブレイド",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "069A",
+  "jp": "長黒刀",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "069C",
+  "jp": "メタルエッジ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "069E",
+  "jp": "ホネダチの剣",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06A0",
+  "jp": "シルバーソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06A2",
+  "jp": "氷斬刀",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06A4",
+  "jp": "ニジノツルギ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06A6",
+  "jp": "クリスタルエッジ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06A8",
+  "jp": "大氷木の太刀",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06AA",
+  "jp": "ボーンスレイヤー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06AC",
+  "jp": "キングオブソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06AE",
+  "jp": "ドゴウブレイド",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06E6",
+  "jp": "ハイチタンソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06E8",
+  "jp": "ダイヤギアソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06EA",
+  "jp": "ＭＴスラッシャー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06EC",
+  "jp": "ゴクラクの太刀",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06EE",
+  "jp": "マスターソード",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06F0",
+  "jp": "ミステリブレイド",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06F2",
+  "jp": "アルティブレイド",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "06F4",
+  "jp": "ウッドクラブ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07B5",
+  "jp": "ブランチマレット",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07B7",
+  "jp": "キャンサークラブ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07B9",
+  "jp": "コウラヅチ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07BB",
+  "jp": "ショッククラブ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07BD",
+  "jp": "ゴーレムハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07BF",
+  "jp": "スパイクメイス",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07C1",
+  "jp": "サンドハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07C3",
+  "jp": "ひびわれハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07C5",
+  "jp": "カニクダキ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07C7",
+  "jp": "ゴリラマレット",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07C9",
+  "jp": "ミノタウハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07CB",
+  "jp": "メタルカニクダキ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07CD",
+  "jp": "ハーピーズメイス",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07CF",
+  "jp": "クラッシュモール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07D1",
+  "jp": "ＭＴハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07D3",
+  "jp": "シルバースタンプ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07D5",
+  "jp": "マッスルハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07D7",
+  "jp": "アングリスタンプ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07D9",
+  "jp": "エレキハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07DB",
+  "jp": "アゲハヅチ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07DD",
+  "jp": "ガードインパクト",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07DF",
+  "jp": "ゴールドハンマー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07E1",
+  "jp": "ヒョウザンクダキ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07E3",
+  "jp": "ゴーレムスタンプ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07E5",
+  "jp": "スピードスター",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07E7",
+  "jp": "ハードストライク",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07E9",
+  "jp": "天魚のイカズチ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07EB",
+  "jp": "ツインギアメイス",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07ED",
+  "jp": "ドラゴンブレイク",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07EF",
+  "jp": "ＭＴインパクト",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07F1",
+  "jp": "メタルインパクト",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07F3",
+  "jp": "ハイキヅチ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07F5",
+  "jp": "ガードスタンプ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07F7",
+  "jp": "ハードブレイカー",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07F9",
+  "jp": "スピアガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07FB",
+  "jp": "ドラゴノライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07FD",
+  "jp": "バットピストル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "07FF",
+  "jp": "ルージュライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0801",
+  "jp": "タートルガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0803",
+  "jp": "マルヤキカノン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0805",
+  "jp": "ホワイトライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0807",
+  "jp": "コアライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0809",
+  "jp": "サバイブガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "080B",
+  "jp": "ハーピストル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "080D",
+  "jp": "オイルカービン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "080F",
+  "jp": "フェザーライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0811",
+  "jp": "レッドホットガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0813",
+  "jp": "アーマーライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0815",
+  "jp": "ロックチェスター",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0817",
+  "jp": "発条式ライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0819",
+  "jp": "アサシンライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "081B",
+  "jp": "ダンシングガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "081D",
+  "jp": "クレイチェスター",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "081F",
+  "jp": "シャドウライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0821",
+  "jp": "グランドキャノン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0823",
+  "jp": "チャンプピストル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0825",
+  "jp": "ブレイズキャノン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0827",
+  "jp": "真黒の銃",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0829",
+  "jp": "ユウレイヅツ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "082B",
+  "jp": "自動式死兵銃",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "082D",
+  "jp": "キングチェスター",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "082F",
+  "jp": "チャンピオンガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0831",
+  "jp": "くれないの銃",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0833",
+  "jp": "タップダンスガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0835",
+  "jp": "ドラゴニックガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0837",
+  "jp": "センリガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0839",
+  "jp": "ミステリライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "083B",
+  "jp": "ヘブンズライフル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "083D",
+  "jp": "クロガネキャノン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "083F",
+  "jp": "化学のススメ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0841",
+  "jp": "クレイレポート",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0843",
+  "jp": "なにかの本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0845",
+  "jp": "火山の本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0847",
+  "jp": "マリンブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0849",
+  "jp": "雪山の本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "084B",
+  "jp": "岩人古書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "084D",
+  "jp": "燃焼化学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "084F",
+  "jp": "レッドレポート",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0851",
+  "jp": "ブルーレポート",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0853",
+  "jp": "グリーンレポート",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0855",
+  "jp": "冷却化学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0857",
+  "jp": "電気化学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0859",
+  "jp": "燃焼化学・中級",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "085B",
+  "jp": "空中花の本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "085D",
+  "jp": "ナイトレポート",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "085F",
+  "jp": "デンジャーブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0861",
+  "jp": "冷却化学・中級",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0863",
+  "jp": "電気化学・中級",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0865",
+  "jp": "燃焼化学・上級",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0867",
+  "jp": "バーンブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0869",
+  "jp": "ゴーストブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "086B",
+  "jp": "ショックブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "086D",
+  "jp": "スリープブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "086F",
+  "jp": "冷却化学・上級",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0871",
+  "jp": "電気大全",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0873",
+  "jp": "燃焼大全",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0875",
+  "jp": "冷却大全",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0877",
+  "jp": "トウケツ大百科",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0879",
+  "jp": "ネムリ大百科",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "087B",
+  "jp": "ヤケド大百科",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "087D",
+  "jp": "電気化学・上級",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "087F",
+  "jp": "ユニットブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0881",
+  "jp": "ボルガノレポート",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0883",
+  "jp": "化学大全",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0885",
+  "jp": "医学のイロハ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0887",
+  "jp": "ミルクメディカル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0889",
+  "jp": "どうくつカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "088B",
+  "jp": "モームの医学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "088D",
+  "jp": "フリーズカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "088F",
+  "jp": "電気ちりょうの本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0891",
+  "jp": "せっこつの本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0893",
+  "jp": "スキンメディカル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0895",
+  "jp": "ステラーの医学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0897",
+  "jp": "トロピカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0899",
+  "jp": "バードカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "089B",
+  "jp": "メガニアの医学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "089D",
+  "jp": "ファフネの医学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "089F",
+  "jp": "エッグカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08A1",
+  "jp": "モスマンの医学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08A3",
+  "jp": "モンキーカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08A5",
+  "jp": "電撃ちりょうの本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08A7",
+  "jp": "大せっこつの本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08A9",
+  "jp": "ハリちりょうの本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08AB",
+  "jp": "メタルメディカル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08AD",
+  "jp": "戦場の医学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08AF",
+  "jp": "レアカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08B1",
+  "jp": "エレキメディカル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08B3",
+  "jp": "タスクメディカル",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08B5",
+  "jp": "レアゴノカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08B7",
+  "jp": "プラントペディア",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08B9",
+  "jp": "ボーンペディア",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08BB",
+  "jp": "スキンペディア",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08BD",
+  "jp": "マッスルペディア",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08BF",
+  "jp": "アメイジア医学書",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08C1",
+  "jp": "リラックスブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08C3",
+  "jp": "センサーブック",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08C5",
+  "jp": "電気ちりょう大全",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08C7",
+  "jp": "楽園のカルテ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08C9",
+  "jp": "名医の本",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08CB",
+  "jp": "トイピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08CD",
+  "jp": "トイハモニカ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08CF",
+  "jp": "女王のピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08D1",
+  "jp": "マーマンハモニカ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08D3",
+  "jp": "水のオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08D5",
+  "jp": "しゃくねつピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08D7",
+  "jp": "死者のオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08D9",
+  "jp": "サーベルハモニカ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08DB",
+  "jp": "トロピカルピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08DD",
+  "jp": "ブンブンハモニカ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08DF",
+  "jp": "オイルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08E1",
+  "jp": "スコールハモニカ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08E3",
+  "jp": "ロックチェンバロ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08E5",
+  "jp": "グリーンハモニカ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08E7",
+  "jp": "ダンスチェンバロ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08E9",
+  "jp": "スナアゴオルガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "08EB",
+  "jp": "発条式オルガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A72",
+  "jp": "戦場のオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A74",
+  "jp": "フラワーオルガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A76",
+  "jp": "エコーチェンバロ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A78",
+  "jp": "羽つきオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A7A",
+  "jp": "マシーンオルガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A7C",
+  "jp": "業火のオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A7E",
+  "jp": "ハードチェンバロ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A80",
+  "jp": "いかりのオルガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A82",
+  "jp": "燃焼魚人のピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A84",
+  "jp": "高級オルガン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A86",
+  "jp": "銀細工のピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A88",
+  "jp": "高速式オルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A8A",
+  "jp": "ボムオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A8C",
+  "jp": "竹のオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A8E",
+  "jp": "ツインギアピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A90",
+  "jp": "スチールテルミン",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A92",
+  "jp": "ガードオルゴール",
+  "en": "",
+  "box": "WEAPONNAME"
+ },
+ {
+  "id": "0A94",
+  "jp": "エターナルピアノ",
+  "en": "",
+  "box": "WEAPONNAME"
+ }
+]

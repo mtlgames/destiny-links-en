@@ -11,3 +11,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - graphics.md: hash and PNG-encode in the worker processes when rendering thousands of pictures; with it in the parent one run needed 148 s and still crashed, in the workers the same set took 7 s.
 - emulator-qa.md: when a game runs Lua, a small ARM stub in `luaL_loadbuffer` that swaps in our own source by script name makes the whole debug tool: warps, flags and the string viewer are then a few lines of the game's own API, with no exec hooks.
 - emulator-qa.md: with other projects running, `emu.py` waits for a free slot, so a 20-second route can outlast a 2-minute foreground limit; run it in the background.
+- pipeline.md §Extract: look for speaker data before writing the script format; stage records here (`NPCINFO` name id, `QUESTINFO` choice and reply ids) name the speaker, quest and step of every dialogue id, which gives translators one file per quest instead of one per stage.
+- pipeline.md §Extract: scan leftover constants for every two-byte string, not only kana and kanji: a kana-only scan at recon missed a table of full-width numbers.
+- pipeline.md §Identity: a tagged file whose payloads are aligned can still have unaligned records; after a resize keep each later position mod 32 as it was, don't force it to 0.

@@ -1,0 +1,170 @@
+[
+ {
+  "id": "189E",
+  "jp": "クエストが追加されました！\n「ともだちさがして（ファフネ）」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "189F",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18A0",
+  "jp": "すまないが「ヘーシュコニア」まで行って\n「オッフェネスメーア」という\nファフネ人を探してもらえないだろうか？\nかれに聞きたいことがあるんだ\nたとえば…　あの石のこととか……",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18A1",
+  "jp": "自分の名前を思い出せない遊牧民より",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "18A2",
+  "jp": "クエストクリア！\n「ともだちさがして（ファフネ）」\nほうしゅう：２０００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A7D",
+  "jp": "ともだちさがして（ファフネ）",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1E16",
+  "jp": "オッフェネスメーアを探す",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1E17",
+  "jp": "ナゾの遊牧民にほうこくする",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1E18",
+  "jp": "ナゾの遊牧民にたのまれて\nまたともだちを探した",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1E19",
+  "jp": "ともだちさがして",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ナゾの遊牧民"
+ },
+ {
+  "id": "1E1A",
+  "jp": "また　たのみがある{page}古い友人の名前を　ようやく\nひとりだけ思い出したんだ{page}探してほしいのは「ヘーシュコニア」にいる\n「オッフェネスメーア」というファフネ人だ{page}どういう人なのかは　おぼえてないが\nかれは　たしか「石」を　かかえてたな{page}大きくて重くて　とってもキレイな石だ\nあれは　なんだったんだろう…？{page}そして…　どうも　なにか\nかれには　悲しいことがあったらしい{page}その名前を聞くと　少しだけ　くやしくて\n切なくて　なきそうになるんだ{page}……おねがいだ　かれを探してほしい\nすごく　会いたいんだよ",
+  "en": "",
+  "speaker": "ナゾの遊牧民",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1E1B",
+  "jp": "オッフェネスメーア…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "1E1C",
+  "jp": "……その名前を　どこで調べた{page}ファフネの他には　記録もキオクも\nどこにもないはずだ{page}クセロンの砂にうもれた　あの穴掘り男に\nなにかふきこまれたのか？{page}…なに？　会いたがっている男がいる？\nわしにではなくオッフェネスメーアに？{page}なにをバカなことを…\nその者は　とっくの昔に死んでいる",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1E1D",
+  "jp": "オッフェネスメーア",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to ナゾの遊牧民"
+ },
+ {
+  "id": "1E1E",
+  "jp": "とっくの昔に　死んだ…？{page}……{page}……そうか　ありがとう",
+  "en": "",
+  "speaker": "ナゾの遊牧民",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "2487",
+  "jp": "…ヘーシュコニア？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ナゾの遊牧民"
+ },
+ {
+  "id": "2488",
+  "jp": "ものすごくアツくて　ジメジメして\n虫と鳥とサルがいっぱいいる森{page}思い出せるのは　そんなことだけ\nなんだけど…　わからないな{page}…そんな所に人は住めるんだろうか？",
+  "en": "",
+  "speaker": "ナゾの遊牧民",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2489",
+  "jp": "オッフェネスメーア？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to こまっしゃくれのメレ"
+ },
+ {
+  "id": "248A",
+  "jp": "……聞いたことないけど{page}ああ…　でも　そういえばウチの長老\n「ビンネンメーア」だったわね{page}名前が　にてるけど　なんか\n血のつながりでもあるのかしら",
+  "en": "",
+  "speaker": "こまっしゃくれのメレ",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "248B",
+  "jp": "オッフェネスメーア…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 穴掘りメインゼル"
+ },
+ {
+  "id": "248C",
+  "jp": "……ん？\nその名前は　どっかで聞いただな{page}くわしいことは　ファフネの村で\n聞かんと　わからんかもしれんだども{page}オッフェネスメーアっちゅうたら\n「発条整備の神様」でなかっただか…？",
+  "en": "",
+  "speaker": "穴掘りメインゼル",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "2D98",
+  "jp": "オッフェネスメーア…",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ふきげん長老のビン"
+ },
+ {
+  "id": "2D99",
+  "jp": "…キサマ\nその名前をどこで？{page}…消えうせろ！\n今のキサマに　教えることなど\nなにもない！",
+  "en": "",
+  "speaker": "ふきげん長老のビン",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]

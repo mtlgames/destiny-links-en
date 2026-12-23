@@ -1,0 +1,86 @@
+[
+ {
+  "id": "15ED",
+  "jp": "入力したいメッセージを　えらんでください",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15EE",
+  "jp": "あなたの船が\nフレンドの港に入港する時に\n上画面に　ひょうじされます",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15EF",
+  "jp": "フレンドが\nあなたに話しかけた時に\n上画面に　ひょうじされます",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F0",
+  "jp": "フレンドが　あなたをよびだした時の\n決めゼリフとして\n上画面に　ひょうじされます",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F1",
+  "jp": "メッセージを　入力してください",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F2",
+  "jp": "このメッセージを　登録しますか？",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F3",
+  "jp": "はい　登録します",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F4",
+  "jp": "いいえ　登録しません",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F5",
+  "jp": "メッセージを　登録しました",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F6",
+  "jp": "メッセージが　入力されていません",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F7",
+  "jp": "メッセージを　登録せずに\nしゅうりょうしますか？",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F8",
+  "jp": "はい　しゅうりょうします",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15F9",
+  "jp": "いいえ　しゅうりょうしません",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ },
+ {
+  "id": "15FA",
+  "jp": "カーソルを　いどうできます",
+  "en": "",
+  "box": "SHOPMESSAGEINPUT"
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "id": "16AE",
+  "jp": "クエストが追加されました！\n「パンを作ろう！」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16AF",
+  "jp": "{FA80}～♪",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16B0",
+  "jp": "なにはともあれ　この島に\n今　ひつようなのはパンだわ！\nコムギか　コムギっぽい植物を\nサッサと手に入れてきてちょうだい",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16B1",
+  "jp": "シェフ！　のミメットより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "16B2",
+  "jp": "クエストクリア！\n「パンを作ろう！」\nほうしゅう：２００レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A46",
+  "jp": "パンを作ろう！",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1AB9",
+  "jp": "コムギ風の草を探す",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1ABA",
+  "jp": "元気になるために",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "1ABB",
+  "jp": "パンよ　パンだわ！{page}…なんでキョトンとしてんのよ{page}みんなが　どうもピリッとしない\n理由がわかったの！{page}それは朝食にパンがないことよ！{page}パンとタマゴに　コーヒーでもあれば\nみんな　もうチョイがんばれるわ{page}ね？　そうでしょ？{page}いいのよ　深く考えないで\nわたしが食べたいんだから{page}…というわけで　{FA80}\nわたしがパンを作るから\nコムギを探してきてちょうだい{page}なんなら「コムギっぽい草」\nとかでもいいわよ{page}じゃ　よろしくね！\n「ちりょう薬１５」あげるから\nケガしたら使うのよ！",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1ABF",
+  "jp": "「ムギギムギ」を２コ\nミメットにわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1AC0",
+  "jp": "コムギっぽい草は？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 素材研究家のリネア"
+ },
+ {
+  "id": "1AC1",
+  "jp": "コムギっぽい草？\n科目が同じ　という意味ですと\nこの島にはありませんが{page}……パンを作る？{page}それでしたら　おそらく\n「ムギギムギ」という植物が\n使えるはずですよ{page}この島の森で　採掘すれば\nけっこう取れると思いますよ{page}パンを作るには　２コくらいは\nひつようになると思います\nがんばってくださいね",
+  "en": "",
+  "speaker": "素材研究家のリネア",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1AC2",
+  "jp": "コムギっぽい草って？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "1AC3",
+  "jp": "ええとね…　しらない{page}どれが食べられる草なのかも\nぜんぜん　わかんないから\nリネアに聞いてみてもらえる？{page}あの子なら　たぶん\nここらの草を　ひととおり\nカジってみてると思うの{page}パンを作るのに　どのくらいの\n数を取ってきたらいいのかも\nちゃんと聞いといてね",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1AC4",
+  "jp": "ミメットに\nコムギ風な草をとどけた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 3 goal"
+ },
+ {
+  "id": "1AC5",
+  "jp": "ムギギムギ発見！",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "1AC6",
+  "jp": "よくやったわ　{FA80}！{page}ごほうびに　どく見…　じゃなくて\nさいしょの　しさくひんは\nあなたに食べさせてあげるわ{page}…あれ？\nなんで　イヤそうなのよ\nしつれいしちゃうわね！",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "215C",
+  "jp": "ムギギムギ？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 素材研究家のリネア"
+ },
+ {
+  "id": "215D",
+  "jp": "ムギに　よくにたカオリの植物です{page}アクをぬかないと　エグくて\n食べられませんけど　ちゃんと\n下ごしらえするとパンになりますよ",
+  "en": "",
+  "speaker": "素材研究家のリネア",
+  "box": "TALK",
+  "note": "step 2"
+ },
+ {
+  "id": "2563",
+  "jp": "ムギギムギだって",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 2, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "2564",
+  "jp": "へえ～　ムギギムギって…{page}あの　クチがひん曲がるくらい\nニガエグい　ざっそうみたいのでしょ？{page}あれ　アクぬきすると食べられるんだ…\nそれが　いくつひつようだって？{page}なるほど　２コね\nリネアがいうんなら　まちがいないわ{page}よ～し！　じゃあ　それを２コ\nバシッと取ってきてちょうだい！",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 2"
+ }
+]

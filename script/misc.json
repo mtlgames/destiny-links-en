@@ -1,0 +1,37 @@
+[
+ {
+  "id": "misc1",
+  "jp": "合計",
+  "en": "",
+  "box": "lua/menu/shopscoreboard.lua",
+  "note": ""
+ },
+ {
+  "id": "misc2",
+  "jp": " 参加リスト ",
+  "en": "",
+  "box": "lua/menu/shopnetwork.lua",
+  "note": "title of a player list, two uses"
+ },
+ {
+  "id": "misc3",
+  "jp": " >>>容姿変更カスタム",
+  "en": "",
+  "box": "lua/components/talkproc.lua",
+  "note": "looks like a debug entry"
+ },
+ {
+  "id": "misc4",
+  "jp": "デスティニー リンクス\nバンダイナムコゲームス",
+  "en": "",
+  "box": "banner",
+  "note": "game title and publisher in the DS menu"
+ },
+ {
+  "id": "misc5",
+  "jp": "なまえ",
+  "en": "",
+  "box": "arm9",
+  "note": "UTF-16, at most 7 characters; guess: the default wireless name"
+ }
+]

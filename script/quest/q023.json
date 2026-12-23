@@ -1,0 +1,103 @@
+[
+ {
+  "id": "1726",
+  "jp": "クエストが追加されました！\n「アイスのお礼」",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1727",
+  "jp": "{FA80}へ",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1728",
+  "jp": "女の子から手紙をあずかったんだ\n名前はわかんないけど　この島にいる\n「アイスクリームの人」に\nわたしてほしいんだって\n……けっこうカワイイ子だったよ？",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1729",
+  "jp": "早く大人になりたいマルテンより",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "172A",
+  "jp": "クエストクリア！\n「アイスのお礼」\nほうしゅう：１１３０レンド",
+  "en": "",
+  "box": "EVENTBAR",
+  "note": "event bar message"
+ },
+ {
+  "id": "1A4D",
+  "jp": "アイスのお礼",
+  "en": "",
+  "box": "QUESTTITLE",
+  "note": "quest title"
+ },
+ {
+  "id": "1DD7",
+  "jp": "ミメットに手紙をわたす",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 1 goal"
+ },
+ {
+  "id": "1DDC",
+  "jp": "お礼の手紙",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 0, choice when talking to ちびっこマルテン"
+ },
+ {
+  "id": "1DDD",
+  "jp": "ねえ　{FA80}\nこの手紙　持って行ってくれる？{page}「アイスクリームの人」とか書いてるし\nたぶんミメットあてだと思うんだ",
+  "en": "",
+  "speaker": "ちびっこマルテン",
+  "box": "TALK",
+  "note": "step 0"
+ },
+ {
+  "id": "1DDE",
+  "jp": "しらない女の子から\nありがとうっていわれた",
+  "en": "",
+  "box": "QUESTSTEP",
+  "note": "step 2 goal"
+ },
+ {
+  "id": "1DE2",
+  "jp": "手紙？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to 料理研究家のミメット"
+ },
+ {
+  "id": "1DE3",
+  "jp": "セリス？　しってるわ{page}たまたま　港に入ってた船のなかで\nちっちゃい子が　すごいネツを出して\nグッタリしてたの{page}…それがセリスよ{page}なにも食べられなくて　こまってたから\nアイスクリームを作ってあげたの{page}アンタが取ってきたミルクと\nアンタが取ってきたフルーツと\nアンタが　しょってきた氷でね{page}だから　その手紙は\nわたしあてじゃなく　アンタによ　ほら…{page}「おいし　アいすクリーム　ありがと」{page}あら…　まだ字がヘロヘロじゃないの\nムリしなくていいのに…{page}……ねえ　{FA80}{page}たまには　みかえりなしの\n人助けも悪くないでしょ？",
+  "en": "",
+  "speaker": "料理研究家のミメット",
+  "box": "TALK",
+  "note": "step 1"
+ },
+ {
+  "id": "1DE4",
+  "jp": "手紙？",
+  "en": "",
+  "box": "SELECT",
+  "note": "step 1, choice when talking to ちびっこマルテン"
+ },
+ {
+  "id": "1DE5",
+  "jp": "うん　港でたのまれたの\nなんか　見かけない船に乗った\n小さな女の子でね{page}この島でお世話になった人に\nわたしてほしいんだけど\n名前は　わからないんだって{page}ぼくは　ミメットだと思うよ\n他に「アイスクリームの人」\nなんて　いないだろうし",
+  "en": "",
+  "speaker": "ちびっこマルテン",
+  "box": "TALK",
+  "note": "step 1"
+ }
+]
