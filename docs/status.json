@@ -6,13 +6,13 @@
       "phase": 0,
       "name": "Setup",
       "check": "python -X utf8 tools/setup_check.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 1,
       "name": "Research and recon",
       "check": "python -X utf8 -m pytest -q tests/test_recon.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 2,

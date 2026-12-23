@@ -1,6 +1,6 @@
 # Destiny Links (Nintendo DS) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, printed by `python tools/skill.py`). Read it before ROM, text or QA work.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: the SKILL.md in the folder `python tools/skill.py` prints). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
 - Setup:    `git config core.hooksPath tools/hooks`; `python -X utf8 tools/unpack.py`, then `python -X utf8 tools/brp.py` fill `work/unpacked/`
