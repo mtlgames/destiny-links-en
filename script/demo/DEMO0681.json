@@ -2,42 +2,42 @@
  {
   "id": "270E",
   "jp": "よっしゃあ～！{page}今度こそ　うまくいくはずだ！",
-  "en": "",
+  "en": "All riiight!{page}This time it's gonna work for sure!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "DEMO0681"
  },
  {
   "id": "274A",
   "jp": "そのセリフ　前にも聞いたぜ！\nいぇっふ～ッ♪",
-  "en": "",
+  "en": "I've heard that line before! Yee-hoo!♪",
   "speaker": "ネジ回しのマジョリノ",
   "box": "DEMO0681"
  },
  {
   "id": "274B",
   "jp": "うるせえ！\n今度こそ　まちがいねぇ！{page}おれがウソついたことあるか？\nないだろう？",
-  "en": "",
+  "en": "Shaddup! This time there ain't no mistake!{page}Have I ever lied to ya? Never, right?",
   "speaker": "ネジ回しのキオチョラ",
   "box": "DEMO0681"
  },
  {
   "id": "274C",
   "jp": "そのセリフも　前に聞いたぜ！",
-  "en": "",
+  "en": "I've heard that line before, too!",
   "speaker": "ネジ回しのマジョリノ",
   "box": "DEMO0681"
  },
  {
   "id": "274D",
   "jp": "……あれ？{page}もしかして　新しく来た\n「大発条を回すヒト」…？{page}ちがうの？{page}まあ　そうだよね\nあんな仕事　どんなにたのまれたって\nやろうなんて思わないよね～？",
-  "en": "",
+  "en": "...Huh?{page}Are you the new \"person who turns the Great Clockwork\"...?{page}You're not?{page}Yeah, I guess not. Nobody'd ever want to do a job like that, no matter how much you begged them, right?",
   "speaker": "どろんこフォルミカ",
   "box": "DEMO0681"
  },
  {
   "id": "274E",
   "jp": "おっと　だれかきたのかい？\nいぇっふ～ッ♪",
-  "en": "",
+  "en": "Whoa, somebody here? Yee-hoo!♪",
   "speaker": "ネジ回しのマジョリノ",
   "box": "DEMO0681"
  }

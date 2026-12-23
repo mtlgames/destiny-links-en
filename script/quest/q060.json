@@ -2,70 +2,70 @@
  {
   "id": "184E",
   "jp": "クエストが追加されました！\n「ナゾのガイコツをたおせ」",
-  "en": "",
+  "en": "New quest added!\n\"Defeat the Mystery Skeleton\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "184F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1850",
   "jp": "「チャンプガイコツ」やらいう\n毛色のちがう骨のバケモンから\n「チャンピオンコア」ちゅうのを\nおっぺがしてもらえんだか？\nほんなら　たのんだだよ！",
-  "en": "",
+  "en": "There's an odd-colored bag o' bones out there called a Champ Skeleton. Could ya pry a thing called a Champion Core off it for me? I'm countin' on ya, friend!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1851",
   "jp": "アインザ・穴掘り・メインゼルより",
-  "en": "",
+  "en": "From Einsa \"Digger\" Meinsel",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1852",
   "jp": "クエストクリア！\n「ナゾのガイコツをたおせ」\nほうしゅう：１８００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Defeat the Mystery Skeleton\"\nReward: 1800 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A73",
   "jp": "ナゾのガイコツをたおせ",
-  "en": "",
+  "en": "Defeat the Mystery Skeleton",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D87",
   "jp": "色ちがいのガイコツじゅうしから\n「チャンピオンコア」を取ってくる",
-  "en": "",
+  "en": "Get a Champion Core from an odd-colored Skeleton Gunman",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D88",
   "jp": "「チャンピオンコア」を\nメインゼルにわたした",
-  "en": "",
+  "en": "Gave the Champion Core to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D89",
   "jp": "ナゾのガイコツ",
-  "en": "",
+  "en": "The Mystery Skeleton",
   "box": "SELECT",
   "note": "step 0, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D8A",
   "jp": "おめさんに　ちょっとばかし\n探してほしいモンがあるだよ{page}ガイコツのバケモンで　テッポウ\n持っとるヤツがおるだども…{page}いっぺんだけ見ただが　そんなかに\nちょっとだけ色のちがうのがいるだよ{page}もし　そういう　色ちがいの\nホネのバケモンをやっつけたら…{page}そいつの落とす「チャンピオンコア」を\n拾っといてくれんだかね？",
-  "en": "",
+  "en": "There's a little somethin' I'd like ya to find for me, friend.{page}Ya know them skeleton beasts that tote guns around?{page}Well, I only ever saw it the once, but there's one in that bunch that's a slightly different color.{page}If ya happen to whup that odd-colored bag o' bones...{page}...could ya pick up the Champion Core it drops for me?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1D8B",
   "jp": "チャンピオンコア入手",
-  "en": "",
+  "en": "Got a Champion Core",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D8C",
   "jp": "おお　やってくれただな！\nそれが「チャンピオンコア」だか…{page}本やら話では　しっとったけんども\nじっさいに見るのは　はじめてでな{page}…やっぱり　思った通りだっただよ{page}これも　前に取ってきてもらった\n「ガンズコア」も　そうだどもな{page}ようするに　これは「ぞうふく石」の\nよくできたニセモンだなや{page}もんだいは　それが　だれの\nどういう考えで　できたかっちゅう…{page}…ああ　スマンだな　おめさんには\nきっと　チンプンカンプンの話だなや{page}とにかく　よくやってくれただ\nホントに　助かっただよ！{page}ああ　その「チャンピオンコア」は\nおめさんが　持ってってくれんだかね？{page}わしは今　いろいろ　かかえとって\nこれいじょう　持てんだでな",
-  "en": "",
+  "en": "Well, I'll be! Ya went and did it! So that's a Champion Core...{page}I knew of 'em from books and stories, but this here's the first I've seen with my own eyes.{page}...Yep. It's just like I figured.{page}Same goes for them Gun Cores ya fetched me a while back.{page}What we got here, in short, is a mighty clever fake of an Amplifier Stone.{page}Question is, who made it, and what they had in mind when they...{page}...Ah, sorry, friend. This must all be gobbledygook to ya.{page}Anyhow, ya did a fine job. Ya really helped me out!{page}Oh, and that Champion Core. Would ya mind hangin' on to it yerself?{page}I got my arms full of all sorts right now. Couldn't carry one thing more.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1D8D",
   "jp": "色ちがいのガイコツ？",
-  "en": "",
+  "en": "Odd-colored skeleton?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D8E",
   "jp": "ああ　あいつは　ちょっとだけ\n色がちがってただ{page}なかなか　すがたを見せないだで\n情報屋をよんだ方がいいかもしれんだな{page}おめさん　しっとる情報屋がいたら\n話を聞いといてくれんだか？{page}心配せんでも　情報屋に　はらう分くらい\nお礼には　上乗せしてわたすだ{page}ほんなら　「チャンピオンコア」\n１コでいいだで　たのんだだよ！",
-  "en": "",
+  "en": "Yep, that one was just a little bit off in color.{page}It don't show itself much, so ya might do well to call in somebody from an Info Shop.{page}If ya know any Info Shop folks, could ya ask 'em about it for me?{page}Don't you fret. I'll add enough to yer reward to cover what they charge ya.{page}Right, then! Just the one Champion Core will do. I'm countin' on ya!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

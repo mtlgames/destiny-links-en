@@ -2,77 +2,77 @@
  {
   "id": "17AE",
   "jp": "クエストが追加されました！\n「ふるえるハツジョーなの」",
-  "en": "",
+  "en": "New quest added!\n\"The Klokwurk's Trembling, It Is\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17AF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17B0",
   "jp": "ハツジョーが　うごきだしたと\nペルモンたちが　おしえてくれたんだが\nモームは　キカイのことは　ようわからん\nかわりに　ちょっとみてきてくれんか？",
-  "en": "",
+  "en": "The Klokwurk has started to move. So Permon and the others tell me. But we Momes don't know the first thing about machines. Would you go and take a look at it for us?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17B1",
   "jp": "モームのエルウェルモンだ",
-  "en": "",
+  "en": "It is I, Elwelmon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17B2",
   "jp": "クエストクリア！\n「ふるえるハツジョーなの」\nほうしゅう：５２０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Klokwurk's Trembling, It Is\"\nReward: 520 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A5F",
   "jp": "ふるえるハツジョーなの",
-  "en": "",
+  "en": "The Klokwurk's Trembling, It Is",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B5F",
   "jp": "アルンたちから話を聞く",
-  "en": "",
+  "en": "Hear what Alun and Permon have to say",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B60",
   "jp": "エルウェルモンにほうこくする",
-  "en": "",
+  "en": "Report to Elwelmon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B61",
   "jp": "ふるえて止まった発条について\nエルウェルモンにほうこくした",
-  "en": "",
+  "en": "Told Elwelmon how the clockwork trembled and then stopped",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1B62",
   "jp": "ふるえるハツジョー",
-  "en": "",
+  "en": "Trembling Klokwurk",
   "box": "SELECT",
   "note": "step 0, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B63",
   "jp": "{FA80}　たいへんだぞ！\nなんか　エライことに…{page}……なったのか？{page}ああ…　いきなりじゃ\nなんのことか　わからんだろうな{page}ハツジョーが　うごきだしたと\nペルモンたちが　おしえてくれたのだ{page}レイオンの　にんげんなら\nキカイには　くわしいだろう？\nちょっと　みてきてもらいたいんだが{page}アルンたちが　ずっと　むこうにいて\nみているハズだから　くわしいハナシは\nかれらからきいてくれ",
-  "en": "",
+  "en": "{FA80}, this is serious! Something dreadful has happened...{page}...Or has it?{page}Ah... You can't know what I'm on about, if I spring it on you like that.{page}The Klokwurk has started to move. Permon and the others came and told me.{page}You people from Leion know all about machines, don't you? I'd like you to go and take a look.{page}Alun and Permon have been over there the whole time, so they should have seen it. Get the details from them.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1B64",
   "jp": "発条がふるえたって？",
-  "en": "",
+  "en": "Clockwork trembled?",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
  {
   "id": "1B65",
   "jp": "……うん　おどろいたよ{page}ついさっきまでプルプルいってたけど\nもう動かなくなっちゃった{page}たしか　{FA80}は\n発条のヒミツを調べてるんだっけ？{page}フラダル卿がレイオン島に人を集めたのは\nこれを調べるためだっていってたもんな{page}でも　これって　どこも開かないし\nどこからも中は　のぞけないから\nどうなってるか　わかんないんだよね…{page}やっぱり　この大きな発条を作ったっていう\n南の先住民に聞くしかないのかなあ？{page}とりあえず　ふるえるのは止まったんで\nエルウェルモンに教えてきてくれる？{page}それと　これは　よけいな\nお世話かもしれないんだけど…{page}モームの人たちに　発条のことを\n話すときは　あまりうれしそうに\nしない方がいいかも",
-  "en": "",
+  "en": "...Yeah, it gave me a real fright.{page}It was trembling away until just a moment ago, but now it's stopped moving.{page}You're looking into the secret of the clockwork, aren't you, {FA80}?{page}They did say that's why Lord Fladal gathered people on Leion Island. To study this...{page}But it doesn't open anywhere, and there's nowhere you can peek inside, so there's no telling how it works...{page}I guess the only way is to ask the natives in the south, the ones who supposedly built this big clockwork...{page}Anyway, the trembling's stopped, so could you go and let Elwelmon know?{page}Oh, and... maybe this is none of my business, but...{page}When you talk to the Momes about the clockwork, it might be better not to look too happy about it.",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1B66",
   "jp": "なんでふるえてるの？",
-  "en": "",
+  "en": "Why's it trembling?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B67",
   "jp": "……{page}…び　ビックリしたの…！{page}あれ　ゼッタイうごかないと\nおもってたから　なにが\nおきたのかとおもったの…",
-  "en": "",
+  "en": "...{page}...P-Permon was so surprised, she was...!{page}Permon thought that thing would never, ever move. So she wondered what was happening, she did...",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1B68",
   "jp": "ふるえてたんだけど…",
-  "en": "",
+  "en": "It was trembling...",
   "box": "SELECT",
   "note": "step 2, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B69",
   "jp": "……かってに　とまった？{page}なんで　ふるえたのかも\nなんで　とまったのかも\nわからんままか…{page}あんなの　ずーっと　むかしから\nこわれたままだと　おもってたんだが\n…どうも　イヤなかんじだ{page}モームは　あまり　あたらしいことが\nおきてほしいとは　おもってないのでな",
-  "en": "",
+  "en": "...It stopped by itself?{page}So we don't know why it trembled, and we don't know why it stopped...{page}I'd always thought that thing had been broken since long, long ago. ...I don't like the feel of this.{page}We Momes would rather not have too many new things happen, you understand.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2177",
   "jp": "モームは発条キライ？",
-  "en": "",
+  "en": "Momes hate clockwork?",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
  {
   "id": "2178",
   "jp": "キライというか…　こわいのかもね{page}こんなもの　モームのくらしには\nぜんぜん　ひつようないし　どこか\nえたいのしれない感じがするからね",
-  "en": "",
+  "en": "Not hate, exactly... Maybe they're scared of it.{page}The clockwork's got no place at all in how the Momes live, and there's something kind of eerie about it, like you can't tell what it really is...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2DB6",
   "jp": "だいじょうぶ？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "2DB7",
   "jp": "うん　とりあえずは\nだいじょうぶなの…{page}だけど　また　うごいたりしたら\nちょっと　こわいの…",
-  "en": "",
+  "en": "Yes. Permon is all right for now, she is...{page}But if it moves again, Permon will be a little scared, she will...",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"

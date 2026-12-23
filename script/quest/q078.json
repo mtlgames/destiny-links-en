@@ -2,77 +2,77 @@
  {
   "id": "18DE",
   "jp": "クエストが追加されました！\n「みどりのひとへ」",
-  "en": "",
+  "en": "New quest added!\n\"To the Green People\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18DF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18E0",
   "jp": "アメイジアのどこかにいる\n「みどりのひと」を探して\nファフネの民が　会いたがっていたと\nつたえてくれ　あなたがたの\n助けと教えが　ひつようなのだとな",
-  "en": "",
+  "en": "Find the Green People, who are somewhere in Amazia, and tell them that the people of Fafne wish to meet them. Tell them we need their help and their teachings.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18E1",
   "jp": "ファフネの長老ビンネンメーア",
-  "en": "",
+  "en": "Binnenmeer, Elder of the Fafne",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18E2",
   "jp": "クエストクリア！\n「みどりのひとへ」\nほうしゅう：２２５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"To the Green People\"\nReward: 2250 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A85",
   "jp": "みどりのひとへ",
-  "en": "",
+  "en": "To the Green People",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E9C",
   "jp": "「みどりのひと」に\nでんごんをとどける",
-  "en": "",
+  "en": "Take the message to the Green People",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E9D",
   "jp": "長老にほうこくする",
-  "en": "",
+  "en": "Report to the Elder",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E9E",
   "jp": "みどりのひとを探した",
-  "en": "",
+  "en": "Searched for the Green People",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E9F",
   "jp": "みどりのひと",
-  "en": "",
+  "en": "The Green People?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "1EA0",
   "jp": "メレのことでは　世話になったからな\nおまえに　仕事をたのむことにした{page}これはアメイジア全土を回っているという\nおまえにしか　たのめないことだ{page}どこかで「みどりのひと」と会ったら\n「ファフネの民をみちびいてほしい」と\nつたえてもらえないだろうか{page}われわれは　ずっと…\nそして今も　かれらの助けと教えを\nひつようとしているのだ",
-  "en": "",
+  "en": "You were a help to us in that business with Meere. So I've decided to give you a job.{page}They say you travel all over Amazia. That makes you the only one I can ask.{page}If you meet the Green People somewhere, will you give them a message? \"Please guide the people of Fafne.\"{page}We have always needed their help and their teachings... and we still do.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1EA1",
   "jp": "みどりのひと？",
-  "en": "",
+  "en": "Green People?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "1EA2",
   "jp": "みどりのひと…　ですか？{page}よくわかりませんが　おそらく\nわれわれプランタのことでしょうね{page}ただ…　ぼくは　そのファフネという\n人たちに会ったことはないんです{page}お役に立てず　すみませんが…\nわたしは動けませんし　助けることも\n教えることも　できないと思います{page}もし　プランタのだれかを\nお探しなのでしたら　みんなは\n「アィディオン」にいるようですよ？",
-  "en": "",
+  "en": "The Green People... you say?{page}I'm not quite sure, but I think that would probably be us Planta.{page}Only... I'm afraid I've never met these people called the Fafne.{page}I'm sorry I can't be of any use... I can't move, so I don't think I could help them, or teach them anything either.{page}If you're looking for one of the Planta, it seems everyone is on Aidion.",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1EA3",
   "jp": "みどりのひと？",
-  "en": "",
+  "en": "Green People?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "1EA4",
   "jp": "……みどりのひとって　ぼくのこと？\nミドリだけど　ヒトじゃないような…{page}意味がよくわからないし…\n助けてほしいのも　教えてほしいのも\nむしろ　こっちなんだけどな{page}だいたい　ファフネってヒトとは\nまだ　いっぺんも会ったことないよ？",
-  "en": "",
+  "en": "...Green People? Is that me? I'm green, but I don't think I'm people...{page}I don't really get what it means... And I'm the one who wants help. I'm the one who wants somebody to teach me stuff.{page}And anyway, I've never met any Fafne people. Not even once, you know?",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1EA5",
   "jp": "アィディオンで聞け",
-  "en": "",
+  "en": "Ask on Aidion",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "1EA6",
   "jp": "……アィディオン…か\nそれはムリだな{page}われわれは　そこには行けない\n行き方もわからんし　わかったとしても\n行くわけにはいかんのだ{page}アィディオンは　アメイジアの\nツミビトが流されたといわれる島だ{page}ファフネの血を引く者がそこに行けば\nそせんのほこりを　ふみにじることになる{page}ごくろうだったな　{FA80}",
-  "en": "",
+  "en": "...Aidion, is it? Then it's impossible.{page}We can't go there. We don't know the way, and even if we did, we could not allow ourselves to go.{page}They say Aidion is the island the criminals of Amazia were banished to.{page}If anyone of Fafne blood went there, they'd be trampling on the pride of our ancestors.{page}You've done your part, {FA80}.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2506",
   "jp": "みどりのひと？",
-  "en": "",
+  "en": "Green People?",
   "box": "SELECT",
   "note": "step 1, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "2507",
   "jp": "みどりのひと…　というのは\nプランタっていう古代植物ね{page}歩いて　考えて　言葉も\n話すそうだけど　見たことないから\n本当かどうかは　しらないわ{page}長老が　こどものころに見ただけで\nその他に　プランタと会ったことのある\nファフネ人は　いないはずよ",
-  "en": "",
+  "en": "The Green People... That means the Planta. They're ancient plants.{page}They say they walk and think and even talk, but I've never seen one, so don't ask me if it's true.{page}The Elder saw one once when he was a kid. Apart from him, there shouldn't be a single Fafne who's ever met a Planta.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "2508",
   "jp": "みどりのひと？",
-  "en": "",
+  "en": "Green People?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "2509",
   "jp": "プランタのことだな\n「かしこい植物」みたいなものだ{page}この近くにある島は　北のステノンも\n東のクセロンも　ほとんど草木がないから…{page}もし探すとしたら　かなり遠くの島だろうな",
-  "en": "",
+  "en": "You mean the Planta. Think of them as \"clever plants\".{page}The islands near here have next to no greenery. Not Stenon to the north, not Xeron to the east...{page}If you're going to look for them, it'll be on some island a long way off.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "261D",
   "jp": "アィディオン？",
-  "en": "",
+  "en": "Aidion?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "261E",
   "jp": "なかまは　そこで待つといっていました{page}地名だとは思うんですが\nくわしいことはわかりません{page}もしかして　アメイジアの先住民なら\nしってる人もいるかもしれませんね",
-  "en": "",
+  "en": "My friends said they would wait there.{page}I do think it's the name of a place, but I don't know any more than that.{page}Perhaps one of the native peoples of Amazia might know something about it?",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 2"

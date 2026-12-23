@@ -2,25 +2,25 @@
  {
   "id": "0D56",
   "jp": "いどうしたい島を　えらんでください",
-  "en": "",
+  "en": "Choose the island you want to travel to.",
   "box": "MENU6WORLDMAP"
  },
  {
   "id": "0D57",
   "jp": "この島に　いどうしますか？",
-  "en": "",
+  "en": "Travel to this island?",
   "box": "MENU6WORLDMAP"
  },
  {
   "id": "0D58",
   "jp": "はい　いどうします",
-  "en": "",
+  "en": "Yes, travel there",
   "box": "MENU6WORLDMAP"
  },
  {
   "id": "0D59",
   "jp": "いいえ　いどうしません",
-  "en": "",
+  "en": "No, don't travel",
   "box": "MENU6WORLDMAP"
  }
 ]

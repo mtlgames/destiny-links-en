@@ -2,70 +2,70 @@
  {
   "id": "1A0E",
   "jp": "クエストが追加されました！\n「ごうよくエフィメラ」",
-  "en": "",
+  "en": "New quest added!\n\"Greedy Effimera\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A0F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A10",
   "jp": "あんたをエクメーネに入れてやったんだ\n少しはおかえしをもらいたいトコだねえ？\nまずは　エクメーネにしかない鉱石\n「マグネストーン」を５コ取ってきておくれ\nよろしくたのむよ？",
-  "en": "",
+  "en": "I'm the one who got you into Ecumene, so don't you think I'm due a little something in return? For starters, fetch me 5 Magnet Stones, an ore you'll only find in Ecumene. I'm counting on you, sweetie.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A11",
   "jp": "真っ正直な商人のエフィメラだよ",
-  "en": "",
+  "en": "Effimera, the perfectly honest trader",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A12",
   "jp": "クエストクリア！\n「ごうよくエフィメラ」\nほうしゅう：５４００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Greedy Effimera\"\nReward: 5400 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AAB",
   "jp": "ごうよくエフィメラ",
-  "en": "",
+  "en": "Greedy Effimera",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "24B2",
   "jp": "「マグネストーン」を５コ\nエフィメラにわたす",
-  "en": "",
+  "en": "Give Effimera 5 Magnet Stones",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "24B3",
   "jp": "「キカイジュ」を５コ\nエフィメラにわたす",
-  "en": "",
+  "en": "Give Effimera 5 Machine Trees",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "24B4",
   "jp": "すべてはカネ",
-  "en": "",
+  "en": "It's all about money",
   "box": "SELECT",
   "note": "step 0, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "24B5",
   "jp": "なああんた　エクメーネに\n入れるようになったそうじゃないか？{page}それもこれも　いっちゃなんだが\nあたしの　おかげってわけだ{page}だったら　ほんのちょっとばかり\nあんたの手をかりてもいいんじゃないかね？{page}まずは　エクメーネにしかない鉱石\n「マグネストーン」を５コ\n取ってきてもらいたいんだ{page}よろしくたのむよ？",
-  "en": "",
+  "en": "Now then, sweetie, I hear they let you into Ecumene these days?{page}And not to put too fine a point on it, but you've got me to thank for that.{page}So wouldn't it be only fair if I borrowed those hands of yours, just for a teeny little while?{page}For starters, there's an ore you'll only find in Ecumene, called Magnet Stone. I'd like you to fetch me five of them.{page}I can count on you, can't I?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "24B6",
   "jp": "マグネストーン入手",
-  "en": "",
+  "en": "Got Magnet Stones",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "24B7",
   "jp": "たいしたもんだ\nホントに　あっという間だったね？{page}ごくろうさん　ごくろうさん\nあんたには　たっぷりカネを\nあげようじゃないか　ホラね？{page}じゃあ　次だよ\nなあに今度のもカンタンだよ{page}「キカイジュ」っていう　機械の部品が\nまざった木なんだけどね　そのへんを\n掘り起こせばゴロゴロ出てくるさ{page}こいつを５コ　持ってきておくれ",
-  "en": "",
+  "en": "Well, aren't you something! You really were back in the blink of an eye, weren't you?{page}Good work, good work. Now let's see you get a nice fat pile of money. There, you see?{page}Right, on to the next one. Oh, don't you fret, this one's easy too.{page}It's a tree with bits of machinery mixed in, called a Machine Tree. Dig around just about anywhere in there and they'll come tumbling out by the dozen.{page}Bring me five of those, there's a dear.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "24B8",
   "jp": "…イヤだ",
-  "en": "",
+  "en": "...I don't want to.",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "24B9",
   "jp": "ことわるなら　カクゴした方がいいよ？\nいやいや　オドシなんかじゃないけどね{page}でも　あたしが「ステノンのマジョ」\nなんてよばれるのにはワケがあるんだよ{page}なんでか　ふしぎなんだけどね\nあたしにキラわれると　とびっきりの\nわざわいがふりかかることになってるのさ{page}なあに　このあたしがモノをたのむのに\nタダでやらせるワケがないじゃないか\n心配しなくたって　高く買い取るさ{page}たかが５コっぽっちの石ころ　あんたなら\nあっという間に取ってこれるだろ\nじゃ　たのんだよ？",
-  "en": "",
+  "en": "If you're going to turn me down, you'd best be ready for what comes next. Now, now, that's not a threat, sweetie.{page}But there's a reason they call me \"the Witch of Stenon\", you know.{page}It's the strangest thing, and I can't think why, but anyone I take a dislike to always seems to meet with the most dreadful misfortune.{page}Oh, come now. When I ask for something, would I ever make you do it for free? Don't you worry, I'll pay a good price.{page}Five measly little pebbles. You'll have them here in no time at all. So I'm counting on you, all right?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -103,28 +103,28 @@
  {
   "id": "2723",
   "jp": "「発条の部品」を１０コ\nエフィメラにわたす",
-  "en": "",
+  "en": "Give Effimera 10 Clockwork Parts",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2724",
   "jp": "ステノンのマジョに\nパシらされた",
-  "en": "",
+  "en": "Got made to run errands for the Witch of Stenon",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2725",
   "jp": "キカイジュ入手",
-  "en": "",
+  "en": "Got Machine Trees",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "2726",
   "jp": "さすがだね　いやいや\nあんたはスゴいよ　大したモンだよ{page}ちゃんとカネを　はらおうじゃないか\nホラ　こんなにたくさんだよ？{page}さて　今度は　さいごのおねがいだ\n「発条の部品」ってのを１０コ\n持ってきておくれ{page}その名の通りのモンなんだけどね\n発条機械で動いてるモンスターから\n取れるらしいんだよ{page}じゃ　たのんだよ？",
-  "en": "",
+  "en": "That's the way! My, my, you're a marvel, you are. Really quite something.{page}And I'll pay you properly for it, too. There, see what a lot of money that is?{page}Now then, here's the last thing I'll ask of you. Bring me ten of what they call Clockwork Parts.{page}They're just what the name says they are. I hear you can get them off monsters that run on clockwork.{page}So I'm counting on you, all right?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -132,14 +132,14 @@
  {
   "id": "2727",
   "jp": "…また？",
-  "en": "",
+  "en": "...Again?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "2728",
   "jp": "そんな顔するんじゃないよ\nイヤな気分になっちまうじゃないか{page}あんたまで「エクメーネからもどらない」\nなんてことになったら　あたしは\nまたマジョなんてよばれちまう{page}わざわいは　ない方が\nいいと思わないかね？{page}じゃ　たのんだよ？",
-  "en": "",
+  "en": "Don't you make that face at me. You'll put me in a bad mood.{page}If you turn out to be one more who \"never came back from Ecumene\", they'll all start calling me a witch again.{page}We're all better off without any misfortunes, wouldn't you say, sweetie?{page}So I'm counting on you, all right?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -147,14 +147,14 @@
  {
   "id": "2729",
   "jp": "発条の部品を入手",
-  "en": "",
+  "en": "Got Clockwork Parts",
   "box": "SELECT",
   "note": "step 3, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "272A",
   "jp": "ああ　よくやってくれたね\nあんたはホントに　たよりになるよ{page}あんたにとっては　そんなに\nタイヘンじゃなかったみたいだけど…{page}これだけのものを手に入れようとしたら\nなみのモスマンは　１０人がかりで\n１年はかかるんじゃないかね？{page}しかも　その１０人のうち半分くらいは\nまずまちがいなく　そのまま\nエクメーネから帰ってこないだろうね{page}いやいや　たいしたもんだ\nまた　たのむよ？",
-  "en": "",
+  "en": "Ah, you've done me proud. I really can rely on you, can't I, sweetie?{page}It doesn't look as though it was all that much trouble for you, but...{page}...if ordinary Mothmen wanted to get their hands on this much, I dare say it'd take ten of them a whole year.{page}And about half of those ten would never come back from Ecumene at all, you can be sure of that.{page}My, my, you're really quite something. I'll be calling on you again, all right?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "272B",
   "jp": "……えぇ～……",
-  "en": "",
+  "en": "...Awww, what...?",
   "box": "SELECT",
   "note": "step 3, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "272C",
   "jp": "たのむから　あたしにあんたを\nキライにさせないでくれないかね？{page}だいたい「発条の部品」なんて\nちっちゃいハギレの部品でしかないんだ{page}取ってくるのも持ってくるのも\nチョチョイとこなせばいいことじゃないか{page}サッサと行きなよ　ホラ！",
-  "en": "",
+  "en": "Now, sweetie, I'm begging you. Don't make me take a dislike to you, will you?{page}A Clockwork Part is only a teeny little scrap of a thing, after all.{page}Fetching them, carrying them, why, you could do it all in two shakes. So where's the trouble?{page}Off you go, then. Shoo!",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 3"

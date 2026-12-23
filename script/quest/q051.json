@@ -2,70 +2,70 @@
  {
   "id": "1806",
   "jp": "クエストが追加されました！\n「チンミ！　トビコオリウオ」",
-  "en": "",
+  "en": "New quest added!\n\"Delicacy! Flying Icefish\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1807",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1808",
   "jp": "コリコリしたトビコオリウオのニク\n「トビコオリミート」を３コ\nとってきてくれ！\nウマくてクサいこの味は　通には\nコタえられん　ぜっぴんなのだ！",
-  "en": "",
+  "en": "The crunchy, crunchy meat of the Flying Icefish! Go get me 3 pieces of Flying Icefish Meat! It's yummy AND it stinks! To those in the know, there's just no beating that taste!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1809",
   "jp": "ステラー族のルカンさまである！",
-  "en": "",
+  "en": "It is I, Lukan the Great of the Steller!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "180A",
   "jp": "クエストクリア！\n「チンミ！　トビコオリウオ」\nほうしゅう：９６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Delicacy! Flying Icefish\"\nReward: 960 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A6A",
   "jp": "チンミ！　トビコオリウオ",
-  "en": "",
+  "en": "Delicacy! Flying Icefish",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1C8B",
   "jp": "「トビコオリミート」を３コ\nルカンにわたす",
-  "en": "",
+  "en": "Give 3 Flying Icefish Meat to Lukan",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1C8C",
   "jp": "ルカンに\n「トビコオリミート」をわたした",
-  "en": "",
+  "en": "Gave Lukan the Flying Icefish Meat",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1C8D",
   "jp": "そらとぶチンミ！",
-  "en": "",
+  "en": "A flying delicacy!",
   "box": "SELECT",
   "note": "step 0, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1C8E",
   "jp": "なあ　トビコオリウオっていう\n空とぶ魚　しってるか？{page}あいつは　ホネでもヒレでもウロコでも\nタマゴでも　なんでもウマいんだ！{page}でも　つかまえるのは　たいへんでな！\nちゃんと　れいは　はずむから…{page}「トビコオリミート」を３コ\n取ってきてくれ！　たのむ！",
-  "en": "",
+  "en": "Hey, you know the Flying Icefish? It's a fish that flies through the sky!{page}Bones, fins, scales, eggs, every single bit of it is yummy!{page}But catching one's a real pain! So I'll make it well worth your while...{page}Go get me 3 pieces of Flying Icefish Meat! Please!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1C8F",
   "jp": "トビコオリミート入手",
-  "en": "",
+  "en": "Flying Icefish Meat!",
   "box": "SELECT",
   "note": "step 1, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1C90",
   "jp": "おぉ～！　たしかに\nトビコオリミートだ～♪{page}プリプリしたところを　ちょっと\nウスく切ってパクッといくのがもう…{page}サイコーだぞ　{FA80}！\nおれいを　うけとってくれ！",
-  "en": "",
+  "en": "Ohhh! It is! It's really Flying Icefish Meat!♪{page}You take a nice bouncy bit, slice it kinda thin, then pop it in your mouth, and it's just...{page}It's the BEST, {FA80}! Here, take your reward!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1C91",
   "jp": "トビコオリミート？",
-  "en": "",
+  "en": "Flying Icefish Meat?",
   "box": "SELECT",
   "note": "step 1, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1C92",
   "jp": "そう　カリコリしてシャキシャキして\nもうメチャクチャに　ウマいんだ！{page}……でも　じょせいとコドモには\nなぜか　ひょうばんがワルいんだよな{page}まるで　おれみたいじゃないか？{page}というワケで　その「トビコオリミート」を\n３コ　ゼヒとも　取ってきてくれ！",
-  "en": "",
+  "en": "Yeah! It's all crispy and crunchy, and it's just crazy yummy!{page}...But for some reason, women and kids can't stand the stuff.{page}Kinda like me, huh?{page}So that's why you've gotta go get me 3 pieces of that Flying Icefish Meat!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 1"

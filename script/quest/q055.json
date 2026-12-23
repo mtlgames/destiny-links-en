@@ -2,77 +2,77 @@
  {
   "id": "1826",
   "jp": "クエストが追加されました！\n「暗やみに　ものおと」",
-  "en": "",
+  "en": "New quest added!\n\"A Noise in the Dark\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1827",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1828",
   "jp": "どうくつの向こうハシにある通路の先\n「開かずの間」になっているはずの\n場所に　なにかいるらしいのだ\nそんなハズはないと思っているのだが…\n調べてもらえんだろうか？",
-  "en": "",
+  "en": "At the far end of the cave, past the passage, is what should be the \"Sealed Chamber\". But it seems there is something in there! I'm sure that cannot be, but... would you look into it?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1829",
   "jp": "ステラーのリーダー　イポより",
-  "en": "",
+  "en": "From Ipo, leader of the Steller",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "182A",
   "jp": "クエストクリア！\n「暗やみに　ものおと」\nほうしゅう：１１５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"A Noise in the Dark\"\nReward: 1150 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A6E",
   "jp": "暗やみに　ものおと",
-  "en": "",
+  "en": "A Noise in the Dark",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1CD4",
   "jp": "クリニエに話を聞く",
-  "en": "",
+  "en": "Hear what Criniere has to say",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1CD5",
   "jp": "ゼッカに話を聞く",
-  "en": "",
+  "en": "Hear what Zecca has to say",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1CD6",
   "jp": "イポにほうこくする",
-  "en": "",
+  "en": "Report to Ipo",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1CD7",
   "jp": "片道通路",
-  "en": "",
+  "en": "One-Way Passage",
   "box": "SELECT",
   "note": "step 0, choice when talking to リーダーのイポ"
  },
  {
   "id": "1CD8",
   "jp": "なあ…　{FA80}{page}どうくつの向こうハシに　ダラーンと\n長い通路があるのは　しってるか？{page}ホラ…　カニがいっぱいいるあたりを\nさらに　ず～っと行ったところだ{page}その先に進んで帰ってきたヤツはいないから\nそこは「片道通路」と　よばれていてな{page}クリニエによると…　なにやら　さいきん\nあそこからヘンな気配がするらしいのだ{page}なにが起こっているのかは　わからんが\nイヤなヨカンがして　しょうがない{page}わるいんだが　クリニエから\n話を聞いてきてもらえんか？",
-  "en": "",
+  "en": "Say... {FA80}.{page}Do you know of the long passage that drags on and on, at the far end of the cave?{page}You know... past the place with all the crabs, and then waaay further on.{page}No one who went down it has ever come back. And so it is known as the \"One-Way Passage\"!{page}According to Criniere... it seems there's been something strange about that place lately.{page}What is going on, I do not know. But I've got a bad feeling about it, and it won't go away!{page}Sorry to ask, but would you go and hear what Criniere has to say?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1CD9",
   "jp": "ヘンな気配って？",
-  "en": "",
+  "en": "What's strange there?",
   "box": "SELECT",
   "note": "step 1, choice when talking to てんねんクリニエ"
  },
  {
   "id": "1CDA",
   "jp": "なんなのかは　わからないんだけど\nなにか　あの中にいるのよ{page}どこかのモンスターが　まよいこんだか\n神様がシンデンに帰ってきてくれたのか…{page}でも　なんかヘンなのよね{page}まわりの空気は　ひどくヒンヤリしてて\nそこに生き物がいるような感じがしないの{page}ふあんだから　ゼッカたちにも\n話を聞いてきてくれる？{page}ここよりハツジョーの方が　片道通路に\n近いから　なにかしってるかもしれないわ{page}シンデンは　入り口をふさいであるはずだし\nキケンだから　中には入らない方がいいわよ",
-  "en": "",
+  "en": "I don't know what it is, but there's something in there.{page}Did some monster lose its way and wander in? Or has our god come home to the shrine...?{page}But it does feel strange, you know.{page}The air around there is terribly chilly, and it doesn't feel like there's a living creature inside.{page}It worries me, so could you ask Zecca and Fururu about it, too?{page}The Klokwurk is closer to the One-Way Passage than we are here, so they might know something.{page}The way into the shrine should be blocked off, and it's dangerous, so you'd better not go inside, okay?",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1CEA",
   "jp": "片道通路の先…",
-  "en": "",
+  "en": "Past One-Way Passage...",
   "box": "SELECT",
   "note": "step 2, choice when talking to のほほんゼッカ"
  },
  {
   "id": "1CEB",
   "jp": "……ああ　「開かずの間」だっけ？{page}行ってみたら　なんでか開いてて\n入れるようになってたよ{page}中には　だれもいなかったけどね\nだからカラッぽだったって\nイポにいっといてよ",
-  "en": "",
+  "en": "...Oh, the \"Sealed Chamber\", was it?{page}I went and had a look, and it was open for some reason. You could walk right in.{page}Nobody in there, though. So just tell Ipo it was empty, okay?",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 2"
@@ -110,21 +110,21 @@
  {
   "id": "1D68",
   "jp": "ステラー族の\n開かずの間が開いていた",
-  "en": "",
+  "en": "The Steller's Sealed Chamber was open",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1D69",
   "jp": "だれもいなかった",
-  "en": "",
+  "en": "Nobody was there",
   "box": "SELECT",
   "note": "step 3, choice when talking to リーダーのイポ"
  },
  {
   "id": "1D6A",
   "jp": "……だれも　いなかった？{page}では　おかしな気配がしたというのは\nクリニエの気のせいか？{page}おれも　そう思いたいけどな{page}開かずの間が　入れるように\nなっていた…　というのが気になる{page}……なあ　それは　もしかして\n中に入れるようになったのではなく…{page}中のモノが　外に出てしまった\nということではないのか？",
-  "en": "",
+  "en": "...Nobody was there?{page}Then that strange presence was only Criniere's imagination?{page}I would like to think so, too.{page}But the Sealed Chamber was open, so that anyone could get in... That bothers me.{page}...Say. Could it be that it wasn't opened so that something could get IN...{page}...but that whatever was inside has gotten OUT?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 3"
@@ -132,14 +132,14 @@
  {
   "id": "1D6D",
   "jp": "だれもいなかった",
-  "en": "",
+  "en": "Nobody was there",
   "box": "SELECT",
   "note": "step 3, choice when talking to てんねんクリニエ"
  },
  {
   "id": "1D6E",
   "jp": "いなかったの？　だれも？{page}気配もなかったって…\nそんなはず　ないんだけど…{page}じゃあ　イポに　つたえてもらえる？",
-  "en": "",
+  "en": "Nobody there? Nobody at all?{page}And you didn't feel anything, either...? But that can't be right...{page}Well then, could you let Ipo know?",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 3"
@@ -147,14 +147,14 @@
  {
   "id": "241D",
   "jp": "片道通路の先…？",
-  "en": "",
+  "en": "Past One-Way Passage?",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "241E",
   "jp": "通路をず～っと進むと\nけっこう大きく開けててな{page}昔　そこにはステラーが神様を\nおむかえする小さなシンデンがあったのだ{page}そんな大事な場所に　いつからか\nわるいモノが　とりつくようになって\nいろいろイヤなことが起こりはじめたのだ{page}おまいりしてた　わかいステラー族が\nコオッて死んでたり　神様やサイダンが\nズタズタにされてたりな{page}そして　おれの　じいさんの\nじいさんの　じいさん　くらいのころ…{page}ギセイ者が　７人目になったところで\nあそこは「開かずの間」になったのだ{page}…というわけで　とりあえず\nクリニエから話を聞いてきてくれんか？",
-  "en": "",
+  "en": "If you go all the way down the passage, it opens up into quite a big space.{page}Long ago, there was a small shrine there, where we Steller would welcome our god.{page}But at some point, something evil began to haunt that precious place, and all sorts of nasty things started to happen!{page}Young Steller who went there to pray were found frozen to death. Our god and the altar were torn to shreds.{page}And then, around the time of my grandpa's grandpa's grandpa...{page}When the number of victims reached seven, that place became the \"Sealed Chamber\".{page}...And so, for now, would you go and hear what Criniere has to say?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -162,14 +162,14 @@
  {
   "id": "241F",
   "jp": "ふあん？",
-  "en": "",
+  "en": "You're worried?",
   "box": "SELECT",
   "note": "step 2, choice when talking to てんねんクリニエ"
  },
  {
   "id": "2420",
   "jp": "あそこ　ニオイがしたのよね\nスッパいような生グサいような…{page}…植物の　クサッたようなニオイ{page}わたしたちが　ふあんなのは\nもしかして　あそこにいるのが…{page}かわりはてた　すがたで　もどってきた\n神様…　「のろい神」\nなんじゃないかってことなの",
-  "en": "",
+  "en": "There was a smell in there, you know. Kind of sour, kind of fishy...{page}...Like plants that have gone rotten.{page}What worries us is that maybe the thing in there is...{page}...our god, come back to us in a horribly changed form... A \"god of curses\".",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 2"
@@ -177,14 +177,14 @@
  {
   "id": "2421",
   "jp": "なんで行ったの？",
-  "en": "",
+  "en": "Why did you go there?",
   "box": "SELECT",
   "note": "step 3, choice when talking to のほほんゼッカ"
  },
  {
   "id": "2422",
   "jp": "なんでって…　フルルが\n悲しそうな顔してたからだよ{page}神様が来なくなったのが…　そして今\nヘンなモノが来たのも　自分たちがなにか\n悪いことをしたせいじゃないかってさ{page}ステラーは　根がマジメなだけに\nいろんなことに気を回しすぎるんだ{page}村に行ったら　イポにつたえといてよ\nなにもいなかったって",
-  "en": "",
+  "en": "Why? Well... because Fururu looked so sad.{page}He was wondering if it's all because they did something bad. That their god stopped coming... and now, that this weird thing showed up.{page}The Steller are such an earnest bunch deep down, they go and fret about all sorts of things.{page}When you get to the village, tell Ipo, okay? Tell him there was nothing there.",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 3"

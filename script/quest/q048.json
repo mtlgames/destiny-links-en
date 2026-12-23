@@ -2,77 +2,77 @@
  {
   "id": "17EE",
   "jp": "クエストが追加されました！\n「ステラーのギシキ」",
-  "en": "",
+  "en": "New quest added!\n\"The Steller Ritual\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17EF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17F0",
   "jp": "「ステラーのごはん」を持って\nこの島にいる「ツミビト」を\n探すという役をやってほしいの\nなんのことかよくわからないかも\nしれないけど　よろしくね？",
-  "en": "",
+  "en": "I'd like you to play a part: take a Steller Meal and look for the \"Sinner\" on this island. You might not have a clue what this is about, but I'm counting on you, okay?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17F1",
   "jp": "ステラー族のクリニエです",
-  "en": "",
+  "en": "This is Criniere of the Steller.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17F2",
   "jp": "クエストクリア！\n「ステラーのギシキ」\nほうしゅう：８６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Steller Ritual\"\nReward: 860 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A67",
   "jp": "ステラーのギシキ",
-  "en": "",
+  "en": "The Steller Ritual",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1C51",
   "jp": "ステラーのごはんを持って\nツミビトとやらを探す",
-  "en": "",
+  "en": "Take the Steller Meal and look for this \"Sinner\"",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1C52",
   "jp": "「ギシキはぶじに進んでいる」と\nクリニエにほうこくする",
-  "en": "",
+  "en": "Tell Criniere that \"the ritual is going smoothly\"",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1C53",
   "jp": "オリに入るようルートルにいう",
-  "en": "",
+  "en": "Tell Lutre to get in the cage",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1C54",
   "jp": "ステラーのギシキ",
-  "en": "",
+  "en": "The Steller Ritual",
   "box": "SELECT",
   "note": "step 0, choice when talking to てんねんクリニエ"
  },
  {
   "id": "1C55",
   "jp": "おねがいだから　なにも聞かずに\nてつだってほしいことがあるの{page}ステラーには　とっても大事なことで\nそして　あなたにしかできないことなのよ{page}この「ステラーのごはん」を持って\nこの島の「ツミビト」を探してほしいの{page}探し出せたら　ごほうびがあるけど\n見当ちがいなら　ごはんは取られちゃうわ{page}「ツミビト」というのは\n「カナモノを隠してる」ひとのことよ{page}ワケわからないでしょう？\nでも気にせず　探しに行ってくださいな",
-  "en": "",
+  "en": "Please, there's something I need your help with, and you mustn't ask me anything about it.{page}It means ever so much to us Steller, and you're the only one who can do it.{page}I'd like you to take this Steller Meal and look for the \"Sinner\" on this island.{page}If you find the right one, there's a reward. But if you guess wrong, they'll take the meal away from you.{page}The \"Sinner\" is whoever is \"hiding something made of metal\".{page}It doesn't make any sense, does it? Well, never mind that. Off you go and find them!",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1C56",
   "jp": "カナモノ隠してる？",
-  "en": "",
+  "en": "Hiding any metal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 小りこうなクー"
  },
  {
   "id": "1C57",
   "jp": "ざんねん　隠してないわ\nカナモノもナマモノもなにもね{page}その「ステラーのごはん」は\nもらっておくから　もういちど\nクリニエのところに行ってね？",
-  "en": "",
+  "en": "Too bad, I'm not. No metal, no petals, no nothing!{page}I'll be taking that Steller Meal, so go and see Criniere one more time, okay?",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1C58",
   "jp": "ギシキはぶじ進んでる",
-  "en": "",
+  "en": "Ritual's going smoothly",
   "box": "SELECT",
   "note": "step 2, choice when talking to てんねんクリニエ"
  },
  {
   "id": "1C59",
   "jp": "…あら　それじゃあ\n「ツミビト」が見つかったんですか？{page}{FA80}さんって\nやっぱりカンがスルドいんですね{page}では　「ステラーのごはん」は\nこちらで　いただきましょう\nありがとうございました{page}ことしは　ルートルでしたか…{page}じつは　ステラー族は　ギシキの日に\nいっさい　カナモノを持てないんです{page}ですから　その「金のかけら」は\n{FA80}さんが\nそのまま　お持ちくださいな{page}そして　「ツミビト」のルートルは\nバツを受けなくてはいけませんね{page}かれには　「しばられたツミビト」\nとして　朝までオリに入ってもらいます{page}…ルートルに　そう\nつたえていただけますか？",
-  "en": "",
+  "en": "...Oh my! Does that mean you've found the \"Sinner\"?{page}You really do have sharp instincts, don't you, {FA80}-san?{page}Then I'll take the Steller Meal back now. Thank you very much.{page}So it was Lutre this year...{page}You see, on the day of the ritual, we Steller may not carry anything made of metal at all.{page}So please, {FA80}-san, keep that Gold Nugget for yourself.{page}And now Lutre, our \"Sinner\", will have to take his punishment.{page}He's to be the \"Sinner in Bonds\" and stay in the cage until morning.{page}...Would you tell Lutre that for me, please?",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "22BF",
   "jp": "カナモノ隠してる？",
-  "en": "",
+  "en": "Hiding any metal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to おとぼけフルル"
  },
  {
   "id": "22C0",
   "jp": "持ってないよ～？{page}ハズレたから「ステラーのごはん」は\nぼくが　もらっちゃうね{page}ざんねんだけど　もういっぺん\nクリニエのところに行ってね？",
-  "en": "",
+  "en": "Nooope, I don't have any!{page}You guessed wrong, so I get to keep the Steller Meal!{page}Too bad! But go and see Criniere one more time, okay?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "22C1",
   "jp": "カナモノ隠してる？",
-  "en": "",
+  "en": "Hiding any metal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ひにく屋ルートル"
  },
  {
   "id": "22C2",
   "jp": "隠してると思うのか？\n隠しごとなんて　そんなこと…{page}……スマン　隠してたッ！{page}だってキラキラして　キレイだったから\nついつい　カバンに入れちゃってて……{page}わかったよ　ギシキはギシキだもんな\nこの「金のかけら」は　持っていってくれ{page}そして…　クリニエに\nギシキは　ぶじに進んでいると…{page}そう　つたえるがいいさッ！\nくぅ～ッ！",
-  "en": "",
+  "en": "You think I'm hiding something? Me? Keeping secrets? I would never...{page}...Sorry, I AM hiding something!{page}It was just so sparkly and pretty! And before I knew it, it was in my bag, and well...{page}All right, all right. A ritual's a ritual. Here, take this Gold Nugget with you.{page}And then... go to Criniere and say the ritual is going smoothly...{page}Yes, go on, tell her! See if I care! Arrrgh!",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "22C3",
   "jp": "カナモノ隠してる？",
-  "en": "",
+  "en": "Hiding any metal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "22C4",
   "jp": "リーダーに　隠しごとはない！\nカナモノもカナキリ声もエンがないのだ！{page}というわけで　その\n「ステラーのごはん」はもらうぞ{page}クリニエにいって　もういちど\n受け取ってきてくれ！",
-  "en": "",
+  "en": "A leader hides nothing! Metal objects? I object! I have nothing to do with them!{page}And therefore, I hereby claim that Steller Meal!{page}Go to Criniere and get yourself another one!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "22C5",
   "jp": "カナモノ隠してる？",
-  "en": "",
+  "en": "Hiding any metal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to きどり屋デファン"
  },
  {
   "id": "22C6",
   "jp": "う～ん…　ハズレだね{page}だから　その「ステラーのごはん」は\nぼくがもらっておくよ？{page}おかわりは　クリニエから\nもらってくれたまえ{page}しかし…　ぼくが　隠してると思った\nそのコンキョをしめしてほしいね{page}ぼくは　昔も今も\n正しく美しく生きてきたオトコだよ？{page}ぼくが　隠してるのは\nアツいココロだけさっ…",
-  "en": "",
+  "en": "Hmm... Wrong guess, I'm afraid.{page}So I'll be keeping that Steller Meal, all right?{page}Do ask Criniere for a second helping.{page}But really... you thought I was hiding something? I'd love to know what you base that on.{page}I'm a man who lives honestly and beautifully. Always have, always will, you know?{page}The only thing I hide... is my burning heart...",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "22C7",
   "jp": "ごはん取られちゃった",
-  "en": "",
+  "en": "They took my meal",
   "box": "SELECT",
   "note": "step 1, choice when talking to てんねんクリニエ"
  },
  {
   "id": "22C8",
   "jp": "あら～　{FA80}さん\nあんがいヒトを見る目がないんですね～？{page}では　もういちど\n「ステラーのごはん」を　わたしますので\nがんばってみてくださいな？",
-  "en": "",
+  "en": "Oh dear, {FA80}-san! You're not much of a judge of people after all, are you?{page}Well, I'll give you another Steller Meal, so do try your best again, won't you?",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 1"
@@ -185,14 +185,14 @@
  {
   "id": "22C9",
   "jp": "カナモノ隠してる？",
-  "en": "",
+  "en": "Hiding any metal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to やんちゃなルカン"
  },
  {
   "id": "22CA",
   "jp": "ホントは持ってたんだけど\nレイオンに落としてきちまったぜ！{page}というわけで　ハズレだ{page}その「ステラーのごはん」は\nおれが　もらっておくからな{page}クリニエのトコで　もういちど\nチャンスをくれって　いってみな",
-  "en": "",
+  "en": "Actually, I did have some, but I went and dropped it on Leion!{page}So that's a miss!{page}And that Steller Meal of yours belongs to me now!{page}Go to Criniere and tell her you want another chance!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 1"
@@ -200,14 +200,14 @@
  {
   "id": "22CB",
   "jp": "カナモノ隠してる？",
-  "en": "",
+  "en": "Hiding any metal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to おすましシュシュ"
  },
  {
   "id": "22CC",
   "jp": "あら　すみません{page}わたしは　まだ　こちらの島の\nギシキに入れませんの{page}ですから　他の方に\n聞いてみていただけますか？",
-  "en": "",
+  "en": "Oh, I do beg your pardon.{page}I'm not yet allowed to take part in this island's rituals, you see.{page}So would you be so kind as to ask somebody else?",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 1"
@@ -215,14 +215,14 @@
  {
   "id": "22CD",
   "jp": "…コレなんのギシキ？",
-  "en": "",
+  "en": "...What IS this ritual?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ひにく屋ルートル"
  },
  {
   "id": "22CE",
   "jp": "……ええとな{page}ざんねんながら　いまのおれには\nそれをいうケンリがないんだよ{page}くわしい話は　クリニエに\n聞いてもらえるかな{page}「ギシキはぶじに進んでいる」って\nいったら　わかるからさ{page}その後でなら　クリニエからも話が\n聞けるだろうし　おれも話してやれるよ",
-  "en": "",
+  "en": "...Well, you see...{page}Sadly, in my present position, I have no right to tell you that.{page}For the full story, you'd better ask Criniere.{page}Just say \"the ritual is going smoothly\", and she'll know what you mean.{page}After that, I'm sure Criniere will tell you about it, and then I can, too.",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 2"
@@ -230,21 +230,21 @@
  {
   "id": "2D11",
   "jp": "ステラーのギシキをてつだった",
-  "en": "",
+  "en": "Helped with the Steller Ritual",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2D12",
   "jp": "オリに入れって",
-  "en": "",
+  "en": "Criniere says get in",
   "box": "SELECT",
   "note": "step 3, choice when talking to ひにく屋ルートル"
  },
  {
   "id": "2D13",
   "jp": "…わかったよ　ちゃんと入るって{page}いや　そんな顔すんなよ　これは\nたんなるギシキなんだからさ{page}入るのは　夜だけだし\nカギも　しめないんだ{page}今日は　遠い昔にステラーが\nはじめて自由になった日なんだけどな{page}この日には　どんなカナモノも\n持っちゃダメってことになってるんだ{page}ギシキの日に　カナモノを持ってるのは\nせんぞを　しばるのと同じことだから…{page}おれみたいに　うっかりしてたヤツは\nメシぬきで　オリに入ることになるんだよ{page}これは本当に　ふしぎなんだけどさ{page}毎年かならずひとりは　わすれてて\nだれかひとり「ツミビト」が出るんだよ{page}でもな　ツミビト探しの役なんて\nだれだってイヤだからさ{page}アンタに　やってもらって\n助かったよ{page}……ありがとうな",
-  "en": "",
+  "en": "...All right, all right, I'm going in.{page}Hey, don't make that face. It's only a ritual, you know.{page}I'm just in there for the night, and they don't even lock it.{page}Today's the day when, long, long ago, the Steller became free for the very first time.{page}And on this day, the rule is that nobody may carry anything made of metal.{page}Having metal on you on the day of the ritual is the same as putting our ancestors in chains...{page}So anyone as scatterbrained as me gets no supper and goes in the cage.{page}And here's the really strange part.{page}Every single year, somebody forgets. There's always one \"Sinner\".{page}But you know, nobody ever wants the job of looking for the Sinner.{page}So it was a big help that you did it for us.{page}...Thanks. Really.",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 3"
@@ -252,14 +252,14 @@
  {
   "id": "2D14",
   "jp": "…コレなんのギシキ？",
-  "en": "",
+  "en": "...What IS this ritual?",
   "box": "SELECT",
   "note": "step 3, choice when talking to てんねんクリニエ"
  },
  {
   "id": "2D15",
   "jp": "今日は　ステラーのせんぞが\nはじめて自由になった日なんです{page}すべてのカナモノをすて　オリとカセの\nない幸せを　カンシャする日ですね{page}それを　わすれていなかったヒトは\nごちそうを受け取って…{page}わすれてたヒトは　オリに\n入ることになっているんです{page}オリといっても　家の中にある\nカギを外した　カザリのオリですけどね{page}では　ルートルに　オリへ入るよう\nいってきてくださいね？",
-  "en": "",
+  "en": "Today is the day the ancestors of the Steller became free for the very first time.{page}It's the day we throw away everything made of metal, and give thanks for the happiness of living without cages or shackles.{page}Those who remembered it receive a feast...{page}And those who forgot have to go in the cage.{page}Well, I say cage, but it's only for decoration. It's inside a house, and the lock's been taken off.{page}So would you go and tell Lutre to get in the cage, please?",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 3"

@@ -2,70 +2,70 @@
  {
   "id": "19A6",
   "jp": "クエストが追加されました！\n「フラワーず」",
-  "en": "",
+  "en": "New quest added!\n\"Flowerz\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19A7",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19A8",
   "jp": "メガニア遺跡にある「サザンフラワー」を\nコーリニが　ほしがっているんです\n理由はわかりませんが　おそらくこれは\nかれを落とすチャンスですよ♪\nサザンフラワーを５コ　おねがいしますね！",
-  "en": "",
+  "en": "Korni wants some Southern Flowers from the Old Megania Ruins. I don't know why, but this may well be our chance to win his heart!♪ Do bring me 5 Southern Flowers, won't you?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19A9",
   "jp": "プランタのビッチェニーですの♪",
-  "en": "",
+  "en": "Yours truly, Vicheny of the Planta♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19AA",
   "jp": "クエストクリア！\n「フラワーず」\nほうしゅう：７４４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Flowerz\"\nReward: 7440 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A9E",
   "jp": "フラワーず",
-  "en": "",
+  "en": "Flowerz",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FFF",
   "jp": "「サザンフラワー」を５コ\nビッチェニーにわたす",
-  "en": "",
+  "en": "Give 5 Southern Flowers to Vicheny",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2000",
   "jp": "プランタの長老コーリニに\n「サザンフラワー」をわたす",
-  "en": "",
+  "en": "Give the Southern Flowers to Korni, Elder of the Planta",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2001",
   "jp": "南の花",
-  "en": "",
+  "en": "Flowers of the south",
   "box": "SELECT",
   "note": "step 0, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2002",
   "jp": "{FA80}さんは\n「サザンフラワー」という花を\nごぞんじですか？{page}旧メガニア遺跡などに　さいている\n花なんですけれども　コーリニが\nそれをほしがっているんです{page}たびたび　すみませんが\nサザンフラワーを　５コ\n持ってきてもらうことはできますか？{page}なにか思うところがあるらしく\nそれが手に入ったら　コーリニの態度も\nかわるような気がするんです",
-  "en": "",
+  "en": "{FA80}-san, do you know of a flower called the Southern Flower?{page}It blooms in the Old Megania Ruins and such places, and Korni has been wanting some.{page}I'm sorry to ask you time and again, but could you bring me 5 Southern Flowers?{page}He seems to have something on his mind, and I have a feeling that his attitude may change once he gets them.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "2003",
   "jp": "サザンフラワー入手",
-  "en": "",
+  "en": "Got Southern Flowers",
   "box": "SELECT",
   "note": "step 1, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2004",
   "jp": "ありがとうございます！{page}こちらも　どうやらコーリニへの\nセットクが　うまくいったようです{page}{FA80}さんに　お話が\nあるそうですので　その花は\n本人に　わたしていただけますか？",
-  "en": "",
+  "en": "Thank you so much!{page}It seems that my persuading has gone well on this end, too.{page}Korni says he has something to discuss with you, {FA80}-san, so would you give him the flowers yourself?",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "2005",
   "jp": "なぜサザンフラワー？",
-  "en": "",
+  "en": "Why Southern Flowers?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2006",
   "jp": "なんのために　サザンフラワーが\nひつようなのかは　わかりません{page}コーリニ本人でさえも\nわかっているかどうか…{page}しかし　今でなくてはいけないと\n「花たちが　いっている」のだそうです{page}今がダメなら　いつまでもダメだと{page}よくわかりませんが　いずれにせよ\nここは　{FA80}さんに\n助けていただくしかないんです{page}おねがいできますか？",
-  "en": "",
+  "en": "I'm afraid I don't know what the Southern Flowers are needed for.{page}I wonder whether even Korni himself knows...{page}But it has to be now, he says. \"The flowers are saying so,\" apparently.{page}If it can't be now, then it can never be.{page}I don't quite understand it, but in any case, {FA80}-san, you are the only one we can turn to.{page}Won't you help us?",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "2766",
   "jp": "プランタの長老コーリニに\n「サザンフラワー」をとどけた",
-  "en": "",
+  "en": "Delivered the Southern Flowers to Korni, Elder of the Planta",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2767",
   "jp": "南の花おとどけ",
-  "en": "",
+  "en": "Flowers for you",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2768",
   "jp": "……ああ　どうもありがとう{page}わたしといっしょにいる花たちも\nキミに　お礼をいいたいそうだ{page}サザンフラワーの声を聞けば　すべてが\nわかると　この花たちにいわれたのだよ\nおかしなこともあるものだ{page}サザンフラワーは　われわれ\nプランタにさえ　心をゆるさず\n声も出さず　身動きもしないのだがな{page}首都のすべてが消えてしまったとき\nどうやら　かれらは　よほど\nおそろしいものを見たらしいのだ",
-  "en": "",
+  "en": "...Ah. Thank you very much.{page}The flowers who live with me would like to thank you, too.{page}They told me that if I listened to the voice of the Southern Flowers, I would understand everything. Strange things do happen.{page}Southern Flowers do not open their hearts even to us Planta. They neither speak nor stir, you see.{page}When everything in the capital vanished, it seems they saw something truly terrible.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2769",
   "jp": "うまくいった？",
-  "en": "",
+  "en": "Did it go well?",
   "box": "SELECT",
   "note": "step 2, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "276A",
   "jp": "ええ　どういう理由で　あんな\n冷たい態度を取ったのかまでは\n話しませんでしたが…{page}{FA80}さんの　お気持ちは\nもう十分わかったといっています{page}それと…　「花がいっている」というのは\nサザンフラワーではなく　コーリニに\n共生する花のことだったようですね{page}そこにもなにか　心がわりの\n理由があるようなのですが…",
-  "en": "",
+  "en": "Yes. He wouldn't say what reason he had for treating you so coldly, but...{page}He says that he now understands your feelings very well, {FA80}-san.{page}And also... when he said \"the flowers are saying so\", it seems he meant the flowers that live in symbiosis with Korni, not the Southern Flowers.{page}There seems to be some reason for his change of heart in that, too, but...",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2DBE",
   "jp": "南の花なんですが…",
-  "en": "",
+  "en": "About the flowers...",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2DBF",
   "jp": "…今すぐ\nサザンフラワーが５コ\nひつようなのだ…{page}もうしわけないが\n手に入れば　わたしのところへ\n持ってきてはくれまいか？{page}よろしくたのむよ",
-  "en": "",
+  "en": "...I need 5 Southern Flowers, right away...{page}I am sorry to trouble you, but if you find them, would you bring them to me?{page}I am counting on you.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"

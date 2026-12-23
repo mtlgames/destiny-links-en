@@ -2,70 +2,70 @@
  {
   "id": "19B6",
   "jp": "クエストが追加されました！\n「しずかな森」",
-  "en": "",
+  "en": "New quest added!\n\"The Quiet Forest\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19B7",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19B8",
   "jp": "どこかの　しずかな森にあるという\n「グリーンツリー」を　５コ\n取ってきてもらえませんか？\nこれは　あなたのためになることなんです",
-  "en": "",
+  "en": "Might I trouble you to fetch 5 pieces of Green Tree, said to be found somewhere in \"the quiet forest\"? This is for your own good, you know.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19B9",
   "jp": "どーもどーも　リアースカです",
-  "en": "",
+  "en": "Thank you, thank you! Riaska here",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19BA",
   "jp": "クエストクリア！\n「しずかな森」\nほうしゅう：６０４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Quiet Forest\"\nReward: 6040 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA0",
   "jp": "しずかな森",
-  "en": "",
+  "en": "The Quiet Forest",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "252C",
   "jp": "しずかな森の「グリーンツリー」を\n５コ　リアースカにわたす",
-  "en": "",
+  "en": "Give Riaska 5 pieces of Green Tree from the quiet forest",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "252D",
   "jp": "リアースカに「かぐわしいエキス」\nの素材をわたした",
-  "en": "",
+  "en": "Gave Riaska the material for the Fragrant Extract",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "252E",
   "jp": "しずかな森",
-  "en": "",
+  "en": "The Quiet Forest",
   "box": "SELECT",
   "note": "step 0, choice when talking to いんぎんリアースカ"
  },
  {
   "id": "252F",
   "jp": "ところで{FA80}さん\n「グリーンツリー」というものを\n見たことはありますか？{page}「しずかな森」にあるという話ですが…\nそれがどこの森なのか　われわれ\nプランタにも　よくわからないのです{page}その「グリーンツリー」というものを\n５コ　取ってきてもらえませんか？{page}これは　われわれのためではなく\nあなたのためなんです",
-  "en": "",
+  "en": "By the way, {FA80}-san, have you ever had the pleasure of seeing something called a Green Tree?{page}They say it's found in \"the quiet forest\", but which forest that might be, even we Planta couldn't tell you, I'm afraid.{page}Might I trouble you to fetch 5 pieces of this Green Tree?{page}Oh, no, no, not for our sake. This is entirely for yours!",
   "speaker": "いんぎんリアースカ",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "2530",
   "jp": "グリーンツリー入手！",
-  "en": "",
+  "en": "Got the Green Tree!",
   "box": "SELECT",
   "note": "step 1, choice when talking to いんぎんリアースカ"
  },
  {
   "id": "2531",
   "jp": "ごくろうさまでした{page}この「グリーンツリー」は　ひとまず\nわたしが　あずかっておきますね{page}これで　コーリニのセットクさえ\nうまくいけば　あなたにひつような\n「かぐわしいエキス」は手に入りますよ{page}うまくいくといいですね？",
-  "en": "",
+  "en": "Thank you, thank you, splendid work!{page}Do allow me to look after this Green Tree for the time being.{page}Now, if we can only persuade Korni, the Fragrant Extract you need will be yours.{page}Let's hope it all goes well, shall we?",
   "speaker": "いんぎんリアースカ",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "2532",
   "jp": "グリーンツリーって？",
-  "en": "",
+  "en": "What's a Green Tree?",
   "box": "SELECT",
   "note": "step 1, choice when talking to いんぎんリアースカ"
  },
  {
   "id": "2533",
   "jp": "その名の通り　ミドリ色をした木ですね{page}当たり前だと思われるかもしれませんが\nこの木は　なにもかもミドリ色なんです{page}あなたは「かぐわしいエキス」が\nひつようなんですよね？{page}そのために　そろえなくてはいけないのが\nプランタから取れる　いくつかの素材と\nこの「グリーンツリー」なんです{page}５コもあれば　だいじょうぶだと\n思うのですが…{page}どうやら　これは　かなり\nめずらしい植物のようですね{page}どこにあるのか　どうやったら\n見つけられるのか　われわれ\nプランタにも　わからないんです{page}ここは　あなたの実力に\n期待するしかありません{page}それか…　大発条のところにいるという\n天使に　おねがいしてみては\nいかがでしょうか？",
-  "en": "",
+  "en": "Just as the name says, it's a tree, and it's green.{page}You may well think that goes without saying, but every last bit of this tree is green, you see.{page}You do need the Fragrant Extract, don't you?{page}For that, one must gather a few materials that come from us Planta, and this Green Tree.{page}Now, 5 pieces ought to be plenty, I should think...{page}But it does appear to be quite a rare plant, I'm afraid.{page}Where it grows, how one might find it... even we Planta have no idea.{page}So we can only place our hopes in those wonderful talents of yours!{page}Or else... they say there's an angel over at the Great Clockwork. Perhaps you might try asking there?",
   "speaker": "いんぎんリアースカ",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "2BED",
   "jp": "グリーンツリーって？",
-  "en": "",
+  "en": "What's a Green Tree?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "2BEE",
   "jp": "ミドリの木…　ですか？{page}でも　だいたいの木は\nミドリですよね？{page}他に　なにか\nとくちょうはないんでしょうか？{page}……「しずかな森」にある？{page}森は　だいたい　しずかなもの\nという気がしますけれども{page}すみません　こんなときに\nまったくお役に立てず…{page}……あッ！{page}南の島「ヘーシュコン」の森は\n「しずかな森」とか「しじまの森」と\nよばれているそうですよ！{page}ミドリの木が　あるかどうかは\nわかりませんが　前に　傭兵の\nだれかから聞いた話なんです{page}ムクチな先住民「ファフネ人」が\nくらしているからなんだそうです",
-  "en": "",
+  "en": "A green tree...?{page}But most trees are green, aren't they?{page}Doesn't it have any other distinguishing features?{page}...It's in \"the quiet forest\"?{page}I do feel that forests are generally quiet, though.{page}I'm sorry. I'm no help at all when you need me...{page}...Oh!{page}I've heard that the forest on Hesychon, an island to the south, is called \"the quiet forest\" or \"the forest of silence\"!{page}I can't say whether it has any green trees, but it's something one of the mercenaries told me once.{page}Apparently, it's called that because the Fafne, the natives who live there, are people of few words.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -118,14 +118,14 @@
  {
   "id": "2BEF",
   "jp": "グリーンツリーって？",
-  "en": "",
+  "en": "What's a Green Tree?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2BF0",
   "jp": "グリーンのツリーですね\nそのまま　ですけれども…{page}この島にはない植物なので　わたしも\nどういう生態なのかはわかりません{page}ずいぶん前　「かぐわしいエキス」を\n作ったときに見ただけです{page}葉とかエダの感じからすると　あまり\n寒いところの物ではないようですね{page}あれを手に入れてきたのは\nプランタでいちばん　アタマの回る\nストボーというひとでした{page}今はエクメーネに入ってしまったので\n聞くこともできませんね",
-  "en": "",
+  "en": "A tree that is green, you say? My, that is rather literal...{page}It doesn't grow on this island, so I'm afraid I couldn't tell you about its habits, either.{page}I only saw it once, a good while ago, when we made the Fragrant Extract.{page}Judging by the leaves and branches, I don't believe it comes from anywhere very cold.{page}The one who brought it to us was a man named Stobo, the cleverest of all the Planta.{page}He has gone into Ecumene now, so we can't even ask him.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 1"
@@ -133,14 +133,14 @@
  {
   "id": "2BF1",
   "jp": "グリーンツリーって？",
-  "en": "",
+  "en": "What's a Green Tree?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "2BF2",
   "jp": "……なにそれ？{page}食べられない植物のことなんて\nしらないってば{page}食べられても　美味しくないのと\n味がキライなのは　おぼえないしね{page}草木の話なら　わたしじゃなくて\nリネアに聞いたら？",
-  "en": "",
+  "en": "...What's THAT supposed to be?{page}How should I know anything about plants you can't eat?{page}And even if you CAN eat them, I don't bother remembering the ones that taste bad or that I don't like.{page}If it's about plants and trees, why ask me? Go ask Linnea!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -148,14 +148,14 @@
  {
   "id": "2C8B",
   "jp": "グリーンツリーって？",
-  "en": "",
+  "en": "What's a Green Tree?",
   "box": "SELECT",
   "note": "step 1, choice when talking to まんまるアニモーン"
  },
  {
   "id": "2C8C",
   "jp": "……天使は探し物を\n見つけたりせんのだがな{page}「グリーンツリー」か\nええとな…{page}……うむ　それは南にあるぞ{page}なに？　それじゃ\nハッキリわからんだと？{page}神のおツゲというのは\nもともと　そういうもんだろうが！\nなんというブレイでオンシラズなヤツだ！",
-  "en": "",
+  "en": "...Angels aren't in the business of finding lost things, you know.{page}A Green Tree, is it? Let's see now...{page}...Verily, it lieth to the south.{page}What? That's too vague for you?{page}Divine revelations are SUPPOSED to be vague, dammit! Of all the rude, ungrateful...!",
   "speaker": "まんまるアニモーン",
   "box": "TALK",
   "note": "step 1"

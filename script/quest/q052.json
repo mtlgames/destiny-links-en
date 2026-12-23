@@ -2,70 +2,70 @@
  {
   "id": "180E",
   "jp": "クエストが追加されました！\n「チンミ！　イワアンキモ」",
-  "en": "",
+  "en": "New quest added!\n\"Delicacy! Rock Angler Liver\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "180F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1810",
   "jp": "トローリとろける夢のような味\n「イワアンキモ」を５コ取ってきてくれ！\nアレのことを考えるだけで　おれの\nココロはトローリとろけてしまうのだ！\nたのむぞ！",
-  "en": "",
+  "en": "It melts, it oozes, it tastes like a dream! Go get me 5 Rock Angler Livers! When I just THINK about 'em, my heart goes all melty and oozy, too! I'm counting on you!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1811",
   "jp": "ステラー族のルカンさまである！",
-  "en": "",
+  "en": "It is I, Lukan the Great of the Steller!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1812",
   "jp": "クエストクリア！\n「チンミ！　イワアンキモ」\nほうしゅう：１２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Delicacy! Rock Angler Liver\"\nReward: 1200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A6B",
   "jp": "チンミ！　イワアンキモ",
-  "en": "",
+  "en": "Delicacy! Rock Angler Liver",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1C9F",
   "jp": "「イワアンキモ」を５コ\nルカンにわたす",
-  "en": "",
+  "en": "Give 5 Rock Angler Livers to Lukan",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1CA0",
   "jp": "「イワアンキモ」を\nルカンにわたした",
-  "en": "",
+  "en": "Gave Lukan the Rock Angler Livers",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1CA1",
   "jp": "ちょーチンミ！",
-  "en": "",
+  "en": "De-LIGHT-ful delicacy!",
   "box": "SELECT",
   "note": "step 0, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1CA2",
   "jp": "{FA80}に　ぜひとも\nたのみたいことがある！{page}アンキモッ！　イワアンコウの\nキモが　食いたいぞッ！！{page}こいつ食い物の話しかしないじゃねえか\nとかいうウワサもあるが…{page}そんなことはどうでもいい！\n食いたいものは　食いたいのだ！！{page}南の方にあるっていう　ステノン島で\n「イワアンキモ」を５コ\n取ってきてくれたら　れいはするぞ！{page}なんなら　ヒョーショージョーでも\nクンショーでも　出してやるぞ！{page}ちなみにレイオンにいるハナアンコウは\nエラくマズいので　よう注意だッ！",
-  "en": "",
+  "en": "{FA80}! There's something you've just GOTTA do for me!{page}LIVER! I wanna eat the liver of a Rock Anglerfish!!{page}I hear folks are going around saying stuff like, \"That guy never talks about anything but food!\"{page}But who cares about that! I wanna eat what I wanna eat!!{page}They say there's a Stenon Island way down south. Go get me 5 Rock Angler Livers there, and I'll reward you!{page}I'll even give you a certificate if you want! Or a medal!{page}Oh, and the Flower Anglerfish you get on Leion tastes super yucky, so WATCH OUT!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1CA3",
   "jp": "イワアンキモ入手！",
-  "en": "",
+  "en": "Got Rock Angler Liver!",
   "box": "SELECT",
   "note": "step 1, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1CA4",
   "jp": "お～ッ！！\nすげぇぞ　{FA80}！{page}かんしゃ　かんげき　感動のあまり\n思わず　だきしめてやりたいくらいだッ！{page}まあ　ホントにやるのも　なんなので\nめいよステラーくんしょうをやるぞッ！{page}魚でできてるので　ちょっと生グサいが…\n…って　なんだよ　いらんのか！？{page}じゃあ　せめて\nおれいだけでも　受け取れッ！",
-  "en": "",
+  "en": "WHOOOA!! {FA80}, you're AWESOME!{page}I'm so grateful, so touched, so moved, I could just hug you!{page}But, uh, actually DOING it would be kinda... So I'll give you the Honorary Steller Medal instead!{page}It's made of fish, so it stinks a little... Hey, what? You don't want it!?{page}Well then, at least take your reward!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1CA5",
   "jp": "イワアンキモ？",
-  "en": "",
+  "en": "Rock Angler Liver?",
   "box": "SELECT",
   "note": "step 1, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1CA6",
   "jp": "おうッ　イワアンキモは\nステノン島にいるっていう\nイワアンコウのキモだ！{page}ステノン島がどこかってのは\nおれに聞かれても　しらんぞ？\n行ったことないからな！{page}とにかく　たのむぞッ！\nぜっぴんアンキモ待ってるぞ！{page}ものすごーく期待して\n待ってるからな！",
-  "en": "",
+  "en": "Yeah! Rock Angler Liver is the liver of the Rock Anglerfish! They say it lives on Stenon Island!{page}And don't go asking ME where Stenon Island is, all right? I've never been there!{page}Anyway, I'm counting on you! I'll be waiting for that super-duper liver!{page}And my hopes are reeeally high, so don't let me down!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 1"

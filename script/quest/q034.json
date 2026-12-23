@@ -2,63 +2,63 @@
  {
   "id": "177E",
   "jp": "クエストが追加されました！\n「だっそうようへいなの！」",
-  "en": "",
+  "en": "New quest added!\n\"There's a Runaway, There Is!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "177F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1780",
   "jp": "もし…　もしものハナシなんだけど\nレイオンから　にげたひとがいたら\nみんなは　どうおもうのか\nしらべてほしいの\n……ナイショで　おねがいなの",
-  "en": "",
+  "en": "If... just IF somebody ran away from Leion, what would everyone think of them? Permon wants you to find out, she does. ...And it's a secret, it is!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1781",
   "jp": "モームのペルモンなの",
-  "en": "",
+  "en": "From Permon the Mome, it is",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1782",
   "jp": "クエストクリア！\n「だっそうようへいなの！」\nほうしゅう：３６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"There's a Runaway, There Is!\"\nReward: 360 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A59",
   "jp": "だっそうようへいなの！",
-  "en": "",
+  "en": "There's a Runaway, There Is!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1AE7",
   "jp": "レイオン島で話を聞く",
-  "en": "",
+  "en": "Ask around on Leion Island",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1AE8",
   "jp": "まいごのようへい",
-  "en": "",
+  "en": "A lost mercenary",
   "box": "SELECT",
   "note": "step 0, choice when talking to 内気なペルモン"
  },
  {
   "id": "1AE9",
   "jp": "あのね　ペルモン\nききたいこと　あるの{page}だれかに　きけっていわれたワケじゃなく\nホントにペルモンがききたいことなの{page}…あのね？{page}レイオンからヨウヘイが　にげだしたら\nみんな　そのひとのことキライになるの？{page}どのくらいで　どうやったら\nみんな　ゆるしてくれるの？{page}それとも　ずっとキライなの？\nレイオンの　ひとたち　ホントは…{page}ホントは　どうなの？\nきいてきて　おしえてほしいの",
-  "en": "",
+  "en": "Um, Permon has something to ask, she does.{page}Nobody told Permon to ask it. It's really Permon who wants to know, it is.{page}...Um, you know...?{page}If a mercenary runs away from Leion, everyone starts to hate that person, they do?{page}How long does it take, and what do you have to do, before everyone forgives you? Permon wants to know, she does.{page}Or do they hate you forever? The people of Leion, really...{page}Really, what do they think? Permon wants you to go and ask and tell her, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 0"
@@ -66,28 +66,28 @@
  {
   "id": "1AED",
   "jp": "フラダル卿に話を聞く",
-  "en": "",
+  "en": "Talk to Lord Fladal",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1AF0",
   "jp": "ペルモンにほうこくする",
-  "en": "",
+  "en": "Report to Permon",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1AF1",
   "jp": "にげた人はキライ？",
-  "en": "",
+  "en": "Do you hate runaways?",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "1AF2",
   "jp": "ここからにげた人…　ですか？\nもちろん　キライになったりしませんが…{page}……でも　ヘンですねえ？{page}すみませんが　フラダル卿にも\nその話をしてもらえませんか？",
-  "en": "",
+  "en": "People who ran away from here... you say? Of course we wouldn't start hating them, but...{page}...How very odd, though.{page}I'm sorry to trouble you, but could you mention this to Lord Fladal as well?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1AF3",
   "jp": "にげた人はキライ？",
-  "en": "",
+  "en": "Do you hate runaways?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこマルテン"
  },
  {
   "id": "1AF4",
   "jp": "キライになんて　ならないけど…\nなんで　にげなきゃいけないの？{page}とくに理由が\n思いつかないんだけど…",
-  "en": "",
+  "en": "I wouldn't hate them or anything, but... um, why would they have to run away?{page}I can't really think of a reason, I guess...",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1AF5",
   "jp": "にげた人はキライ？",
-  "en": "",
+  "en": "Do you hate runaways?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1AF6",
   "jp": "スキもキライも　ここから\nにげ出した人なんていないでしょ？{page}そりゃ　出て行ったひとは\nけっこうたくさん　いるけど…{page}しばられてるワケじゃないんだし　どこでも\nすきなトコに行けばいいだけじゃない？{page}…ねえ　コーディエルさんなら\nなにか　しってるかもしれないわよ？",
-  "en": "",
+  "en": "Hate them or not, nobody's ever run away from here, have they?{page}I mean, sure, plenty of people have left...{page}But it's not like anybody's tied down here. You can just go wherever you like, right?{page}...Hey, maybe Cordiel-san knows something about it!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1AF7",
   "jp": "にげた人はキライ？",
-  "en": "",
+  "en": "Do you hate runaways?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "1AF8",
   "jp": "ここで会った　なかまたちのことは\nみんな　キライになったりしないさ{page}なんでまた　そんなこというんだ？{page}帰らなかったやつは　たくさんいるけど\nおれは　いつか帰ってくるとしんじてるよ",
-  "en": "",
+  "en": "The pals I met here? I'd never go hatin' a single one of 'em.{page}What makes you ask a thing like that, anyway?{page}There's plenty who never came back. But listen, I believe they'll come home someday.",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "1AF9",
   "jp": "レイオンからにげた？",
-  "en": "",
+  "en": "Ran away from Leion?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1AFA",
   "jp": "た…　たとえば　なの！",
-  "en": "",
+  "en": "J... Just an example, it is!",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "1AFD",
   "jp": "にげた人はキライ？",
-  "en": "",
+  "en": "Do you hate runaways?",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "1AFE",
   "jp": "それに答える前に　たのみがある{page}もし　その傭兵本人に会ったのなら\nいっておいてくれんか{page}ムリに帰ってこいとはいわんし　どこで\nなにをしようと　スキにしてかまわんよ{page}ただ…　もし助けがいるなら\nいつでもいってくれ{page}そして　帰りたければ　わしらは\nいつでも待っておるとな{page}さて　それで…だ{page}わしは　どうにもならんことは　なんであれ\nふだんは　考えないようにしとる{page}だが　キライになったりはせんよ\n…これで　答えになるかな？",
-  "en": "",
+  "en": "Before I answer that, there is something I must ask of you.{page}Should you happen to meet that mercenary in person, would you pass on a few words from me?{page}I won't say \"you must come back.\" Go where you like and do as you please. I don't mind a bit.{page}Only... if you ever need help, you have but to say so.{page}And if you want to come home, we shall always be here, waiting.{page}Now then... as for your question...{page}When a thing can't be changed, whatever it may be, I make a habit of not thinking about it.{page}But I would never come to hate anyone for it. ...Does that answer your question?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -170,21 +170,21 @@
  {
   "id": "1AFF",
   "jp": "「レイオンからにげたひと」は\nきらわれてないとわかった",
-  "en": "",
+  "en": "Learned that nobody hates \"the person who ran away from Leion\"",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1B00",
   "jp": "だれもキラッてないよ",
-  "en": "",
+  "en": "Nobody hates them",
   "box": "SELECT",
   "note": "step 3, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B01",
   "jp": "……た　たとえば　なの{page}そんなひと　ちっとも　しらないの\nぜんぜん　あったこともないの{page}でも…{page}でも　そういうひと　みかけたら\nきっと　ちゃんとつたえるの{page}{FA80}…？{page}…ありがとう　…なの",
-  "en": "",
+  "en": "...J-Just an example, it was.{page}Permon doesn't know anybody like that, not at all. Permon's never even met anybody like that, she hasn't.{page}But...{page}But if Permon sees somebody like that, she'll be sure to tell them, she will.{page}{FA80}...?{page}...Permon says thank you... she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 3"
@@ -192,14 +192,14 @@
  {
   "id": "1B02",
   "jp": "にげた傭兵へのバツは",
-  "en": "",
+  "en": "Mercenary penalties?",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "1B03",
   "jp": "バツなんて　ないわい{page}傭兵ケイヤクといっても　名前の登録と\nほうしゅう金ガクの確認だけだしな{page}たとえば　モンスターの前で　なかまを\n見すてて　にげたとかならともかく…{page}仕事をしようがするまいが\nそれは本人の勝手じゃ{page}チェメントくんやコーディエルくんも\n傭兵として登録だけはしとるはずだぞ？",
-  "en": "",
+  "en": "Punishment? There's no such thing!{page}We may call it a mercenary contract, but all we do is register a name and confirm the amount of the reward, you see.{page}Now, if one were to abandon one's comrades in front of a monster and run, say, that would be another matter...{page}But whether one works or not is entirely one's own affair.{page}Why, even Chemento-kun and Cordiel-kun should be on the books as mercenaries, if only on the books, you know!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -207,14 +207,14 @@
  {
   "id": "2138",
   "jp": "ヘンって？",
-  "en": "",
+  "en": "Odd how?",
   "box": "SELECT",
   "note": "step 2, choice when talking to コーディエル"
  },
  {
   "id": "2139",
   "jp": "理由がわからないんです{page}この島にいたくないのでしたら\nそれは　ご本人の自由ですけれども…{page}でも　だれもムリヤリになにかを\nおしつけたりしていないハズです{page}そのひとは　いったい\nなにから　にげたんですか？",
-  "en": "",
+  "en": "I can't see what the reason would be.{page}If someone doesn't wish to be on this island, then of course that person is perfectly free to go...{page}But nobody here should have been forcing anything on anyone.{page}What in the world was that person running away from?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 2"
@@ -222,14 +222,14 @@
  {
   "id": "2A0E",
   "jp": "ペルモンのおねがい",
-  "en": "",
+  "en": "Permon's favor",
   "box": "SELECT",
   "note": "step 0, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "2A0F",
   "jp": "ハツジョーのところにいる\nペルモンちゃんなんですけど\nもう　あわれましたか～？{page}{FA80}さんに\nなにか　おねがいしたいことが\nあるみたいなんです～{page}いってみてもらえますか～？",
-  "en": "",
+  "en": "You know Permon-chan, who's over by the Klokwurk? Have you met her alreadyyy?{page}It seems there's something she would like you to do for her, {FA80}-san...{page}Would you go and seee her?",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 0"

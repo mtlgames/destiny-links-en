@@ -2,70 +2,70 @@
  {
   "id": "186E",
   "jp": "クエストが追加されました！\n「砂の宝石」",
-  "en": "",
+  "en": "New quest added!\n\"Jewels of the Sand\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "186F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1870",
   "jp": "砂漠の宝石「デザートジュエル」を\n５コ　探してほしいだよ\n宝石ちゅうても　ぜんぜん\nキレイでもないし　カネにもならんだども\nわしの研究には　重大な意味があるだよ",
-  "en": "",
+  "en": "I'd like ya to find me 5 Desert Jewels, the jewels of the desert. They may be called jewels, but they ain't one bit pretty and they won't make ya rich. To my research, though, they mean a whole lot!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1871",
   "jp": "アインザ・穴掘り・メインゼルより",
-  "en": "",
+  "en": "From Einsa \"Digger\" Meinsel",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1872",
   "jp": "クエストクリア！\n「砂の宝石」\nほうしゅう：１７００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Jewels of the Sand\"\nReward: 1700 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A77",
   "jp": "砂の宝石",
-  "en": "",
+  "en": "Jewels of the Sand",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1DA3",
   "jp": "「デザートジュエル」を５コ\nメインゼルにわたす",
-  "en": "",
+  "en": "Give 5 Desert Jewels to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1DA4",
   "jp": "「デザートジュエル」を\nメインゼルにわたした",
-  "en": "",
+  "en": "Gave the Desert Jewels to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1DA6",
   "jp": "砂の宝石",
-  "en": "",
+  "en": "Jewels of the Sand",
   "box": "SELECT",
   "note": "step 0, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1DA7",
   "jp": "おめさん「デザートジュエル」\nっちゅう石を　しってるだか？{page}こういう砂漠でしか見かけん\nボソボソした　地味な石でな{page}ジュエルなんて　よばれるわりに\n売っても　あんまりカネにはならんだども{page}砂を　まきこんで　かたまった石だで\nものすごく　きちょうなデータが取れるだよ{page}今わしが調べとる研究には　どうしても\n「デザートジュエル」のデータがいるだ{page}それを５コ　取ってきてくれんだかね？\nこれはゼヒとも　たのむだ！",
-  "en": "",
+  "en": "Say, friend, d'ya know a stone called a Desert Jewel?{page}It's a crumbly, plain little stone ya only ever see in deserts like this one.{page}For somethin' that goes by \"jewel\", it don't fetch much when ya sell it.{page}But it's a stone that trapped the sand as it hardened, so ya can get some mighty precious data out of it.{page}And the research I'm doin' now just can't go on without the data in them Desert Jewels.{page}Could ya go and get me 5 of 'em? I'm beggin' ya, friend!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1DA8",
   "jp": "砂の宝石とってきた",
-  "en": "",
+  "en": "Got Jewels of the Sand",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1DA9",
   "jp": "お～！　これがほしかっただよ\nいやいや　スマンかっただな！{page}これがあれば　その土地の　５００年や\n１０００年の様子は　わかるといわれとるだ{page}いや　研究っちゅうもんは　データを\n手に入れたその後が　もんだいなんだがね{page}とにかく　助かっただよ！\nいや　まったく助かっただ！",
-  "en": "",
+  "en": "Ohhh! This is just what I wanted! My, my, I'm much obliged to ya!{page}They say with these ya can tell what the land was like 500, even 1000 years back.{page}'Course, with research, the real trouble starts after ya get yer hands on the data.{page}Anyhow, ya sure helped me out! Yes sir, ya helped me out good!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1DCE",
   "jp": "きちょうなデータ？",
-  "en": "",
+  "en": "Precious data?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1DCF",
   "jp": "デザートジュエルの中にある　砂ツブの\nかたまり方で　大昔の大気が読めるだでな{page}大気が読めれば　そのころの\n空の状態がわかるだ{page}なにが起きて　なにが起きなかったか\n起きていたとしたら　いつだったのか{page}だいたいのことは　それでわかるだよ{page}せかすようで　わるいんだども\n早めに持ってきてくれると助かるだ{page}…じつは　今　ちょっとばかり\n気になることがあったでな{page}いや　それはべつの話なんだがね\nとにかく「デザートジュエル」を\n５コ　たのむだよ",
-  "en": "",
+  "en": "The way the grains o' sand clump together inside a Desert Jewel lets ya read the air of long ago.{page}And if ya can read the air, ya know what the sky was like back then.{page}What happened and what didn't. And if it did happen, when it was...{page}Ya can learn most all of it that way.{page}I don't mean to rush ya, but the sooner ya bring 'em, the better for me.{page}...Truth is, there's a little somethin' been botherin' me just now.{page}Well, no, that's another story. Anyhow, 5 Desert Jewels, if ya please!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

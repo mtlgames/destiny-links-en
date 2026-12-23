@@ -2,25 +2,25 @@
  {
   "id": "05B1",
   "jp": "やめる",
-  "en": "",
+  "en": "Never mind",
   "box": "TALKCOMMON"
  },
  {
   "id": "2A5C",
   "jp": "今　いらいされた場所を調査中だ！\n悪いが　調査がおわるまで\n次のいらいは　待っててくれ",
-  "en": "",
+  "en": "I'm still checking out the last place you asked about! Sorry, but your next job'll have to wait till I'm done.",
   "box": "TALKCOMMON"
  },
  {
   "id": "2BB8",
   "jp": "いま　じゅんびしてるヨ！\nちゅうせんが　始まるまで\nもうチョット　待ってヨ！",
-  "en": "",
+  "en": "I get ready now, see! You wait just a little more, till lottery starts, yeah!",
   "box": "TALKCOMMON"
  },
  {
   "id": "2D81",
   "jp": "…ちょ　ちょっとまってて！\n今　チャレンジのキャンセルてつづきが\nたまっちゃってるの！　あせらせないでっ！",
-  "en": "",
+  "en": "...H-hold on a second! I've got a whole pile of challenge cancellations to process here! Don't rush me!",
   "box": "TALKCOMMON"
  }
 ]

@@ -2,105 +2,105 @@
  {
   "id": "1816",
   "jp": "クエストが追加されました！\n「フルルのおねがい」",
-  "en": "",
+  "en": "New quest added!\n\"Fururu's Favor\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1817",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1818",
   "jp": "ステラーのムラまで　ぼくの\n気持ちをとどけてほしいんだ！\nこの「トビコオリミート」を\nシュシュって子に…　え？　クサい？\nぼくの気持ちはクサくないよ！",
-  "en": "",
+  "en": "I want you to take my feelings to Steller Village! Give this Flying Icefish Meat to a girl called Chouchou... Huh? It stinks? My feelings do NOT stink!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1819",
   "jp": "ステラー族のフルルだよ",
-  "en": "",
+  "en": "It's Fururu of the Steller!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "181A",
   "jp": "クエストクリア！\n「フルルのおねがい」\nほうしゅう：１２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Fururu's Favor\"\nReward: 1200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A6C",
   "jp": "フルルのおねがい",
-  "en": "",
+  "en": "Fururu's Favor",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1CB5",
   "jp": "シュシュにおくりものをとどける",
-  "en": "",
+  "en": "Take a present to Chouchou",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1CB6",
   "jp": "フルルにおかえしをとどける",
-  "en": "",
+  "en": "Take Chouchou's return gift to Fururu",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1CB7",
   "jp": "またシュシュに\nおくりものをとどける",
-  "en": "",
+  "en": "Take another present to Chouchou",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1CB8",
   "jp": "またフルルに\nおかえしをとどける",
-  "en": "",
+  "en": "Take another return gift to Fururu",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1CB9",
   "jp": "またまたシュシュに\nおくりものをとどける",
-  "en": "",
+  "en": "Take yet another present to Chouchou",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "1CBA",
   "jp": "フルルにほうこくする",
-  "en": "",
+  "en": "Report to Fururu",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "1CBB",
   "jp": "長くてワケのわからない\nフルルのコクハクを助けた",
-  "en": "",
+  "en": "Helped Fururu with his long and baffling confession of love",
   "box": "QUESTSTEP",
   "note": "step 7 goal"
  },
  {
   "id": "1CF1",
   "jp": "おねがい！",
-  "en": "",
+  "en": "You wanted a favor?",
   "box": "SELECT",
   "note": "step 0, choice when talking to おとぼけフルル"
  },
  {
   "id": "1CF2",
   "jp": "あ！　あ…　あのね！{page}ステラーの　ムラまで　ちょッと\nとどけてほしいモノがあるんだッ！{page}きッ　きンちょーナんてしテないよッ！\nするわけないでショッ！？{page}シュシュって　コなんだけど…\nこの「トビコオリミート」{page}これは　ぼくの　きッ　ききき\n気持ちだって　いっといてねッ！{page}……ね！？",
-  "en": "",
+  "en": "Ah! U-Um... You see!{page}There's someTHing I want you to take to STeller ViLLage for me!{page}N-Ner-NERvous? I'm noT nerVous! Why would I BE!?{page}There's this girl called Chouchou, and... this Flying Icefish Meat...{page}Tell her it's my f-f... my fee-fee-FEElings, okaY!?{page}...Okay!?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 0"
@@ -108,14 +108,14 @@
  {
   "id": "1CF3",
   "jp": "フルルからです",
-  "en": "",
+  "en": "This is from Fururu",
   "box": "SELECT",
   "note": "step 1, choice when talking to おすましシュシュ"
  },
  {
   "id": "1CF4",
   "jp": "……あら{page}お気づかいいただいて\nすみません{page}でも　いただけませんわ{page}しつれいですが　この「アオダケ」を\nほんの気持ちですと　おとどけください",
-  "en": "",
+  "en": "...Oh my.{page}How very thoughtful of him. I do apologize for the trouble.{page}But I'm afraid I can't accept it.{page}If it isn't too rude of me, would you take him this Green Bamboo? Do say it's just a small token of my feelings.",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 1"
@@ -123,14 +123,14 @@
  {
   "id": "1CFB",
   "jp": "シュシュからだよ",
-  "en": "",
+  "en": "It's from Chouchou",
   "box": "SELECT",
   "note": "step 2, choice when talking to おとぼけフルル"
  },
  {
   "id": "1CFC",
   "jp": "……え？\n受け取ってもらえなかったの？{page}でもおかえしはくれた？　どゆこと？\nイエスなの？　ノーなの？{page}しかも　なんで「アオダケ」？\nぼくが青いってこと？　そうなの？{page}わかんないよ～ッ！？{page}……そうか！　これはきっと\nぼくの気持ちを　ためそうとしてるんだ{page}よぉ～し…　{FA80}！\nこの「ヒカリバナ」をとどけて！",
-  "en": "",
+  "en": "...Huh? She wouldn't take it?{page}But she gave me something back? What's that mean? Is it a yes? Is it a no?{page}And why Green Bamboo? Is she saying I'm green? Is that it?{page}I don't get iiit!!{page}...Oh, I know! She must be testing my feelings!{page}Riiight, then... {FA80}! Take her this Glowbloom!",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 2"
@@ -138,14 +138,14 @@
  {
   "id": "1CFF",
   "jp": "またフルルからです",
-  "en": "",
+  "en": "From Fururu, again",
   "box": "SELECT",
   "note": "step 3, choice when talking to おすましシュシュ"
  },
  {
   "id": "1D00",
   "jp": "あらあら…\nこれは…　こまりましたね{page}キレイな花ですけれども\nいただくわけにはいきませんわ{page}かわりに　この「バーニングスキン」を\n持って行っていただけます？{page}それと　どうか　おかまいなくと\nおつたえください",
-  "en": "",
+  "en": "Oh my, my... Now this is... Well, this does put me in a difficult position.{page}It's a beautiful flower, but I really can't accept it.{page}Might I ask you to take him this Burning Skin instead?{page}And please tell him he really needn't go to any trouble.",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 3"
@@ -153,14 +153,14 @@
  {
   "id": "1D07",
   "jp": "またシュシュからだよ",
-  "en": "",
+  "en": "From Chouchou, again",
   "box": "SELECT",
   "note": "step 4, choice when talking to おとぼけフルル"
  },
  {
   "id": "1D08",
   "jp": "……？？？{page}なんで「ヒカリバナ」の　へんじが\n「バーニングスキン」なの？{page}それって「テレちゃうわ」ってこと？\nそれとも「アツくるしい」ってこと？{page}しかも「おかまいなく」って…\nぜんッぜん　わかんないよ～ッ！？{page}次でダメだったら　もうダメだ…{page}…でも　あきらめない！\nあきらめたくないよ～ッ！{page}ここは　ドーンと直球で…\n「おいしいサカナ」ッ！{page}{FA80}　おねがい\nこれで　さいごだから！",
-  "en": "",
+  "en": "...???{page}Why do I send a Glowbloom and get a Burning Skin back?{page}Does it mean \"you make me blush\"? Or does it mean \"you're too hot, you're smothering me\"?{page}And what's \"needn't go to any trouble\"? I don't get it! I don't get it at aaall!!{page}If the next one's no good, I'm done for...{page}...But I won't give up! I don't WANT to give up!{page}Now I've got to go BOOM, straight to the heart... with a Tasty Fish!{page}Please, {FA80}! This is the last time!",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 4"
@@ -168,14 +168,14 @@
  {
   "id": "1D0B",
   "jp": "さいごにフルルから",
-  "en": "",
+  "en": "Fururu's last present",
   "box": "SELECT",
   "note": "step 5, choice when talking to おすましシュシュ"
  },
  {
   "id": "1D0C",
   "jp": "……う～ん……{page}もうお気持ちはつたわりました{page}このおサカナ　いっしょに\n食べましょうって　おつたえください",
-  "en": "",
+  "en": "...Hmm...{page}His feelings have reached me quite well enough now.{page}Do tell him this, please: \"Let's eat this fish together.\"",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 5"
@@ -183,14 +183,14 @@
  {
   "id": "1D13",
   "jp": "気持ちはつたわった",
-  "en": "",
+  "en": "She knows how you feel",
   "box": "SELECT",
   "note": "step 6, choice when talking to おとぼけフルル"
  },
  {
   "id": "1D14",
   "jp": "ほ…　ホント！？\nやったああぁ～ッ！{page}ありがとう　{FA80}！\nうれしいなぁ…　ユメみたいだ！{page}……どういう意味なのかは\nいっこも　わかんなかったけど",
-  "en": "",
+  "en": "R... Really!? YAAAAAY!{page}Thank you, {FA80}! I'm so happyyy... It's like a dream!{page}...But what she meant by any of it, I didn't get one little bit.",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 6"
@@ -198,14 +198,14 @@
  {
   "id": "240B",
   "jp": "なぜいきなり魚ニク？",
-  "en": "",
+  "en": "Why start with fish?",
   "box": "SELECT",
   "note": "step 1, choice when talking to おとぼけフルル"
  },
  {
   "id": "240C",
   "jp": "なぜって…　おいしいから{page}……ヘンかな？",
-  "en": "",
+  "en": "Why? Well... because it's yummy.{page}...Is that weird?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 1"
@@ -213,14 +213,14 @@
  {
   "id": "240D",
   "jp": "なにゆえアオダケ？",
-  "en": "",
+  "en": "Why Green Bamboo?",
   "box": "SELECT",
   "note": "step 2, choice when talking to おすましシュシュ"
  },
  {
   "id": "240E",
   "jp": "うふふ…{page}それはヒミツですわ♪",
-  "en": "",
+  "en": "Hee hee...{page}Now that would be a secret.♪",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 2"
@@ -228,14 +228,14 @@
  {
   "id": "240F",
   "jp": "ヒカリバナ…？",
-  "en": "",
+  "en": "A Glowbloom...?",
   "box": "SELECT",
   "note": "step 3, choice when talking to おとぼけフルル"
  },
  {
   "id": "2410",
   "jp": "今度は意味をよく考えたよ\nもう「青い」なんて思わせないッ！{page}まず「キミはマブしい」ってこと！\nそう「キミは　ぼくの光だ」ってこと！{page}そして　ヒカリバナがさいてる\nうす暗い　あのホラ穴みたいに…{page}「キミがいないと　ぼくの心は\n暗やみの　どうくチュだッ！」……{page}……って{page}…なんで　ぼく　こういう\n大事なトコで　カムかな…？",
-  "en": "",
+  "en": "This time I thought really hard about what it means! She'll never think I'm \"green\" again!{page}First, it says, \"You're dazzling!\" Yes! It says, \"You are my light!\"{page}And then, just like that gloomy hole in the rock where the Glowblooms grow...{page}\"Without you, my heart is a deep, dark cavernth!\"...{page}...Um...{page}...Why do I always bite my tongue right at the important part...?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 3"
@@ -243,14 +243,14 @@
  {
   "id": "2411",
   "jp": "この皮の意味は？",
-  "en": "",
+  "en": "What's the skin mean?",
   "box": "SELECT",
   "note": "step 4, choice when talking to おすましシュシュ"
  },
  {
   "id": "2412",
   "jp": "うふふ…{page}そんなこと　いえませんわ♪",
-  "en": "",
+  "en": "Hee hee...{page}Oh, I couldn't possibly tell you that.♪",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 4"
@@ -258,14 +258,14 @@
  {
   "id": "2413",
   "jp": "……これ直球？",
-  "en": "",
+  "en": "Straight to the heart?",
   "box": "SELECT",
   "note": "step 5, choice when talking to おとぼけフルル"
  },
  {
   "id": "2414",
   "jp": "もう　やめて！{page}今　つっこまれると\nなやんでヨレヨレになるから！{page}もう　いいの！　ぼくはあのコが\n美味しく食べてくれればそれでいいの！",
-  "en": "",
+  "en": "Stop it, stop it!{page}If you start poking holes in it now, I'll worry myself to a frazzle!{page}It's fine! If she eats it and it tastes yummy, then that's all I want!",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 5"
@@ -273,14 +273,14 @@
  {
   "id": "2415",
   "jp": "…つたわったの！？",
-  "en": "",
+  "en": "...You got all that!?",
   "box": "SELECT",
   "note": "step 6, choice when talking to おすましシュシュ"
  },
  {
   "id": "2416",
   "jp": "ええ　もちろんですわ♪{page}しっかり　つたわりました！",
-  "en": "",
+  "en": "Why, yes, of course.♪{page}It all came across perfectly!",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 6"

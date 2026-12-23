@@ -2,14 +2,14 @@
  {
   "id": "1308",
   "jp": "どうした　{FA80}？{page}早いとこ　調査団本部に\n顔出してくれって　フラダル卿が…{page}…ああ　スマン{page}本部がどこにあるのか\nちゃんと　いってなかったな",
-  "en": "",
+  "en": "What's up, {FA80}?{page}Lord Fladal wants ya to show yer face at Survey Team HQ, quick as ya can...{page}...Oh, sorry, pal.{page}Guess I never really told ya where the HQ is, did I?",
   "speaker": "船乗り",
   "box": "DEMO0991"
  },
  {
   "id": "1309",
   "jp": "ホラ　あの船だよ{page}あれが　この島で役所がわりになってる\nアメイジア調査団の母船だ{page}フラダル卿は　おまえが来るのを\nず～っと待ってたらしいから\n急いで　行ってやってくれよ",
-  "en": "",
+  "en": "Look, it's that ship there.{page}That's the mother ship of the Amazia Survey Team. It does the job of a town hall on this island.{page}Sounds like Lord Fladal's been waitin' ages and ages for ya to come, so hurry on over, will ya?",
   "speaker": "船乗り",
   "box": "DEMO0991"
  }

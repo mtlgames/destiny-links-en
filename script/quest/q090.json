@@ -2,77 +2,77 @@
  {
   "id": "193E",
   "jp": "クエストが追加されました！\n「モスマンのどく」",
-  "en": "",
+  "en": "New quest added!\n\"Mothman Poison\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "193F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1940",
   "jp": "ちょっと　ヘンなこと聞くようだけどさ\nファフネの村で「モスマンに報復する」\nなんていうウワサとか聞いたことないか？\n聞いたことがなくても　かれらにそういう\n計画がないか　調べてくれないかな？",
-  "en": "",
+  "en": "This may sound like an odd question, but have you heard any rumors in Fafne Village about \"taking revenge on the Mothmen\"? Even if you haven't, could you find out whether they've got any plans like that?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1941",
   "jp": "モスマンの商人カバレタ",
-  "en": "",
+  "en": "Cavaletta, Mothman trader",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1942",
   "jp": "クエストクリア！\n「モスマンのどく」\nほうしゅう：３２４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Mothman Poison\"\nReward: 3240 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A91",
   "jp": "モスマンのどく",
-  "en": "",
+  "en": "Mothman Poison",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F3E",
   "jp": "ファフネ人に\nモスマンへの報復計画を聞く",
-  "en": "",
+  "en": "Ask the Fafne about a plan for revenge on the Mothmen",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F3F",
   "jp": "カバレタに話を聞く",
-  "en": "",
+  "en": "Hear what Cavaletta has to say",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F40",
   "jp": "ファフネ人の死は\nモスマンとむかんけいだといわれた",
-  "en": "",
+  "en": "Was told the Fafne man's death had nothing to do with the Mothmen",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F41",
   "jp": "モスマンのどく",
-  "en": "",
+  "en": "Mothman Poison",
   "box": "SELECT",
   "note": "step 0, choice when talking to 商売人カバレタ"
  },
  {
   "id": "1F42",
   "jp": "たしか　ここに来る前\nヘーシュコン島を通ったんだよな？{page}じゃあ　しりあいくらい　いるんだろ？\n…たのみがあるんだけどな{page}ファフネの村で　モスマンに\n報復しようっていうような計画がないか\n調べてもらえないだろうか？",
-  "en": "",
+  "en": "You came through Hesychon Island on your way here, didn't you?{page}Then you must know a few people there, right? ...There's something I'd like you to do for me.{page}Could you find out whether anyone in Fafne Village is planning to take revenge on the Mothmen?",
   "speaker": "商売人カバレタ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F43",
   "jp": "モスマンに報復する？",
-  "en": "",
+  "en": "Revenge on Mothmen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "1F44",
   "jp": "……報復？{page}いや　モスマンにも　他のだれにも\nそんなことをする気はないな{page}ホエゼーは　じさつだった…\nそれが　すべてだ{page}…かりに　そうじゃなかったとしても\nわれわれは　あんなヤツのために\n報復などせんよ{page}そのモスマンにつたえておけ\nもう　すべて終わった話だとな",
-  "en": "",
+  "en": "...Revenge?{page}No. We have no intention of doing that to the Mothmen, or to anyone else.{page}Hohesee killed himself... That's all there is to it.{page}...And even if he hadn't, we'd hardly take revenge for the likes of him.{page}Tell that Mothman of yours it's over and done with.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F45",
   "jp": "なんで報復？",
-  "en": "",
+  "en": "Why revenge?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 商売人カバレタ"
  },
  {
   "id": "1F46",
   "jp": "ファフネの村で死んだ男から\nこのステノンでしか採取されない\nイクサバナの　どくが出たらしいんだ{page}それはつまり　モスマンが\nドクサツに　かかわったってことだろ？{page}しかも　イクサバナの　どくは\nひどく苦しんで死ぬんだよ{page}だから　他の民族に使うことは　ほとんど\nころしあいを　もとめるようなものなんだ{page}ファフネとモスマンは　ずっと\nしずかなかんけいを　たもってきたのに…",
-  "en": "",
+  "en": "The man who died in Fafne Village had Warbloom poison in him, or so I hear. And Warbloom is only gathered here on Stenon.{page}Which would mean a Mothman had a hand in poisoning him, right?{page}What's more, Warbloom poison is a horribly painful way to die.{page}So using it on another people is as good as asking for a fight to the death.{page}And after the Fafne and the Mothmen have kept things quiet between them for so long...",
   "speaker": "商売人カバレタ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1F47",
   "jp": "ファフネ人のへんじ",
-  "en": "",
+  "en": "The Fafne's answer",
   "box": "SELECT",
   "note": "step 2, choice when talking to 商売人カバレタ"
  },
  {
   "id": "1F48",
   "jp": "終わった話…って　どういうことだ？\nまだ起きたばかりじゃないか{page}わからないな\nさいきんヘンなことが多すぎるよ\nいったい　なにが起こってるんだ…？",
-  "en": "",
+  "en": "Over and done with...? What's that supposed to mean? It's only just happened.{page}I don't get it. There's been too much strange business lately. What on earth is going on...?",
   "speaker": "商売人カバレタ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1F49",
   "jp": "ホエゼーって…",
-  "en": "",
+  "en": "About Hohesee...",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "1F4A",
   "jp": "「犬の家の石板」をおぼえているか？\nおまえが　メインゼルから\nあずかってきたアレだよ{page}ホエゼーは　われわれをだまして\nあの石板を図書館から　ぬすみ出した{page}そして　石板は今…\nおそらく　エクメーネにあるはずだ{page}犬の王を立てて　もういちどアメイジアに\n王家を作るつもりなんだろうがな\nエクメーネのバカどもがやりそうなことだ{page}そんなくだらん　できそこないの茶番に\nわれわれは　これいじょう\nつきあうつもりはない{page}…だから　この話はこれで終わりだ\nホエゼーのことは\nもう終わったことなんだよ",
-  "en": "",
+  "en": "Remember the \"Tablet of the House of the Dog\"? The thing Meinsel gave you to bring to me.{page}Hohesee deceived us and stole that tablet from the library.{page}And now... it's most likely in Ecumene.{page}I expect they mean to put a Dog King on the throne and give Amazia a royal family again. Just the sort of thing those fools in Ecumene would do.{page}We have no intention of playing along with such a stupid, botched farce any longer.{page}...So this conversation is finished. This business with Hohesee is over and done with.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "271A",
   "jp": "モスマンのどく…？",
-  "en": "",
+  "en": "Mothman Poison...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "271B",
   "jp": "ホエゼーが　なんのどくで死のうと\nしったことか{page}マルにでも聞け　わしはもう\nあいつの話などしたくない",
-  "en": "",
+  "en": "What do I care which poison Hohesee died of?{page}Ask Mahl. I've no wish to talk about that man anymore.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"

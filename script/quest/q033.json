@@ -2,63 +2,63 @@
  {
   "id": "1776",
   "jp": "クエストが追加されました！\n「コウモリたいじなの」",
-  "en": "",
+  "en": "New quest added!\n\"It's Bat-Bashing Time, It Is\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1777",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1778",
   "jp": "わけあって　{FA80}を\nしんじていいのか　まよってるみんなに\nわかってもらうために　コウモリのキバを\n３コとってきてもらえないかな？\nそしたら　あとはぼくがうまくやるよ",
-  "en": "",
+  "en": "For certain reasons, the others can't decide if they should trust you, {FA80}. To help them see that they can, could you get 3 Bat Fangs for me? Then I'll take care of the rest, you see.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1779",
   "jp": "モームのシュメールモンより",
-  "en": "",
+  "en": "From Shumermon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "177A",
   "jp": "クエストクリア！\n「コウモリたいじなの」\nほうしゅう：３６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"It's Bat-Bashing Time, It Is\"\nReward: 360 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A58",
   "jp": "コウモリたいじなの",
-  "en": "",
+  "en": "It's Bat-Bashing Time, It Is",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1AB0",
   "jp": "「コウモリのキバ」を３コ\nシュメールモンにわたす",
-  "en": "",
+  "en": "Give 3 Bat Fangs to Shumermon",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1AB3",
   "jp": "なかよくなりたい",
-  "en": "",
+  "en": "Let's be friends",
   "box": "SELECT",
   "note": "step 0, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1AB4",
   "jp": "もちろん　ぼくも\nもっと　なかよくなりたいし\nみんなも　おなじキモチのはずだよ{page}チェルモンを　たすけてくれて\nわるいヒトじゃないってことは\nわかっているからね{page}…だけど　ちょっとわけがあって\nみんな　どこまで{FA80}を\nしんじていいのか　まよってるんだ{page}う～ん　どうしたらいいのかな…{page}…………そうだ！{page}このへん　コウモリのモンスターが\nいっぱいいて　こまってるから\nそれを　やっつけてもらえないかな？{page}「コウモリのキバ」を\n３コ　とってきてくれたら\nあとは　ぼくがうまくやるから！{page}だいじょーぶ　みんな\n{FA80}のこと\nゼッタイわかってくれるから！",
-  "en": "",
+  "en": "Of course! I want to be better friends too, and I'm sure everyone else feels the same.{page}You helped Chermon, so we know you're not a bad person, you see.{page}...But, well, there's a reason the others can't decide how far to trust you, {FA80}.{page}Hmmm, what should we do, I wonder...{page}......I know!{page}There are lots of bat monsters around here, and they give us trouble. Could you beat them for us?{page}If you bring me 3 Bat Fangs, I'll take care of the rest!{page}It'll be fiiine. They'll see what you're really like, {FA80}, I just know it!",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1ABC",
   "jp": "「コウモリのキバ」を\nシュメールモンにわたした",
-  "en": "",
+  "en": "Gave the Bat Fangs to Shumermon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1ABD",
   "jp": "キバ取ってきた！",
-  "en": "",
+  "en": "I got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1ABE",
   "jp": "わっ！　もう　やっつけたの？{page}いくらなんでも　もっと\nじかんが　かかるとおもってた{page}{FA80}って\nすごいんだね～！{page}よ～し　じゃあ　まかせといて\nその「コウモリのキバ」は\nぼくが　あずかっとくね？{page}{FA80}が　モームのために\nがんばってくれたって　みんなに\nちゃんと　おしえておくから！",
-  "en": "",
+  "en": "Wow! You beat them already?{page}I thought it would take you a lot longer than that, you see.{page}{FA80}, you're really something!{page}All right, leave it to me! I'll hold on to those Bat Fangs, okay?{page}I'll make sure to tell everyone how hard you worked for the Momes, {FA80}!",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1AD2",
   "jp": "コウモリのキバ？",
-  "en": "",
+  "en": "Bat Fangs?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1AD3",
   "jp": "うん…　きをつけてね？\nいいだしたのは　ぼくなんだけど\nムリしちゃダメだよ？{page}みんなに　しんじてもらう\nほうほうなんて\nほかに　いくらでもあるんだから{page}{FA80}に\nケガしてほしいヒトなんか\nだれも　いないんだからね？",
-  "en": "",
+  "en": "Yes... Be careful, all right? I know it was my idea, but you mustn't push yourself too hard.{page}There are lots of other ways to get everyone to trust you, you see.{page}Nobody here wants you to get hurt, {FA80}. You know that, don't you?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1AD4",
   "jp": "キバ取ってきた！",
-  "en": "",
+  "en": "I got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1AD5",
   "jp": "それ　コウモリのキバなの…！\n{FA80}が　やっつけたの？{page}それのせいで　かわいがってた\nどうぶつが　しんじゃったの{page}いっぱい　いっぱい\nころされちゃったの{page}…あ　あのね…？{page}……ありがとう　なの",
-  "en": "",
+  "en": "That's a Bat Fang...! You beat the bat, {FA80}, you did?{page}Because of that bat, the animals Permon loved died, they did.{page}Lots and lots of them got killed, they did.{page}...U-Um...?{page}...Permon says thank you, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -118,14 +118,14 @@
  {
   "id": "1AD6",
   "jp": "キバ取ってきた！",
-  "en": "",
+  "en": "I got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1AD7",
   "jp": "え～っ！？{page}それ　いったい　どうやって\nやっつけたんだ！？{page}おれなんて　もう　なんども\nぶったたいて　けっとばして\nいしで　つぶそうとしたのに…{page}なあ…　でも　それにカジられると\nビョウキになるって　しってたか？",
-  "en": "",
+  "en": "Whaaat!?{page}How in the world did you beat that!?{page}I myself have hit it and kicked it and tried to squash it with a rock, I don't know how many times...{page}Hmm... But did you know this? If one of those bites you, you get sick. Mark my words.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -133,14 +133,14 @@
  {
   "id": "1ADB",
   "jp": "キバ取ってきた！",
-  "en": "",
+  "en": "I got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "1ADC",
   "jp": "コウモリのキバ！？\nすご～い　コウモリやっつけたんだ？{page}モームのみんなが　どんなに\nがんばっても　ムリだったのに！{page}シュメールモンに　みせてあげてよ！\nきっと　よろこぶよ？",
-  "en": "",
+  "en": "A Bat Fang!? Wow, wow! You beat a bat?{page}All the Momes tried and tried, and they could never do it!{page}Show it to Shumermon! Show him! I bet he'll be really, really happy!",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -148,14 +148,14 @@
  {
   "id": "1ADD",
   "jp": "キバ取ってきた！",
-  "en": "",
+  "en": "I got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to しっかりカレルモン"
  },
  {
   "id": "1ADE",
   "jp": "あわわわ…　あブッ…　あぶないわよ！\nそれ　さわっちゃダメだって！{page}どうしたの　それ！？\nはやく　どっかに　すててきて！",
-  "en": "",
+  "en": "Wawawa... D-Dan... That's dangerous! You mustn't touch that!{page}Where did you get it!? Go and throw it away somewhere, quick!",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 1"
@@ -163,14 +163,14 @@
  {
   "id": "1ADF",
   "jp": "キバ取ってきた！",
-  "en": "",
+  "en": "I got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "1AE0",
   "jp": "ひゃっ！？{page}それ　コウモリよね？\nだれが　やっつけたの？{page}え？　{FA80}？\n…あなた　すごいのね～？",
-  "en": "",
+  "en": "Eek!?{page}That's from a bat, isn't it? Who beat it?{page}Huh? You did, {FA80}? ...Well, well, aren't you something!",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 1"
@@ -178,14 +178,14 @@
  {
   "id": "1AE1",
   "jp": "キバ取ってきた！",
-  "en": "",
+  "en": "I got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "1AE2",
   "jp": "あら～　{FA80}さん\nなにしてるんです～？{page}そんなもので　あそんじゃ\nあぶないですよ～？{page}コウモリは　どんなビョウキを\nもってるか　わからないですから～",
-  "en": "",
+  "en": "Oh myyy, {FA80}-san, whatever are you dooooing?{page}It's dangerous to play with a thing like thaaat.{page}One never knows what sort of sickness a bat might have, you knooow...",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 1"
@@ -193,14 +193,14 @@
  {
   "id": "23EB",
   "jp": "なかよくなりたい",
-  "en": "",
+  "en": "Let's be friends",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "23EC",
   "jp": "うん！\nぼくも　モームのみんなも\nおなじキモチだとおもうよ！{page}…だけど　ひとつ\nもんだいがあるんだ{page}ちょっとしたヒミツなんだけど\nそれを　どうしたらいいのか\nみんな　まよっててさ…{page}えっと　そうだな…\nいっぺんシュメールモンと\nはなしてみてくれる？{page}いいひとだし　ものしりだから\nきっと　どうしたらいいか\nかんがえてくれるよ",
-  "en": "",
+  "en": "Yeah, yeah! I think me and all the Momes feel just the same!{page}...But there's one problem. Just one.{page}It's a little secret, and nobody knows what to do about it. Nobody at all...{page}Um, let's see... Could you go and talk to Shumermon?{page}He's nice, and he knows lots and lots! I bet he'll think of what to do!",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 0"

@@ -2,63 +2,63 @@
  {
   "id": "1736",
   "jp": "クエストが追加されました！\n「びよーんモンキーを探せ！」",
-  "en": "",
+  "en": "New quest added!\n\"Find the Boing-Boing Monkey!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1737",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1738",
   "jp": "アメイジアのどこかにいるっていう\n「びよーんモンキー」について\n調べてほしいの！\nびよーんっていうくらいだから　きっと\nのびるのよね？　びよーんって！　ね？",
-  "en": "",
+  "en": "They say there's a Boing-Boing Monkey living somewhere in Amazia, and I want you to look into it! With a name like that, it's got to stretch, right? Like, boinnng! Right?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1739",
   "jp": "動物大すき♪　ルチルより",
-  "en": "",
+  "en": "From Rutile, who loves animals!♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "173A",
   "jp": "クエストクリア！\n「びよーんモンキーを探せ！」\nほうしゅう：１８５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Find the Boing-Boing Monkey!\"\nReward: 1850 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A4F",
   "jp": "びよーんモンキーを探せ！",
-  "en": "",
+  "en": "Find the Boing-Boing Monkey!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E2A",
   "jp": "びよーんモンキーについて\nチェメント村長に聞く",
-  "en": "",
+  "en": "Ask Mayor Chemento about the Boing-Boing Monkey",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E2B",
   "jp": "ナゾののびのびザル",
-  "en": "",
+  "en": "Weird stretchy monkey",
   "box": "SELECT",
   "note": "step 0, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1E2C",
   "jp": "ねえねえ…{page}アメイジアには「びよーんモンキー」って\nナゾのモンスターがいるらしいんだけど\n見たことない？{page}どんなのかって…　しらないわよ\nそれが　わかんないからナゾなんじゃない{page}チェメント村長が　傭兵のだれかから\n聞いたっていってたけど\nイマイチ情報がハッキリしないのよね{page}わたし　モンスターのデータは　キッチリ\n記録しておかないと　落ち着かないのよ{page}探検の　ついでとかでいいから\n調べてみてもらえないかしら？",
-  "en": "",
+  "en": "Hey, hey, listen...{page}I hear there's a mystery monster in Amazia called the Boing-Boing Monkey. You haven't seen one, have you?{page}What's it like? How should I know? It's a mystery BECAUSE nobody knows!{page}Mayor Chemento says he heard about it from one of the mercenaries, but the details are all pretty fuzzy.{page}And I just can't relax until I've got my monster data written down properly!{page}You can do it while you're out exploring or whatever. Could you look into it for me?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1E2D",
   "jp": "びよーんモンキーについて\n南の島で先住民から聞く",
-  "en": "",
+  "en": "Ask the natives of the southern islands about the Boing-Boing Monkey",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E2E",
   "jp": "びよーんモンキー…？",
-  "en": "",
+  "en": "Boing-Boing Monkey?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "1E2F",
   "jp": "ああ　あのサルか…　って　べつに\nおれが見たワケじゃないんだけどな{page}びよーんてなる　サルだから\nびよーんモンキーだそうだ{page}なんにも考えてないネーミングだな{page}先住民が　なんて　よんでるかは\nわからなかったんで　その傭兵が\n勝手につけた名前らしいんだがな{page}もとの大きさは人間のこどもくらい\nとかいってたけどな　それを引っぱると\nそりゃもうスゴいことになるらしい{page}あれはなあ…　たしか南の島で\n見たとかいってた気がするなあ…",
-  "en": "",
+  "en": "Oh, that monkey, yeah... I mean, it's not like I saw it myself, mind you.{page}It's a monkey that goes boing, so it's the Boing-Boing Monkey, they say.{page}Real deep thinkin' went into that name, huh?{page}The mercenary couldn't find out what the natives call it, so he just went and made up a name himself, from what I heard.{page}Normally it's about the size of a human kid, he said. But listen, you give it a tug, he says, and it turns into somethin' unbelievable!{page}Now where was it... I've got a feelin' he said he saw it on some island down south...",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -88,28 +88,28 @@
  {
   "id": "1E30",
   "jp": "ルチルにびよーんモンキーの\nデータシートをわたす",
-  "en": "",
+  "en": "Give Rutile the Data Sheet on the Boing-Boing Monkey",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E31",
   "jp": "びよーんモンキーについて\n調査した",
-  "en": "",
+  "en": "Investigated the Boing-Boing Monkey",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1E34",
   "jp": "びよーんモンキーとは",
-  "en": "",
+  "en": "Boing-Boing Monkey?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "1E35",
   "jp": "ああ…　おまえが　いっているのは\nあれのことだろうな{page}テナガアシナガドウナガシッポナガザル{page}…それが　そのサルの正しい名前だ\n長すぎるので　今では\n「ゼンブナガザル」と　よばれている{page}もっと　しりたければ\nカンタンな　データシートをやろう{page}とくに　キケンな生き物ではないんだが\nめずらしい物を見ると　とびかかって\nうばっていくことがあるらしい{page}らしい…　というのはな　つまり\nふつうのファフネ人は　そういう\nけいけんがないという意味だ{page}サルに　なにかをぬすまれるほど\nマヌケなのは　よそ者だけだからな",
-  "en": "",
+  "en": "Ah... I suppose you mean that thing.{page}The Long-Armed Long-Legged Long-Bodied Long-Tailed Monkey.{page}...That is the monkey's proper name. It's too long, so these days it's called the All-Long Monkey.{page}If you want to know more, I'll give you a simple Data Sheet.{page}It isn't a particularly dangerous creature. But when it sees something unusual, it is said to pounce and make off with it.{page}I say \"is said to\" because no ordinary Fafne has ever had the experience.{page}Only outsiders are dim enough to be robbed by a monkey.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -117,14 +117,14 @@
  {
   "id": "1E36",
   "jp": "びよーんモンキーとは",
-  "en": "",
+  "en": "Boing-Boing Monkey?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1E37",
   "jp": "砂漠にサルはいないだよ\nだども…　ファフネの森になら\nそんなようなヤツがいたんでないかな{page}名前は　もうおぼえてないだな\nほんでも　びよーん…\nではなかったと思うだよ？",
-  "en": "",
+  "en": "Ain't no monkeys in the desert, friend.{page}But the Fafne's forest, now... I reckon there was some critter like that in there.{page}Can't recall the name no more. Still, I don't reckon it was \"Boing\" anythin'.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -132,14 +132,14 @@
  {
   "id": "1E38",
   "jp": "びよーんモンキー…？",
-  "en": "",
+  "en": "Boing-Boing Monkey?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1E39",
   "jp": "傭兵が見たっていってたけど\nそれが　だれだか　わかんないから\nまずは村長に　聞いてみてくれる？",
-  "en": "",
+  "en": "A mercenary's supposed to have seen it, but I don't know which one. So could you start by asking the mayor?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -147,14 +147,14 @@
  {
   "id": "1E3A",
   "jp": "びよーんモンキーとは",
-  "en": "",
+  "en": "Boing-Boing Monkey?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "1E3B",
   "jp": "……たぶん それは\nゼンブナガザルですね{page}びよーんって　のびるわけじゃなく\nずっと長いままなんですけど{page}くわしいデータなら　マルに\n聞いた方がいいと思いますよ",
-  "en": "",
+  "en": "...That's probably the All-Long Monkey.{page}It doesn't go boing and stretch, though. It's just long. All the time.{page}If you want proper data, you'd be better off asking Mahl.",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 2"
@@ -162,14 +162,14 @@
  {
   "id": "1E3C",
   "jp": "サルのデータ入手",
-  "en": "",
+  "en": "Got the monkey data",
   "box": "SELECT",
   "note": "step 3, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1E3D",
   "jp": "すご～い！　ものすごく\nくわしく　書いてあるみたいね？\nこの字　ぜんぜん　よめないけど…{page}テナガアシナガドウナガシッポナガザル？\nホントに　そんな名前でよばれてたの？{page}ゼンブナガザルっていうのでも\nけっこう長い名前なのに{page}へえ…　でも　これ\nのびちぢみするわけじゃなくて\nずっと長いのね？{page}ありがとう　{FA80}～！\nこれは　わたしの\nモンスターずかんに入れとくわ！",
-  "en": "",
+  "en": "Wooow! This looks super-duper detailed! Not that I can read a single letter of it...{page}Long-Armed Long-Legged Long-Bodied Long-Tailed Monkey? People seriously called it that?{page}Even All-Long Monkey is a pretty long name!{page}Huh... But wait, it doesn't stretch and shrink? It's just long the whole time?{page}Thanks, {FA80}! This is going straight into my Monster Guide!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 3"
@@ -177,14 +177,14 @@
  {
   "id": "1E3E",
   "jp": "データシート？",
-  "en": "",
+  "en": "Data Sheet?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 図書館長のマル"
  },
  {
   "id": "1E3F",
   "jp": "その生き物について\nくわしく書かれたものだ{page}まさか　よそ者にこれを\nわたすことになるとは思わなかったな{page}ファフネの村をのぞけば\n学ぶことがすきなヤツがいるなどと\n考えたこともなかった{page}……早くそいつに持って行ってやれ",
-  "en": "",
+  "en": "A detailed written account of that creature.{page}I never thought I'd be handing one to an outsider.{page}It had never occurred to me that anyone beyond Fafne Village might enjoy learning.{page}...Hurry up and take it to them.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 3"
@@ -192,14 +192,14 @@
  {
   "id": "1E40",
   "jp": "南の島…？",
-  "en": "",
+  "en": "A southern island...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "1E41",
   "jp": "南の島といっても…{page}その　びよーんモンキーとやらが\nいるのが　どこの　なんて島なのかは\nさっぱりわからんのだけどな{page}まあ　探してみてくれ",
-  "en": "",
+  "en": "Yeah, down south, but...{page}Where this Boing-Boing Monkey lives, or what the island's even called, I haven't got the foggiest.{page}Well, have a look around for it, will ya?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"

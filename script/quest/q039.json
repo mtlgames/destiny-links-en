@@ -2,70 +2,70 @@
  {
   "id": "17A6",
   "jp": "クエストが追加されました！\n「しあわせになりたいの」",
-  "en": "",
+  "en": "New quest added!\n\"I Want to Be Happy, I Do\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17A7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17A8",
   "jp": "しあわせになれるハナがさくという\n「なにかのタネ」を　そだててみたいの\nわたしの　しあわせのために\n「なにかのタネ」を６コ\nとってきてもらえるかしら？",
-  "en": "",
+  "en": "I'd like to try growing a Something Seed. They say it blooms into a flower that makes you happy. So, for the sake of my happiness, would you go and get me 6 Something Seeds?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17A9",
   "jp": "モームのリエルモンより",
-  "en": "",
+  "en": "From Lielmon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17AA",
   "jp": "クエストクリア！\n「しあわせになりたいの」\nほうしゅう：５６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"I Want to Be Happy, I Do\"\nReward: 560 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A5E",
   "jp": "しあわせになりたいの",
-  "en": "",
+  "en": "I Want to Be Happy, I Do",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B57",
   "jp": "「なにかのタネ」を６コ\nリエルモンにわたす",
-  "en": "",
+  "en": "Give 6 Something Seeds to Lielmon",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B58",
   "jp": "しあわせのタネを\nリエルモンにわたした",
-  "en": "",
+  "en": "Gave the seeds of happiness to Lielmon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B59",
   "jp": "しあわせになりたい",
-  "en": "",
+  "en": "You want to be happy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "1B5A",
   "jp": "ねえ　ちょっとききたいんだけど\n{FA80}って　しあわせ？{page}じゃあ　しあわせって　ナニ？{page}……わかんないの？{page}じゃあ　しあわせの\nハンタイって　ナニ？{page}……それも　わかんないの？{page}まあ　わたしも\nわかんないんだけど…　でもね？{page}このシマにいる　ストーンソウって\nモンスターがおとす　「なにかのタネ」\nっていうのを　ツチに　うえたら…{page}しあわせになれるハナが　さくんだって\nねえ…　そのタネ　みてみたくない？{page}わたしの　しあわせのために\n「なにかのタネ」を６コ\nとってきてほしいの",
-  "en": "",
+  "en": "Say, let me ask you something. Are you happy, {FA80}?{page}Then what IS happiness?{page}...You don't know?{page}Then what's the opposite of happiness?{page}...You don't know that either?{page}Well, I don't know myself... But guess what?{page}There's a monster on this island called a Stoneweed, and it drops a thing called a Something Seed. If you plant that in the ground...{page}They say it grows a flower that makes you happy. So... wouldn't you like to see one of those seeds?{page}I want you to go and get me 6 Something Seeds. For the sake of MY happiness, of course.",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1B5B",
   "jp": "しあわせおとどけ！",
-  "en": "",
+  "en": "Happiness delivery!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "1B5C",
   "jp": "わあ…　ありがと{FA80}\nこれがウワサの「なにかのタネ」？{page}なにかって…\nでも　なんのタネ？{page}そんなの　わかるわけないわよね？\nわかってたら「なにかのタネ」なんて\nよばれないんだし{page}これは　うえてみて\nしあわせの　かたちをみるしか…{page}…ん？　あれ…？\nちょっと　まってよ{page}ストーンソウからとれた　このタネで\nハナを　さかせるとするでしょ？{page}しあわせが　どうとかいう\nハナシは　ちょっと　おいといて…{page}……ねえ　それって　つまり\nストーンソウなんじゃないのかな？",
-  "en": "",
+  "en": "Ooh... Thanks, {FA80}. So these are the famous Something Seeds?{page}\"Something\", they say... But seeds of WHAT?{page}Well, how would anyone know that? If they knew, they wouldn't call it a Something Seed.{page}There's nothing for it but to plant them, and see what shape happiness takes...{page}...Hm? Wait... Hold on a minute.{page}These seeds came from a Stoneweed. And say I get them to flower, right?{page}Let's just put all that talk about happiness to one side for now...{page}...Listen, doesn't that mean what I'd get is a Stoneweed?",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1B5D",
   "jp": "しあわせって…？",
-  "en": "",
+  "en": "What's happiness...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "1B5E",
   "jp": "…わかんないわよね？{page}それで　しあわせが　なんなのか\nモームのみんなに　きいてみたの{page}いちばん　おおかった　こたえは\n「おいしい　おダンゴ」でした{page}……モームのしあわせって\nずいぶん　まるっこいのね？",
-  "en": "",
+  "en": "...You've got no idea, have you?{page}So I went and asked all the Momes what happiness is.{page}And the number one answer was... \"tasty dumplings\".{page}...Mome happiness is awfully round, isn't it?",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 1"

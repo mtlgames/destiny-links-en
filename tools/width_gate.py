@@ -51,7 +51,8 @@ def problems(entries, groups, boxes, adv, field="en"):
 
 
 def main():
-    entries, groups = extract.load(), textgroups.load()
+    import layout  # it measures with this module
+    entries, groups = layout.load(), textgroups.load()
     rows = []
     for e in entries:
         if e["id"].startswith("misc"):

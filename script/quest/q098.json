@@ -2,77 +2,77 @@
  {
   "id": "197E",
   "jp": "クエストが追加されました！\n「こごえるなかまへ」",
-  "en": "",
+  "en": "New quest added!\n\"To a Freezing Friend\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "197F",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1980",
   "jp": "クセロン島の「しゃくねつ岩」を\n５コ　見つけてきて　プシュクロン島の\nポーチカくんまで　とどけてください\nやっていただけたら　きっと\nあなたの力になってみせますよ！",
-  "en": "",
+  "en": "Please find 5 Scorching Rocks on Xeron Island and take them to Pochka-kun on Psychron Island. Do that for us, and I promise you, I most certainly will be of help to you!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1981",
   "jp": "どーもどーも　リアースカです",
-  "en": "",
+  "en": "Thank you, thank you! Riaska here",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1982",
   "jp": "クエストクリア！\n「こごえるなかまへ」\nほうしゅう：５４００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"To a Freezing Friend\"\nReward: 5400 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A99",
   "jp": "こごえるなかまへ",
-  "en": "",
+  "en": "To a Freezing Friend",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FC7",
   "jp": "「しゃくねつ岩」を５コ\nポーチカへとどける",
-  "en": "",
+  "en": "Take 5 Scorching Rocks to Pochka",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1FC8",
   "jp": "リアースカにほうこくする",
-  "en": "",
+  "en": "Report to Riaska",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1FC9",
   "jp": "ポーチカに\n「しゃくねつ岩」をとどけた",
-  "en": "",
+  "en": "Delivered the Scorching Rocks to Pochka",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1FCA",
   "jp": "セットク作戦！",
-  "en": "",
+  "en": "Operation Persuasion!",
   "box": "SELECT",
   "note": "step 0, choice when talking to いんぎんリアースカ"
  },
  {
   "id": "1FCB",
   "jp": "おねがいしたいことがあるんですが\nよろしいでしょうか？{page}クセロン島の「しゃくねつ岩」を　５コ\nプシュクロン島の　ポーチカくんまで\nとどけてほしいんです{page}植物から生まれた　われわれプランタは\n寒いとマトモに生きられないんですけどね{page}それでも「しゃくねつ岩」さえあれば\nずいぶん楽になると思うんです{page}引き受けていただけるのであれば\nなかまを助けてくれた　大事なヒトだと\nコーリニを　全力でセットクしますので…{page}どうかひとつ\nよろしくおねがいいたします",
-  "en": "",
+  "en": "There is a little something I'd like to ask of you, if I may be so bold?{page}I would like you to take 5 Scorching Rocks from Xeron Island to Pochka-kun on Psychron Island.{page}We Planta were born from plants, you see, so we can't live properly where it's cold.{page}But if he only had some Scorching Rocks, I do believe he'd be ever so much more comfortable.{page}If you'll take this on, I'll tell Korni you are a very precious person who saved one of our own, and persuade him with all my might...{page}So please, please, I beg of you, if you would be so very kind.",
   "speaker": "いんぎんリアースカ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1FCC",
   "jp": "あたたかさおとどけ",
-  "en": "",
+  "en": "A delivery of warmth",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "1FCD",
   "jp": "おや　すみません\nお気づかいいただきまして{page}ほう　「しゃくねつ岩」ですか\nこれはめずらしいものですね{page}なるほど　近くにあるだけで　こう\nポカポカというかなんというか…{page}アチちち……{page}これはすごいネツですねえ\nこの島では　なによりありがたいです",
-  "en": "",
+  "en": "Oh, my. I'm so sorry you went to all this trouble for me.{page}Oh, are these Scorching Rocks? You don't see these every day, do you?{page}I see... Just having them near me, I feel all warm and toasty, or how should I put it...{page}Ow-ow-ow, hot...!{page}My, they do give off a lot of heat, don't they? On this island, there's nothing I could be more thankful for.",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1FCE",
   "jp": "こまってない？",
-  "en": "",
+  "en": "Are you in trouble?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "1FCF",
   "jp": "ええ　よくしていただいてます\nこちらは　ステラーさんたちも\n親切ですし　なかなかいい島ですよ{page}もう少しあったかければ\nもっといいんですけどね",
-  "en": "",
+  "en": "Yes, they're very good to me here. The Steller-san are kind, too, and it's quite a nice island.{page}If it were only a little warmer, it would be even nicer.",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1FD0",
   "jp": "しゃくねつ岩とどけた",
-  "en": "",
+  "en": "Gave Scorching Rocks",
   "box": "SELECT",
   "note": "step 2, choice when talking to いんぎんリアースカ"
  },
  {
   "id": "1FD1",
   "jp": "ごくろうさまです　助かりました{page}いずれは　かれも　こちらに\nつれてきたいと思うんですけれども\nなかなか　すぐにとはいかないんです{page}…かれは元気でしたか？{page}その島にいるのが　ステラー族ならば\n悪いようにはしないと思いますけれども…{page}そうですか　うまくやってますか{page}こんどステラーのかたがたが　いらしたら\nキチンと　お礼をいわなくてはいけませんね{page}とにかく　どうもありがとうございました{page}コーリニのことは　かならず\nどうにかしますので　少しばかり\nお待ちいただけますでしょうか",
-  "en": "",
+  "en": "Thank you, thank you, that was so very helpful of you!{page}I'd like to bring him over here someday, you know, but I'm afraid it can't be done just like that.{page}...Was he keeping well?{page}If it's the Steller who live on that island, I don't suppose they'd treat him badly, but...{page}Is that so? He's getting along nicely, is he?{page}The next time any of the good Steller come by, I really must thank them properly.{page}In any case, thank you so very, very much.{page}As for Korni, I'll be sure to manage something, so might I ask you to wait just a little while?",
   "speaker": "いんぎんリアースカ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1FD2",
   "jp": "がんばってね…",
-  "en": "",
+  "en": "Hang in there...",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "1FD3",
   "jp": "はい　がんばります\nわざわざ　おとどけいただいて\nありがとうございました{page}アィディオンのみなさんにも\nよろしくおつたえください",
-  "en": "",
+  "en": "Yes, I'll do my best. Thank you so much for coming all this way to bring me these.{page}Please give my regards to everyone on Aidion, too.",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "272F",
   "jp": "しゃくねつ岩とどけた",
-  "en": "",
+  "en": "Gave Scorching Rocks",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2730",
   "jp": "……それは　どうもありがとう",
-  "en": "",
+  "en": "...Well. Thank you very much for that.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"

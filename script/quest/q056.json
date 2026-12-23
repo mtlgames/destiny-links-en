@@ -2,77 +2,77 @@
  {
   "id": "182E",
   "jp": "クエストが追加されました！\n「片道通路の先へ！」",
-  "en": "",
+  "en": "New quest added!\n\"Beyond the One-Way Passage!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "182F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1830",
   "jp": "ステラーの村からクーの悲鳴が\n聞こえた気がするんだ\nなにか起こったんじゃないのかな？\nねえ…　ちょっと見てきてもらえる？",
-  "en": "",
+  "en": "I think I heard Coo scream, over in Steller Village! Did something happen, do you think? Hey... could you go and take a look for me?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1831",
   "jp": "ステラー族のフルルだよ",
-  "en": "",
+  "en": "It's Fururu of the Steller!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1832",
   "jp": "クエストクリア！\n「片道通路の先へ！」\nほうしゅう：フリーズストーン＋７５００",
-  "en": "",
+  "en": "Quest clear!\n\"Beyond the One-Way Passage!\"\nReward: Freeze Stone + 7500 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A6F",
   "jp": "片道通路の先へ！",
-  "en": "",
+  "en": "Beyond the One-Way Passage!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D17",
   "jp": "ステラーの村に向かう",
-  "en": "",
+  "en": "Head for Steller Village",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D18",
   "jp": "氷のモンスターをたおして\nイポにほうこくする",
-  "en": "",
+  "en": "Defeat the ice monster and report to Ipo",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D19",
   "jp": "フルルとゼッカに\n「コウラヅチ」をとどける",
-  "en": "",
+  "en": "Take the Shell Hammer to Fururu and Zecca",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1D1B",
   "jp": "ナゾの気配",
-  "en": "",
+  "en": "A mysterious presence",
   "box": "SELECT",
   "note": "step 0, choice when talking to おとぼけフルル"
  },
  {
   "id": "1D1C",
   "jp": "……なんか　今　クーの悲鳴が\n聞こえたような気がしたんだけど…{page}村で　なにかあったのかな！？{page}{FA80}…\nちょっと見てきてくれない？",
-  "en": "",
+  "en": "...Um, I think I heard Coo scream just now...{page}Did something happen in the village!?{page}{FA80}... could you go and take a look for me?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1D1E",
   "jp": "なにかあったの？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "1D1F",
   "jp": "……いたぞ！　やっぱりいた！\n片道通路の先に　なんかヘンなのがいた！{page}デカい氷を　ヤマほどしょってる\nカニのようなカッコの　おかしなヤツだ{page}あいつ　モリで思いっ切りぶんなぐったのに\nアッサリ　ハネかえしてケロッとしてたぞ？{page}おれたちだけじゃ　どうにもならん！\nたのむ　{FA80}　助けてくれ！",
-  "en": "",
+  "en": "...It was there! It really was there! There was something weird beyond the One-Way Passage!{page}It's a strange fellow shaped like a crab, with a whole mountain of huge ice on its back!{page}I walloped it with my harpoon as hard as I could, and it just bounced right off! It didn't even blink!{page}We can't do a thing about it by ourselves! Please, {FA80}, help us!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1D20",
   "jp": "なにかあったの？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to てんねんクリニエ"
  },
  {
   "id": "1D21",
   "jp": "ああ　{FA80}！{page}やっぱりいたの　この前いってた\nヘンな気配のヌシが！{page}イポたちが　やっつけに行ったんだけど\n…かえりうちに　あったみたいなの",
-  "en": "",
+  "en": "Oh, {FA80}!{page}It really was there! You know, the owner of that strange presence we talked about!{page}Ipo and the others went to beat it, but... it looks like it beat them instead.",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1D22",
   "jp": "なにかあったの？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 小りこうなクー"
  },
  {
   "id": "1D23",
   "jp": "あ…　あのね！{page}みんなが　片道通路を調べてて\nヘンなモンスターを見つけたんだけど\nぜんぜんかなわなかったらしいの！{page}イポが　{FA80}に\n助けてもらいたいって　いってるわ",
-  "en": "",
+  "en": "U-Um, listen!{page}They were all looking into the One-Way Passage, and they found a weird monster, but they were no match for it at all!{page}Ipo says he wants you to help, {FA80}!",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1D24",
   "jp": "なにかあったの？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ひにく屋ルートル"
  },
  {
   "id": "1D25",
   "jp": "ひどい目にあったよ　もうボロボロだ\nぜんッぜん　かなわん…{page}イポが　おまえに\nスケダチをたのみたいってさ",
-  "en": "",
+  "en": "Well, that was a lovely outing. I'm in tatters. We didn't stand a chance, not a ghost of one...{page}Ipo says he'd like you to lend us a hand.",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "1D26",
   "jp": "なにかあったの？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to きどり屋デファン"
  },
  {
   "id": "1D27",
   "jp": "なにもカニも　もう…{page}片道通路の先に　スゴいのが出たんだよ\nちょっとカニみたいな感じのヤツでさ{page}もしかしたら　食えるのかもな～\nなんて思ってたんだけどな{page}じょうだんじゃないぜ　あやうく\nこっちが食われるとこだった！{page}おまけに　にげるときには\nカニにまで　つつきまわされるし…\nふぇええ～ッ　エラい目にあったよ！{page}……あとのことは　イポに聞いてくれ",
-  "en": "",
+  "en": "Ohhh, everything's gone completely sideways...{page}Something incredible showed up beyond the One-Way Passage. It was sort of, well, crab-like.{page}And there I was, thinking, \"Hmm, I wonder if one could eat it...\"{page}This is no laughing matter! It very nearly ate ME!{page}And then, while we were running away, even the crabs kept pinching and poking us... Waaaah, it was awful!{page}...Ahem. You can ask Ipo about the rest.",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "1D28",
   "jp": "なにかあったの？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1D29",
   "jp": "……まあ　くわしいハナシは\nイポに聞いてくれ{page}おれは　もう…　グッタリだ",
-  "en": "",
+  "en": "...Well, ask Ipo for the whole story.{page}Me, I'm... totally pooped.",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "1D2C",
   "jp": "ヤドカリたおした！",
-  "en": "",
+  "en": "Beat the hermit crab!",
   "box": "SELECT",
   "note": "step 2, choice when talking to リーダーのイポ"
  },
  {
   "id": "1D2D",
   "jp": "本当か　{FA80}！\nやっぱりおまえは　スゴいヤツだ！{page}それにしても　ヤドカリかあ…\nそれって　たしか「カニのニセモノ」\nみたいなヤツだろ？{page}そんなのが　なんで\nあんなところにいたんだろうな？\nずいぶん　めずらしいモンがいたもんだ{page}……ん？{page}なあ　ちょっと気になったんだが\nゼッカとフルル…　あいつら\nどうしてんだろうな？{page}あいつら　かわった生き物がいると\nよくフラフラ見に行ったりするんだよ{page}つかれてるトコ　わるいんだけど\nゼッカのヤツにでも\nこの武器をわたしてきてくれんか？{page}おそろしいヤツがふえてるから\nあいつらにも　自分の身は\n自分で守るようにしてもらわんとな",
-  "en": "",
+  "en": "Is that true, {FA80}!? I knew it! You really are amazing!{page}But a hermit crab, huh... Isn't that one of those, you know, \"fake crabs\"?{page}What was one of those doing in a place like that? That's a mighty rare thing to run into.{page}...Hm?{page}Say, something's been on my mind. Zecca and Fururu... How are those two getting on?{page}Whenever there's some odd creature around, they tend to wander off and take a look at it.{page}I'm sorry to ask when you're tired, but would you take this weapon to Zecca for me?{page}There are more and more scary things about, so those two had better learn to protect themselves!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 2"
@@ -185,28 +185,28 @@
  {
   "id": "2A61",
   "jp": "イポにほうこくする",
-  "en": "",
+  "en": "Report to Ipo",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2A62",
   "jp": "氷のモンスターをたおして\nステラーの神様を助けた",
-  "en": "",
+  "en": "Beat the ice monster and saved the god of the Steller",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2A63",
   "jp": "…行ってきた",
-  "en": "",
+  "en": "...I went there",
   "box": "SELECT",
   "note": "step 4, choice when talking to リーダーのイポ"
  },
  {
   "id": "2A64",
   "jp": "おお　ありがとう{FA80}！{page}それにしても…\nスゴいな　おまえは{page}モンスターをたおしたのもスゴいが\n神様を　助けたっていうのが\nなによりスゴいぞ！{page}ステラーは　神様にキラわれてた\nワケじゃないって　わかって\nみんな　すごくホッとしてるのだ{page}それもこれも　おまえのおかげだが…\n…その神様は　どうしてる？{page}…ふむ{page}砂漠でコゲそうになってる　なかまを\n助けに行きたい…　けど行けないと{page}ようするに　南の島には　もうひとり\n神様がいるってワケだな{page}そんなもの　カンタンではないか\n……おまえだけで　行け！{page}イヤイヤ　だってハツジョー見たいんだろ？{page}ゼッカの話じゃ　南はハツジョーの本場で\nスゴいのが　いっぱいあるらしいぞ？{page}クセロン島までの　安全なルートも\n教えてやるから　とっとと行ってこい！{page}センベツに　ヒンヤリすずしい気持ちになる\nこの島の「フリーズストーン」をやろう{page}ほんじゃ　がんばって助けてこいよ！",
-  "en": "",
+  "en": "Ohh, thank you, {FA80}!{page}But really... you ARE something, aren't you?{page}Beating that monster was amazing, but you saved our god! That's the most amazing thing of all!{page}Now we know that our god didn't hate the Steller after all. Everybody is so very relieved!{page}And it's all thanks to you! But... how is that god doing now?{page}...Hmm.{page}So he wants to go and save a friend who's about to get scorched in the desert... but he can't go.{page}In other words, there's one more god on an island in the south!{page}Well, that's simple enough, isn't it? ...YOU go! By yourself!{page}No, no, I mean, you want to see Klokwurks, right?{page}From what Zecca says, the south is the true home of the Klokwurk. They've got loads of amazing ones!{page}I'll even tell you a safe route to Xeron Island, so off you go, quick!{page}As a parting gift, I hereby grant you this island's Freeze Stone. It'll make you feel nice and cool!{page}Right then, go and save that friend! Give it all you've got!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 4"
@@ -214,14 +214,14 @@
  {
   "id": "2A6F",
   "jp": "イポに武器あずかった",
-  "en": "",
+  "en": "Ipo sent you a weapon",
   "box": "SELECT",
   "note": "step 3, choice when talking to おとぼけフルル"
  },
  {
   "id": "2A70",
   "jp": "え？　そうなの？\nそんなに　しんぱいしてたんだ…{page}でも　ぼくたち　そんな武器\n使うような　アブナいことしないし\nそもそも　使えないよ？{page}ぼくらは　いらないから\n{FA80}が　持ってってくれる？{page}それより　この神様が\nこまってるってこと　イポに\n教えてきてくれないかな？",
-  "en": "",
+  "en": "Huh? He did? I didn't know he was THAT worried about us...{page}But we don't do dangerous stuff, not the kind where you'd use a weapon. And we don't know how to use one anyway, you know?{page}We don't need it, so will you take it with you, {FA80}?{page}But never mind that! This god's in trouble! Could you go and tell Ipo for me?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 3"
@@ -229,14 +229,14 @@
  {
   "id": "2A71",
   "jp": "……えぇ～？",
-  "en": "",
+  "en": "...Whaaat?",
   "box": "SELECT",
   "note": "step 3, choice when talking to リーダーのイポ"
  },
  {
   "id": "2A72",
   "jp": "おれたちが　とどけるのがスジなんだが\nこっちはみんな　そのヤドカリとやらに\nボコボコにやられて　動けんのだ{page}…まあ　カラダがどうのというより\nコワくて動けないというところだけどな{page}とにかく　その「コウラヅチ」を\nはやく　ゼッカたちに持っていってくれんか",
-  "en": "",
+  "en": "By rights we ought to deliver it ourselves. But that hermit crab, or whatever it is, beat us black and blue, and we can't move!{page}...Well, it's not so much our bodies. It's more that we're too scared to move.{page}Anyway, would you hurry up and take that Shell Hammer to Zecca and Fururu?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 3"
@@ -244,14 +244,14 @@
  {
   "id": "2A73",
   "jp": "イポに武器あずかった",
-  "en": "",
+  "en": "Ipo sent you a weapon",
   "box": "SELECT",
   "note": "step 3, choice when talking to のほほんゼッカ"
  },
  {
   "id": "2A74",
   "jp": "なんで　わざわざそんなもの…？{page}ああ…　そうか\nぼくら　面白そうなモンスターがいたら\nわざわざ　見に行ったりしてたからかな{page}今回は　さすがにアブナそうなんで\nここで大人しくしてたけどね{page}ぼくら　武器なんて使ったこともないから\nそれは　{FA80}が\n持ってた方がいいんじゃない？{page}フルルにも聞いてみてよ\nたぶん…　同じ意見だと思うけど",
-  "en": "",
+  "en": "Why would he go and send us a thing like that...?{page}Ohhh... I get it. Maybe it's because whenever there's a fun-looking monster around, we go out of our way to see it.{page}This time it looked pretty dangerous, even to us, so we stayed here and kept quiet.{page}We've never even used a weapon, so isn't it better if you hang on to that, {FA80}?{page}Try asking Fururu, too. I think he'll probably say the same.",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 3"
@@ -259,14 +259,14 @@
  {
   "id": "2A75",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ひにく屋ルートル"
  },
  {
   "id": "2A76",
   "jp": "ぜんぜん　だいじょうぶじゃないよ…{page}片道通路の先にいたのは\nそりゃあ　ものすごいヤツだった{page}にげるのに夢中で　どんなヤツかも\nよくわかんなかったけどな{page}たのむ…　{FA80}\nあいつを　やっつけてくれ……",
-  "en": "",
+  "en": "Oh, no, I'm NOT all right...{page}That thing beyond the One-Way Passage was really something else.{page}Mind you, I was so busy running away that I never got a good look at it.{page}Please... {FA80}... Go and beat that thing for us...",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 2"
@@ -274,14 +274,14 @@
  {
   "id": "2A77",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 2, choice when talking to きどり屋デファン"
  },
  {
   "id": "2A78",
   "jp": "みんな　ぶじっていえば　ぶじだけど\nぜんッぜん　だいじょうぶじゃないな{page}もうホントに　死ぬかと思ったよ{page}あとはもう　キミに\nたのむしかないな",
-  "en": "",
+  "en": "We're all safe, if you can call it that. But we are NOT all right. Not in the least.{page}I honestly thought I was going to die.{page}All we can do now is leave it to you.",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 2"
@@ -289,14 +289,14 @@
  {
   "id": "2A79",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 2, choice when talking to やんちゃなルカン"
  },
  {
   "id": "2A7A",
   "jp": "みんな　とりあえず　カラダは\nだいじょうぶみたいだけどな{page}戦ったときのモリは\nぐんにゃり曲がっちまった{page}ふだんは魚を突くとか　せいぜいがんばって\nカニをやっつけるくらいのモリだもんな{page}あんなケタちがいの相手は\nムリだよ　話にならん{page}あんだけカタい殻に　守られてるんじゃ\nササるどころか　キズもつかねえ{page}ここは　{FA80}に\n助けてもらうしかないようなのだが…{page}たのめるか？",
-  "en": "",
+  "en": "Well, everybody's still in one piece, looks like.{page}But the harpoons we fought with got all bent out of shape.{page}I mean, usually we just spear fish with 'em, or beat a crab if we try really hard.{page}Against something THAT far out of our league? No way. Not even close.{page}With a shell that hard, forget about stabbing it. You can't even scratch it!{page}Looks like there's nothing for it but to get you to help us, {FA80}...{page}Can we count on you?",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 2"
@@ -304,14 +304,14 @@
  {
   "id": "2A7B",
   "jp": "片道通路のモンスター",
-  "en": "",
+  "en": "One-Way Passage beast",
   "box": "SELECT",
   "note": "step 2, choice when talking to リーダーのイポ"
  },
  {
   "id": "2A7C",
   "jp": "カニっぽいようには　見えたんだが\nヤツが　どういう生き物なのか\nハッキリとは　わからんかったのだ{page}なにしろ　そいつにたどりつくまでに\nウジャウジャとわいて出る　カニでさえ\nおれたちには　タイヘンなんだからな{page}さいごは　身を守るのと　にげるので\nせいいっぱい　だったぞ{page}とりあえず　わかったのは\nデカくて重いこと　冷たくてカタいこと\nあとは　おっそろしく強いことくらいだ{page}おれたちに　あいつをたおすのはムリだ\n……おまえに　たのむしかない",
-  "en": "",
+  "en": "It did look a bit like a crab. But as for what kind of creature it is, we couldn't really tell.{page}After all, just getting to it was hard enough! Even those crabs that come swarming out along the way are a handful for us.{page}By the end, it was all we could do to protect ourselves and run away!{page}All we found out is this: it's big and heavy, it's cold and hard, and it's terrifyingly strong. That's about it.{page}We can't beat that thing. ...You're the only one we can turn to.",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 2"
@@ -319,14 +319,14 @@
  {
   "id": "2A81",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 2, choice when talking to てんねんクリニエ"
  },
  {
   "id": "2A82",
   "jp": "わたしと　クーちゃんと\nシュシュちゃんは　ずっと村にいたから\nもちろん　だいじょうぶよ{page}みんなも　カラダのケガは\n大したことないみたいなんだけど…{page}もんだいは　どうくつのおくにいる\nその　きょだいな生き物を\nどうしたらいいかってことなの",
-  "en": "",
+  "en": "Coo-chan and Chouchou-chan and I were in the village the whole time, so of course we're all right!{page}And it doesn't look like the others are hurt too badly, but...{page}The problem is that gigantic creature deep in the cave, and what we ought to do about it.",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 2"
@@ -334,14 +334,14 @@
  {
   "id": "2A83",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 小りこうなクー"
  },
  {
   "id": "2A84",
   "jp": "……え？{page}あ　ええと…　うん\nわたしは　だいじょうぶだけど…{page}……だいじょうぶなのかな？",
-  "en": "",
+  "en": "...Huh?{page}Oh, um... Yeah. I'm all right, but...{page}...Is it really going to be all right?",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 2"
@@ -349,14 +349,14 @@
  {
   "id": "2CD8",
   "jp": "なにかあったの？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to おすましシュシュ"
  },
  {
   "id": "2CD9",
   "jp": "それが　よくわからないんです\nみなさん　あわただしく出て行って\nあわただしく帰ってきて…{page}どうやら　「カニみたいなの」に\nおそわれたようなのですけれども{page}それがいったい　なんなのか\nわたしもそうですが　みなさんも\nわからないそうなんです",
-  "en": "",
+  "en": "I'm afraid I don't quite know. Everyone went rushing out, and then everyone came rushing back...{page}It appears that they were attacked by \"something like a crab\".{page}But what in the world it could be, I have no idea, and it seems that none of the others do, either.",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 1"

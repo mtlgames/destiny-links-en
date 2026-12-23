@@ -2,70 +2,70 @@
  {
   "id": "18BE",
   "jp": "クエストが追加されました！\n「ハーピーをたおせ」",
-  "en": "",
+  "en": "New quest added!\n\"Defeat the Harpies\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18BF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18C0",
   "jp": "こんどこそ　イケるわ！\n「ハーピーズネイル」を５コ取ってきて\n長老のトコに　ドーンと持って行くのよ！\nこれで　あなたも　ハ・ア・ピー♪\n……のはず！",
-  "en": "",
+  "en": "This time it'll work! Go get 5 Harpy's Talons and march them right over to the Elder! Then you'll live HARPY ever after!♪ ...You should, anyway!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18C1",
   "jp": "メレより",
-  "en": "",
+  "en": "From Meere",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18C2",
   "jp": "クエストクリア！\n「ハーピーをたおせ」\nほうしゅう：１９８０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Defeat the Harpies\"\nReward: 1980 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A81",
   "jp": "ハーピーをたおせ",
-  "en": "",
+  "en": "Defeat the Harpies",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E6D",
   "jp": "「ハーピーズネイル」を５コ\n長老に持って行く",
-  "en": "",
+  "en": "Take 5 Harpy's Talons to the Elder",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E6E",
   "jp": "ハーピーたおしゾンだった",
-  "en": "",
+  "en": "Beat the Harpies, but got no harpy ending",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E6F",
   "jp": "とっておきのワザ",
-  "en": "",
+  "en": "That ace up your sleeve",
   "box": "SELECT",
   "note": "step 0, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E70",
   "jp": "どうも　シーピジョンじゃ\nインパクトが弱かったみたいね{page}…それじゃ　こんどは\n「ハーピー」を　たおして\n「ハーピーズネイル」を５コ　取ってきて！{page}そしたら　また\n長老のトコに持って行くのよ！{page}シーピジョンよりは　強いからね？\nあれは　ファフネの天敵なの{page}少なくとも　わたしの敵ね{page}たおしてくれば　村のみんなも\nぜったい　かんしゃするようになるわ！",
-  "en": "",
+  "en": "It looks like Sea Pigeons just didn't have enough impact.{page}...So this time, go beat some Harpies and bring back 5 Harpy's Talons!{page}And then you take them to the Elder again!{page}They're tougher than Sea Pigeons, okay? They're the natural enemy of the Fafne.{page}Well, they're MY enemy, at least.{page}Beat them, and everyone in the village is bound to be grateful to you!",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1E71",
   "jp": "ハーピーたおした！",
-  "en": "",
+  "en": "I beat the Harpies!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "1E72",
   "jp": "しったことか！{page}さっさと帰れ\nうすぎたないよそ者が！",
-  "en": "",
+  "en": "What do I care!{page}Go home. Now. You grubby outsider!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1E73",
   "jp": "ハーピーズネイル入手",
-  "en": "",
+  "en": "Got Harpy's Talons",
   "box": "SELECT",
   "note": "step 1, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E74",
   "jp": "よし！　これで　しばらくは\n森が　しずかになるわ{page}じゃあ　それを長老のトコに\n持ってくのよ　サッサと行って！",
-  "en": "",
+  "en": "Good! Now the forest will be nice and quiet for a while.{page}Okay, take those to the Elder. Hurry up and go!",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1E75",
   "jp": "ハーピー？",
-  "en": "",
+  "en": "Harpies?",
   "box": "SELECT",
   "note": "step 1, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E76",
   "jp": "ハーピーっていうのは\nこの先の森にいる　性格の悪い鳥よ{page}どう悪いかは　見ればすぐわかるわ{page}いいから　行きなさい\n今度こそファフネの村に\nなじめるようにしてあげるから",
-  "en": "",
+  "en": "Harpies are birds with rotten personalities. They live in the forest up ahead.{page}How rotten? You'll know the second you see one.{page}Now quit stalling and go. This time I'm going to make sure you fit in at the Fafne Village.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"

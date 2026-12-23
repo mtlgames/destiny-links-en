@@ -2,85 +2,85 @@
  {
   "id": "15ED",
   "jp": "入力したいメッセージを　えらんでください",
-  "en": "",
+  "en": "Choose the message you want to enter.",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15EE",
   "jp": "あなたの船が\nフレンドの港に入港する時に\n上画面に　ひょうじされます",
-  "en": "",
+  "en": "Shown on the top screen when your ship enters a friend's port.",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15EF",
   "jp": "フレンドが\nあなたに話しかけた時に\n上画面に　ひょうじされます",
-  "en": "",
+  "en": "Shown on the top screen when a friend talks to you.",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F0",
   "jp": "フレンドが　あなたをよびだした時の\n決めゼリフとして\n上画面に　ひょうじされます",
-  "en": "",
+  "en": "Shown on the top screen as your catchphrase when a friend calls you.",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F1",
   "jp": "メッセージを　入力してください",
-  "en": "",
+  "en": "Enter a message.",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F2",
   "jp": "このメッセージを　登録しますか？",
-  "en": "",
+  "en": "Register this message?",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F3",
   "jp": "はい　登録します",
-  "en": "",
+  "en": "Yes, register them",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F4",
   "jp": "いいえ　登録しません",
-  "en": "",
+  "en": "No, don't register them",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F5",
   "jp": "メッセージを　登録しました",
-  "en": "",
+  "en": "Your message has been registered.",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F6",
   "jp": "メッセージが　入力されていません",
-  "en": "",
+  "en": "You haven't entered a message.",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F7",
   "jp": "メッセージを　登録せずに\nしゅうりょうしますか？",
-  "en": "",
+  "en": "Quit without registering your message?",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F8",
   "jp": "はい　しゅうりょうします",
-  "en": "",
+  "en": "Yes, quit",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F9",
   "jp": "いいえ　しゅうりょうしません",
-  "en": "",
+  "en": "No, don't quit",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15FA",
   "jp": "カーソルを　いどうできます",
-  "en": "",
+  "en": "You can move the cursor.",
   "box": "SHOPMESSAGEINPUT"
  }
 ]

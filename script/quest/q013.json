@@ -2,63 +2,63 @@
  {
   "id": "16BE",
   "jp": "クエストが追加されました！\n「銀のスズを探せ！」",
-  "en": "",
+  "en": "New quest added!\n\"Find the Silver Bell!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16BF",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16C0",
   "jp": "おとなりのモニモン島で　なくした\n銀のスズを探してもらえないでしょうか\nワカゲのイタリで　やってしまった\nムチャでムボーなボーケンを　今は\nちょっとだけ　ハンセイしています…",
-  "en": "",
+  "en": "Could you look for a silver bell I lost on Monimon Island, just next door? I'm now reflecting, just a little, on the wild and reckless adventure I went on in the folly of my youth...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16C1",
   "jp": "アメイジア調査団　パーリエより",
-  "en": "",
+  "en": "From Pearlie, Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16C2",
   "jp": "クエストクリア！\n「銀のスズを探せ！」\nほうしゅう：２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Find the Silver Bell!\"\nReward: 200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A43",
   "jp": "銀のスズを探せ！",
-  "en": "",
+  "en": "Find the Silver Bell!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1AC7",
   "jp": "銀のスズを探す",
-  "en": "",
+  "en": "Look for the silver bell",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1AC8",
   "jp": "思い出のスズ",
-  "en": "",
+  "en": "A bell of memories",
   "box": "SELECT",
   "note": "step 0, choice when talking to パーリエ先生"
  },
  {
   "id": "1AC9",
   "jp": "ないしょで　おねがいがあるんです{page}モニモンという　おとなりの島に\n行くことがあったら\n「銀のスズ」を探してもらえませんか？{page}実は…　アメイジアに来てすぐのころ\nチェメントさんたちといっしょに\nこっそり　わたったことがあるんです{page}当時　勝手に他の島へ行くのは\n止められてて…　というか\nバレたら今でもおこられると思いますが{page}とにかく　そのときモンスターにおそわれて\nにげ回るうちに　気がつくと\nスズをなくしてしまってたんです{page}こどものころ　父にもらったお守りで\nとても大事な物なんです{page}勝手なおねがいですみませんが\nどうか　よろしくおねがいしますッ！",
-  "en": "",
+  "en": "Could you do something for me, and keep it just between us?{page}If you ever go to the island next door, Monimon, would you look for a silver bell?{page}You see... soon after I came to Amazia, I sneaked over there once with Chemento-san and some others.{page}Back then we weren't allowed to go to other islands on our own... Well, I think we'd still be scolded today if it came out...{page}Anyway, some monsters attacked us there, and while I was running all over the place, I lost my bell before I knew it.{page}It's a lucky charm my father gave me when I was little, and it's very precious to me.{page}I'm sorry to ask such a selfish thing, but please, please help me!",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1AD8",
   "jp": "パーリエにスズをとどける",
-  "en": "",
+  "en": "Bring Pearlie her bell",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1AD9",
   "jp": "銀のスズしらない？",
-  "en": "",
+  "en": "Seen a silver bell?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1ADA",
   "jp": "ぎんのスズって…\nああ　これでしょ？{page}ずいぶんまえだけど　おぼえてるよ～\nあのオットリした　おんなのヒトだよね？{page}どうくつで　ものすごく　いっぱいの\nモンスターに　おいかけられてたんだ{page}たすけようかと　おもったんだけど…\nとんでもないよ　あのひと{page}なんか　ブキをふりまわしただけで\nモンスターを　ハリたおしちゃって…{page}そっか…　いまでも　がんばってるんだ\nまた　いつか　おいでよって\nいっといてもらえる？",
-  "en": "",
+  "en": "A silver bell... Oh, you mean this one, right?{page}It was a long time ago, but I remember it. It belongs to that gentle, dreamy lady, doesn't it?{page}A great big crowd of monsters was chasing her in the cave, you see.{page}I wondered if I should help her, but... well, that lady is really something.{page}She just swung her weapon around a bit, and it knocked the monsters flat...{page}I see... So she's still working hard, even now. Could you tell her to come and visit again someday?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1AE5",
   "jp": "スズはどこに？",
-  "en": "",
+  "en": "Where's the bell?",
   "box": "SELECT",
   "note": "step 1, choice when talking to パーリエ先生"
  },
  {
   "id": "1AE6",
   "jp": "スズを落とした場所ですよね？{page}すみません　それが\n思い出せないんです…{page}そのときのことが　あまりにも\nコワかったので　この島から出たのは\nそれが　さいしょで　さいごです{page}はげしい波と　海面下に隠れた岩で\n船まで　しずんじゃいましたからね{page}…というか　しずめたのは\nわたしたちなんですけど…{page}あっ　そういえば……{page}そのとき　あの島で助けてくれた\nシュメールモンという人なら\nなにか　しってるかもしれません",
-  "en": "",
+  "en": "The place where I dropped the bell, you mean?{page}I'm so sorry. I just can't remember...{page}What happened back then was so frightening that it was the first and last time I ever left this island.{page}The waves were rough, and there were rocks hidden under the water, so even our ship went down.{page}...Or rather, we were the ones who sank it...{page}Oh! Now that I think of it...{page}There was someone called Shumermon who helped us on that island. He might know something.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "1AEA",
   "jp": "パーリエのスズを探し出した",
-  "en": "",
+  "en": "Found Pearlie's Bell",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1AEB",
   "jp": "銀のスズ見つけた♪",
-  "en": "",
+  "en": "Found the bell!♪",
   "box": "SELECT",
   "note": "step 2, choice when talking to パーリエ先生"
  },
  {
   "id": "1AEC",
   "jp": "……わあ　それですッ♪{page}{FA80}さん\n本当に　どうもありがとう！{page}……え？{page}わたしがキレて\nモンスターをハリたおした…？{page}な　なななな…\nなんのことでしょう！？{page}わわ…　わたしがそんなヤバンなこと\nすッ　するわけないじゃないデスかッ！{page}シュメールモンさんたら　ホントに\nじょうだんが　おスキなんですねッ♪",
-  "en": "",
+  "en": "...Oh my! That's the one!♪{page}{FA80}-san, thank you so very much!{page}...Pardon?{page}I snapped and knocked the monsters flat...?{page}Wh-Wh-Wh-Whatever could you mean!?{page}M-M-Me, do something so barbaric!? I would NEVER do that!{page}Oh, that Shumermon-san! He really does love his little jokes, doesn't he?♪",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2143",
   "jp": "パーリエさんって…",
-  "en": "",
+  "en": "About Pearlie-san...",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2144",
   "jp": "ええと……　あのね？\nいちおう　いっとくけど…{page}まちがっても　あのひとを\nおこらせないほうがいいとおもうよ？{page}たぶん　モンスターでいうと　４ひきぶん\nくらいのつよさだからね　あのひと",
-  "en": "",
+  "en": "Um... you see... I'll just say this, to be safe...{page}I think it's better if you never, ever make that lady angry. All right?{page}If you count in monsters, I suppose she's about as strong as four of them. That lady is.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"

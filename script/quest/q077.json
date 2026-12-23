@@ -2,77 +2,77 @@
  {
   "id": "18D6",
   "jp": "クエストが追加されました！\n「ナガザルの　のろい」",
-  "en": "",
+  "en": "New quest added!\n\"Curse of the Long Monkeys\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18D7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18D8",
   "jp": "村にいるコラって男の子がゼンブナガザルの\nのろいで　ヘンになっちゃってるんだ\nのろいを　とくために　ゼンブナガザルを\nたおして「モンキーテイル」を５コ\n取ってきてもらえないかな",
-  "en": "",
+  "en": "There's a boy named Kora in the village, and he's gone all weird from the curse of the All-Long Monkeys. To break it, could you beat some All-Long Monkeys and get 5 Monkey Tails?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18D9",
   "jp": "ファフネ人のシュタプより",
-  "en": "",
+  "en": "From Stap of the Fafne",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18DA",
   "jp": "クエストクリア！\n「ナガザルの　のろい」\nほうしゅう：２５２０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Curse of the Long Monkeys\"\nReward: 2520 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A84",
   "jp": "ナガザルの　のろい",
-  "en": "",
+  "en": "Curse of the Long Monkeys",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E8F",
   "jp": "「モンキーテイル」を５コ\nシュタプにわたす",
-  "en": "",
+  "en": "Give 5 Monkey Tails to Stap",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E90",
   "jp": "コラにほうこくする",
-  "en": "",
+  "en": "Report to Kora",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E91",
   "jp": "コラをサルからヒトにもどした",
-  "en": "",
+  "en": "Turned Kora from a monkey back into a person",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E92",
   "jp": "なんかヘンな空気…",
-  "en": "",
+  "en": "Something feels off...",
   "box": "SELECT",
   "note": "step 0, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "1E93",
   "jp": "まあ　そうかもね\nいつものことだから気にしないで{page}じゃあ　メレがどうしてもっていうから\nきみに仕事をしてもらおうかな{page}そこにいるコラって男の子が\n今　サルの　のろいを\nかけられてるらしいんだけどね{page}……見て　わかんない？\nそれとも　しんじられない？{page}話しかければ　わかると思うけど\n少しずつ　ひどくなってきてるんだよ{page}そこで　森にいるゼンブナガザルをたおして\n「モンキーテイル」を５コ取ってきてほしい{page}のろいを　とくには　それしかないんでね\n早めに　たのむよ",
-  "en": "",
+  "en": "Yeah, I guess. It's always like this, so don't let it bother you.{page}Well, Meere won't quit nagging me about it, so I suppose I'll have you do a job.{page}See that boy over there, Kora? Apparently he's under a monkey's curse right now.{page}...Can't you tell? Or don't you believe me?{page}You'll get it if you talk to him. It's been getting worse, bit by bit.{page}So I want you to beat the All-Long Monkeys in the forest and bring me 5 Monkey Tails.{page}That's the only way to break the curse. Sooner rather than later, okay?",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1E94",
   "jp": "モンキーテイル入手",
-  "en": "",
+  "en": "Got Monkey Tails",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "1E95",
   "jp": "へえ…　たいしたもんだ\nこれでコラも　元にもどるのかな？{page}悪いけど　ちょっと話しかけてみてよ",
-  "en": "",
+  "en": "Huh... Not bad at all. So will this turn Kora back to normal, I wonder?{page}Sorry, but could you go try talking to him?",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1E96",
   "jp": "サルののろい…？",
-  "en": "",
+  "en": "A monkey's curse...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "1E97",
   "jp": "そうだよ{page}しんじられないかもしれないけどね\nぼくだって　しんじられないくらいだし{page}森で　ゼンブナガザルにかこまれてから\nときどき　いうことが\nおかしくなりはじめたんだ{page}ふだんはふつうなのに　話がサルの\nことになると　急にオコり出すんだよ{page}オコると　「ウキー！」とかいうし\nあれはぜったい　サルののろいだよ",
-  "en": "",
+  "en": "That's right.{page}You might not believe it. I mean, I can hardly believe it myself.{page}Ever since the All-Long Monkeys surrounded him in the forest, he's started saying weird things now and then.{page}He's normal most of the time, but the moment you bring up monkeys, he flies into a rage.{page}And when he's mad, he goes \"Ook!\" and stuff. That's a monkey's curse, no question.",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1E98",
   "jp": "サルをたおせって…",
-  "en": "",
+  "en": "Told to beat monkeys...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ひねくれのコラ"
  },
  {
   "id": "1E99",
   "jp": "サルを　たおす…！？{page}あなたは　まだそんなことを\nいってるんですキー！{page}……ウキ？{page}森の生き物を　イジメちゃ\nいけないですキー！",
-  "en": "",
+  "en": "Beat... the monkeys...!?{page}Are you still going on about that, eek!?{page}...Ook?{page}You mustn't bully the creatures of the forest, eek!",
   "speaker": "ひねくれのコラ",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1E9A",
   "jp": "サルののろいは？",
-  "en": "",
+  "en": "What about the curse?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ひねくれのコラ"
  },
  {
   "id": "1E9B",
   "jp": "……あれ？　さっきまで頭の中で\n大群のちっちゃいサルが\nぐるぐる回っていたのですが…{page}なぜか　急にスッキリしました{page}ぼくが　自分を取りもどせたのは\nあなたが　サルをやっつけたおかげですね{page}まったく本当に　サイアクの気分でしたが\nとにかく　お礼をいうべきでしょうね\nどうもありがとうございました",
-  "en": "",
+  "en": "...Huh? Until a moment ago, a horde of tiny monkeys was running round and round in my head, but...{page}Suddenly it's perfectly clear in there.{page}I suppose I'm myself again because you did away with those monkeys.{page}I can honestly say I have never felt more wretched. Anyway, I imagine I ought to thank you.{page}So thank you very much.",
   "speaker": "ひねくれのコラ",
   "box": "TALK",
   "note": "step 2"

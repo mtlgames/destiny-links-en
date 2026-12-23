@@ -2,70 +2,70 @@
  {
   "id": "19D6",
   "jp": "クエストが追加されました！\n「めざめたあとで」",
-  "en": "",
+  "en": "New quest added!\n\"After the Awakening\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19D7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19D8",
   "jp": "長老の「わたしたいもの」について\nなぜかしらんが　チェルモンくんから\n話があるそうじゃ…\n悪いが　モニモン島まで\nちょっと　行ってくれんかね？",
-  "en": "",
+  "en": "About that \"something to give you\" the Elder mentioned... Why, I couldn't say, but it's young Chermon-kun who wants a word with you! Sorry to ask, but would you pop over to Monimon Island for me, eh?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19D9",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19DA",
   "jp": "クエストクリア！\n「めざめたあとで」\nほうしゅう：６８００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"After the Awakening\"\nReward: 6800 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA4",
   "jp": "めざめたあとで",
-  "en": "",
+  "en": "After the Awakening",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "22B9",
   "jp": "モニモン島のチェルモンに会う",
-  "en": "",
+  "en": "Go and see Chermon on Monimon Island",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "22BA",
   "jp": "プシュクロン島のポーチカに会う",
-  "en": "",
+  "en": "Go and see Pochka on Psychron Island",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "254C",
   "jp": "用って？",
-  "en": "",
+  "en": "You wanted me?",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "254D",
   "jp": "おお　{FA80}\nわざわざ　来てもらって\nすまんの{page}プランタの長老が\n用があるとか　いっておったのを\nおぼえておるか？{page}なにやら\n「わたしたいものがある」とか\nいっておったが…{page}よくわからんのだが\nそのことで　チェルモンくんが\nレイオン島に来とったらしくてな{page}話したいことがあるので\nモニモン島まで来てもらえないか…\nとのことじゃ{page}ちょっと　行ってみて\nくれんかね？",
-  "en": "",
+  "en": "Ah, {FA80}! Good of you to come all this way, I say!{page}Do you remember the Elder of the Planta saying he had some business with you?{page}Something or other about having \"something to give you\", as I recall...{page}I can't make head or tail of it myself, but it seems Chermon-kun was over here on Leion Island about that very matter.{page}He has something to tell you, and could you come to Monimon Island...? Or so I'm told.{page}Would you pop over there and see what it's about, eh?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "254E",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "254F",
   "jp": "わ～い　きてくれてありがと～\nなんだか　ひさしぶりなかんじ～♪{page}それで　ハナシっていうのはね…{page}このまえ　ステラーのヒトが\nコウエキに　きたんだけど…{page}ポーチカってヒトが\n{FA80}に\nあいたがってるんだって{page}ちょうろうの「わたしたいもの」の\nハナシっていえば\nわかるっていってたんだけど…{page}いってあげてくれる？",
-  "en": "",
+  "en": "Yaaay, you came, you came! Thank you! It feels like I haven't seen you in ages and ages!♪{page}So, what I wanted to tell you is...{page}The other day, a Steller came here to trade, and...{page}Somebody called Pochka wants to see you, {FA80}. That's what they said!{page}If I said it's about the Elder's \"something to give you\", you'd know what it means, they said...{page}Will you go and see him? Will you?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,28 +88,28 @@
  {
   "id": "2806",
   "jp": "アィディオン島のコーリニに会う",
-  "en": "",
+  "en": "Go and see Korni on Aidion Island",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2807",
   "jp": "レイオン島で\n「白金のヤシの実」を採掘する",
-  "en": "",
+  "en": "Dig up a Platinum Coconut on Leion Island",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2808",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "2809",
   "jp": "{FA80}さん！\nごぶさたしております{page}ステラー族のかたが\nわたしのでんごんを\nとどけてくれたのですね！{page}…じつは　よんでおいて\nたいへん　もうしわけないのですが{page}長老のコーリニが\nおわたししたいものが\nあるそうなんです{page}…はい　確かに\nいいたいことはわかります{page}「それなら　ちょくせつ\nアィディオン島によべばいいだろう」\n…ってことですよね？{page}わたしも　そう思ったのですが\n長老がいうには…{page}「今のアメイジアをよく見ておくことだ」\n…ということなんです{page}どうも　わざわざ\n遠回りさせたのには\nわけがあるようなのです{page}すみません　くわしいことは\n長老に　ちょくせつ聞いて\nいただけますか？",
-  "en": "",
+  "en": "{FA80}-san! It has been such a long time!{page}So the Steller were kind enough to deliver my message to you!{page}...Um, I'm terribly sorry, after calling you all this way, but...{page}It's Elder Korni who has something to give you, you see.{page}...Yes, I know just what you want to say.{page}\"Then why not simply call me to Aidion Island in the first place?\" ...That's it, isn't it?{page}I thought so too, but according to the Elder...{page}\"Take a good look at Amazia as it is now.\" ...That's what he said.{page}It does seem he had his reasons for making you go the long way round.{page}I'm sorry. Could I ask you to hear the details from the Elder himself?",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 2"
@@ -117,14 +117,14 @@
  {
   "id": "280A",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "280B",
   "jp": "やあ　{FA80}{page}キミが大発条を　めざめさせてくれたことで\n少なくともアィディオンは　とても\nすごしやすい場所になったよ{page}いろいろと　めんどうなことを\nさせてしまったようだが…{page}せっかくだ　もう少しだけ\nつきあってもらおう{page}ポーチカにはいっておいたが\n「今のアメイジア」は\nよく見ておいてくれたかな？{page}…よし\nそれなら　もんだいない{page}この石を持っていてくれ\n名を「大ぞうふく石」という{page}まずは手始めに　レイオン島で\n「白金のヤシの実」を取ってきてもらおう{page}見たことも聞いたこともないか？{page}それは　だれにとっても同じだよ\n「今までは」…　なかったのだからね{page}しかし　大ぞうふく石を\n持っているときなら　手に入れられる{page}行って　見てくるといい\nアメイジアが　どのように\nかわったのかをね",
-  "en": "",
+  "en": "Ah, {FA80}.{page}Since you awakened the Great Clockworks, Aidion, at least, has become a very comfortable place to live.{page}It seems I've put you to all sorts of trouble...{page}But since you're here, bear with me just a little longer.{page}I did tell Pochka to pass it on. Did you take a good look at \"Amazia as it is now\"?{page}...Good. Then there's no problem.{page}Take this stone with you. It is called the Great Amplifier.{page}To begin with, I'll have you fetch a Platinum Coconut from Leion Island.{page}You've never seen or heard of one?{page}The same goes for everyone. \"Until now\", you see... there was no such thing.{page}But while you carry the Great Amplifier, you can get one.{page}Go and see for yourself. See how Amazia has changed.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 3"
@@ -132,21 +132,21 @@
  {
   "id": "280C",
   "jp": "プランタのふしぎな石\n「大ぞうふく石」をもらった",
-  "en": "",
+  "en": "Received the Great Amplifier, a mysterious stone of the Planta",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "280D",
   "jp": "…行ってきた",
-  "en": "",
+  "en": "...I went there",
   "box": "SELECT",
   "note": "step 4, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "280E",
   "jp": "そうか　ありがとう\n大ぞうふく石は　機能しているようだな{page}それはキミが持っているといい\nわたしには　ひつようないものだ{page}ところで…　どうだった\n新しいアメイジアは？{page}キミの見たものがつまり　大発条が\n本当に動いている世界というものだ{page}木も　水も　土も　風も　石も\nそして　生き物も\nすべてが　強く　たくましくなる{page}むろん　楽しいことばかりではないし\nいいことばかりでもないがな{page}大ぞうふく石を手ばなしたければ\nいつでも　ここに来るといい{page}大ぞうふく石を手ばなせば\nアメイジアは　また\nもとの状態に　もどるだろう{page}もういちど手に入れたいというなら\nいつでも　なんどでも　わたそう{page}……どうだ　アメイジアすべての\n大発条を　思いのままに動かせる気分は？",
-  "en": "",
+  "en": "I see. Thank you. Then the Great Amplifier seems to be working.{page}You may as well keep it. I have no need of it.{page}Now, tell me... What did you think of the new Amazia?{page}What you saw is what the world is like when the Great Clockworks are truly running.{page}The trees, the water, the soil, the wind, the stones, and every living creature... All of them grow strong and sturdy.{page}Of course, it isn't all fun, and it isn't all good, either.{page}If you want to part with the Great Amplifier, come here whenever you like.{page}Once you let go of it, Amazia should return to the way it was.{page}And if you want it back again, I'll hand it over, any time, as many times as you please.{page}...Well? How does it feel to have every Great Clockwork in Amazia at your beck and call?",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 4"
@@ -154,14 +154,14 @@
  {
   "id": "280F",
   "jp": "大…？",
-  "en": "",
+  "en": "\"Great\"...?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2810",
   "jp": "ぞうふく石と　くらべて\nべつに大きくないといいたいのか？{page}大きいのはタテヨコやメカタではなく\nその石が持っている「力」だからな{page}大ぞうふく石は　大発条に組みこまれた\nぞうふく石と　はんのうするんだよ{page}たがいに　よび合い　ひびき合い\n引きつけ合い　共鳴し合って\n大発条から　新たな力を生み出す{page}つまり……{page}その石を持っていれば　アメイジアは\nたちまち　そのすがたをかえることになる{page}……さあ　行ってみるがいい\n「新しい」アメイジアにな",
-  "en": "",
+  "en": "You mean to say it's no greater in size than any other Amplifier Stone?{page}What's great about it isn't its height, its width or its weight. It's the power that the stone holds.{page}The Great Amplifier reacts with the Amplifier Stones built into the Great Clockworks, you see.{page}They call to each other, echo each other, draw each other in, resonate with each other, and bring forth new power from the Great Clockworks.{page}In other words...{page}As long as you carry that stone, Amazia will be transformed in the blink of an eye.{page}...Now, off you go. To the \"new\" Amazia.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 4"
@@ -169,14 +169,14 @@
  {
   "id": "2811",
   "jp": "今のアメイジア？",
-  "en": "",
+  "en": "Amazia as it is now?",
   "box": "SELECT",
   "note": "step 3, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "2812",
   "jp": "はい　確かに\n「今のアメイジアをよく見ておくことだ」\n…といっておりました{page}いったい\nどういう意味なんでしょうか？",
-  "en": "",
+  "en": "Yes, he definitely said, \"Take a good look at Amazia as it is now.\"{page}Whatever could he mean by that, I wonder...?",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 3"
@@ -184,14 +184,14 @@
  {
   "id": "2813",
   "jp": "わたしたいものって？",
-  "en": "",
+  "en": "Something to give me?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "2814",
   "jp": "う～ん{page}くわしいことは　きいてないから\nわかんないよ{page}いそいでるとか　こまってるって\nかんじじゃなかったけどね～？",
-  "en": "",
+  "en": "Ummm...{page}Nobody told me any more than that, so I don't know, I really don't!{page}But it didn't sound like they were in a hurry or in trouble or anything, you know?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 2"
@@ -199,14 +199,14 @@
  {
   "id": "2815",
   "jp": "…どうかした？",
-  "en": "",
+  "en": "...Is something wrong?",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "2816",
   "jp": "フラダル卿が　{FA80}さんに\n船まで来ていただきたいとのことです{page}どういう用事なのかは聞いていませんが\nなにか　おつたえしたいことがあるとか{page}すみませんが　調査団の船まで\n行ってみていただけますか？",
-  "en": "",
+  "en": "Lord Fladal would like you to come to the ship, {FA80}-san.{page}I haven't been told what it's about, but apparently there is something he wishes to tell you.{page}I'm sorry to trouble you, but would you stop by the Survey Team's ship?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -214,14 +214,14 @@
  {
   "id": "2817",
   "jp": "なぜチェルモン？",
-  "en": "",
+  "en": "Why Chermon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "2818",
   "jp": "プランタの長老に\nよばれるのならわかるが…{page}なぜ　チェルモンくん\nなんじゃろうか？{page}じつは　しりあい\nだったのかのう？",
-  "en": "",
+  "en": "If it were the Elder of the Planta calling for you, I could understand it...{page}But why Chermon-kun, of all people, eh?{page}I say, could it be that those two knew each other all along?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -229,14 +229,14 @@
  {
   "id": "2D76",
   "jp": "白金のヤシの実？",
-  "en": "",
+  "en": "A Platinum Coconut?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2D77",
   "jp": "「白金のヤシの実」は\n海岸のしめった砂の中に\nあるはずだ…{page}レイオン島の海岸を\nよく探してみてくれ{page}すぐに　見つからないかも\nしれないが　あきらめずに\nちょうせんしてみることだ",
-  "en": "",
+  "en": "You should find a Platinum Coconut in the damp sand by the sea...{page}Search the beaches of Leion Island carefully.{page}You may not find one right away, but don't give up. Keep trying.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 4"
@@ -244,14 +244,14 @@
  {
   "id": "2D78",
   "jp": "あわててどうしたの？",
-  "en": "",
+  "en": "Why the panic?",
   "box": "SELECT",
   "note": "step 4, choice when talking to コーディエル"
  },
  {
   "id": "2D79",
   "jp": "{FA80}さん！\nリネアさんから　聞きましたか？{page}なんでも　今まで見たこともない\n素材が見つかったそうなんです！{page}たしか\n「白金のヤシの実」と\nおっしゃっていましたが…{page}くわしいことは　リネアさんから\n聞いてみてください！",
-  "en": "",
+  "en": "{FA80}-san! Have you heard the news from Linnea-san?{page}Apparently, a material that no one has ever seen before has been found!{page}I believe she called it a Platinum Coconut...{page}Do ask Linnea-san for the details!",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 4"
@@ -259,14 +259,14 @@
  {
   "id": "2D7A",
   "jp": "あわててどうしたの？",
-  "en": "",
+  "en": "Why the panic?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "2D7B",
   "jp": "{FA80}さん\n聞いてください！{page}じつは　海岸で\n今まで見たことのないものを\n見つけたんです！{page}見た目は　「ヤシの実」と\n同じなんですが\n白くかがやいているんです！{page}いったい　なにがおきたんでしょう…\nこんなことは　はじめてです…",
-  "en": "",
+  "en": "{FA80}-san, please, listen to this!{page}I found something on the beach. Something I've never seen before!{page}It looks exactly like a Coconut, but it's shining white!{page}What in the world could have happened...? This is the first time I've ever come across such a thing...",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 4"

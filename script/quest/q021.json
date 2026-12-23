@@ -2,63 +2,63 @@
  {
   "id": "16CE",
   "jp": "クエストが追加されました！\n「フラダル卿にメタルなキバを！」",
-  "en": "",
+  "en": "New quest added!\n\"Metal Fangs for Lord Fladal!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16CF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16D0",
   "jp": "わしがクールに生まれかわるため\nキミの助けが　ひつようなんじゃ\n「どうのはへん」を２コ\nクールにゲットしてきてくれ！",
-  "en": "",
+  "en": "If I'm to be reborn the cool way, I need your help, I say! Go and get me 2 Copper Shards, coolly!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16D1",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16D2",
   "jp": "クエストクリア！\n「フラダル卿にメタルなキバを！」\nほうしゅう：２５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Metal Fangs for Lord Fladal!\"\nReward: 250 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A4B",
   "jp": "フラダル卿にメタルなキバを！",
-  "en": "",
+  "en": "Metal Fangs for Lord Fladal!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1BC8",
   "jp": "「どうのはへん」を２コ\nフラダルにわたす",
-  "en": "",
+  "en": "Give Fladal 2 Copper Shards",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1BC9",
   "jp": "クールなフラダル",
-  "en": "",
+  "en": "Cool Fladal",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1BCA",
   "jp": "……ああ　そういえば\n前にもらった　入れ歯用のキバの\n加工が終わったんだがな…{page}色はいい　形も　まあいい\n使った感じも悪くないし　安くて\nじょうぶで　いいことばかりじゃ{page}しかし…　たった　ひとつだけ\nもんだいがあってな{page}なんでか　しらんが　ヨダレが止まらん{page}これでは　ギャルにモテモテの\nチョイワル　フラダルどころか…{page}…ヨダレ　モレモレの\nちょいアタマワル　フラダルじゃ！{page}たのむ　今度はカンペキに\nうまくいくと思うのでな{page}鉱石の「どうのはへん」を\n２コ　手に入れてきてくれ{page}うまくいった　あかつきには…{page}……まあ　それは\nうまくいってからにしよう{page}たのむぞ！",
-  "en": "",
+  "en": "...Ahh, that reminds me. Those fangs you brought me for my dentures have been made up, you see...{page}The color is good. The shape, well, that's good too. They're not bad to use, they're cheap and sturdy, nothing but good points!{page}However... there is just one single problem.{page}I haven't the foggiest why, but I can't stop drooling.{page}So much for Fladal, the bit of a rogue who makes the ladies swoon...{page}...I'm Fladal, the bit of a fool who drools from dawn to noon!{page}I beg you! This time I believe it will go perfectly.{page}Go and get me 2 pieces of an ore called Copper Shard.{page}And when it's all gone well...{page}...Well, let's leave that until it has gone well, eh?{page}I'm counting on you!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1BCB",
   "jp": "コーディエルから礼金を受け取る",
-  "en": "",
+  "en": "Collect the reward from Cordiel",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1BD0",
   "jp": "どうのはへん発見",
-  "en": "",
+  "en": "Found Copper Shards",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1BD1",
   "jp": "よし！　よくやってくれた！\n今度こそ　うまくいくハズじゃ{page}これは　モノがモノだけに\nちょっと時間が　かかるだろうな\nさっそく　加工に回さねば{page}まあ　期待して待っていてくれ\nわしは　やるときはやるというところを\n見せてやろうではないか{page}まだ　こちらの金庫はカラなのでな\n礼金は　またコーディエルくんから\n受け取っておいてくれ",
-  "en": "",
+  "en": "Right! Splendid work! This time it's bound to go well, I say!{page}The material being what it is, this will take a little while. I must send it off to be worked at once!{page}Well, wait and look forward to it. I'll show you that when I do a thing, I DO it!{page}The safe here is still empty, so do collect your reward from Cordiel-kun again.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1BD2",
   "jp": "どうのはへん？",
-  "en": "",
+  "en": "Copper Shards?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1BD3",
   "jp": "ハヘンとはいえメタルはメタルじゃ\n入れ歯を作れば　それはもう\nカンペキに　カッチョいいだろうな{page}たのむぞ　{FA80}\nモノは　２コじゃ　急いでくれ！",
-  "en": "",
+  "en": "They may be shards, but metal is metal! Dentures made of the stuff will look perfectly, positively dashing, eh?{page}I'm counting on you, {FA80}! I need 2 of them, and do hurry!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "2167",
   "jp": "フラダルに\n「どうのはへん」をとどけた",
-  "en": "",
+  "en": "Delivered the Copper Shards to Fladal",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2168",
   "jp": "鉱石の礼金くださいな",
-  "en": "",
+  "en": "Ore reward, please!",
   "box": "SELECT",
   "note": "step 2, choice when talking to コーディエル"
  },
  {
   "id": "2169",
   "jp": "おつかれさまです\nお礼金は用意してあります\nが…{page}その鉱石をなんに使うかは\nまたヒミツなんですか？{page}フラダル卿ったら　ぜったい\n教えてくれないんです…",
-  "en": "",
+  "en": "Well done again. I have your reward ready, but...{page}What that ore is going to be used for... is that a secret again, too?{page}Honestly, Lord Fladal simply refuses to tell me...",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 2"

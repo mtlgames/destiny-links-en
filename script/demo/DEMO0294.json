@@ -2,91 +2,91 @@
  {
   "id": "269E",
   "jp": "やったよ　{FA80}！{page}トリエルモン　こんどこそ\nちゃんと　めが　さめたみたい！",
-  "en": "",
+  "en": "We did it, {FA80}!{page}I think Trielmon is really, really awake this time!",
   "speaker": "ちびっこチェルモン",
   "box": "DEMO0294"
  },
  {
   "id": "269F",
   "jp": "…ええと　ぼく　どうしてたの？",
-  "en": "",
+  "en": "...Um... What was... I doing...?",
   "speaker": "ぼんやりトリエルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26A0",
   "jp": "まだ　こんなかんじなんだがな\nまあ…　そのうち　シャンとするだろ",
-  "en": "",
+  "en": "He's still like this, as you see. Well... he'll pull himself together before long. Mark my words.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26A1",
   "jp": "…それとね　{FA80}？{page}となりのシマの　ステラーぞくが\nいま　コウエキに　きてるんだって{page}トリエルモンが　もとにもどったから\nあんないは　いらないだろうけど…",
-  "en": "",
+  "en": "...And you know what, {FA80}?{page}The Steller from the next island are here to trade right now!{page}Trielmon is back to normal, so I guess you don't need a guide, but...",
   "speaker": "ちびっこチェルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26A2",
   "jp": "おう！　ステラー族のルカンさまだ！\nだれかステラーの村に行きたいって？{page}ちょうどいい　トクベツに\nアンナイさせてやるぞ！",
-  "en": "",
+  "en": "HEY! It's me, Lukan the Great, of the Steller! Somebody wanna go to Steller Village?{page}Perfect! As a special favor, I'll let ya be my guide!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0294"
  },
  {
   "id": "26A3",
   "jp": "あんない「してやる」では\nないんですか～？",
-  "en": "",
+  "en": "Oh myyy, don't you mean you'll be the guide?",
   "speaker": "おっとりアンセルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26A4",
   "jp": "ぶははは…！　それがな！\nテキトーに船こいでたら　まよった！{page}おまけに　船は岩にぶつかって\nバラバラだし　もうビックリだぜ！",
-  "en": "",
+  "en": "Bwahahaha...! About that! I was rowin' my boat any old way, and I got lost!{page}And then the boat hit a rock and smashed to bits! Boy, was I surprised!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0294"
  },
  {
   "id": "26A5",
   "jp": "つまり…　かえりかたが\nわからないと～？",
-  "en": "",
+  "en": "So what you're saaaying is... you don't know the way home?",
   "speaker": "おっとりアンセルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26A6",
   "jp": "ずいぶんとエラそうなマイゴね…",
-  "en": "",
+  "en": "He's awfully full of himself for a lost child...",
   "speaker": "ちゃっかりリエルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26A7",
   "jp": "じゃあな\n先に　船にのってるぞ！",
-  "en": "",
+  "en": "See ya! I'm gettin' on the ship first!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0294"
  },
  {
   "id": "26A8",
   "jp": "…まぁ　いきかたは　トリエルモンに\nきいてもらえばいいか",
-  "en": "",
+  "en": "...Well, I suppose you can just ask Trielmon the way.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26A9",
   "jp": "うん\nそれなら　まかせて！{page}プシュクロンなら\nすぐに　いけるはずだよ",
-  "en": "",
+  "en": "Yep! Leave it to me!{page}If it's Psychron you want, you should be there in no time!",
   "speaker": "ぼんやりトリエルモン",
   "box": "DEMO0294"
  },
  {
   "id": "26AA",
   "jp": "そうそう…　{FA80}さんには\nおれいを　しなくちゃいけませんね～？{page}おわたししたいモノがありますので\nおでかけまえに　シュメールモンの\nところに　よっていただけますか～？",
-  "en": "",
+  "en": "Oh, that's riiight... We have to thank you properly, {FA80}-san, don't we?{page}There's something we'd like to give you, so could you stop by Shumermon's place before you leave?",
   "speaker": "おっとりアンセルモン",
   "box": "DEMO0294"
  }

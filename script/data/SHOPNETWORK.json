@@ -2,217 +2,217 @@
  {
   "id": "0F95",
   "jp": "つうしん方法を　えらんでください",
-  "en": "",
+  "en": "Choose how to connect.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0F96",
   "jp": "こうもくを　えらんでください",
-  "en": "",
+  "en": "Choose an item.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0F9B",
   "jp": "ＤＳワイヤレスプレイで\n近くにいるフレンドと\nおたがいのレポートを交換できます",
-  "en": "",
+  "en": "Use DS Wireless Play to exchange reports with a friend nearby.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0F9C",
   "jp": "ニンテンドーＷｉ－Ｆｉコネクションに\nせつぞくして　あなたのレポートを\nゲームサーバにアップロードします\n同時に　フレンドコードを交換した\nフレンドのデータをダウンロードします",
-  "en": "",
+  "en": "Connect to Nintendo Wi-Fi Connection and upload your report to the game server. At the same time, download the data of friends you've exchanged friend codes with.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0F9D",
   "jp": "あなたが　親機になり\n子機が　せつぞくするのを待ちます",
-  "en": "",
+  "en": "You'll be the host and wait for a guest to connect.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0F9E",
   "jp": "あなたが　子機になり\n親機に　せつぞくします",
-  "en": "",
+  "en": "You'll be the guest and connect to a host.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0F9F",
   "jp": "あなたは　親機です\n子機を見つけたら　Ａボタンをおして\n決定してください",
-  "en": "",
+  "en": "You are the host. When you find a guest, press the A Button to confirm.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA0",
   "jp": "あなたは　子機です\n親機を見つけたら　Ａボタンをおして\n親機の確認を　待ちます",
-  "en": "",
+  "en": "You are the guest. When you find a host, press the A Button and wait for the host to confirm.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA1",
   "jp": "でんげんを　切らないでください",
-  "en": "",
+  "en": "Don't turn off the power.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA2",
   "jp": "新しいフレンドを　港に登録すると\nレポートの交換が　できるようになります",
-  "en": "",
+  "en": "Once you register a new friend at your port, you can exchange reports.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA3",
   "jp": "レポートを　交換中です",
-  "en": "",
+  "en": "Exchanging reports...",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA4",
   "jp": "レポートの交換が　かんりょうしました\nつうしんを　しゅうりょうします",
-  "en": "",
+  "en": "The report exchange is complete. The connection will now end.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA5",
   "jp": "新しいフレンドが　やってきました\n港に　登録しますか？",
-  "en": "",
+  "en": "A new friend has arrived. Register them at your port?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA6",
   "jp": "はい　登録します",
-  "en": "",
+  "en": "Yes, register them",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA7",
   "jp": "いいえ　登録しません",
-  "en": "",
+  "en": "No, don't register them",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA8",
   "jp": "ここには　他のフレンドがいます\nこのフレンドを　さくじょして\n新しいフレンドを上書きしますか？",
-  "en": "",
+  "en": "Another friend is already here. Delete this friend and overwrite them with the new one?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FA9",
   "jp": "はい　新しいフレンドを上書きします",
-  "en": "",
+  "en": "Yes, overwrite with the new friend",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FAA",
   "jp": "いいえ　上書きしません",
-  "en": "",
+  "en": "No, don't overwrite",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FAC",
   "jp": "フレンドの登録を　かんりょうしました",
-  "en": "",
+  "en": "Your friend has been registered.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FAD",
   "jp": "港に　登録しないと\nレポートを　交換することができません\n登録を中止してもよろしいですか？",
-  "en": "",
+  "en": "You can't exchange reports unless you register your friend at your port. Is it all right to cancel?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FAE",
   "jp": "はい　登録を中止します",
-  "en": "",
+  "en": "Yes, cancel the registration",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FAF",
   "jp": "いいえ　やっぱり登録します",
-  "en": "",
+  "en": "No, I'll register them after all",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FB0",
   "jp": "港への登録を　中止しました",
-  "en": "",
+  "en": "Registration at your port has been canceled.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FB1",
   "jp": "レポートを　更新中です",
-  "en": "",
+  "en": "Updating reports...",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FB2",
   "jp": "レポートの更新が　かんりょうしました",
-  "en": "",
+  "en": "The report update is complete.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FB3",
   "jp": "ニンテンドーＷｉ－Ｆｉコネクションに\nせつぞくして　あなたのレポートを\nゲームサーバにアップロードします\n同時に　フレンドコードを交換した\nフレンドのデータをダウンロードします",
-  "en": "",
+  "en": "Connect to Nintendo Wi-Fi Connection and upload your report to the game server. At the same time, download the data of friends you've exchanged friend codes with.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FB4",
   "jp": "あなたとフレンドの\nフレンドコードを確認することができます\nまた　フレンドのフレンドコードを\nしゅうせいすることができます",
-  "en": "",
+  "en": "You can check your own friend code and those of your friends. You can also correct your friends' friend codes.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FB5",
   "jp": "フレンドのフレンドコードを\n入力することができます",
-  "en": "",
+  "en": "You can enter a friend's friend code.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FBE",
   "jp": "レポートの交換を　開始します",
-  "en": "",
+  "en": "The report exchange will now begin.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FC0",
   "jp": "フレンドを　さくじょすると\n元にもどすことができません\n本当に　さくじょしますか？",
-  "en": "",
+  "en": "Once you delete a friend, you can't undo it. Do you really want to delete them?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FC1",
   "jp": "はい　このフレンドを　さくじょします",
-  "en": "",
+  "en": "Yes, delete this friend",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FC2",
   "jp": "いいえ　さくじょしません",
-  "en": "",
+  "en": "No, don't delete them",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FC3",
   "jp": "えらんだフレンドを\n港から　さくじょしました",
-  "en": "",
+  "en": "The friend you chose has been deleted from your port.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FC4",
   "jp": "さくじょするフレンドを　えらんでください",
-  "en": "",
+  "en": "Choose the friend to delete.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0FC5",
   "jp": "フレンドを　港から　さくじょします\nさくじょすると　元にもどすことは\nできませんので　注意してください",
-  "en": "",
+  "en": "This deletes a friend from your port. Be careful: once you delete them, you can't undo it.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "11DD",
   "jp": "登録する場所を　えらんでください",
-  "en": "",
+  "en": "Choose the place to register them.",
   "box": "SHOPNETWORK"
  },
  {
@@ -242,271 +242,271 @@
  {
   "id": "144E",
   "jp": "セーブしています",
-  "en": "",
+  "en": "Saving...",
   "box": "SHOPNETWORK"
  },
  {
   "id": "144F",
   "jp": "セーブしました",
-  "en": "",
+  "en": "Saved.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "28B9",
   "jp": "親機が　じゅんび中です\nでんげんを切らずに\nそのままお待ちください",
-  "en": "",
+  "en": "The host is getting ready. Please wait and don't turn off the power.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "28C4",
   "jp": "Ｗｉ－Ｆｉコネクションに\nせつぞくしています",
-  "en": "",
+  "en": "Connecting to Wi-Fi Connection...",
   "box": "SHOPNETWORK"
  },
  {
   "id": "28C5",
   "jp": "Ｗｉ－Ｆｉコネクションに\nせつぞくしました",
-  "en": "",
+  "en": "Connected to Wi-Fi Connection.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "28C9",
   "jp": "はい　せつぞくします",
-  "en": "",
+  "en": "Yes, connect",
   "box": "SHOPNETWORK"
  },
  {
   "id": "28CA",
   "jp": "いいえ　せつぞくしません",
-  "en": "",
+  "en": "No, don't connect",
   "box": "SHOPNETWORK"
  },
  {
   "id": "28CB",
   "jp": "更新されたレポートは\nありません",
-  "en": "",
+  "en": "There are no updated reports.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2976",
   "jp": "フレンドの港から　あなたがさくじょ\nされていたため　登録しなおしています",
-  "en": "",
+  "en": "You had been deleted from your friend's port, so you are being registered again.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A53",
   "jp": "入力されたフレンドコードが\nまちがっています",
-  "en": "",
+  "en": "The friend code you entered is wrong.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A54",
   "jp": "フレンドコードのしゅうせいができます",
-  "en": "",
+  "en": "You can correct the friend code.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A55",
   "jp": "あなたのフレンドコードが\n作成されていません\nフレンドコードは\nＷｉ－Ｆｉコネクションに　せつぞくすると\nしゅとくすることができます",
-  "en": "",
+  "en": "Your friend code hasn't been created yet. You can get a friend code by connecting to Wi-Fi Connection.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A56",
   "jp": "フレンドコードを　しゅうせいしますか？",
-  "en": "",
+  "en": "Correct the friend code?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A57",
   "jp": "はい　しゅうせいします",
-  "en": "",
+  "en": "Yes, correct it",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A58",
   "jp": "いいえ　しゅうせいしません",
-  "en": "",
+  "en": "No, don't correct it",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A59",
   "jp": "フレンドコードを　登録しました",
-  "en": "",
+  "en": "The friend code has been registered.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2A5A",
   "jp": "フレンドコードを　入力してください",
-  "en": "",
+  "en": "Enter a friend code.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2AFE",
   "jp": "このフレンドコードは\nすでに登録されています",
-  "en": "",
+  "en": "This friend code is already registered.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2AFF",
   "jp": "ＤＳ本体の　Ｗｉ－Ｆｉユーザー情報が\n消えた　かのうせいがあります\nＷｉ－Ｆｉコネクション設定で\nせつぞく先の　設定をご確認ください。",
-  "en": "",
+  "en": "The Wi-Fi user information on your DS system may have been erased. Please check your connection settings in the Wi-Fi Connection setup.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B05",
   "jp": "Ｗｉ－Ｆｉコネクションに\nせつぞくしますか？",
-  "en": "",
+  "en": "Connect to Wi-Fi Connection?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B06",
   "jp": "Ｗｉ－Ｆｉコネクションでは　ＤＳカードと\nＤＳ本体をセットであつかいます\nＤＳカードにＤＳ本体のＷｉ－Ｆｉユーザー\n情報をほぞんしてＷｉ－Ｆｉコネクションに\nせつぞくしますか？",
-  "en": "",
+  "en": "Wi-Fi Connection treats a DS Card and a DS system as a set. Save this DS system's Wi-Fi user information to the DS Card and connect to Wi-Fi Connection?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B07",
   "jp": "このＤＳ本体のＷｉ－Ｆｉユーザー情報を\nＤＳカードに　ほぞんしました\n今後のＷｉ－Ｆｉコネクションへの\nせつぞくは　このＤＳ本体をお使いください",
-  "en": "",
+  "en": "This DS system's Wi-Fi user information has been saved to the DS Card. From now on, please use this DS system to connect to Wi-Fi Connection.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B08",
   "jp": "ＤＳ本体と　ＤＳカードの\nＷｉ－Ｆｉユーザー情報がちがうため\nＷｉ－Ｆｉコネクションに\nせつぞくできません",
-  "en": "",
+  "en": "Can't connect to Wi-Fi Connection because the Wi-Fi user information on the DS system and the DS Card is different.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B09",
   "jp": "ＤＳカードに　ほぞんされている\nＷｉ－Ｆｉユーザー情報を更新しますか？\nＷｉ－Ｆｉユーザー情報を更新すると\nＷｉ－Ｆｉコネクションでこれまで\nお使いになっていたデータは\nうしなわれてしまいます",
-  "en": "",
+  "en": "Update the Wi-Fi user information saved on the DS Card? If you update it, the data you have used on Wi-Fi Connection until now will be lost.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B0A",
   "jp": "本当に更新してもよろしいですか？",
-  "en": "",
+  "en": "Are you sure you want to update it?",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B0B",
   "jp": "Ｗｉ－Ｆｉコネクションに\nせつぞくしています\nしばらくお待ちください",
-  "en": "",
+  "en": "Connecting to Wi-Fi Connection. Please wait a moment.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B0C",
   "jp": "Ｗｉ－Ｆｉコネクションから\nせつだんしています",
-  "en": "",
+  "en": "Disconnecting from Wi-Fi Connection...",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B0D",
   "jp": "Ｗｉ－Ｆｉコネクションから\nせつだんしました",
-  "en": "",
+  "en": "Disconnected from Wi-Fi Connection.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B0E",
   "jp": "Ｗｉ－Ｆｉコネクションに\nせつぞくできません\nくわしくは　ガイドブックをごらんください",
-  "en": "",
+  "en": "Can't connect to Wi-Fi Connection. For details, please see the guidebook.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B0F",
   "jp": "Ｗｉ－Ｆｉコネクションがこみあっているか\nサービスが　ていししているために\nせつぞくできません\nしばらく待ってやり直してください",
-  "en": "",
+  "en": "Can't connect because Wi-Fi Connection is crowded or the service is down. Please wait a while and try again.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B15",
   "jp": "お客様のＷｉ－ＦｉコネクションＩＤは\n長い間　使用されなかったため\nさくじょされました\nくわしくはガイドブックをごらんください",
-  "en": "",
+  "en": "Your Wi-Fi Connection ID has been deleted because it wasn't used for a long time. For details, please see the guidebook.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B2F",
   "jp": "このソフトの\nＷｉ－Ｆｉコネクションサービスは\nしゅうりょうしました\nごりよう　ありがとうございました",
-  "en": "",
+  "en": "The Wi-Fi Connection service for this software has ended. Thank you for using it.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B30",
   "jp": "アクセスポイントが　こみあっているため\nせつぞくできません\nしばらく待って　やり直してください",
-  "en": "",
+  "en": "Can't connect because the access point is crowded. Please wait a while and try again.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B31",
   "jp": "アクセスポイントが　見つかりません\nアクセスポイントに近づいて\nもういちど　おためしください",
-  "en": "",
+  "en": "No access point was found. Please move closer to an access point and try again.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B32",
   "jp": "せつぞくできる　アクセスポイントが\n見つかりません\nＷｉ－Ｆｉコネクション設定で\nせつぞく先の　設定をご確認ください",
-  "en": "",
+  "en": "No access point that you can connect to was found. Please check your connection settings in the Wi-Fi Connection setup.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B33",
   "jp": "ニンテンドーＷｉ－Ｆｉコネクタに\nせつぞくできません\nＷｉ－Ｆｉコネクション設定で\nニンテンドーＷｉ－Ｆｉコネクタの\nせつぞくを　ご確認ください",
-  "en": "",
+  "en": "Can't connect to the Nintendo Wi-Fi USB Connector. Please check the Nintendo Wi-Fi USB Connector's connection in the Wi-Fi Connection setup.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B34",
   "jp": "Ｗｉ－Ｆｉコネクションに\nせつぞくできません\nＷｉ－Ｆｉコネクション設定で\nせつぞく先の　設定をご確認ください。",
-  "en": "",
+  "en": "Can't connect to Wi-Fi Connection. Please check your connection settings in the Wi-Fi Connection setup.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B36",
   "jp": "つうしんエラーによって\nＷｉ－Ｆｉコネクションから\nせつだんされました",
-  "en": "",
+  "en": "You were disconnected from Wi-Fi Connection by a communication error.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B37",
   "jp": "つうしんエラーが　発生しました",
-  "en": "",
+  "en": "A communication error has occurred.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B38",
   "jp": "ダウンロードに　しっぱいしました",
-  "en": "",
+  "en": "The download has failed.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B52",
   "jp": "はい　更新します",
-  "en": "",
+  "en": "Yes, update it",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2B53",
   "jp": "いいえ　更新しません",
-  "en": "",
+  "en": "No, don't update it",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2C7C",
   "jp": "エラーコード",
-  "en": "",
+  "en": "Error code",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2D5F",
   "jp": "あなたの港にいるフレンドのレポートは\nそのまま　のこりますが\nＷｉ－Ｆｉコネクションを使って\nレポートの更新をするには\nおたがいのフレンドコードを入力しなおすか\nＤＳワイヤレスプレイで更新がひつようです",
-  "en": "",
+  "en": "The reports of friends at your port will stay as they are, but to update reports over Wi-Fi Connection, you need to enter each other's friend codes again or update them by DS Wireless Play.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "2D63",
   "jp": "タイムアウトにより\nレポートの交換にしっぱいしました",
-  "en": "",
+  "en": "The report exchange failed because it timed out.",
   "box": "SHOPNETWORK"
  }
 ]

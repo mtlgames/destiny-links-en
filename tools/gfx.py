@@ -50,7 +50,8 @@ def tiles(f):
     """(pixels as [n, 8, 8] or a bitmap, bpp, w tiles, h tiles, mapping, linear)"""
     s = section(f, b"RAHC")
     h, w, fmt, mapping, linear, size, off = struct.unpack_from("<HHIIIII", s, 0)
-    b = np.frombuffer(s[off:off + size], np.uint8)
+    at = f.index(b"RAHC") + 8 + off  # some sheets give a section size that is 8 short, which cost their last tile
+    b = np.frombuffer(f[at:at + size], np.uint8)
     if fmt == 3:
         b = np.stack([b & 15, b >> 4], -1).reshape(-1)
     b = b[:len(b) // 64 * 64]

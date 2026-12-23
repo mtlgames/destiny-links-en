@@ -2,49 +2,49 @@
  {
   "id": "12B7",
   "jp": "フラダルおじさんが　ずっといってた\nスゴうでの傭兵　着いたらしいわよ",
-  "en": "",
+  "en": "You know that ace mercenary Uncle Fladal kept going on about? I hear they've arrived!",
   "speaker": "動物ずきのルチル",
   "box": "DEMO0193"
  },
  {
   "id": "12B8",
   "jp": "へえ…　どんな感じだった？\nやっぱり　コワそうなひと？",
-  "en": "",
+  "en": "Wow... What were they like? Um... are they scary, like I thought?",
   "speaker": "ちびっこマルテン",
   "box": "DEMO0193"
  },
  {
   "id": "12B9",
   "jp": "まだ見てないんだけど\nもうすぐ　ここに来るんだって",
-  "en": "",
+  "en": "I haven't seen them yet, but I hear they'll be here any minute!",
   "speaker": "動物ずきのルチル",
   "box": "DEMO0193"
  },
  {
   "id": "12BA",
   "jp": "聞いてた通りの　スゴうでなら\nもうモンスターだってコワくないな！",
-  "en": "",
+  "en": "If they're as good as I've heard, then I'm tellin' ya, monsters don't scare me one bit anymore!",
   "speaker": "チェメント村長",
   "box": "DEMO0193"
  },
  {
   "id": "12BB",
   "jp": "でも　あのフラダルおじさんの\nいうことだからねえ…？",
-  "en": "",
+  "en": "But this is Uncle Fladal's word we're going on, you know...?",
   "speaker": "料理研究家のミメット",
   "box": "DEMO0193"
  },
  {
   "id": "12BC",
   "jp": "いらっしゃいましたよ！",
-  "en": "",
+  "en": "They're here, everyone!",
   "speaker": "コーディエル",
   "box": "DEMO0193"
  },
  {
   "id": "12BD",
   "jp": "ようこそ　{FA80}さん\nお待ちしておりました！{page}わたしはアメイジア調査団のスタッフで\nみなさんの　おてつだいをしている\nコーディエルと申します{page}すごい傭兵の方が来ると聞いて\nみんな　楽しみに待ってたんですよ？{page}モンスターが出るので　森に入るのも\n命がけだったんですが　これで\nようやく調査や採掘が進められます！{page}調査はともかく　採掘ができないと\nこの島では　生きていくのも\nタイヘンなんです{page}{FA80}さんにも　ぜったいに\nひつようなことですので　ここで\n採掘のキホンを　お教えしておきますね？{page}よろしければ　わたしにもういちど\n話しかけてください",
-  "en": "",
+  "en": "Welcome, {FA80}-san. We've been expecting you!{page}My name is Cordiel. I'm on the staff of the Amazia Survey Team, and I help everyone out.{page}When we heard an amazing mercenary was coming, we could hardly wait, you know.{page}With all the monsters, we risked our lives just going into the forest. Now we can finally get on with surveying and digging!{page}Surveying is one thing, but if we can't dig, it's hard even to stay alive on this island.{page}You'll absolutely need to know how too, {FA80}-san, so let me teach you the basics of digging here, all right?{page}Whenever you're ready, please talk to me again.",
   "speaker": "コーディエル",
   "box": "DEMO0193"
  }

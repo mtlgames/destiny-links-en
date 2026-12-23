@@ -2,35 +2,35 @@
  {
   "id": "misc1",
   "jp": "合計",
-  "en": "",
+  "en": "Total",
   "box": "lua/menu/shopscoreboard.lua",
   "note": ""
  },
  {
   "id": "misc2",
   "jp": " 参加リスト ",
-  "en": "",
+  "en": " Participants",
   "box": "lua/menu/shopnetwork.lua",
   "note": "title of a player list, two uses"
  },
  {
   "id": "misc3",
   "jp": " >>>容姿変更カスタム",
-  "en": "",
+  "en": " ＞＞＞Customize Appearance",
   "box": "lua/components/talkproc.lua",
   "note": "looks like a debug entry"
  },
  {
   "id": "misc4",
   "jp": "デスティニー リンクス\nバンダイナムコゲームス",
-  "en": "",
+  "en": "Destiny Links\nNAMCO BANDAI Games",
   "box": "banner",
   "note": "game title and publisher in the DS menu"
  },
  {
   "id": "misc5",
   "jp": "なまえ",
-  "en": "",
+  "en": "Name",
   "box": "arm9",
   "note": "UTF-16, at most 7 characters; guess: the default wireless name"
  }

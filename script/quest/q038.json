@@ -2,77 +2,77 @@
  {
   "id": "179E",
   "jp": "クエストが追加されました！\n「トツゲキ！あさごはんなの」",
-  "en": "",
+  "en": "New quest added!\n\"It's a Breakfast Attack, It Is!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "179F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17A0",
   "jp": "モームでは　ごはんのたべかたで\nどんなひとか　わかるといいますの～\nレイオンのあさごはんと\nモームのあさごはんを\nとりかえてきてくださいな～",
-  "en": "",
+  "en": "We Momes say you can tell what a person is like by the way they eat, you know... Won't you pleeease go and swap a Leion breakfast for a Mome breakfast?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17A1",
   "jp": "モームのアンセルモンですの～",
-  "en": "",
+  "en": "It's Anselmon of the Momes, you know...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17A2",
   "jp": "クエストクリア！\n「トツゲキ！あさごはんなの」\nほうしゅう：３９０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"It's a Breakfast Attack, It Is!\"\nReward: 390 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A5D",
   "jp": "トツゲキ！あさごはんなの",
-  "en": "",
+  "en": "It's a Breakfast Attack, It Is!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B48",
   "jp": "モームのあさごはんを\nミメットにわたす",
-  "en": "",
+  "en": "Give the Mome breakfast to Mimet",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B49",
   "jp": "リネアからレイオン島の\nあさごはんを受け取る",
-  "en": "",
+  "en": "Get the Leion Island breakfast from Linnea",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B4A",
   "jp": "アンセルモンにレイオン島の\nあさごはんをわたす",
-  "en": "",
+  "en": "Give the Leion Island breakfast to Anselmon",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1B4B",
   "jp": "トツゲキあさごはん",
-  "en": "",
+  "en": "Breakfast attack",
   "box": "SELECT",
   "note": "step 0, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "1B4C",
   "jp": "{FA80}さ～ん？\nおねがいがあるんですの～{page}わたしたち　モームのじょせいは\nレイオンの　あさごはんが\nどういうものか　しりたいんです～{page}ただ　おねがいするのも\nしつれいかとおもいまして～{page}モームのあさごはんと こうかん\nというのはいかがでしょう～？{page}こちらに　ごよういしましたのが\nわたしたちが　だいスキな\n「モームのごはん」{page}あさの　こんだては～{page}おダンゴのスープに　やきダンゴに\nむしダンゴに　あげダンゴに\nにこみダンゴですの～",
-  "en": "",
+  "en": "Oh, {FA80}-san? Might you do a little something for me...?{page}We Mome women would so looove to know what a Leion breakfast is like, you see...{page}But it did seem rude simply to ask for one...{page}So how would it be if we traded it for a Mome breakfast?{page}I have one all ready for you here. It's our very favorite, the Mome Meal.{page}And on this morning's menu, we have...{page}Dumpling soup, grilled dumplings, steamed dumplings, fried dumplings, and steeewed dumplings, you know...",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1B4D",
   "jp": "モームのごはん！",
-  "en": "",
+  "en": "A Mome Meal!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1B4E",
   "jp": "あら？　きぐうねえ…♪{page}わたしも　先住民の人たちが\nなにを食べてるか　しりたかったの{page}ふ～ん…　これが\n「モームのごはん」なのね…？{page}食材は　この島と　そんなに\nちがわないハズなんだけど\nなんだか　おいしそうね？{page}いっしゅん「ダンゴばっかり」と思わせつつ\nこれほどの　いろどりを見せるとは…{page}…正直　おそろしい相手ね{page}こっちも　負けてられないわ！\nもうすぐ　できあがるから\nリネアから受け取ってちょうだい！",
-  "en": "",
+  "en": "Oh? Well, what a coincidence...♪{page}I've been wondering what the natives eat, too!{page}Hmm... So THIS is the Mome Meal, is it...?{page}The ingredients can't be all that different from what we've got on this island. So why does it look so good?{page}For a second it makes you think, \"It's nothing but dumplings!\" And then it hits you with all this color...{page}...Honestly? This is one scary opponent.{page}Well, I'm not about to lose! Ours is almost done, so go and pick it up from Linnea!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1B4F",
   "jp": "…ダンゴばっかり？",
-  "en": "",
+  "en": "...Just dumplings?",
   "box": "SELECT",
   "note": "step 1, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "1B50",
   "jp": "モームはだれでも　おダンゴが\nだいスキなんですの～♪{page}おなじ　おダンゴですけれども\nおおきさも　カタチも　アジも　カオリも\nハごたえも　み～んな　ちがうんですのよ～{page}では　カタくならないうちに\nレイオンまで　もっていってくださいね～？",
-  "en": "",
+  "en": "We Momes simply looove dumplings, every one of us♪{page}They're all dumplings, yes, but the size, the shape, the taste, the smell, the bite... They're aaall different, you know.{page}Now, do take them to Leion before they go hard, won't you...?",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1B51",
   "jp": "あさごはんできた？",
-  "en": "",
+  "en": "Is breakfast ready?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "1B52",
   "jp": "「レイオンのごはん」できました！\nヤサイたっぷりで　アツアツで\nヤクミはレイオンハーブです♪{page}島じゅう走り回って\n素材を集めたんですよ～！{page}では　これを　あったかいうちに\n持って行ってくださいね！",
-  "en": "",
+  "en": "The Leion Meal is ready! It's piping hot, with plenty of vegetables, and it's seasoned with Leion Herb♪{page}I ran all over the island to gather the ingredients, you know!{page}Now, please take this with you while it's still warm!",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 2"
@@ -125,21 +125,21 @@
  {
   "id": "2174",
   "jp": "モームとレイオンの\nあさごはんを交換した",
-  "en": "",
+  "en": "Swapped the Mome and Leion breakfasts",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2175",
   "jp": "レイオンのごはん！",
-  "en": "",
+  "en": "A Leion Meal!",
   "box": "SELECT",
   "note": "step 3, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "2176",
   "jp": "あら～♪　これが\n「レイオンのごはん」ですか～？\nすご～く　おいしそうです～！{page}このヤサイは　モームもたべます～\nこのサカナも　たまに　たべますね～{page}この　ちょっとかわったかんじの\nいいカオリは　なんでしょう～？{page}なにかの　ヤクソウでしょうか～\nう～ん　ちょっと　わかりません～{page}でも　これをつくったのは　とっても\nりょうりの　じょうずな　かたですね～？{page}きっと　センサイなのにダイタンで…\nゴーインなのに　やさしくて…{page}そして　ちょっと\nまけずぎらいなヒト{page}どうです　アタリでしょう～？",
-  "en": "",
+  "en": "Oh myyy♪ So this is the Leion Meal, is it? It looks sooo delicious!{page}We Momes eat these vegetables too, you know. And this fish, every now and then...{page}But what could this lovely, slightly unusual smell be, I wonder...?{page}Is it some kind of herb, perhaps...? Hmmm, I really can't tell...{page}But whoever made this must be a very, veeery good cook, no?{page}Someone delicate, and yet daring... Pushy, and yet kind...{page}And who just hates to lose, a teeny little bit.{page}Well? I'm right, aren't I...?",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 3"
@@ -147,14 +147,14 @@
  {
   "id": "22D5",
   "jp": "モニモンごはんあるよ",
-  "en": "",
+  "en": "Got a Monimon meal!",
   "box": "SELECT",
   "note": "step 3, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "22D6",
   "jp": "あら…　向こうで料理をされてる方から\n同じことを　たのまれたんですか？{page}きっとモニモン島にも　ミメットの\nような方が　いらっしゃるんでしょうね{page}会いたいような\n会いたくないような…",
-  "en": "",
+  "en": "Oh... Did the person who does the cooking over there ask you for the very same thing?{page}So there must be someone like Mimet on Monimon Island, too.{page}I'd like to meet her. And then again, I'd rather not...",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "22D7",
   "jp": "なんでリネア？",
-  "en": "",
+  "en": "Why Linnea?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "22D8",
   "jp": "ニクも魚もヤサイもパンもできてて\n今　あの子が　さいごの\nヤクミを　きざんでるところなの！{page}受け取って　モームのシェフに\n持って行ってちょうだい！",
-  "en": "",
+  "en": "The meat, the fish, the vegetables and the bread are all done. She's just chopping the last of the seasoning now!{page}Pick it up and take it to that Mome chef!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"

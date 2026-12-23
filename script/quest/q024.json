@@ -2,7 +2,7 @@
  {
   "id": "172E",
   "jp": "クエストが追加されました！\n「エスカルゴを手に入れろ！」",
-  "en": "",
+  "en": "New quest added!\n\"Get Me Some Escargot!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -16,49 +16,49 @@
  {
   "id": "1730",
   "jp": "エスカルゴが食べてみたいの\nどっかで探してきてくれない？\n食べてみて　美味しかったら\nみんなにも食べさせてあげたいし\n……あなたにもね？",
-  "en": "",
+  "en": "I want to try eating escargot. Could you go and find me some somewhere? If I try it and it's yummy, I want to let everybody else have some, too. ...You too, of course!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1731",
   "jp": "シェフ！　のミメットより",
-  "en": "",
+  "en": "From Mimet, the CHEF!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1732",
   "jp": "クエストクリア！\n「エスカルゴを手に入れろ！」\nほうしゅう：９００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Get Me Some Escargot!\"\nReward: 900 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A4E",
   "jp": "エスカルゴを手に入れろ！",
-  "en": "",
+  "en": "Get Me Some Escargot!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1DF4",
   "jp": "カタツムリの食べ方を聞く",
-  "en": "",
+  "en": "Ask how to eat snails",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1DF5",
   "jp": "おいしいカタツムリ",
-  "en": "",
+  "en": "Tasty snails",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1DF6",
   "jp": "エスカぁあ～ルゴぉ～ッ♪{page}…なんで　めずらしい生き物を\n見るような目で見てんのよ？{page}そんなことより　ねえねえ…\nチェメント村長から聞いたんだけど\nカタツムリって　おいしいんだって！{page}ちょっとルチルとかに聞いて\nどっかから　食べられそうなのを\n探してきてもらえない？{page}どうやって料理するかは\nわたしが自分で調べるから\nアンタは探してくるだけでいいわ{page}じゃ　おねがいね？",
-  "en": "",
+  "en": "Es-caaar-gooooot!♪{page}...Why are you staring at me like I'm some kind of rare animal?{page}Never mind that. Listen, listen... Mayor Chemento told me that snails are really tasty!{page}Could you ask Rutile or somebody, and go find me some that look good to eat?{page}I'll work out how to cook them myself, so all you have to do is find them.{page}Okay, I'm counting on you!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1DFD",
   "jp": "スネイルのヒモノを手に入れる",
-  "en": "",
+  "en": "Get a Dried Snail",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1DFE",
   "jp": "食用カタツムリって？",
-  "en": "",
+  "en": "Snails you can eat?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "1DFF",
   "jp": "エスカルゴのことか？{page}ああ　そうそう\nすっごく　うまいんだぞ？{page}虫だって思うから　ヘンなんだよ\n味は　貝みたいな感じでな{page}……じゃあ　貝がいいって\nミもフタもないこと　いうなよ{page}そうそう　ここに来てたモームの子が\nすごくでっかい　カタツムリを\n見たことあるらしいぞ{page}北にあるプシュクロン島とかいってたな\nそこの先住民なら　おいしい食べ方も\nしってるんじゃないか？",
-  "en": "",
+  "en": "You mean escargot?{page}Oh yeah, that's right. That stuff's crazy good, I'm tellin' ya!{page}It only seems weird 'cause you think of 'em as bugs. They taste kinda like shellfish, see...{page}...Hey, don't go sayin' \"Then I'd rather have shellfish\"! Way to kill the conversation!{page}Oh, yeah. That Mome kid who was here says he's seen a really huge snail.{page}On Psychron Island up north, I think he said. I bet the natives there know a tasty way to eat 'em, don't you?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -88,21 +88,21 @@
  {
   "id": "1E00",
   "jp": "スネイルのヒモノを\nミメットにわたす",
-  "en": "",
+  "en": "Give the Dried Snail to Mimet",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E01",
   "jp": "この島のカタツムリ",
-  "en": "",
+  "en": "This island's snails",
   "box": "SELECT",
   "note": "step 2, choice when talking to リーダーのイポ"
  },
  {
   "id": "1E02",
   "jp": "カタツムリというのは\nたぶんアイススネイルのことだな{page}古いヒモノならあるぞ\nあんなもの　ほしければ\nいくらでもやろうではないか{page}大昔からある　ステラーのマジナイで\n雨を　ふらせるときに使うのだがな{page}おれたち　雨なんて　べつに\nふっても　ふらなくても　いいから\nいっぺんも使ったことがないのだ{page}でも　{FA80}は\nマジナイなんて　しないだろうし\nどうするのだ　こんなもの？{page}……食べる！？{page}それは思いつかなかった…\n…まあ　思いついても　やらんがな",
-  "en": "",
+  "en": "By snails, you must mean the Ice Snail.{page}I've got an old dried one! If you want a thing like that, why, I'll give you as many as you please!{page}It's for a Steller charm from the olden days. You use it to make it rain.{page}But we don't really care whether it rains or not, so we've never used it, not even once.{page}Still, {FA80}, I don't suppose you go in for charms. What do you want with a thing like this?{page}...EAT it!?{page}That never occurred to me... ...Well, even if it had, I wouldn't do it.",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 2"
@@ -110,21 +110,21 @@
  {
   "id": "1E09",
   "jp": "スネイルのヒモノを\nミメットにとどけた",
-  "en": "",
+  "en": "Delivered the Dried Snail to Mimet",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1E0C",
   "jp": "カタツムリ入手…",
-  "en": "",
+  "en": "Got a snail...",
   "box": "SELECT",
   "note": "step 3, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1E0D",
   "jp": "ありがと～！\nへえ…　北に住んでる人たちは\nヒモノにして食べるのね？{page}よしよし…　これで\nきょだいエスカルゴ料理ができるわ！{page}おいしかったら　もちろん\n{FA80}にも\n食べさせてあげるから{page}……あれ？　なんで\nそんな　ビミョーな顔してるの？",
-  "en": "",
+  "en": "Thank yooou! Ohhh, so the people who live up north dry them before they eat them?{page}Good, good... Now I can make a giant escargot dish!{page}If it's tasty, I'll let you have some too, {FA80}, of course.{page}...Huh? Why are you making that vaguely disgusted face?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 3"
@@ -132,14 +132,14 @@
  {
   "id": "1E0E",
   "jp": "カタツムリ入手…",
-  "en": "",
+  "en": "Got a snail...",
   "box": "SELECT",
   "note": "step 3, choice when talking to チェメント村長"
  },
  {
   "id": "1E0F",
   "jp": "それか…？{page}エスカルゴとは　なんとなく\n…というか　まったくというか\nちがう感じだけどな{page}まあ　カタツムリなら\nおんなじようなモンか{page}おれが　食うわけじゃないしな",
-  "en": "",
+  "en": "You mean that thing...?{page}It's kinda... no, scratch that, it's nothin' like any escargot I know.{page}Eh, a snail's a snail. Close enough, right?{page}Not like I'm the one who's gotta eat it.",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 3"
@@ -147,14 +147,14 @@
  {
   "id": "1E10",
   "jp": "食用カタツムリって？",
-  "en": "",
+  "en": "Snails you can eat?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1E11",
   "jp": "……も　もう一回いってくれる？\nデンデン虫を　どうするって？{page}食用って…　食べるの？\n…うぇええ　やっぱり\n聞きまちがいじゃなかったんだ～ッ{page}ちょっと待ってよ　だって\nあれ虫よ？　ムシ！？{page}わたし　虫は　にがてなの\n食べるどころか　さわるのもイヤ\nどこにいるかも　しらないわ{page}…ねえ　その虫を食べるのって\nチェメント村長がいってたんでしょ？\nじゃあ　あの人がしってるわよ",
-  "en": "",
+  "en": "...C-Could you say that one more time? You want to do WHAT with a snail?{page}Edible...? As in, people EAT them? ...Eeeew, so I DID hear you right!{page}Wait, hold on! Those are creepy-crawlies! BUGS!{page}I can't stand bugs! I don't even want to touch one, never mind eat it! And I have no idea where you'd find any.{page}...Hey, it was Mayor Chemento who said people eat those things, wasn't it? Then he's the one who'd know.",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -162,14 +162,14 @@
  {
   "id": "1E14",
   "jp": "……虫を食べるの？",
-  "en": "",
+  "en": "...You eat bugs?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1E15",
   "jp": "食べ方は…　チェメント村長に\n聞けばいいのかなあ？{page}え？　…虫がどうかした？\nちっちゃいころ　ずいぶん食べたから\nべつにイヤとか感じないけど{page}クモは　あまニガくて\nアリンコは　ニガすっぱいのよね{page}セミと　カブトムシは　ちょっとだけ\n味がにてると思うんだけど……{page}…ねえ　{FA80}\nなんで　ちょっとずつ\nにげようとしてるの？",
-  "en": "",
+  "en": "I wonder how you're supposed to eat snails... Maybe I should ask Mayor Chemento?{page}Huh? ...What about bugs? I ate loads of them when I was little, so they don't really gross me out.{page}Spiders are bittersweet, and ants are bitter and sour, you know?{page}And if you ask me, cicadas and rhinoceros beetles taste just a tiny bit alike...{page}...Hey, {FA80}. Why do you keep inching away from me?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -177,14 +177,14 @@
  {
   "id": "1E1F",
   "jp": "カタツムリ入手法",
-  "en": "",
+  "en": "How to catch snails",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "1E20",
   "jp": "北のプシュクロン島で　先住民から\nつかまえ方と　食べ方を\n聞いてくればいいんじゃないのか？",
-  "en": "",
+  "en": "Why don't you just head up north to Psychron Island and ask the natives how to catch 'em and how to eat 'em?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"

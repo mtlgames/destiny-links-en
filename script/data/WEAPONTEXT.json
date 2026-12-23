@@ -2,1470 +2,1470 @@
  {
   "id": "0628",
   "jp": "探検用のショートソード\nいりょくはひくいが\nとても軽く　あつかいやすい",
-  "en": "",
+  "en": "A short sword made for exploring. Its power is low, but it's very light and easy to handle.",
   "box": "WEAPONTEXT",
   "note": "about ショートソード"
  },
  {
   "id": "062A",
   "jp": "ドラゴノボアのキバをけずり出し\nどうのはへんで　強度を高めた剣\n物を　たち切ることにすぐれている",
-  "en": "",
+  "en": "A sword carved from a Dragonoboar tusk and strengthened with Copper Shard. Superb at slicing things in two.",
   "box": "WEAPONTEXT",
   "note": "about ドラゴノブレイド"
  },
  {
   "id": "0640",
   "jp": "突進斬りに　とっかして作られた剣\n突進のしょうげきを　おさえるために\nガード部分に　コウラが使用されている",
-  "en": "",
+  "en": "A sword made especially for Charge Slash. Shell is used in the guard to soften the impact of the charge.",
   "box": "WEAPONTEXT",
   "note": "about シェルサーベル"
  },
  {
   "id": "0645",
   "jp": "モンスターのハサミのとくちょうを\nそのまま　活かして作られた剣\n作りは荒いが　切れ味はするどい",
-  "en": "",
+  "en": "A sword that uses a monster's claw just as it is. Roughly made, but its edge is keen.",
   "box": "WEAPONTEXT",
   "note": "about ソードオブシザー"
  },
  {
   "id": "0647",
   "jp": "サーベルタスクをけずり出し\n刀身としたことで\n冷却攻撃が　かのうとなった刀",
-  "en": "",
+  "en": "A katana whose blade is carved from a Saber Tusk, which lets it deal Cold attacks.",
   "box": "WEAPONTEXT",
   "note": "about 雪の小太刀"
  },
  {
   "id": "0649",
   "jp": "死者のタマシイが宿るといわれる剣\nせすじが　こおるような切れ味を持つ",
-  "en": "",
+  "en": "A sword said to house the souls of the dead. Its edge is sharp enough to chill your spine.",
   "box": "WEAPONTEXT",
   "note": "about 死者の剣"
  },
  {
   "id": "0685",
   "jp": "鉄のはへんを材料にすることで\nいりょくを大はばに上げた　ブコツな剣\n使いこなすには　強い力がひつようとなる",
-  "en": "",
+  "en": "A rugged sword, made far more powerful by the Iron Shard in it. It takes great strength to master.",
   "box": "WEAPONTEXT",
   "note": "about アイアンサーベル"
  },
  {
   "id": "0687",
   "jp": "つかの部分に雪の毛皮がまきつけられた剣\nあたたかい毛皮のおかげで\n雪上戦でも手元がくるうことはほとんどない",
-  "en": "",
+  "en": "A sword with Snow Fur wrapped around its hilt. The warm fur keeps your grip steady even in the snow.",
   "box": "WEAPONTEXT",
   "note": "about ファーブレイド"
  },
  {
   "id": "0689",
   "jp": "つかの部分には　フロストツリーを\n刀身には　サーベルタスクを用いて作られた\n冷気をおびた大剣",
-  "en": "",
+  "en": "A chill-laden greatsword, with a hilt of Frost Tree and a blade of Saber Tusk.",
   "box": "WEAPONTEXT",
   "note": "about フロストバスター"
  },
  {
   "id": "068B",
   "jp": "ナガザルの目玉のエキスを　ぬりこめた\n刀身から　常に水分がしみ出ている剣\nすべり止めとして　シッポがまきつけられる",
-  "en": "",
+  "en": "Long Monkey Eye extract coats this sword, so its blade always drips. A tail is wrapped on as a non-slip grip.",
   "box": "WEAPONTEXT",
   "note": "about モンキーエッジ"
  },
  {
   "id": "068D",
   "jp": "ゴリラマッスルが組みこまれた力強い剣\nひじょうに重い剣なので　ふるうには\nジャングルゴリなみの力が　ひつよう",
-  "en": "",
+  "en": "A mighty sword with Gorilla Muscle built in. It's so heavy you need the strength of a Jungle Gorilla to swing it.",
   "box": "WEAPONTEXT",
   "note": "about ゴリレイピア"
  },
  {
   "id": "068F",
   "jp": "ヤイバの部分に　スナアゴネズミの歯が\n備えつけられた　ノコギリのような大剣\nかたい物を　せつだんすることに長けている",
-  "en": "",
+  "en": "A saw-like greatsword with Sandjaw Rat teeth set along the edge. It excels at cutting through hard things.",
   "box": "WEAPONTEXT",
   "note": "about スナアゴバスター"
  },
  {
   "id": "0691",
   "jp": "キケンなジャングルで生きのこるために\n開発された　緑色のショートソード\nケガをなおす　いやしの能力をそなえている",
-  "en": "",
+  "en": "A green short sword developed for surviving in perilous jungles. It has the power to heal wounds.",
   "box": "WEAPONTEXT",
   "note": "about グリーンソード"
  },
  {
   "id": "0693",
   "jp": "オークの骨を　けずり出して作った剣\nがんじょうな骨を　材料としているので\nはこぼれが少なく　防御にも向いている",
-  "en": "",
+  "en": "A sword carved from Orc Bone. The sturdy bone rarely chips, so it's good for defense too.",
   "box": "WEAPONTEXT",
   "note": "about オークソード"
  },
  {
   "id": "0695",
   "jp": "ワニレオンのキバと皮から作られた剣\n荒野で生きるワニレオンが　わずかな水分を\n集める力をりようして　冷気を宿している",
-  "en": "",
+  "en": "A sword of Gatorleon Fang and hide. The beast's knack for gathering what little water the wastes have gives it the power of cold.",
   "box": "WEAPONTEXT",
   "note": "about ワニレイピア"
  },
  {
   "id": "0697",
   "jp": "メタルカニバサミの持つ切れ味を\nそこなうことなく　活かして作られた\n冷気を宿すブコツな剣",
-  "en": "",
+  "en": "A rugged sword with the power of cold, made to keep all the sharpness of the Metal Crab Claw.",
   "box": "WEAPONTEXT",
   "note": "about メタルオブシザー"
  },
  {
   "id": "0699",
   "jp": "テラーアサシンのギアが組みこまれた剣\nあんさつ用の武器として　せまい場所でも\nあつかいやすいように　作られている",
-  "en": "",
+  "en": "A sword with a Terror Assassin's gear built in. Made for assassins, so it's easy to handle even in tight spaces.",
   "box": "WEAPONTEXT",
   "note": "about アサシンブレイド"
  },
  {
   "id": "069B",
   "jp": "シャドウギアをチタンに　まぜ合わせ\n生成された　黒い金属を使用した長刀\n見事なまでの　切れ味をほこる",
-  "en": "",
+  "en": "A long katana of black metal, made by blending Shadow Gear into Titanium. Its edge is simply magnificent.",
   "box": "WEAPONTEXT",
   "note": "about 長黒刀"
  },
  {
   "id": "069D",
   "jp": "金属のような　とくちょうを持つ\n木素材や体毛素材が使われた剣\n持ち主の攻撃性を高める力を宿している",
-  "en": "",
+  "en": "A sword made with wood and fur materials that behave like metal. It holds a power that makes its owner more aggressive.",
   "box": "WEAPONTEXT",
   "note": "about メタルエッジ"
  },
  {
   "id": "069F",
   "jp": "高い強度をほこる骨である　ハードボーンや\n名手の戦骨をけずり出して　刀身とした剣\n敵をたち切り敵の攻撃を防ぐ　攻防一体の剣",
-  "en": "",
+  "en": "A blade carved from tough bones like Hard Bone and Ace's War Bone. It both cuts foes down and blocks their attacks.",
   "box": "WEAPONTEXT",
   "note": "about ホネダチの剣"
  },
  {
   "id": "06A1",
   "jp": "剣全体が銀で生成された剣\n見た目が美しいだけでなく　いやしの能力を\nそなえていて　ケガをなおすことができる",
-  "en": "",
+  "en": "A sword made entirely of silver. It's not just beautiful: it also has the power to heal wounds.",
   "box": "WEAPONTEXT",
   "note": "about シルバーソード"
  },
  {
   "id": "06A3",
   "jp": "大ヤドカリバサミをけずり出し\n細氷の毛皮をまきつけた　冷気を宿す長刀\nその切れ味は　氷山すら斬るといわれている",
-  "en": "",
+  "en": "A long, cold katana carved from Hermit Crab Claw and wrapped in Diamond Dust Fur. Said to cut even icebergs.",
   "box": "WEAPONTEXT",
   "note": "about 氷斬刀"
  },
  {
   "id": "06A5",
   "jp": "刀身がニジのように光る　美しい剣\n大気中の水分を　こおりつかせる能力を持つ",
-  "en": "",
+  "en": "A beautiful sword whose blade shines like a rainbow. It can freeze the moisture in the air.",
   "box": "WEAPONTEXT",
   "note": "about ニジノツルギ"
  },
  {
   "id": "06A7",
   "jp": "ケイブクリスタルなど　キレイな素材を\n組み合わせて作られた　美しい宝刀\n美しいだけでなく　切れ味もするどい",
-  "en": "",
+  "en": "A beautiful treasured sword made from Cave Crystal and other pretty materials. Its edge is as keen as its looks.",
   "box": "WEAPONTEXT",
   "note": "about クリスタルエッジ"
  },
  {
   "id": "06A9",
   "jp": "大氷木の一番かたい部分を　けずり出して\nサーベルタスクを　ヤイバに備えつけた長刀\nあらゆる物を　一刀両だんに斬りふせる",
-  "en": "",
+  "en": "A long katana carved from the hardest part of Great Ice Wood, with a Saber Tusk edge. It fells anything in a single stroke.",
   "box": "WEAPONTEXT",
   "note": "about 大氷木の太刀"
  },
  {
   "id": "06AB",
   "jp": "剣全体が骨のような　すがたをした大剣\nソードコアが　骨の持つ力をぞうふくさせて\n斬撃に　おそろしい切れ味が宿るといわれる",
-  "en": "",
+  "en": "A greatsword that looks like solid bone. The Sword Core is said to amplify the bone's power and give its slashes a fearsome edge.",
   "box": "WEAPONTEXT",
   "note": "about ボーンスレイヤー"
  },
  {
   "id": "06AD",
   "jp": "王者だけが持つことを　ゆるされるという剣\n命を守りながらの戦いを　とくいとしており\nなみの防具よりも　防戦に向いている",
-  "en": "",
+  "en": "A sword said to be permitted only to kings. It excels at fighting while guarding your life, and defends better than most armor.",
   "box": "WEAPONTEXT",
   "note": "about キングオブソード"
  },
  {
   "id": "06AF",
   "jp": "ドゴウボクとキングフルーツが使われた剣\nふたつの素材のしんぴの力が　持つものの\nねむっていた能力を引き出すといわれている",
-  "en": "",
+  "en": "A sword made with Bellowing Tree and King Fruit. Their mystic powers are said to draw out its owner's sleeping talents.",
   "box": "WEAPONTEXT",
   "note": "about ドゴウブレイド"
  },
  {
   "id": "06E7",
   "jp": "ハイチタンと合成金属である真鉄を\nたたき上げて作られた剣\n高い強度と氷のように冷たい刀身を持つ",
-  "en": "",
+  "en": "A sword hammered out of High Titanium and an alloy called True Iron. Its blade is very strong and cold as ice.",
   "box": "WEAPONTEXT",
   "note": "about ハイチタンソード"
  },
  {
   "id": "06E9",
   "jp": "ダイヤモンドのような高い強度を持つキバに\n高速式発条を組みこむことで\n切れ味を　げんかいまで高めた氷の宝剣",
-  "en": "",
+  "en": "A treasured ice sword. Fast Clockwork built into a fang as strong as Diamond pushes its sharpness to the limit.",
   "box": "WEAPONTEXT",
   "note": "about ダイヤギアソード"
  },
  {
   "id": "06EB",
   "jp": "メタルタウロスのツノで作られた剣\n突進斬りに向いた　こうぞうをしており\nかたい物を斬っても　おれることはない",
-  "en": "",
+  "en": "A sword made from a Metal Taurus horn. It's built for Charge Slash and won't break even on hard things.",
   "box": "WEAPONTEXT",
   "note": "about ＭＴスラッシャー"
  },
  {
   "id": "06ED",
   "jp": "ごくらくじゅから作られた　しんせいな刀\n古来より　この刀で斬られた者は\n天にめされると　しんじられてきた",
-  "en": "",
+  "en": "A sacred blade made from Paradise Tree. Since ancient times, people have believed that those it cuts down are called to heaven.",
   "box": "WEAPONTEXT",
   "note": "about ゴクラクの太刀"
  },
  {
   "id": "06EF",
   "jp": "剣の名手のために作られた剣\nマスターソードの名に　ふさわしい力を持ち\nその切れ味は　あらゆる物を斬りふせる",
-  "en": "",
+  "en": "A sword made for master swordsmen. It has power worthy of the name Master Sword, and its edge cuts down anything.",
   "box": "WEAPONTEXT",
   "note": "about マスターソード"
  },
  {
   "id": "06F1",
   "jp": "ぞうふく石の力を宿す　ミステリスチールを\nたんねんに　たたき上げて作られた剣\n持ち主の気合を高める　ふしぎな能力を持つ",
-  "en": "",
+  "en": "A sword patiently forged from Mystery Steel, which holds the Amplifier Stone's power. It mysteriously raises fighting spirit.",
   "box": "WEAPONTEXT",
   "note": "about ミステリブレイド"
  },
  {
   "id": "06F3",
   "jp": "アメイジアで作られた剣の中で\nもっとも高い　切れ味を持つ剣\nこの剣に　斬れない物はない",
-  "en": "",
+  "en": "The sharpest of all the swords made in Amazia. There is nothing this sword can't cut.",
   "box": "WEAPONTEXT",
   "note": "about アルティブレイド"
  },
  {
   "id": "06F5",
   "jp": "かたい木で作られたクラブ\n見た目よりも軽く　両手武器の中では\nあつかいやすく作られている",
-  "en": "",
+  "en": "A club made of hard wood. It's lighter than it looks, and easy to handle for a two-handed weapon.",
   "box": "WEAPONTEXT",
   "note": "about ウッドクラブ"
  },
  {
   "id": "07B6",
   "jp": "イカブランチとポカポカの木を\n組み合わせて作られた　重い木づち\n重さを活かした　ふり下ろしに向いている",
-  "en": "",
+  "en": "A heavy mallet made by combining Squid Branch and Basking Wood. Its weight makes it good for downward swings.",
   "box": "WEAPONTEXT",
   "note": "about ブランチマレット"
  },
  {
   "id": "07B8",
   "jp": "オオバサミガニの体の一部から作られた\nブコツだが軽く　ふり回しやすいクラブ\n両手武器使いには　人気の一品",
-  "en": "",
+  "en": "A club made from part of a Giant Claw Crab. Rugged, but light and easy to swing. A favorite with two-handed weapon users.",
   "box": "WEAPONTEXT",
   "note": "about キャンサークラブ"
  },
  {
   "id": "07BA",
   "jp": "モンスターのコウラを組み合わせ\n重いヘビィストーンを　しこんだハンマー\nふり下ろしたときの　いりょくは強力",
-  "en": "",
+  "en": "A hammer of monster shells put together, with a Heavy Stone inside. Its downward swing is powerful.",
   "box": "WEAPONTEXT",
   "note": "about コウラヅチ"
  },
  {
   "id": "07BC",
   "jp": "素材同士の　ふくざつな化学はんのうにより\nびじゃくな電気を発生させるクラブ\n生成方法は　ぐうぜん発見されたものらしい",
-  "en": "",
+  "en": "A club that gives off a weak electric current through a complex chemical reaction. The method was apparently found by accident.",
   "box": "WEAPONTEXT",
   "note": "about ショッククラブ"
  },
  {
   "id": "07BE",
   "jp": "岩人石を　つなぎ合わせた重たいハンマー\n電気攻撃の反動を防ぐため\nそまつな皮が　はりつけられている",
-  "en": "",
+  "en": "A heavy hammer made of joined Rockfolk Stones. Shabby Hide is stuck on to guard against the kickback of its Volt attacks.",
   "box": "WEAPONTEXT",
   "note": "about ゴーレムハンマー"
  },
  {
   "id": "07C0",
   "jp": "アイススパイクをヘッド部分に備えつけ\nいりょくを　大きく高めたメイス",
-  "en": "",
+  "en": "A mace with an Ice Spike fitted to its head, which greatly raises its power.",
   "box": "WEAPONTEXT",
   "note": "about スパイクメイス"
  },
  {
   "id": "07C2",
   "jp": "物を砂のように　ふんさいできる\nはかいりょくを持つハンマー\nトロピカスキンがすべり止めに使われている",
-  "en": "",
+  "en": "A hammer with the destructive power to crush things into sand. Tropical Skin is used as a non-slip grip.",
   "box": "WEAPONTEXT",
   "note": "about サンドハンマー"
  },
  {
   "id": "07C4",
   "jp": "通電性の高い　ひびわれクチバシを\nヘッド部分に用いて　使用素材がこすれ合う\n力で生じた電気を通しているハンマー",
-  "en": "",
+  "en": "A hammer with highly conductive Cracked Beak in its head. It carries the electricity made when its materials rub together.",
   "box": "WEAPONTEXT",
   "note": "about ひびわれハンマー"
  },
  {
   "id": "07C6",
   "jp": "通電性の高いスノーバサミガニの体の一部に\n発条の部品を組みこむことで\n電気攻撃が　かのうとなったハンマー",
-  "en": "",
+  "en": "A hammer made from part of a highly conductive Snow Claw Crab. The Clockwork Part built into it allows Volt attacks.",
   "box": "WEAPONTEXT",
   "note": "about カニクダキ"
  },
  {
   "id": "07C8",
   "jp": "スコールツリーにゴリラレザーをまきつけた\nパワフルな見た目の木づち\nジャングルゴリの力が宿るといわれている",
-  "en": "",
+  "en": "A powerful-looking mallet of Squall Tree wrapped in Gorilla Leather. Said to hold the strength of a Jungle Gorilla.",
   "box": "WEAPONTEXT",
   "note": "about ゴリラマレット"
  },
  {
   "id": "07CA",
   "jp": "ミノタウロスが常に持ち歩いている\nきょだいなハンマー\nふり回すには　ミノタウロスなみの力がいる",
-  "en": "",
+  "en": "The gigantic hammer a Minotaur always carries around. You need the strength of a Minotaur to swing it.",
   "box": "WEAPONTEXT",
   "note": "about ミノタウハンマー"
  },
  {
   "id": "07CC",
   "jp": "高い強度をほこる　メタルガニですら\nたたきつぶしてしまうほどの\nはかいりょくを持つハンマー",
-  "en": "",
+  "en": "A hammer with enough destructive power to smash even the super-tough Metal Crab.",
   "box": "WEAPONTEXT",
   "note": "about メタルカニクダキ"
  },
  {
   "id": "07CE",
   "jp": "電気の力を宿す　ハーピーのツメを\nヘッド部分にしこむことで\n強力な電気攻撃が　かのうとなったメイス",
-  "en": "",
+  "en": "A mace with an electrically charged Harpy's talon set in its head, which allows powerful Volt attacks.",
   "box": "WEAPONTEXT",
   "note": "about ハーピーズメイス"
  },
  {
   "id": "07D0",
   "jp": "こわれた部品から　もれ出す電気を使い\n電気攻撃を　打ちこむことができるモール",
-  "en": "",
+  "en": "A maul that pounds in Volt attacks, using the electricity leaking from a Broken Part.",
   "box": "WEAPONTEXT",
   "note": "about クラッシュモール"
  },
  {
   "id": "07D2",
   "jp": "メタルタウロスが常に持ち歩いている\nきょだいなハンマー\nふるには　メタルタウロスなみの力がいる",
-  "en": "",
+  "en": "The gigantic hammer a Metal Taurus always carries around. You need the strength of a Metal Taurus to swing it.",
   "box": "WEAPONTEXT",
   "note": "about ＭＴハンマー"
  },
  {
   "id": "07D4",
   "jp": "ヘッド部分に　銀のかけらが\nふんだんに使われたハンマー\n落ち着いた色味の　銀色の光たくが美しい",
-  "en": "",
+  "en": "A hammer with plenty of Silver Nugget in its head. Its calm silver luster is beautiful.",
   "box": "WEAPONTEXT",
   "note": "about シルバースタンプ"
  },
  {
   "id": "07D6",
   "jp": "ボカボカの木に　強じんな　きんにくを\n何重にもまきつけた　パワフルな金づち\nきんりょくトレーニングにも使用される",
-  "en": "",
+  "en": "A powerful hammer of Bashing Wood wrapped in layer upon layer of tough muscle. Also used for strength training.",
   "box": "WEAPONTEXT",
   "note": "about マッスルハンマー"
  },
  {
   "id": "07D8",
   "jp": "アングリーボーンが組みこまれたハンマー\nアングリーゴリのいかりの力を宿しており\nその力であらゆる攻撃をむこうにしてしまう",
-  "en": "",
+  "en": "A hammer with Angry Bone built in. It holds the rage of an Angry Gorilla, which cancels out any attack.",
   "box": "WEAPONTEXT",
   "note": "about アングリスタンプ"
  },
  {
   "id": "07DA",
   "jp": "エレキスパイクが備えつけられたハンマー\n常に強力な電撃をはなつため\nひじょうにキケンなハンマーとして有名",
-  "en": "",
+  "en": "A hammer fitted with an Electro Spike. It's known as a very dangerous hammer, as it constantly gives off strong shocks.",
   "box": "WEAPONTEXT",
   "note": "about エレキハンマー"
  },
  {
   "id": "07DC",
   "jp": "火アゲハのハネでかざられた機械のハンマー\nチョウのハネのように軽く　見た目も\nキレイなので　とくに女性に人気が高い",
-  "en": "",
+  "en": "A mechanical hammer decorated with Fire Moth Wing. Light as a butterfly's wing and pretty too, it's especially popular with women.",
   "box": "WEAPONTEXT",
   "note": "about アゲハヅチ"
  },
  {
   "id": "07DE",
   "jp": "ガードギアが組みこまれた機械のハンマー\n持ち主に　ガーデンガードのような\n強大な力をあたえるといわれている",
-  "en": "",
+  "en": "A mechanical hammer with Guard Gear built in. Said to give its owner mighty power like a Garden Guard's.",
   "box": "WEAPONTEXT",
   "note": "about ガードインパクト"
  },
  {
   "id": "07E0",
   "jp": "つかに金の竹　ヘッド部分に金のかけらを\nふんだんに使用したゴージャスなハンマー\n武器としてだけでなく　宝物としても有名",
-  "en": "",
+  "en": "A gorgeous hammer with a Gold Bamboo handle and plenty of Gold Nugget in its head. Famous as a treasure as well as a weapon.",
   "box": "WEAPONTEXT",
   "note": "about ゴールドハンマー"
  },
  {
   "id": "07E2",
   "jp": "氷山をくだくほどの　はかいりょくを持つと\n探検家の間で　ウワサされるハンマー\nじっさいに氷山をくだけるかは定かではない",
-  "en": "",
+  "en": "Explorers whisper that this hammer has the power to smash icebergs. Whether it really can is anyone's guess.",
   "box": "WEAPONTEXT",
   "note": "about ヒョウザンクダキ"
  },
  {
   "id": "07E4",
   "jp": "ウォールゴーレムの体のように重たい\nすさまじい　はかいりょくを持つハンマー\n持つものに　強大な力をあたえるといわれる",
-  "en": "",
+  "en": "A hammer as heavy as a Wall Golem's body, with terrific destructive power. Said to give its owner mighty strength.",
   "box": "WEAPONTEXT",
   "note": "about ゴーレムスタンプ"
  },
  {
   "id": "07E6",
   "jp": "ひじょうに軽い素材で作られたハンマー\nスイング時に　真緑石のかがやきが\n流れ星のように見えるといわれている",
-  "en": "",
+  "en": "A hammer made of very light materials. They say the gleam of its True Greenstone looks like a shooting star when swung.",
   "box": "WEAPONTEXT",
   "note": "about スピードスター"
  },
  {
   "id": "07E8",
   "jp": "合成強化コウラである　ハードガードを\nヘッド部分に備えつけた　かたいハンマー\nふり下ろしたときのいりょくは　ぜつだい",
-  "en": "",
+  "en": "A hard hammer with Hard Guard, a reinforced synthetic shell, on its head. The power of its downward swing is immense.",
   "box": "WEAPONTEXT",
   "note": "about ハードストライク"
  },
  {
   "id": "07EA",
   "jp": "天から落ちるイカズチのような電気をはなつ\n天魚の　骨やウロコから作られたハンマー\n発条ユニットが　流れる電気を強化している",
-  "en": "",
+  "en": "A hammer of skyfish bones and scales that strikes like lightning from the sky. A Clockwork Unit boosts its current.",
   "box": "WEAPONTEXT",
   "note": "about 天魚のイカズチ"
  },
  {
   "id": "07EC",
   "jp": "タイムギアとスチールギアのニつのギアが\nエレクトロウッドの電力をぞうふくさせ\nすさまじい電撃を発生させるメイス",
-  "en": "",
+  "en": "A mace whose two gears, Time Gear and Steel Gear, amplify the power of Electro Wood to create terrific electric shocks.",
   "box": "WEAPONTEXT",
   "note": "about ツインギアメイス"
  },
  {
   "id": "07EE",
   "jp": "ドラゴンのギアを動力とした機械のハンマー\nそのはかいりょくは　グランドドラゴンすら\nノックアウトしてしまうほどといわれる",
-  "en": "",
+  "en": "A mechanical hammer powered by a dragon's gear. Said to be destructive enough to knock out even a Grand Dragon.",
   "box": "WEAPONTEXT",
   "note": "about ドラゴンブレイク"
  },
  {
   "id": "07F0",
   "jp": "メタルタウロスが持ち歩くハンマーを\nかいりょうして作られた強化ハンマー\nあらゆる物を　ふんさいする力を持つ",
-  "en": "",
+  "en": "An improved, reinforced version of the hammer a Metal Taurus carries. It has the power to crush anything.",
   "box": "WEAPONTEXT",
   "note": "about ＭＴインパクト"
  },
  {
   "id": "07F2",
   "jp": "プラチナ・ハイチタン・ミステリスチール\nといった高級な金属を　おしみなく使った\nすさまじい　いりょくを持つハンマー",
-  "en": "",
+  "en": "A hammer of terrific power, made with lavish amounts of fine metals: Platinum, High Titanium and Mystery Steel.",
   "box": "WEAPONTEXT",
   "note": "about メタルインパクト"
  },
  {
   "id": "07F4",
   "jp": "かこくな風土下を生きぬいた\nハイキ００８が使用されたハンマー\nあらゆる攻撃から　持ち主を守る力を宿す",
-  "en": "",
+  "en": "A hammer made with Discard 008, which survived a harsh climate. It has the power to protect its owner from any attack.",
   "box": "WEAPONTEXT",
   "note": "about ハイキヅチ"
  },
  {
   "id": "07F6",
   "jp": "ガーデンガードのギアとセンサーを\n高速式発条に組みこんだ機械のハンマー\nとてもがんじょうで　防戦に向いている",
-  "en": "",
+  "en": "A mechanical hammer with a Garden Guard's gear and sensor built into Fast Clockwork. Very sturdy and good for defense.",
   "box": "WEAPONTEXT",
   "note": "about ガードスタンプ"
  },
  {
   "id": "07F8",
   "jp": "どんなかたい物でも　ふんさいする\nさいきょうの　はかいりょくを持つハンマー\nヘッド部分に合成素材が組みこまれている",
-  "en": "",
+  "en": "A hammer with the greatest destructive power. It crushes anything, however hard. Its head has synthetic materials built in.",
   "box": "WEAPONTEXT",
   "note": "about ハードブレイカー"
  },
  {
   "id": "07FA",
   "jp": "クモバチのハリが　組みこまれた銃\n３方向に　たまを撃ち出すことができる",
-  "en": "",
+  "en": "A gun with a Spider Wasp Stinger built in. It can fire bullets in three directions.",
   "box": "WEAPONTEXT",
   "note": "about スピアガン"
  },
  {
   "id": "07FC",
   "jp": "ドラゴノボアのキバを　組みこんだ銃\nドラゴノボアのように　燃えさかる\nほのおのたまを　撃ち出す",
-  "en": "",
+  "en": "A gun with a Dragonoboar tusk built in. It fires balls of flame that blaze like a Dragonoboar.",
   "box": "WEAPONTEXT",
   "note": "about ドラゴノライフル"
  },
  {
   "id": "07FE",
   "jp": "コウモリたいじに　使用される銃\nモンスターのフンを　着火材にすることで\nいりょくアップに　せいこうした",
-  "en": "",
+  "en": "A gun used for getting rid of bats. Using monster dung as an igniter successfully raised its power.",
   "box": "WEAPONTEXT",
   "note": "about バットピストル"
  },
  {
   "id": "0800",
   "jp": "女王の細骨に　カザンボクやレッドエキスを\n組み合わせることで　強い燃焼攻撃を\n使用かのうとした　あつかいやすい銃",
-  "en": "",
+  "en": "An easy-to-handle gun. Queen's Thin Bone combined with Volcano Wood and Red Extract allows strong Fire attacks.",
   "box": "WEAPONTEXT",
   "note": "about ルージュライフル"
  },
  {
   "id": "0802",
   "jp": "燃焼攻撃を　とくいとする銃\n銃口にタートルエキスが　ぬられており\nたまは　すべて燃えてから撃ち出される",
-  "en": "",
+  "en": "A gun that excels at Fire attacks. Its muzzle is coated with Turtle Extract, so every bullet is on fire when it leaves.",
   "box": "WEAPONTEXT",
   "note": "about タートルガン"
  },
  {
   "id": "0804",
   "jp": "マルヤキオークの毛を銃身にまきつけ\n銃を　高温にたもつことで\nほのおのたまを　はっしゃできる銃",
-  "en": "",
+  "en": "A gun with Roasted Orc hair wrapped around its barrel. This keeps it so hot that it can shoot balls of flame.",
   "box": "WEAPONTEXT",
   "note": "about マルヤキカノン"
  },
  {
   "id": "0806",
   "jp": "雪上で目立たないように　白い雪の毛皮が\nまきつけられた　白い銃\nこの銃が　雪上戦の明暗を分けるといわれる",
-  "en": "",
+  "en": "A white gun wrapped in white Snow Fur to blend in with the snow. Said to decide who wins and who loses a snow battle.",
   "box": "WEAPONTEXT",
   "note": "about ホワイトライフル"
  },
  {
   "id": "0808",
   "jp": "ガンズコアの持つ　ひめられたエネルギーを\nさいだいげんに引き出し\n強力な燃焼攻撃を　かのうとした銃",
-  "en": "",
+  "en": "A gun that draws out the hidden energy of the Gun Core to the fullest, which allows powerful Fire attacks.",
   "box": "WEAPONTEXT",
   "note": "about コアライフル"
  },
  {
   "id": "080A",
   "jp": "ジャングルで生きのこるために作られた\nいやしの能力をそなえた銃\n草木にとけこむために全体が緑色をしている",
-  "en": "",
+  "en": "A gun with healing power, made for surviving in the jungle. It's green all over to blend in with the plants.",
   "box": "WEAPONTEXT",
   "note": "about サバイブガン"
  },
  {
   "id": "080C",
   "jp": "空をとぶ　鳥を撃ち落すために作られた銃\nひこうする鳥の羽毛を　焼きはらうために\nほのおのたまを　撃ち出す",
-  "en": "",
+  "en": "A gun made for shooting down birds in flight. It fires balls of flame to burn away their feathers.",
   "box": "WEAPONTEXT",
   "note": "about ハーピストル"
  },
  {
   "id": "080E",
   "jp": "銃の内部で　機械油とレッドエキスを\nバクハツさせ　その力を使って\nほのおのたまを撃ち出す銃",
-  "en": "",
+  "en": "A gun that sets off an explosion of Machine Oil and Red Extract inside, and uses the force to fire balls of flame.",
   "box": "WEAPONTEXT",
   "note": "about オイルカービン"
  },
  {
   "id": "0810",
   "jp": "鳥の羽毛や翼が　あしらわれた銃\n実戦だけではなく　とくべつなギシキで\n用いられることも多い",
-  "en": "",
+  "en": "A gun decorated with bird feathers and wings. Often used in special ceremonies as well as in real combat.",
   "box": "WEAPONTEXT",
   "note": "about フェザーライフル"
  },
  {
   "id": "0812",
   "jp": "銃口に発火性の高い　レッドエキスが\nぬりこまれた銃\n銃身が高温によって　赤くなっている",
-  "en": "",
+  "en": "A gun with highly flammable Red Extract smeared in its muzzle. The barrel glows red from the heat.",
   "box": "WEAPONTEXT",
   "note": "about レッドホットガン"
  },
  {
   "id": "0814",
   "jp": "ロックアーマーを備えつけた\n高い防御性能を持つ銃\n持ち主の身を守ることを第一に開発された",
-  "en": "",
+  "en": "A gun fitted with Rock Armor for high defense. It was developed to protect its owner above all else.",
   "box": "WEAPONTEXT",
   "note": "about アーマーライフル"
  },
  {
   "id": "0816",
   "jp": "ロックバードの体の一部から作られた銃\n岩のような銃身が高温から持ち手を守るので\n安全に　強いほのおのたまを撃ち出せる",
-  "en": "",
+  "en": "A gun made from part of a Rockbird. Its rocky barrel shields you from the heat, so you can safely fire strong balls of flame.",
   "box": "WEAPONTEXT",
   "note": "about ロックチェスター"
  },
  {
   "id": "0818",
   "jp": "発条の部品のエネルギーで\n機械油を　着火することで\n強力な燃焼攻撃が　かのうとなった銃",
-  "en": "",
+  "en": "A gun that ignites Machine Oil with the energy of a Clockwork Part, which allows powerful Fire attacks.",
   "box": "WEAPONTEXT",
   "note": "about 発条式ライフル"
  },
  {
   "id": "081A",
   "jp": "アサシンギアが組みこまれた銃\nあんさつ用武器として　開発されていて\nたまのはっしゃ音が　とても小さい",
-  "en": "",
+  "en": "A gun with Assassin Gear built in. It was developed as an assassin's weapon, so its shots are very quiet.",
   "box": "WEAPONTEXT",
   "note": "about アサシンライフル"
  },
  {
   "id": "081C",
   "jp": "３発のたまを同時にはっしゃできる銃\nおどりながらでも　命中させられるほど\n高い命中力を持つ銃としてしられる",
-  "en": "",
+  "en": "A gun that fires three bullets at once. Known for being so accurate that you can hit your target even while dancing.",
   "box": "WEAPONTEXT",
   "note": "about ダンシングガン"
  },
  {
   "id": "081E",
   "jp": "ホワイトクレイに白金のヤシの実のせんいを\nまぜ合わせ作られた　焼物のような銃\nこっとう品マニアからの　人気も高い",
-  "en": "",
+  "en": "A pottery-like gun made of White Clay mixed with Platinum Coconut fiber. Popular with antique lovers too.",
   "box": "WEAPONTEXT",
   "note": "about クレイチェスター"
  },
  {
   "id": "0820",
   "jp": "シャドウマシーンのうでに備えつけられた銃\nまるでロボットのような正確なしゃげき力と\nロボットのような防御能力を　あわせ持つ",
-  "en": "",
+  "en": "The gun fitted to a Shadow Machine's arm. It has both the precise aim and the defensive power of a robot.",
   "box": "WEAPONTEXT",
   "note": "about シャドウライフル"
  },
  {
   "id": "0822",
   "jp": "グランドドラゴンのキバが組みこまれた銃\nドラゴンのような強い生命力を宿し\n持ち主のケガをいやす能力を持っている",
-  "en": "",
+  "en": "A gun with a Grand Dragon fang built in. It holds a dragon's strong life force and can heal its owner's wounds.",
   "box": "WEAPONTEXT",
   "note": "about グランドキャノン"
  },
  {
   "id": "0824",
   "jp": "チャンプガイコツが持ち歩いている銃の\nすがたをまねて作られた　レプリカ品の銃\n本物とはちがい　ほのおのたまを撃ち出す",
-  "en": "",
+  "en": "A replica modeled on the gun a Champ Skeleton carries. Unlike the real thing, it fires balls of flame.",
   "box": "WEAPONTEXT",
   "note": "about チャンプピストル"
  },
  {
   "id": "0826",
   "jp": "強力な　ほのおのたまを撃ち出す銃\n銃身が　ねつに耐えられるように\n真どうと真鉄で作られている",
-  "en": "",
+  "en": "A gun that fires powerful balls of flame. It's made of True Copper and True Iron so its barrel can withstand the heat.",
   "box": "WEAPONTEXT",
   "note": "about ブレイズキャノン"
  },
  {
   "id": "0828",
   "jp": "銃全体が真っ黒な　すがたをした銃\n暗い場所での　戦いに向いており\nどうくつの中などで　重宝される",
-  "en": "",
+  "en": "A gun that is pitch black all over. It's suited to fighting in dark places and comes in very handy in caves.",
   "box": "WEAPONTEXT",
   "note": "about 真黒の銃"
  },
  {
   "id": "082A",
   "jp": "ユウレイの力が宿ると　しんじられる銃\n冷たい素材によるヒンヤリとした手ざわりが\nそのめいしんを生み出し　広めたといわれる",
-  "en": "",
+  "en": "A gun believed to hold a ghost's power. They say the chilly feel of its cold materials gave rise to the superstition.",
   "box": "WEAPONTEXT",
   "note": "about ユウレイヅツ"
  },
  {
   "id": "082C",
   "jp": "死をおそれない　ゆうかんな兵士だけが\n持つことを　ゆるされたといわれる銃\n死兵とよばれた者たちの思いが持ち主を守る",
-  "en": "",
+  "en": "A gun said to be allowed only to brave soldiers with no fear of death. The feelings of those called the undead protect its owner.",
   "box": "WEAPONTEXT",
   "note": "about 自動式死兵銃"
  },
  {
   "id": "082E",
   "jp": "キングフルーツの皮が　はりつけられた銃\n銃から　かぐわしいあまいニオイが出ていて\nかいだ持ち主を　いやすことができる",
-  "en": "",
+  "en": "A gun covered in King Fruit peel. It gives off a sweet, fragrant smell that can heal the owner who sniffs it.",
   "box": "WEAPONTEXT",
   "note": "about キングチェスター"
  },
  {
   "id": "0830",
   "jp": "チャンプピストルを　かいりょうした銃\nより強力なほのおのたまを　撃つことができ\nあらゆる　かしょが強化されている",
-  "en": "",
+  "en": "An improved Champ Pistol. It fires even stronger balls of flame, and every part of it has been reinforced.",
   "box": "WEAPONTEXT",
   "note": "about チャンピオンガン"
  },
  {
   "id": "0832",
   "jp": "フレイムボーンに合成甲殻を組み合わせた銃\n燃え上がるように　真っ赤な色をしており\nはなたれるたまは　あらゆる物を焼きつくす",
-  "en": "",
+  "en": "A gun of Flame Bone and synthetic carapace. It's bright red, as if ablaze, and its bullets burn anything to ashes.",
   "box": "WEAPONTEXT",
   "note": "about くれないの銃"
  },
  {
   "id": "0834",
   "jp": "３発の強力なたまを　同時に撃ち出す銃\nこの銃で撃たれた者がタップダンスをおどる\nようににげ回ったのが名前の由来といわれる",
-  "en": "",
+  "en": "A gun that fires three strong bullets at once. Said to be named for how its targets ran about as if tap dancing.",
   "box": "WEAPONTEXT",
   "note": "about タップダンスガン"
  },
  {
   "id": "0836",
   "jp": "ドラゴニックギアが組みこまれた銃\n対グランドドラゴン用に作られた銃器で\nとても高く　安定した攻撃性能を持っている",
-  "en": "",
+  "en": "A gun with Dragonic Gear built in, made for fighting the Grand Dragon. Its attack power is very high and stable.",
   "box": "WEAPONTEXT",
   "note": "about ドラゴニックガン"
  },
  {
   "id": "0838",
   "jp": "岩鳥のセンリガンが備えつけられた銃\n千里はなれた物を撃ちぬけるといわれる\n銃使いにとって　あこがれの銃器",
-  "en": "",
+  "en": "A gun fitted with a Rockbird Far-Eye. Said to hit things a thousand leagues away, it's the gun every gunner dreams of.",
   "box": "WEAPONTEXT",
   "note": "about センリガン"
  },
  {
   "id": "083A",
   "jp": "ミステリスチールから作られた銃\nとてもふしぎな力が宿っており\n持つと心が落ち着くといわれている",
-  "en": "",
+  "en": "A gun made from Mystery Steel. It holds a very strange power, and they say holding it calms your heart.",
   "box": "WEAPONTEXT",
   "note": "about ミステリライフル"
  },
  {
   "id": "083C",
   "jp": "この世の物とは思えない　美しさを持つ銃\n死者へのとむらいに使われ　その強い銃声を\n聞いた死者は天国へめされるといわれている",
-  "en": "",
+  "en": "A gun of unearthly beauty, used to mourn the dead. It's said that the dead who hear its loud report are called to heaven.",
   "box": "WEAPONTEXT",
   "note": "about ヘブンズライフル"
  },
  {
   "id": "083E",
   "jp": "クロガネの強骨を使用した銃身の強度が\nさいきょうの火力を　じつげんさせた銃\n持ち主のカンを　するどくする力を宿す",
-  "en": "",
+  "en": "A gun whose strong Black Iron Bone barrel makes the greatest firepower possible. It sharpens its owner's intuition.",
   "box": "WEAPONTEXT",
   "note": "about クロガネキャノン"
  },
  {
   "id": "0840",
   "jp": "化学を学ぶ者にとって　さいしょに\nしっておくべき　ちしきが記された本\nカンタンな　化学のちしきが　記されている",
-  "en": "",
+  "en": "A book of the first things any student of chemistry should know. It contains simple chemistry knowledge.",
   "box": "WEAPONTEXT",
   "note": "about 化学のススメ"
  },
  {
   "id": "0842",
   "jp": "ヤケドに　こうかのある土を調査した本\nこの本により　ハナアンキモをまぜた土が\nヤケドにきくことが発見された",
-  "en": "",
+  "en": "A study of soils that treat Burn. It led to the discovery that soil mixed with Angler Liver is effective.",
   "box": "WEAPONTEXT",
   "note": "about クレイレポート"
  },
  {
   "id": "0844",
   "jp": "なにかのフンが　なにのフンなのか\nてっていてきに　調べ上げた本\n本の中でも　けつろんが出なかったらしい",
-  "en": "",
+  "en": "A book that investigates in depth just what Something Dung is the dung of. Apparently even the book reached no conclusion.",
   "box": "WEAPONTEXT",
   "note": "about なにかの本"
  },
  {
   "id": "0846",
   "jp": "マグマがにえたぎる火山を調査した本\nこの調査のけっか　地面のねつを活かして\nトウケツを防ぐ方法が見つけられた",
-  "en": "",
+  "en": "A study of volcanoes seething with magma. It led to a way of using the heat of the ground to prevent Freeze.",
   "box": "WEAPONTEXT",
   "note": "about 火山の本"
  },
  {
   "id": "0848",
   "jp": "電気のシビレを防ぐために\n電気に弱い小さなヒレなどを中心に\n海の生き物の素材を研究した本",
-  "en": "",
+  "en": "A study of materials from sea creatures, mainly ones weak to electricity like Small Fin, aimed at preventing Shock.",
   "box": "WEAPONTEXT",
   "note": "about マリンブック"
  },
  {
   "id": "084A",
   "jp": "冷却性を持つ素材を発見するために\nこごえるような雪山を調査した\n化学者の研究チームが　発表した本",
-  "en": "",
+  "en": "A book published by a team of chemists who surveyed a freezing snowy mountain to find materials with cooling properties.",
   "box": "WEAPONTEXT",
   "note": "about 雪山の本"
  },
  {
   "id": "084C",
   "jp": "ウォールゴーレムの動力情報が記された古書\n本国の化学者たちも　しらないような\nメガニア文明のテクノロジーが書かれている",
-  "en": "",
+  "en": "An old book about the Wall Golem's power source. It describes technology of Megania unknown even to chemists back home.",
   "box": "WEAPONTEXT",
   "note": "about 岩人古書"
  },
  {
   "id": "084E",
   "jp": "燃焼をせんもんに研究する化学者にとって\nかかすことのできない　ちしきが記された本\n燃えやすい素材情報が　たくさんのっている",
-  "en": "",
+  "en": "A must-read for chemists who specialize in combustion. It lists plenty of information on flammable materials.",
   "box": "WEAPONTEXT",
   "note": "about 燃焼化学書"
  },
  {
   "id": "0850",
   "jp": "耐火性を高める薬品を作るために\nしゃくねつ岩とレッドクレイを研究した本\n研究材料の色からレッドレポートとよばれる",
-  "en": "",
+  "en": "A study of Scorching Rock and Red Clay for making fire-resistant chemicals. Called the Red Report for the color of both materials.",
   "box": "WEAPONTEXT",
   "note": "about レッドレポート"
  },
  {
   "id": "0852",
   "jp": "耐冷性を高める薬品を作るために\nブルーエキスとブルークレイを研究した本\n研究材料の色からブルーレポートとよばれる",
-  "en": "",
+  "en": "A study of Blue Extract and Blue Clay for making cold-resistant chemicals. Called the Blue Report for the color of both materials.",
   "box": "WEAPONTEXT",
   "note": "about ブルーレポート"
  },
  {
   "id": "0854",
   "jp": "ヨルオジギのツルやミドリバチの緑糸の持つ\nしぜんの力で　電気のシビレを防ごうとした\nワイルドな化学者の研究文書",
-  "en": "",
+  "en": "Papers by a wild chemist who tried to prevent Shock with the natural power of Night Mimosa Vine and Green Wasp Silk.",
   "box": "WEAPONTEXT",
   "note": "about グリーンレポート"
  },
  {
   "id": "0856",
   "jp": "冷却をせんもんに研究する化学者にとって\nかかすことのできない　ちしきが記された本\n冷たい素材を調べた　けっかが書かれてある",
-  "en": "",
+  "en": "A must-read for chemists who specialize in cooling. It gives the results of tests on cold materials.",
   "box": "WEAPONTEXT",
   "note": "about 冷却化学書"
  },
  {
   "id": "0858",
   "jp": "電気をせんもんに研究する化学者にとって\nかかすことのできない　ちしきが記された本\n電気のとくちょうが　くわしくのっている",
-  "en": "",
+  "en": "A must-read for chemists who specialize in electricity. It describes the properties of electricity in detail.",
   "box": "WEAPONTEXT",
   "note": "about 電気化学書"
  },
  {
   "id": "085A",
   "jp": "機械油やドッグオイルといった素材を使った\n火をあつかう　じっけんの方法が記された本",
-  "en": "",
+  "en": "A book of experiments that handle fire, using materials such as Machine Oil and Dog Oil.",
   "box": "WEAPONTEXT",
   "note": "about 燃焼化学・中級"
  },
  {
   "id": "085C",
   "jp": "ギガントフラワーの体を研究した本\n研究材料を手に入れるのに\nくろうをともなう本として有名",
-  "en": "",
+  "en": "A study of the body of the Gigant Flower. Famous as a book whose research materials were a real pain to get.",
   "box": "WEAPONTEXT",
   "note": "about 空中花の本"
  },
  {
   "id": "085E",
   "jp": "ネムリを防ぐため　化学者たちが\n夜も研究にぼっとうして　かんせいさせた本\nネムリ研究への　じょうねつがつまっている",
-  "en": "",
+  "en": "Chemists stayed up nights to finish this book on preventing Sleep. It's packed with their passion for Sleep research.",
   "box": "WEAPONTEXT",
   "note": "about ナイトレポート"
  },
  {
   "id": "0860",
   "jp": "デンジャークレイを使った　とてもキケンな\n電気の研究方法が　記された本\nこの本さえあれば　安全にシビレを防げる",
-  "en": "",
+  "en": "A book of very dangerous ways to study electricity with Danger Clay. As long as you have it, you can prevent Shock safely!",
   "box": "WEAPONTEXT",
   "note": "about デンジャーブック"
  },
  {
   "id": "0862",
   "jp": "水分がわずかな場所から手に入る素材から\n水分や冷気を集めるじっけん方法が記された\n冷却化学の発展にとって　きちょうな本",
-  "en": "",
+  "en": "Experiments for collecting water and cold from materials found in dry places. A precious book for the progress of cooling chemistry.",
   "box": "WEAPONTEXT",
   "note": "about 冷却化学・中級"
  },
  {
   "id": "0864",
   "jp": "エレキスネイルの素材を調査した本\nこの研究のせいかによって\nより強力な電気薬品の開発にせいこうした",
-  "en": "",
+  "en": "A study of materials from the Electro Snail. Its results led to the successful development of stronger volt chemicals.",
   "box": "WEAPONTEXT",
   "note": "about 電気化学・中級"
  },
  {
   "id": "0866",
   "jp": "燃焼について　くわしい情報が記された本\nとてもむずかしいことが書かれてあるので\n燃焼化学に長けた者しか　りかいできない",
-  "en": "",
+  "en": "A book of detailed information on combustion. It's so difficult that only experts in combustion chemistry can understand it.",
   "box": "WEAPONTEXT",
   "note": "about 燃焼化学・上級"
  },
  {
   "id": "0868",
   "jp": "デンジャークレイや機械油を使った\n燃焼化学やヤケドについての\n高度なじっけんのけっかが　記された本",
-  "en": "",
+  "en": "The results of advanced experiments on combustion chemistry and Burn, using Danger Clay and Machine Oil.",
   "box": "WEAPONTEXT",
   "note": "about バーンブック"
  },
  {
   "id": "086A",
   "jp": "みちのそんざいであるユウレイを研究した本\n化学の立場から　オカルトをけんしょうした\nたいへん　めずらしい書物",
-  "en": "",
+  "en": "A study of those unknown beings, ghosts. A very rare book that examines the occult from a chemist's point of view.",
   "box": "WEAPONTEXT",
   "note": "about ゴーストブック"
  },
  {
   "id": "086C",
   "jp": "エレキスキンの持つ耐電性を　りようして\n電気のシビレを防ぐ方法を見つけた本",
-  "en": "",
+  "en": "A book on a newfound way to prevent Shock, using Electro Skin's resistance to electricity.",
   "box": "WEAPONTEXT",
   "note": "about ショックブック"
  },
  {
   "id": "086E",
   "jp": "キングナガザルの生態を研究した本\nネムリのメカニズムの　かいめいに\n大きくこうけんしたといわれている",
-  "en": "",
+  "en": "A study of the habits of the King Long Monkey. Said to have contributed greatly to explaining how Sleep works.",
   "box": "WEAPONTEXT",
   "note": "about スリープブック"
  },
  {
   "id": "0870",
   "jp": "長年の間　化学者たちが行った\n冷却のじっけんけっかを　まとめ上げた本\n化学者なら　いちどは読みたくなる書物",
-  "en": "",
+  "en": "A summary of the cooling experiments chemists have done over many years. Every chemist wants to read it at least once.",
   "box": "WEAPONTEXT",
   "note": "about 冷却化学・上級"
  },
  {
   "id": "0872",
   "jp": "電気化学の薬品・じっけん・研究など\nありとあらゆる情報が記された本\n電気化学の本としては　一番の本といわれる",
-  "en": "",
+  "en": "A book of all there is to know about electrochemistry: chemicals, experiments, research. Said to be the best in its field.",
   "box": "WEAPONTEXT",
   "note": "about 電気大全"
  },
  {
   "id": "0874",
   "jp": "燃焼化学の薬品・じっけん・研究など\nありとあらゆる情報が記された本\nこの本を読めば　一流の化学者となれる",
-  "en": "",
+  "en": "A book of all there is to know about combustion chemistry: chemicals, experiments, research. Read it and you can become a top chemist.",
   "box": "WEAPONTEXT",
   "note": "about 燃焼大全"
  },
  {
   "id": "0876",
   "jp": "冷却化学の薬品・じっけん・研究など\nありとあらゆる情報が記された本\n冷却化学の本としては　一番の本といわれる",
-  "en": "",
+  "en": "A book of all there is to know about cooling chemistry: chemicals, experiments, research. Said to be the best in its field.",
   "box": "WEAPONTEXT",
   "note": "about 冷却大全"
  },
  {
   "id": "0878",
   "jp": "大ユキカニコウラやフロストソイルなど\n寒さに　きわめて強い素材の情報が\nもれなく記された大百科",
-  "en": "",
+  "en": "An encyclopedia with complete information on materials that stand up to extreme cold, like Big Snow Crab Shell and Frost Soil.",
   "box": "WEAPONTEXT",
   "note": "about トウケツ大百科"
  },
  {
   "id": "087A",
   "jp": "アサオジギソウや夜草花など\nネムリに　高いこうかを持つ素材の情報が\nしょうさいに記された大百科",
-  "en": "",
+  "en": "An encyclopedia with detailed information on materials that work well on Sleep, like Morning Mimosa and Nightweed Flower.",
   "box": "WEAPONTEXT",
   "note": "about ネムリ大百科"
  },
  {
   "id": "087C",
   "jp": "岩人強石やカシノキなど\nほのおに　耐えうる強さを持つ素材の情報が\nしょうさいに記された大百科",
-  "en": "",
+  "en": "An encyclopedia with detailed information on materials that can withstand flames, like Rockfolk Hardstone and Slumber Oak.",
   "box": "WEAPONTEXT",
   "note": "about ヤケド大百科"
  },
  {
   "id": "087E",
   "jp": "電気化学の大切さや　はったつのれきし\n先人の化学者たちの　そくせきが記された\nひじょうに　かちの高い本",
-  "en": "",
+  "en": "A very valuable book on the importance of electrochemistry, the history of its growth, and the chemists who led the way.",
   "box": "WEAPONTEXT",
   "note": "about 電気化学・上級"
  },
  {
   "id": "0880",
   "jp": "マシーンユニットのしくみを　かいめいし\nその力を　引き出す方法が記された本\nさいこうレベルの化学書のひとつといわれる",
-  "en": "",
+  "en": "A book that explains how the Machine Unit works and how to draw out its power. Said to be one of the finest chemistry books.",
   "box": "WEAPONTEXT",
   "note": "about ユニットブック"
  },
  {
   "id": "0882",
   "jp": "ボルガノアゲハを　てっていてきに研究し\nその生態のメカニズムを明らかにした本\n発火性を高める薬品の開発に　こうけんした",
-  "en": "",
+  "en": "An in-depth study that revealed how the Volcano Swallowtail lives. It helped develop chemicals that catch fire more easily.",
   "box": "WEAPONTEXT",
   "note": "about ボルガノレポート"
  },
  {
   "id": "0884",
   "jp": "この世界の　あらゆる化学ちしきを記した\nがくじゅつてきに　きわめてかちの高い本\nすべての化学者にとっての　宝といわれる",
-  "en": "",
+  "en": "A book of all the chemistry knowledge in the world. Of great academic value, it's called a treasure for every chemist.",
   "box": "WEAPONTEXT",
   "note": "about 化学大全"
  },
  {
   "id": "0886",
   "jp": "医学をこころざす者が　さいしょに\nしっておくべき　ちしきが記された本\n軽いケガの　ちりょう法が書かれている",
-  "en": "",
+  "en": "A book of the first things anyone who aims to study medicine should know. It explains how to treat minor injuries.",
   "box": "WEAPONTEXT",
   "note": "about 医学のイロハ"
  },
  {
   "id": "0888",
   "jp": "状態異常についてのちしきが　記された本\nドラゴノミルクとアンコウバナのミツを\n使った　ちりょう法が書かれている",
-  "en": "",
+  "en": "A book about ailments. It describes treatments that use Dragono Milk and Anglerbloom nectar.",
   "box": "WEAPONTEXT",
   "note": "about ミルクメディカル"
  },
  {
   "id": "088A",
   "jp": "どうくつにすむ　モンスターの生態を調べて\nそのしぜんちゆ力を　研究し\nケガのちりょう法へと活かした本",
-  "en": "",
+  "en": "A study of how cave monsters live and heal naturally, applied to treating injuries.",
   "box": "WEAPONTEXT",
   "note": "about どうくつカルテ"
  },
  {
   "id": "088C",
   "jp": "モニモン島に古くからつたわる\nモーム人の　医学ちしきをまとめた本\n高い山などでかかる　病気の情報がほうふ",
-  "en": "",
+  "en": "A collection of Mome medical knowledge, long handed down on Monimon Island. Full of facts on illnesses caught on high mountains.",
   "box": "WEAPONTEXT",
   "note": "about モームの医学書"
  },
  {
   "id": "088E",
   "jp": "氷を使った　ちりょう法が記された本\n冷気で　キズついた場所を冷やすことで\nこうりつのよい　ちりょうが行える",
-  "en": "",
+  "en": "A book of treatments that use ice. Chilling the wounded spot with cold air makes for efficient treatment.",
   "box": "WEAPONTEXT",
   "note": "about フリーズカルテ"
  },
  {
   "id": "0890",
   "jp": "電気を使った　ちりょう法が記された本\n体のおとろえた部分に　電気を流し\n動きを活性化させる方法が書かれている",
-  "en": "",
+  "en": "A book of treatments that use electricity. It tells how to run a current through weakened body parts to liven them up.",
   "box": "WEAPONTEXT",
   "note": "about 電気ちりょうの本"
  },
  {
   "id": "0892",
   "jp": "モンスターの骨格を研究した本\nこの研究により　骨がキズついたときの\nこうりつのよいちりょう法が明らかとなった",
-  "en": "",
+  "en": "A study of monster skeletons. This research revealed an efficient way to treat damaged bones.",
   "box": "WEAPONTEXT",
   "note": "about せっこつの本"
  },
  {
   "id": "0894",
   "jp": "ハダの病気を　いやす方法が書かれた本\n病気だけでなく　切りキズなどに対する\nハダへのちりょう法も　記されている",
-  "en": "",
+  "en": "A book on how to heal skin diseases. It also covers skin treatments for cuts and other wounds.",
   "box": "WEAPONTEXT",
   "note": "about スキンメディカル"
  },
  {
   "id": "0896",
   "jp": "プシュクロン島に古くからつたわる\nステラー族の　医学ちしきをまとめた本\n寒冷地などでかかる　病気の情報がほうふ",
-  "en": "",
+  "en": "A collection of Steller medical knowledge, long handed down on Psychron Island. Full of facts on illnesses caught in cold lands.",
   "box": "WEAPONTEXT",
   "note": "about ステラーの医学書"
  },
  {
   "id": "0898",
   "jp": "トロピカファングを　冷却性の高い\n医学用バリに　加工する方法が記された本",
-  "en": "",
+  "en": "A book on how to turn Tropical Fang into highly cooling medical needles.",
   "box": "WEAPONTEXT",
   "note": "about トロピカルテ"
  },
  {
   "id": "089A",
   "jp": "鳥のかいぼうじっけんを行うことで\n明らかになった　医学のちしきが記された本",
-  "en": "",
+  "en": "A book of medical knowledge gained by dissecting birds.",
   "box": "WEAPONTEXT",
   "note": "about バードカルテ"
  },
  {
   "id": "089C",
   "jp": "旧メガニア文明の医学ちしきが記された本\n本国ではしられていない　とてもきちょうな\nはるか昔の　電気医学の情報が記されている",
-  "en": "",
+  "en": "Medical knowledge of the old Megania civilization. It holds precious facts on ancient electrotherapy, unknown back home.",
   "box": "WEAPONTEXT",
   "note": "about メガニアの医学書"
  },
  {
   "id": "089E",
   "jp": "ヘーシュコン島に古くからつたわる\nファフネ人の　医学ちしきをまとめた本\nジャングルのキケンな　病気の情報がほうふ",
-  "en": "",
+  "en": "A collection of Fafne medical knowledge, long handed down on Hesychon Island. Full of facts on dangerous jungle diseases.",
   "box": "WEAPONTEXT",
   "note": "about ファフネの医学書"
  },
  {
   "id": "08A0",
   "jp": "ほうふな　えいようを持つタマゴで作られた\n薬の情報が記された本",
-  "en": "",
+  "en": "A book about medicines made from highly nutritious eggs.",
   "box": "WEAPONTEXT",
   "note": "about エッグカルテ"
  },
  {
   "id": "08A2",
   "jp": "ステノン島で古くからつたわる\nモスマンの　医学ちしきをまとめた本\n荒野でかかる　病気の情報がほうふ",
-  "en": "",
+  "en": "A collection of Mothman medical knowledge, long handed down on Stenon Island. Full of facts on illnesses caught in the wastes.",
   "box": "WEAPONTEXT",
   "note": "about モスマンの医学書"
  },
  {
   "id": "08A4",
   "jp": "モンキーフルーツの持つ　いやしの力を\n研究して明らかになった　ちしきを記した本\nサルでも　りかいできる本として有名",
-  "en": "",
+  "en": "A book of what was learned by studying the healing power of Monkey Fruit. Famous for being so clear a monkey could follow it.",
   "box": "WEAPONTEXT",
   "note": "about モンキーカルテ"
  },
  {
   "id": "08A6",
   "jp": "体のさいぼうに　強力な電気を流すことで\n人体を活性化させる方法が記された本\nとてもキケンな　ちりょう法としてしられる",
-  "en": "",
+  "en": "A book on how to energize the human body by running strong electricity through its cells. Known as a very risky treatment.",
   "box": "WEAPONTEXT",
   "note": "about 電撃ちりょうの本"
  },
  {
   "id": "08A8",
   "jp": "かたいモンスターの体を研究して見つかった\n骨へのおうきゅうしょちの方法が記された本\n骨のちりょうこうりつが　とても向上した",
-  "en": "",
+  "en": "First aid for bones, discovered by studying the bodies of hard monsters. It made treating bones far more efficient.",
   "box": "WEAPONTEXT",
   "note": "about 大せっこつの本"
  },
  {
   "id": "08AA",
   "jp": "モンスターが有する\n甲殻のトゲ部分を　りようした\nハリちりょうのちしきが記された本",
-  "en": "",
+  "en": "A book about needle therapy that uses the spines on monsters' shells.",
   "box": "WEAPONTEXT",
   "note": "about ハリちりょうの本"
  },
  {
   "id": "08AC",
   "jp": "金属で作られた　医学道具情報が記された本\nとても高性能な医学道具の作り方や\n使い方などが　くわしく書かれてある",
-  "en": "",
+  "en": "A book about medical tools made of metal. It explains in detail how to make and use very high-performance tools.",
   "box": "WEAPONTEXT",
   "note": "about メタルメディカル"
  },
  {
   "id": "08AE",
   "jp": "戦場でケガをした兵士を\nいち早くちりょうするため　作られた本\n実用てきな　ちりょうの方法が記されている",
-  "en": "",
+  "en": "A book made for treating soldiers wounded on the battlefield as fast as possible. It describes practical treatments.",
   "box": "WEAPONTEXT",
   "note": "about 戦場の医学書"
  },
  {
   "id": "08B0",
   "jp": "ひじょうにめずらしいケースの\n電気を用いたちりょう法が\nくわしくまとめ上げられたカルテ",
-  "en": "",
+  "en": "A medical chart with a detailed summary of electric treatments for extremely rare cases.",
   "box": "WEAPONTEXT",
   "note": "about レアカルテ"
  },
  {
   "id": "08B2",
   "jp": "電気の力を持つ素材と　マグネストーンを\n使用した　ちりょう法が記された本\nどくじのちりょう法として注目されている",
-  "en": "",
+  "en": "A book of treatments that use Magnet Stone and materials with electric power. It's drawing attention for its unique methods.",
   "box": "WEAPONTEXT",
   "note": "about エレキメディカル"
  },
  {
   "id": "08B4",
   "jp": "モンスターのキバをくだき\nそれを材料とした　薬の作り方が書かれた本\nこの薬を飲めば　体中のキズがいやされる",
-  "en": "",
+  "en": "A book on making medicine from crushed monster fangs. Drink this medicine and wounds all over your body will heal.",
   "box": "WEAPONTEXT",
   "note": "about タスクメディカル"
  },
  {
   "id": "08B6",
   "jp": "レアゴノボアの生態を調査し\nその燃え上がる業火を　氷バリにより\nふうじる方法を　明らかにした本",
-  "en": "",
+  "en": "A study of how the Rareagonoboar lives, which revealed a way to seal its blazing hellfire with ice needles.",
   "box": "WEAPONTEXT",
   "note": "about レアゴノカルテ"
  },
  {
   "id": "08B8",
   "jp": "薬草として役立つ植物の情報を\nいっさつに　まとめ上げた本\n状態異常を予防する薬の作り方がのっている",
-  "en": "",
+  "en": "All about plants that serve as medicinal herbs, in a single volume. It tells how to make medicines that prevent ailments.",
   "box": "WEAPONTEXT",
   "note": "about プラントペディア"
  },
  {
   "id": "08BA",
   "jp": "医学の研究材料として使える　骨の情報を\nいっさつに　まとめ上げた本\nせっこつ医が　ちりょうのときに用いる",
-  "en": "",
+  "en": "All about bones that can be used for medical research, in a single volume. Bonesetters use it when treating patients.",
   "box": "WEAPONTEXT",
   "note": "about ボーンペディア"
  },
  {
   "id": "08BC",
   "jp": "ハダをケンコウに　たもつためのヒケツが\nくわしくまとめられた本\n女性の間で　広く読まれている",
-  "en": "",
+  "en": "A detailed collection of secrets for keeping your skin healthy. Widely read among women.",
   "box": "WEAPONTEXT",
   "note": "about スキンペディア"
  },
  {
   "id": "08BE",
   "jp": "きんにくの仕組みやメカニズムを\nわかりやすくまとめた本\nスポーツマンの間では　とても有名",
-  "en": "",
+  "en": "A book that explains clearly how muscles are built and how they work. Very famous among athletes.",
   "box": "WEAPONTEXT",
   "note": "about マッスルペディア"
  },
  {
   "id": "08C0",
   "jp": "アメイジアどくじの　あらゆる医学ちしきを\nいっさつに　まとめ上げた本\n本国の医学進歩に大きくこうけんした医学書",
-  "en": "",
+  "en": "All the medical knowledge unique to Amazia, in a single volume. It contributed greatly to medical progress back home.",
   "box": "WEAPONTEXT",
   "note": "about アメイジア医学書"
  },
  {
   "id": "08C2",
   "jp": "いかりが有する　もんだいてんを調べ上げ\nリラックスすることの大切さをうったえた本\n状態異常への予防のこころがまえが記される",
-  "en": "",
+  "en": "A book that examines the problems with anger and argues for the importance of relaxing. It teaches the mindset that prevents ailments.",
   "box": "WEAPONTEXT",
   "note": "about リラックスブック"
  },
  {
   "id": "08C4",
   "jp": "シャドウセンサーを用い　病気のげんいんを\n調査する　高度なちりょう法が記された本\nさいしんの医学書として注目されている",
-  "en": "",
+  "en": "A book of advanced treatment that uses a Shadow Sensor to find the cause of an illness. It's drawing attention as the latest in medicine.",
   "box": "WEAPONTEXT",
   "note": "about センサーブック"
  },
  {
   "id": "08C6",
   "jp": "電気ちりょうの持つ　高いリスクを\n少しでもへらすために　まとめ上げられた本\nきわめて正確な　情報が記されている",
-  "en": "",
+  "en": "A book put together to reduce the high risks of electrotherapy, if only a little. Its information is extremely accurate.",
   "box": "WEAPONTEXT",
   "note": "about 電気ちりょう大全"
  },
  {
   "id": "08C8",
   "jp": "医学の力では　どうすることもできなかった\nちりょうケースを　後の医学進歩のために\nしょうさいに　書き記した本",
-  "en": "",
+  "en": "A detailed record of cases that medicine was powerless to help, written for the sake of future medical progress.",
   "box": "WEAPONTEXT",
   "note": "about 楽園のカルテ"
  },
  {
   "id": "08CA",
   "jp": "名医だけが持つことをゆるされた医学書\n世界中の医者が　あこがれる本としてしられ\nありとあらゆる医学のちしきが記されている",
-  "en": "",
+  "en": "A medical book only great doctors may own. Doctors all over the world dream of it, and it holds every kind of medical knowledge.",
   "box": "WEAPONTEXT",
   "note": "about 名医の本"
  },
  {
   "id": "08CC",
   "jp": "音楽のけいけんがない人でも\nカンタンにあつかえる　オモチャのピアノ\n子どもを　ねかしつけることにも使用される",
-  "en": "",
+  "en": "A toy piano that's easy to play even with no musical experience. Also used to lull children to sleep.",
   "box": "WEAPONTEXT",
   "note": "about トイピアノ"
  },
  {
   "id": "08CE",
   "jp": "アオダケに　キレイな花魚のウロコが\nあしらわれた　オモチャのハモニカ\n元気が出てくるような　楽しい音を出す",
-  "en": "",
+  "en": "A toy harmonica of Green Bamboo decorated with pretty Flowerfish Scale. It makes a fun, cheerful sound.",
   "box": "WEAPONTEXT",
   "note": "about トイハモニカ"
  },
  {
   "id": "08D0",
   "jp": "ジョオウコウモリの骨や翼が共鳴し\n強力な音波を　発生させるピアノ\nそのこうかで　ねむけをさそうこともできる",
-  "en": "",
+  "en": "A piano whose Queen Bat bones and wings resonate to create strong sound waves. It can also make listeners drowsy.",
   "box": "WEAPONTEXT",
   "note": "about 女王のピアノ"
  },
  {
   "id": "08D2",
   "jp": "マーマンのツメが組みこまれたハモニカ\nマーマンの鳴き声のように　ひどくうるさい\n強い音を出す楽器",
-  "en": "",
+  "en": "A harmonica with Merman claws built in. It makes a loud sound, as terribly noisy as a Merman's cry.",
   "box": "WEAPONTEXT",
   "note": "about マーマンハモニカ"
  },
  {
   "id": "08D4",
   "jp": "水のようなしずかで落ち着いた\nしらべをかなでるオルゴール",
-  "en": "",
+  "en": "A music box that plays a melody as quiet and calm as water.",
   "box": "WEAPONTEXT",
   "note": "about 水のオルゴール"
  },
  {
   "id": "08D6",
   "jp": "バーンドヘアーをまきつけて作られた\nあつい　ねつを宿すピアノ\nじょうねつてきな曲のえんそうに向いている",
-  "en": "",
+  "en": "A piano wrapped in Burned Hair that holds a fierce heat. It's suited to playing passionate pieces.",
   "box": "WEAPONTEXT",
   "note": "about しゃくねつピアノ"
  },
  {
   "id": "08D8",
   "jp": "死者をなぐさめるような　悲しいひびきの\nすんだ音色を　かなでるオルゴール\nレクイエムのえんそうに　向いている",
-  "en": "",
+  "en": "A music box with a clear, sorrowful tone that seems to console the dead. It's suited to playing requiems.",
   "box": "WEAPONTEXT",
   "note": "about 死者のオルゴール"
  },
  {
   "id": "08DA",
   "jp": "サーベルタスクで作られたハモニカ\n気持ちを　ふるい立たせるような音を出す\nこの音を聞けば　力がみなぎってくる",
-  "en": "",
+  "en": "A harmonica made from Saber Tusk. Its rousing sound fills you with strength when you hear it.",
   "box": "WEAPONTEXT",
   "note": "about サーベルハモニカ"
  },
  {
   "id": "08DC",
   "jp": "トロピカスキンが　はりつけられた\nとてもカラフルなピアノ\n気持ちを　リラックスさせる音を出す",
-  "en": "",
+  "en": "A very colorful piano covered in Tropical Skin. Its sound helps you relax.",
   "box": "WEAPONTEXT",
   "note": "about トロピカルピアノ"
  },
  {
   "id": "08DE",
   "jp": "ハチの羽音のような音を出すハモニカ\nブンブンと耳にのこる　強くうるさい音だが\nなれてしまうと　それほどイヤな音ではない",
-  "en": "",
+  "en": "A harmonica that sounds like buzzing bees. The loud, harsh buzz stays in your ears, but it's not so bad once you're used to it.",
   "box": "WEAPONTEXT",
   "note": "about ブンブンハモニカ"
  },
  {
   "id": "08E0",
   "jp": "ドッグオイルを燃料として動作する\n機械じかけのオルゴール\n燃え上がるような音を出すことができる",
-  "en": "",
+  "en": "A mechanical music box that runs on Dog Oil. It can make a sound like blazing fire.",
   "box": "WEAPONTEXT",
   "note": "about オイルゴール"
  },
  {
   "id": "08E2",
   "jp": "シトシトとふる　雨音のような音のハモニカ\n古くは　この音で雨雲をよぶことができると\nしんじられていた",
-  "en": "",
+  "en": "A harmonica that sounds like gently falling rain. Long ago, people believed its sound could call rain clouds.",
   "box": "WEAPONTEXT",
   "note": "about スコールハモニカ"
  },
  {
   "id": "08E4",
   "jp": "イワアンコウのウロコが　はりつけられた\nまるで岩のようなすがたをしたチェンバロ\nとてもごうかいな音を　かなでる",
-  "en": "",
+  "en": "A harpsichord covered in Rock Anglerfish scales, so it looks just like a rock. It has a very bold, booming sound.",
   "box": "WEAPONTEXT",
   "note": "about ロックチェンバロ"
  },
  {
   "id": "08E6",
   "jp": "グリーンエキスがぬられたグリーンツリーで\n作られた　緑色のハモニカ\n心が　いやされるキレイな音をかなでる",
-  "en": "",
+  "en": "A green harmonica made of Green Tree coated with Green Extract. It plays a pretty sound that soothes the heart.",
   "box": "WEAPONTEXT",
   "note": "about グリーンハモニカ"
  },
  {
   "id": "08E8",
   "jp": "ダンシングギアが組みまれたチェンバロ\n思わず　おどりだしたくなるような\nリズミカルな音をかなでる",
-  "en": "",
+  "en": "A harpsichord with a Dancing Gear built in. It plays a rhythmic sound that makes you want to get up and dance.",
   "box": "WEAPONTEXT",
   "note": "about ダンスチェンバロ"
  },
  {
   "id": "08EA",
   "jp": "スナアゴマエバが使用されたオルガン\nスナアゴネズミの鳴き声のような音を出す",
-  "en": "",
+  "en": "An organ that uses Sandjaw Tooth. It sounds like the cry of a Sandjaw Rat.",
   "box": "WEAPONTEXT",
   "note": "about スナアゴオルガン"
  },
  {
   "id": "08EC",
   "jp": "発条の部品が　組みこまれたオルガン\n音によって　ギアを回転させる仕組みを持ち\n回転で生じたねつを　音波にのせて撃ち出す",
-  "en": "",
+  "en": "An organ with a Clockwork Part built in. Its sound turns the gears, and it fires off the heat they make on sound waves.",
   "box": "WEAPONTEXT",
   "note": "about 発条式オルガン"
  },
  {
   "id": "0A73",
   "jp": "戦場で戦う兵士たちの士気を高める\nゆうかんな曲をかなでるためのオルゴール\n兵士をいたわる　やさしい音もかなでられる",
-  "en": "",
+  "en": "A music box that plays brave tunes to raise the morale of soldiers in battle. It can play gentle tunes to comfort them too.",
   "box": "WEAPONTEXT",
   "note": "about 戦場のオルゴール"
  },
  {
   "id": "0A75",
   "jp": "ハナアンコウの大きな花が　あしらわれた\n力強く　はなやかな音をかなでるオルガン\n女性の音楽家に　とくに人気が高い",
-  "en": "",
+  "en": "An organ decorated with a Flower Anglerfish's big flower. Its sound is strong and brilliant. Especially popular with women musicians.",
   "box": "WEAPONTEXT",
   "note": "about フラワーオルガン"
  },
  {
   "id": "0A77",
   "jp": "天魚のウロコとエコーボーンが音を共鳴させ\n遠くまでひびきわたる音を出すチェンバロ\nこの音は　心のつかれをいやすといわれる",
-  "en": "",
+  "en": "A harpsichord whose Skyfish Scale and Echo Bone resonate and carry far. Its sound is said to soothe a weary heart.",
   "box": "WEAPONTEXT",
   "note": "about エコーチェンバロ"
  },
  {
   "id": "0A79",
   "jp": "羽ぼうきがついた　かわいらしい見た目の\nとくに子どもに高い人気がある　オルゴール\nいやされるような　美しい音をかなでる",
-  "en": "",
+  "en": "A cute music box with a Feather Duster attached, especially popular with children. It plays a beautiful, soothing sound.",
   "box": "WEAPONTEXT",
   "note": "about 羽つきオルゴール"
  },
  {
   "id": "0A7B",
   "jp": "ロボットが動くときに鳴る\n金属音のように　かん高い\n強い電子音を　かなでるオルガン",
-  "en": "",
+  "en": "An organ that plays strong electronic sounds, as shrill as the metallic noise of a moving robot.",
   "box": "WEAPONTEXT",
   "note": "about マシーンオルガン"
  },
  {
   "id": "0A7D",
   "jp": "燃えるウロコで作られたオルゴール\nとてもはげしい　業火のような\nあつい音をはなつ",
-  "en": "",
+  "en": "A music box made of Blazing Scale. It gives off a hot sound, as fierce as a raging hellfire.",
   "box": "WEAPONTEXT",
   "note": "about 業火のオルゴール"
  },
  {
   "id": "0A7F",
   "jp": "石のようにかたい　イシイシジュに\n魚人のウロコを　はりつけたチェンバロ\n大きな音でもこわれない　じょうぶな楽器",
-  "en": "",
+  "en": "A harpsichord of stone-hard Rocky Tree covered in Merman Scale. So sturdy that even loud sounds won't break it.",
   "box": "WEAPONTEXT",
   "note": "about ハードチェンバロ"
  },
  {
   "id": "0A81",
   "jp": "ドゴウボクに宿る力によって\nまるで楽器が　おこっているかのように\nはげしい音を　かき鳴らすオルガン",
-  "en": "",
+  "en": "An organ that blares out violent sounds, as if the instrument itself were angry, thanks to the power in Bellowing Tree.",
   "box": "WEAPONTEXT",
   "note": "about いかりのオルガン"
  },
  {
   "id": "0A83",
   "jp": "ヒートマーマンの鳴き声のような\n気持ちをリラックスさせる音色を出すピアノ",
-  "en": "",
+  "en": "A piano with a relaxing tone, like the cry of a Heat Merman.",
   "box": "WEAPONTEXT",
   "note": "about 燃焼魚人のピアノ"
  },
  {
   "id": "0A85",
   "jp": "高級羽ぼうきがあしらわれた\nリズミカルな音をかなでる　高級なオルガン\n本国でも一部の音楽家しか持てない一品",
-  "en": "",
+  "en": "A luxury organ decorated with a Fine Duster. It has a rhythmic sound. Even back home, only a few musicians own one.",
   "box": "WEAPONTEXT",
   "note": "about 高級オルガン"
  },
  {
   "id": "0A87",
   "jp": "銀のかけらと銀のウロコで作られたピアノ\n楽器全体が　高級感ただよう銀色をしており\nかなでられる音も　ひじょうに美しい",
-  "en": "",
+  "en": "A piano made of Silver Nugget and Silver Scale. The whole instrument is a luxurious silver, and its sound is beautiful too.",
   "box": "WEAPONTEXT",
   "note": "about 銀細工のピアノ"
  },
  {
   "id": "0A89",
   "jp": "高速式発条を組みこんだオルゴール\n力強く　速いテンポの曲をかなでることに\n長けていて　多くの音楽家が重宝している",
-  "en": "",
+  "en": "A music box with Fast Clockwork built in. It excels at powerful, fast tunes, and many musicians treasure it.",
   "box": "WEAPONTEXT",
   "note": "about 高速式オルゴール"
  },
  {
   "id": "0A8B",
   "jp": "ボムソイルを楽器内で　バクハツさせ\nそのすさまじい音を　ねつとともに\n音波として撃ち出すオルゴール",
-  "en": "",
+  "en": "A music box that sets off Bomb Soil inside itself and fires the tremendous noise and heat out as sound waves.",
   "box": "WEAPONTEXT",
   "note": "about ボムオルゴール"
  },
  {
   "id": "0A8D",
   "jp": "イッポンダケの中にしこんだサウンドギアが\nねつをふくむ音をぞうふくさせるオルゴール\nとてもシブイ音を出す楽器として有名",
-  "en": "",
+  "en": "A music box with a Sound Gear hidden inside Lone Bamboo to amplify its hot sound. Famous for its very mellow, tasteful tone.",
   "box": "WEAPONTEXT",
   "note": "about 竹のオルゴール"
  },
  {
   "id": "0A8F",
   "jp": "タイムギアとリズムギアの\nニつのギアを動作させて\n強い電気を生みだす　電子ピアノ",
-  "en": "",
+  "en": "An electronic piano that produces strong electricity by running two gears, Time Gear and Rhythm Gear.",
   "box": "WEAPONTEXT",
   "note": "about ツインギアピアノ"
  },
  {
   "id": "0A91",
   "jp": "スチールギアが組みこまれた\n高性能で高級な　電子楽器\n力がみなぎる　どくとくな電子音をかなでる",
-  "en": "",
+  "en": "A high-performance luxury electronic instrument with a Steel Gear built in. Its unique electronic sound fills you with power.",
   "box": "WEAPONTEXT",
   "note": "about スチールテルミン"
  },
  {
   "id": "0A93",
   "jp": "高速式発条やガードギアで組み立てられた\n機械じかけのオルゴール\n聞く者がいやされるような音色をかなでる",
-  "en": "",
+  "en": "A mechanical music box built from Fast Clockwork and Guard Gear. Its tone soothes all who hear it.",
   "box": "WEAPONTEXT",
   "note": "about ガードオルゴール"
  },
  {
   "id": "0A95",
   "jp": "エターナルギアが組みこまれたピアノ\nえいえんに鳴り止まないでほしいような\nみりょくてきでリズミカルな音をかなでる",
-  "en": "",
+  "en": "A piano with an Eternal Gear built in. Its charming, rhythmic sound makes you wish it would never stop.",
   "box": "WEAPONTEXT",
   "note": "about エターナルピアノ"
  }

@@ -2,7 +2,7 @@
  {
   "id": "16EE",
   "jp": "クエストが追加されました！\n「あまいフルーツ！」",
-  "en": "",
+  "en": "New quest added!\n\"Sweet, Sweet Fruit!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -16,49 +16,49 @@
  {
   "id": "16F0",
   "jp": "いつも世のため人のためにがんばってる\nわたしから　ひかえ目なおねがい…\nあまくて　おいしくて　かおりがよくて\n色がキレイで　見ばえがするフルーツを\n２コ　持ってきてくれない？",
-  "en": "",
+  "en": "A modest little favor, from me, who's always working so hard for the good of the world... Could you bring me 2 pieces of fruit that's sweet, tasty, fragrant, prettily colored and nice to look at?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16F1",
   "jp": "シェフ！　のミメットより",
-  "en": "",
+  "en": "From Mimet, the CHEF!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16F2",
   "jp": "クエストクリア！\n「あまいフルーツ！」\nほうしゅう：２５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Sweet, Sweet Fruit!\"\nReward: 250 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A42",
   "jp": "あまいフルーツ！",
-  "en": "",
+  "en": "Sweet, Sweet Fruit!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1BFA",
   "jp": "フルーツを探す",
-  "en": "",
+  "en": "Look for fruit",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1BFB",
   "jp": "フルーツ！",
-  "en": "",
+  "en": "Fruit!",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1BFC",
   "jp": "いや～もう　スゴいわ　ここまでくると\n自分の才能が　コワくなるわね{page}…というわけで\n今度はフルーツを２コほしいの！{page}この「ちりょう薬１５」をあげるから\nサッと行って　ガッと取ってきて！{page}できるだけ　あまくて　かおりがよくて\n色がキレイで　見ばえがするのがいいわね{page}…そんな顔しないでよ{page}このわたしが　自分のワガママで\nこんなこというワケないでしょ？{page}これは　とっても大事なことなの\nおねがいね？",
-  "en": "",
+  "en": "Oh, wow, I am just amazing. When I get this good, my own talent starts to scare me!{page}...And that's why I want 2 pieces of fruit this time!{page}I'll give you this Medicine 15, so zip out there, grab them, and zip right back!{page}Something as sweet and fragrant as possible, with a pretty color, that looks good on a plate.{page}...Oh, don't make that face.{page}Do you really think I, of all people, would ask for this just because I felt like it?{page}This is a very, very important matter. So do it for me, okay?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -66,28 +66,28 @@
  {
   "id": "1BFD",
   "jp": "「ヤシの実」を２コ\nミメットにわたす",
-  "en": "",
+  "en": "Give Mimet 2 Coconuts",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1BFE",
   "jp": "ミメットにフルーツをとどけた",
-  "en": "",
+  "en": "Delivered the fruit to Mimet",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1BFF",
   "jp": "フルーツって…？",
-  "en": "",
+  "en": "About this fruit...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "1C00",
   "jp": "はい　話は聞いてます{page}姉が　ごめいわくをおかけして\nすみませんが　よろしくおねがいします{page}探していただきたいのは\nフルーツというか…　「ヤシの実」ですね{page}この島のヤシの実は　中の白いところが\nプルンとして　モモのような味なんですよ♪{page}この島に自生していますが　少しふしぎな\n生え方なので見つけにくいかもしれません",
-  "en": "",
+  "en": "Yes, I've heard all about it.{page}I'm sorry my sister is causing you so much trouble, but please do help her.{page}What she would like you to find is a fruit, or to be exact... a Coconut.{page}The white part inside this island's Coconuts is soft and springy, and it tastes like peach!♪{page}They grow wild here, but in a slightly curious way, so you may find them hard to spot.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1C01",
   "jp": "どんなフルーツ？",
-  "en": "",
+  "en": "What kind of fruit?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1C02",
   "jp": "どんなのって…　ええとね…{page}リネアに聞いたけど　わすれちゃったわ\n探す前に　もういっぺん聞いてきて！{page}あれ？　たしかフルーツっぽいけど\nフルーツじゃなくて…{page}…まあいいわ　とにかく\nそれを２コ　おねがいね♪",
-  "en": "",
+  "en": "What kind, you ask... Well, um...{page}Linnea told me, but I forgot! Go and ask her one more time before you start looking!{page}Wait, though. I'm pretty sure it was like a fruit, but not actually a fruit...{page}...Oh, whatever. Just get me 2 of them, okay?♪",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1C03",
   "jp": "ヤシの実を発見！",
-  "en": "",
+  "en": "Found the Coconuts!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1C04",
   "jp": "ありがと～！　これで\nようやく　かんせいできそうだわ{page}……なにがって？{page}ヒ・ミ・ツ♪{page}…ちょっと！　なによ　その\n「うへえ…」って顔は！\nホント　しつれいしちゃうわね！{page}今　いそがしいの\nそのうち　教えてあげるわ",
-  "en": "",
+  "en": "Thank yooou! Now I can finally get it finished!{page}...Get what finished?{page}That's a se-cret!♪{page}...Hey! What's with that \"Ugh...\" look on your face!? How rude can you get!?{page}I'm busy right now. I'll tell you one of these days.",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1C05",
   "jp": "フルーツ…",
-  "en": "",
+  "en": "Fruit...",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1C06",
   "jp": "ビミョーにイヤな顔しないでよ\nあのね　いちおう　いっとくけど{page}「わたしがシュミで食べたいだけ」\nとかいうような物を\nたのんでるわけじゃないのよ？{page}そんな自分勝手なこと\nわたしがするわけ……{page}……ない　こともないけど{page}とにかく！{page}われわれには　今フルーツが２コ\nどうしても　ひつようなの！{page}「われわれ」というのが\nわたしと　ダレなのか？{page}……まだヒミツよ！",
-  "en": "",
+  "en": "Don't give me that vaguely disgusted look! Listen, just so we're clear...{page}I'm not asking you for something \"I just feel like eating for fun\", or anything like that, okay?{page}As if I would ever do anything so selfish...{page}...Well, I won't say I never do.{page}Anyway!{page}WE need 2 pieces of fruit right now, no matter what!{page}Who's this \"we\", besides me?{page}...That's still a secret!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2160",
   "jp": "ふしぎな生え方？",
-  "en": "",
+  "en": "Grow in a curious way?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "2161",
   "jp": "ええ　この島のヤシの実は\n砂地の地下で育つんです{page}春から夏にかけて\n海岸などの　しめった砂の中で\nアマさをたくわえるんですよ",
-  "en": "",
+  "en": "Yes. This island's Coconuts grow underground, in sandy soil.{page}From spring to summer, they store up their sweetness in damp sand, on beaches and the like.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 2"

@@ -2,13 +2,13 @@
  {
   "id": "20F7",
   "jp": "見たいクエストを　えらんでください",
-  "en": "",
+  "en": "Choose the quest you want to look at.",
   "box": "MENU3QUEST"
  },
  {
   "id": "20F8",
   "jp": "ステップを　確認できます",
-  "en": "",
+  "en": "You can check the steps.",
   "box": "MENU3QUEST"
  }
 ]

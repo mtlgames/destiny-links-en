@@ -2,28 +2,28 @@
  {
   "id": "114A",
   "jp": "ナゾのかいぶつ！",
-  "en": "",
+  "en": "The Mystery Monster!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1173",
   "jp": "「ナゾのかいぶつ」について\n開拓キャンプで話を聞く",
-  "en": "",
+  "en": "Ask around the Pioneer Camp about the mystery monster",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1174",
   "jp": "ナゾのかいぶつ",
-  "en": "",
+  "en": "The mystery monster",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "1175",
   "jp": "森に　きょだいなモンスターが\nいるというという話は\nもうお聞きになりましたか？{page}どうやら木材をカジるモンスターみたいで\nそれがたいへんな　ヒガイなんです{page}まだ人が　おそわれていないのは\nふこう中の幸いですが　その幸運が\nいつまでも　つづくとは思えません{page}立ち木や　おいてある材木だけでなく\n木でできた　船や建物まで\nカジられたという話も　ありますから{page}ですが　今のところ　見た人の話は\nバラバラで　正体がわからないんです{page}共通しているのは「赤い頭」「緑っぽい体」\n「船なみに大きい」というくらいです{page}これだけでは　なんのことやら…{page}いったい　あれは何者なのか\n調べていただけないでしょうか",
-  "en": "",
+  "en": "Have you already heard the talk about a gigantic monster in the forest?{page}It seems to be a monster that gnaws on timber, and the damage is terrible.{page}It's a small mercy that nobody has been attacked yet, but I can't imagine our luck will hold forever.{page}It isn't just standing trees and stacked lumber. There are reports of wooden ships and buildings being gnawed on, too.{page}So far, though, no two witnesses tell the same story, so we don't know what it really is.{page}All they agree on is \"a red head,\" \"a greenish body\" and \"as big as a ship.\"{page}That alone tells us next to nothing...{page}Could you find out just what that thing is?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -31,21 +31,21 @@
  {
   "id": "1192",
   "jp": "「ナゾのかいぶつ」について\nルチルに聞く",
-  "en": "",
+  "en": "Ask Rutile about the mystery monster",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1197",
   "jp": "ナゾのかいぶつ",
-  "en": "",
+  "en": "The mystery monster",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1198",
   "jp": "コーディエルくんから話を聞いてくれ\nキミにたのみたいことがあるのだが…{page}その前に調べてもらわなければ\nいかんことがあるんじゃ",
-  "en": "",
+  "en": "Do hear what Cordiel-kun has to say. There's something I wish to ask of you, you see...{page}But before that, there's a matter I simply must have you look into.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -53,49 +53,49 @@
  {
   "id": "128F",
   "jp": "クエストが追加されました！\n「ナゾのかいぶつ！」",
-  "en": "",
+  "en": "New quest added!\n\"The Mystery Monster!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1290",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1291",
   "jp": "レイオン島の森で　木を食いあらす\nナゾのきょだいモンスターが出ました\nまともにぶつかって　勝てる相手では\nありませんので　まずは　その\nモンスターの情報を集めてください",
-  "en": "",
+  "en": "A giant mystery monster is eating its way through the trees in Leion Island's forest. You can't beat it head-on, so please start by gathering information about it.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1292",
   "jp": "アメイジア調査団　コーディエルより",
-  "en": "",
+  "en": "Cordiel, Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "12A3",
   "jp": "クエストクリア！\n「ナゾのかいぶつ！」\nほうしゅう：３２０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Mystery Monster!\"\nReward: 320 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "2136",
   "jp": "とくべつにんむとは？",
-  "en": "",
+  "en": "The Special Mission?",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "2137",
   "jp": "もしかして　フラダル卿から\n「とくべつにんむ」についての\nお話はありましたか？{page}……まだですか{page}でしたら　ざんねんですが\nわたしからは　おつたえできません{page}けして　{FA80}さんのウデを\nしんじていないわけではないんですよ{page}わたしは　今すぐにでも\nおねがいしたいくらいなんです{page}でも　この島の人たちから　もう少し\nしんらいされるまで待ってもらえますか？{page}調査団も傭兵も　{FA80}さんに\n命をあずけなければいけないですからね{page}早くわかってもらえるように　みなさんの\nおねがいをできるだけ聞いてあげてください{page}遠回りしているように見えても\nしんじてもらえるようになるためには\nそれがいちばん早い方法なんです",
-  "en": "",
+  "en": "Has Lord Fladal happened to speak to you about the \"Special Mission\"?{page}...Not yet, I see.{page}Then I'm sorry to say I can't tell you about it either.{page}It's certainly not that I doubt your skills, {FA80}-san.{page}I'd ask you this very minute if I could.{page}But could you wait until the people of this island trust you a little more?{page}The Survey Team and the mercenaries will all have to put their lives in your hands, after all, {FA80}-san.{page}To win them over quickly, please do as many favors for everyone as you can.{page}It may look like the long way around, but it's the fastest way to earn their trust.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -103,21 +103,21 @@
  {
   "id": "213E",
   "jp": "コーディエルにほうこくする",
-  "en": "",
+  "en": "Report to Cordiel",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "27C3",
   "jp": "ナゾのかいぶつって？",
-  "en": "",
+  "en": "The mystery monster?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "27C4",
   "jp": "きょだいなモンスターのことですか？{page}ええ　話は聞いていますし　森を\n調べてて　出くわしたこともあります{page}どんな生き物なのか　ハッキリと\n確認はできなかったんですが…{page}見た目も動きも大きさも　これまで\n見たものとは　まったくちがっていました{page}そして　なにより　もんだいなのは\nこのモンスターが　ものスゴイいきおいで\n木をカジりつづけてるってことなんです{page}それは　船や港や建物を作るための材木が\nうしなわれてしまうということですからね{page}ただ　わたしはそのモンスターを　たまたま\n見ただけで　それいじょうは　わかりません{page}くわしくは　ルチルさんに\n聞いてみてもらえますか？",
-  "en": "",
+  "en": "Do you mean the gigantic monster?{page}Yes, I've heard the reports. I've also run into it myself while surveying the forest.{page}I'm afraid I couldn't clearly confirm what kind of creature it is...{page}Its appearance, its movements and its size were all completely different from anything I'd seen before.{page}And the biggest problem is that this monster keeps gnawing through trees at a tremendous rate.{page}That means we're losing the timber we need to build ships, ports and buildings.{page}However, I only saw the monster by chance, so I don't know any more than that. I'm sorry.{page}Could you ask Rutile-san for the details?",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "27C5",
   "jp": "ナゾのかいぶつって？",
-  "en": "",
+  "en": "The mystery monster?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "27C6",
   "jp": "ああ…　森のモンスターでしょ？\nリネアからいわれて調べてたトコよ{page}いろいろ聞き回って\nようやくわかってきたわ{page}あれね　どうやら虫みたいなの\nもちろん　ただの虫じゃないけど{page}大きさは　小さめの船くらいあるし\n早さは馬くらいで　かしこさは犬くらい{page}殻のカタさは…　鉄とまでいわないけど\nそれに近いくらいの強さはあるわね{page}おこらせると　足をふみならしながら\nおそってくるんだって{page}{FA80}　やっつけに　行くの？\nやめた方がいいと思うけど…",
-  "en": "",
+  "en": "Ahh... The monster in the forest, right? Linnea told me about it, and I've been looking into it.{page}I asked all over the place, and I'm finally getting the picture.{page}That thing? Turns out it's some kind of bug. Not just any old bug, of course!{page}It's as big as a smallish ship, as fast as a horse and about as smart as a dog.{page}And its shell... Well, I won't say it's as hard as iron, but it comes pretty close.{page}They say if you make it mad, it stomps its feet and comes right at you.{page}{FA80}, are you going to go fight it? I really don't think you should...",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 2"
@@ -140,21 +140,21 @@
  {
   "id": "27C7",
   "jp": "「ナゾのかいぶつ」の\n正体がわかった",
-  "en": "",
+  "en": "Found out what the mystery monster really is",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "27C8",
   "jp": "ナゾのかいぶつ",
-  "en": "",
+  "en": "The mystery monster",
   "box": "SELECT",
   "note": "step 3, choice when talking to コーディエル"
  },
  {
   "id": "27C9",
   "jp": "わかりました？{page}あら…　ルチルさんがもう\n調べてくださってたんですね？{page}虫…　ですか　なるほど…{page}火を使って追いはらうつもりでしたが\n虫だとすると　やらない方がいいですね{page}火をたくと　にげるどころか\nよびよせてしまうことになりそうです{page}ではなにか　ちがう方法を考えてみます\nありがとうございました",
-  "en": "",
+  "en": "Did you find out?{page}Oh... So Rutile-san had already looked into it for us?{page}An insect... is it? I see...{page}I was planning to drive it off with fire, but if it's an insect, we'd better not.{page}Far from scaring it away, lighting a fire would probably invite it right over.{page}I'll try to think of some other way, then. Thank you very much.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "27CA",
   "jp": "なんでうれしそう？",
-  "en": "",
+  "en": "Why so happy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "27CB",
   "jp": "コーディエルさんがね\nアンタに用があるんだって{page}話を聞けばわかると思うわ\nわたしがうれしそうな顔してる理由{page}その用を受けたってことは　アンタが\nようやくしんらいされたってこと{page}そう…　それがたぶん\n「とくべつにんむ」ってヤツよ",
-  "en": "",
+  "en": "Cordiel-san's got a job for you, you know.{page}Hear her out and I bet you'll see why I'm looking so happy.{page}If you're getting that job, it means they finally trust you!{page}That's right... I'm pretty sure it's the \"Special Mission\" everyone talks about.",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -177,14 +177,14 @@
  {
   "id": "27CC",
   "jp": "ナゾのかいぶつって？",
-  "en": "",
+  "en": "The mystery monster?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "27CD",
   "jp": "あら　「とくべつにんむ」\nってヤツじゃなかったの？{page}まあ　いいわ　たのまれるのは\n時間のもんだいでしょ{page}で…　カイブツがどうのって話は聞いたけど\nじっさい見たっていうのはリネアくらいね{page}あのコに話を聞いてみれば？",
-  "en": "",
+  "en": "Oh? You mean it wasn't that \"Special Mission\" thing?{page}Well, whatever. It's only a matter of time before they ask you, right?{page}So... I've heard the talk about some monster, but the only one who's actually seen it is Linnea.{page}Why don't you go and ask her about it?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -192,14 +192,14 @@
  {
   "id": "27CE",
   "jp": "なぜやめた方がいい？",
-  "en": "",
+  "en": "Why shouldn't I go?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "27CF",
   "jp": "{FA80}なら　まあ…\nだいじょうぶかもしれないけどね{page}傭兵の人たちは　あんなのにいどむのは\n相当のカクゴがいるっていってたから{page}わたしなんて虫が大キライだから\n見るのもゴメンだわ{page}そうそう…　傭兵のひとりにいわれたわ\nおそわれたら　「前に立つな」だって{page}かなり　はなれてても　アッという間に\nカジられちゃうらしいわよ？",
-  "en": "",
+  "en": "Well, if it's you, {FA80}... maybe you'd be all right.{page}The mercenaries told me you need some serious guts to take on a thing like that.{page}Me, I can't stand bugs, so I don't even want to look at it!{page}Oh, right, right... One of the mercenaries told me, if it attacks, \"don't stand in front of it.\"{page}Even if you're pretty far away, it'll gnaw on you before you know it. That's what they say, anyway!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 3"
@@ -207,14 +207,14 @@
  {
   "id": "27D0",
   "jp": "なぜルチル…？",
-  "en": "",
+  "en": "Why ask Rutile...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "27D1",
   "jp": "はじめて見たそれが　どういう\nモンスターなのか　わからなかったので\nわたしは自分の見た情報をまとめて…{page}こういうことにくわしい　ルチルさんに\n調べてもらってたんです{page}はりきってましたから　そろそろなにか\nわかったんじゃないかと思いますよ",
-  "en": "",
+  "en": "It was the first time I'd ever seen it, and I didn't know what sort of monster it was, so I put my observations in order...{page}Then I asked Rutile-san, who knows a lot about these things, to look into it.{page}She was very eager, so I think she may have found something out by now.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 2"

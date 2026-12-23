@@ -2,70 +2,70 @@
  {
   "id": "185E",
   "jp": "クエストが追加されました！\n「大発条のヒミツ」",
-  "en": "",
+  "en": "New quest added!\n\"Secret of the Great Clockwork\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "185F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1860",
   "jp": "大発条を調べんとイカンだで\nじゃまな「トロピカルバット」を\n少しばかり　へらしてもらえんかね？\n「トロピカファング」を　６コ持ってきたら\nちゃんと　お礼もするだでよ",
-  "en": "",
+  "en": "I gotta take a look at the Great Clockwork, but them Tropical Bats are in the way. Could ya thin 'em out a little? Bring me 6 Tropical Fangs and I'll reward ya proper!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1861",
   "jp": "アインザ・穴掘り・メインゼルより",
-  "en": "",
+  "en": "From Einsa \"Digger\" Meinsel",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1862",
   "jp": "クエストクリア！\n「大発条のヒミツ」\nほうしゅう：１５００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Secret of the Great Clockwork\"\nReward: 1500 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A75",
   "jp": "大発条のヒミツ",
-  "en": "",
+  "en": "Secret of the Great Clockwork",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D98",
   "jp": "「トロピカファング」を６コ\nメインゼルにわたす",
-  "en": "",
+  "en": "Give 6 Tropical Fangs to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D99",
   "jp": "「トロピカファング」を\nメインゼルにわたした",
-  "en": "",
+  "en": "Gave the Tropical Fangs to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D9A",
   "jp": "大発条のヒミツ",
-  "en": "",
+  "en": "Great Clockwork secret",
   "box": "SELECT",
   "note": "step 0, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D9B",
   "jp": "おめさんに　たのみたいことがあるだよ{page}大発条で　確認したいものがあるだども\n「トロピカルバット」っちゅう\nコウモリのバケモンが　じゃまでな{page}ヤツらをシバいて　少しばかり\nへらしてほしいだよ{page}そんだな…{page}ヤツらが「トロピカファング」\nっちゅうのを　落っことすから\nシバきたおして　６コ集めてくれんかね？{page}後で　持ってきてくれたら\nちゃんと　礼をわたすだでな{page}どうだ\nたのまれてくれるだか？",
-  "en": "",
+  "en": "I got somethin' to ask of ya, friend.{page}There's a thing I wanna check at the Great Clockwork, but these bat beasts called Tropical Bats keep gettin' in my way.{page}I'd like ya to wallop 'em and thin 'em out some.{page}Let's see, now...{page}They drop things called Tropical Fangs, so could ya whup the lot of 'em and gather me 6?{page}Bring 'em to me after, and I'll see ya get a proper reward.{page}Well? Will ya do it for me?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1D9C",
   "jp": "トロピカファング入手",
-  "en": "",
+  "en": "Got Tropical Fangs",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D9D",
   "jp": "おお　今もどっただか？{page}おめさんが　がんばってくれたおかげで\nこっちは　うまくいっただよ{page}ただ…　やっぱり　なんかおかしいだな{page}大発条が　ぶっとんで　そのせいで\nアメイジアがバランバランになったって…{page}わしら　ずっと　そう聞いてただよ{page}いや　なにかが　ぶっとんだのは\nホントかも　わからねどもな{page}でも　あの大発条　バクハツしたにしちゃ\n今すぐにでも動きそうに見えただよ",
-  "en": "",
+  "en": "Oh, ya just got back?{page}Thanks to all yer hard work, things went just fine on my end.{page}Only... somethin's still not right.{page}The Great Clockwork blew sky-high, and that's what broke Amazia into itty-bitty pieces...{page}That's what we've always been told.{page}Now, it may well be true that somethin' blew up. I couldn't say.{page}But for a thing that's s'posed to have exploded, that Great Clockwork looked like it could start up any minute.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1D9E",
   "jp": "確認したいことって？",
-  "en": "",
+  "en": "What needs checking?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D9F",
   "jp": "つまり　ここの大発条が\n今どうなっとるかっちゅうことだなや{page}これまでは　バケモンが多すぎて\n近づくこともできなかっただよ{page}記録によると　ここの大発条は\nはるか昔に　そりゃあ　すさまじい\n大バクハツを　起こしたらしいだよ{page}そのしょうげきで　大陸だった\nアメイジアを　バラバラの群島にした…\nとまでいわれとるだ{page}そんで　だ～れも　それを\nうたがったことさえ　なかっただどもな{page}…うん？\nわしは　ちがうのかって…？{page}そうだなや　わしは　その話を\nいささか　あやしいと思っとるだ",
-  "en": "",
+  "en": "In a nutshell, what state the Great Clockwork here is in right now.{page}Up to now there've been too many beasts about for me to even get near it.{page}Accordin' to the records, a long, long time ago the Great Clockwork here went up in one almighty explosion.{page}They even say the blast is what broke Amazia, which used to be a continent, into a scattered bunch of islands...{page}And there ain't a soul who ever so much as doubted it.{page}...Hm? Do I see it different, ya ask...?{page}That I do. Me, I reckon there's somethin' a mite fishy about that story.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "2448",
   "jp": "大発条って？",
-  "en": "",
+  "en": "The Great Clockwork?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "2449",
   "jp": "お？　しらんでここに来ただか？{page}あれこそアメイジア文明を作った\n万能の機械だなや{page}だども　アメイジア文明を\n作っただけでなく……{page}……まあ　くわしいことは\n帰ってきてからにしてくれんだか？",
-  "en": "",
+  "en": "Huh? Ya came here without knowin' that?{page}Why, that there's the all-purpose machine that built the Amazian civilization!{page}But buildin' the Amazian civilization ain't all it did...{page}...Well, the details can wait till ya get back, can't they?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -118,14 +118,14 @@
  {
   "id": "2BB6",
   "jp": "トロピカファング？",
-  "en": "",
+  "en": "Tropical Fangs?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "2BB7",
   "jp": "ああ　遺跡にいるコウモリ\n「トロピカルバット」の\nキバだなや{page}手当たりしだい　シバいて\n「トロピカファング」を\n６コほど取ってきてくれんだか？{page}あのコウモリが　少なくなるだけで\nわしには　ものすごくありがたいだよ",
-  "en": "",
+  "en": "Yep, the fangs of them Tropical Bats, the ones livin' in the ruins.{page}Could ya wallop every one ya see and bring me back about 6 Tropical Fangs?{page}Just havin' fewer o' them bats around would be a mighty big help to me.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

@@ -2,7 +2,7 @@
  {
   "id": "1756",
   "jp": "クエストが追加されました！\n「ラ・カリー！」",
-  "en": "",
+  "en": "New quest added!\n\"La Curry!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -16,49 +16,49 @@
  {
   "id": "1758",
   "jp": "なんかよくわかんないんだけど\nフラダルおじさんが\nカリーってものを食べたいんだって\nそれらしいものをテキトーに\n見つけてきてくれる？",
-  "en": "",
+  "en": "I don't really get it myself, but Uncle Fladal says he wants to eat some stuff called curry. Just find me something that sounds about right, would you?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1759",
   "jp": "シェフ！　のミメットより",
-  "en": "",
+  "en": "From Mimet, the CHEF!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "175A",
   "jp": "クエストクリア！\n「ラ・カリー！」\nほうしゅう：１４８０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"La Curry!\"\nReward: 1480 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A54",
   "jp": "ラ・カリー！",
-  "en": "",
+  "en": "La Curry!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2015",
   "jp": "カラそうな物を探す",
-  "en": "",
+  "en": "Look for something spicy",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2016",
   "jp": "ラ・カリー",
-  "en": "",
+  "en": "La Curry",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "2017",
   "jp": "…ら！！{page}カリーよ　カリー　わかる？\n……え？　わかんないの？{page}まあ　今回ばかりは　わたしも\nよくわかんないんだけどね{page}なんか　カラいスパイスの入った\nスープらしいのよね{page}どっかで　なんか　カラいもの\n見つけてきてくれない？{page}食べるのはフラダルおじさんなんだけど\nできれば…　食べられるものにしてあげて{page}…じゃ　よろしく！",
-  "en": "",
+  "en": "...La!!{page}Curry! CURRY! You know? ...Huh? You DON'T know?{page}Well, I have to admit, this time even I don't really know.{page}It's supposed to be some kind of soup with hot spices in it.{page}Could you go and find me something spicy somewhere?{page}Uncle Fladal's the one who'll be eating it, but if you can... make it something a person CAN eat.{page}...Okay, it's all yours!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -66,35 +66,35 @@
  {
   "id": "2018",
   "jp": "スパイスについてモーム人に聞く",
-  "en": "",
+  "en": "Ask the Momes about spices",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2019",
   "jp": "ミメットにスパイスをわたす",
-  "en": "",
+  "en": "Give the spice to Mimet",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "201A",
   "jp": "ミメットにスパイスをとどけた",
-  "en": "",
+  "en": "Delivered the spice to Mimet",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "201B",
   "jp": "カラいものって？",
-  "en": "",
+  "en": "Something spicy?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "201C",
   "jp": "姉が　また　おかしなことを\nおねがいしたようで　すみません…{page}ただ　この島に　カラい植物は\n自生していなかったですよ？{page}となり島にいる　モームの人たちなら\nなにか　しってるんじゃないでしょうか？",
-  "en": "",
+  "en": "I'm so sorry. It seems my sister has asked you for something strange again...{page}However, no spicy plants grow wild on this island, you know.{page}Perhaps the Momes on the island next door might know of something?",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -102,14 +102,14 @@
  {
   "id": "201D",
   "jp": "カラいものって？",
-  "en": "",
+  "en": "Something spicy?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "201E",
   "jp": "う～ん…　わたしに\n聞かれてもこまるんだけど…{page}カラい動物なんているわけないし\n…ってことは　つまり植物でしょ？{page}リネアに聞けば\nなにかしってるんじゃない？",
-  "en": "",
+  "en": "Hmmm... It's no use asking ME, you know...{page}There's no such thing as a spicy animal, right? ...So that means it's got to be a plant, doesn't it?{page}Why don't you ask Linnea? She might know something.",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -117,14 +117,14 @@
  {
   "id": "201F",
   "jp": "カラいものある？",
-  "en": "",
+  "en": "Got anything spicy?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2020",
   "jp": "ああ　それなら\nちょうどいいのがあるよ{page}スパイスパウダーっていうんだ\nこれ　あげるよ{page}このコナで　スープをつくると\nおいしいって　きいたんだけど\n…でもね？{page}ハナがイタくなるから　コナの\nニオイは　かがないほうがいいかも{page}レイオンでゴハンつくるひとに\nちゃんと　いっといてね？",
-  "en": "",
+  "en": "Oh, if that's what you need, I have just the thing.{page}It's called Spice Powder. Here, you can have it.{page}I heard that soup made with this powder is very good. ...But, you see...{page}It makes your nose hurt, so I suppose it's better not to sniff the powder.{page}Make sure you tell the person who cooks on Leion, all right?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -132,14 +132,14 @@
  {
   "id": "2021",
   "jp": "カラい植物はないの？",
-  "en": "",
+  "en": "No spicy plants here?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "2022",
   "jp": "この島にある土は　えいようが\nありすぎて　カラい植物を\n育てるのに向いてないんです{page}ですから　もしここに\nカラい植物のタネを植えても\nあまりカラくならないと思います{page}おとなりの島なら　土も\nすこしヤセてますから　もしかしたら\nなにか　あるかもしれませんね",
-  "en": "",
+  "en": "The soil on this island is too rich in nutrients, so it isn't suited to growing spicy plants.{page}Therefore, even if you planted the seeds of a spicy plant here, I don't think it would turn out very spicy.{page}The soil on the island next door is a little poorer, so you may perhaps find something there.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 2"
@@ -147,14 +147,14 @@
  {
   "id": "2023",
   "jp": "スパイスパウダー入手",
-  "en": "",
+  "en": "Got the Spice Powder",
   "box": "SELECT",
   "note": "step 3, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "2024",
   "jp": "へえ…　スパイスパウダーか\nじゃあ　かなりカリーに近いのかもね{page}なんか　こう…　カメのすいそう\nみたいなニオイなのが気になるけど…{page}……ぷひゃッ！？{page}ハナいたくなるから　かぐなって？\nいうの　おそいよ！{page}いた　いたたた…！　なんかこれ\nハナとかじゃなくて　目がイタいよ！？{page}……ま　まあ　とりあえず\nありがとう　{FA80}{page}たすかったわ…　たぶんッ",
-  "en": "",
+  "en": "Ooh... Spice Powder, huh? Then it might be pretty close to curry.{page}It does bother me that it smells kind of like... I don't know, a turtle tank...{page}...PFWAH!?{page}\"Don't sniff it, it'll make your nose hurt\"? You could've said that SOONER!{page}Ow, owowow...! Wait, forget my nose, it's my EYES that hurt!?{page}...W-Well, anyway, thanks, {FA80}.{page}You've been a big help... Probably!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "2025",
   "jp": "スパイスパウダー？",
-  "en": "",
+  "en": "Spice Powder?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2026",
   "jp": "みなみのシマからきた\nたびのヒトに　もらったの\nすごーくカラいコナなんだって{page}でも　モームは　カラいのとか\nニオイがキツいのとか　にがてなの{page}すてるのも　しつれいだから\nどうしようか　まよってたんだけど\nちょうどよかったね？",
-  "en": "",
+  "en": "A traveler from an island in the south gave it to me. It's a very, very spicy powder, they said.{page}But we Momes don't like spicy things, or things with a strong smell.{page}It would be rude to throw it away, so I didn't know what to do with it. I suppose this worked out just right, didn't it?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 3"

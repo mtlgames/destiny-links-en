@@ -2,77 +2,77 @@
  {
   "id": "1766",
   "jp": "クエストが追加されました！\n「ふたたび　まぼろしのドラゴン」",
-  "en": "",
+  "en": "New quest added!\n\"The Phantom Dragon Returns\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1767",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1768",
   "jp": "アメイジアの南の方に\nなにやらドラゴンについての\nいいつたえがあるんだって\nくわしいことがわからないんで\n気になるの…　調べてきて！",
-  "en": "",
+  "en": "They say there's some kind of legend about a dragon down in the south of Amazia! I don't know the details, and it's bugging me... Go look into it for me!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1769",
   "jp": "動物大すき♪　ルチルより",
-  "en": "",
+  "en": "From Rutile, who loves animals!♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "176A",
   "jp": "クエストクリア！\n「ふたたび　まぼろしのドラゴン」\nほうしゅう：１８５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Phantom Dragon Returns\"\nReward: 1850 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A56",
   "jp": "ふたたび　まぼろしのドラゴン",
-  "en": "",
+  "en": "The Phantom Dragon Returns",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2059",
   "jp": "ドラゴンでんせつを調べる",
-  "en": "",
+  "en": "Look into the dragon legend",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "205A",
   "jp": "ルチルにつたえる",
-  "en": "",
+  "en": "Tell Rutile about it",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "205B",
   "jp": "ドラゴンでんせつを調べた",
-  "en": "",
+  "en": "Looked into the dragon legend",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "205C",
   "jp": "でんせつ聞いてきた",
-  "en": "",
+  "en": "I heard the legend",
   "box": "SELECT",
   "note": "step 2, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "205D",
   "jp": "……ドラゴンみたいな　女の人？{page}ううん…　それは　ちょっと\nきょうみあるけど　しょうかいは\nしてもらわなくていいかな{page}で…　その「でんせつのドラゴン」は\nようするに　あらわれたとしても\nヒトのかたちなのね？{page}じゃあ　あんまり　きょうみないから\n{FA80}に　まかせるわ{page}がんばって　アメイジアのモンスターを\nみんな　やっつけられるようになってね♪",
-  "en": "",
+  "en": "...A woman who's like a dragon?{page}Ummm... I'm a little bit curious, but no, you don't have to introduce us.{page}So... this \"dragon of legend,\" even if it does show up, it's basically shaped like a person?{page}Then I'm not all that interested, so I'll leave it to you, {FA80}!{page}Keep at it till you can beat every last monster in Amazia, okay?♪",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 2"
@@ -80,14 +80,14 @@
  {
   "id": "205E",
   "jp": "ドラゴンでんせつ",
-  "en": "",
+  "en": "The dragon legend",
   "box": "SELECT",
   "note": "step 0, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "205F",
   "jp": "前にいっぺん調べてもらった\nドラゴンの話なんだけどね{page}あらためて調べてみたら\nアメイジアの南で　いいつたえが\nあるって話を聞いたの！{page}でも　それがどんなものかって\nトコまでは　わからないのよね{page}おねがい　それを\n調べてきてくれない？",
-  "en": "",
+  "en": "So, you know that dragon story I had you look into once before?{page}Well, I did some more digging, and I heard there's a legend about it down in the south of Amazia!{page}But I haven't found out what sort of legend it is.{page}Pleeease? Could you go look into it for me?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 0"
@@ -95,14 +95,14 @@
  {
   "id": "2060",
   "jp": "でんせつが聞きたい！",
-  "en": "",
+  "en": "Tell me the legend!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "2061",
   "jp": "ドラゴンについての　いいつたえか\n聞いたことはあるが　それほど\n楽しいものでもないぞ{page}アメイジアで　もっとも強い生き物を\nのこらず　たたきのめすほどの\n力を持った者が　あらわれたとき…{page}そいつの前に　ドラゴンが\n「さいごの剣士」として\nすがたを見せるのだそうだ{page}ニクを食らって　血をすすり\nその強き力を　手に入れるためだ…\nとかな　つまらんタワゴトだよ{page}少なくとも　おれは　ドラゴンなんて\nどんなすがたであれ　見たことはないし\n見たという話も聞いたことがないな{page}だいいち　剣士のすがたをしていたら\nドラゴンかどうかなんてわからんだろうに{page}ドラゴン風のモンスターとか\nドラゴンっぽい　ケダモノとか\nドラゴンみたいな女なら　しってるぞ{page}…なんなら　そっちを\nしょうかいしてやろうか？",
-  "en": "",
+  "en": "The legend of the dragon? I've heard it, but it's hardly entertaining.{page}When someone appears with the power to strike down every last one of the strongest creatures in Amazia...{page}...a dragon is said to show itself before them, in the form of \"the Last Swordsman.\"{page}It comes to devour their flesh, drink their blood, and take that mighty power for its own... And so forth. Drivel.{page}I, at least, have never seen a dragon in any form whatsoever. Nor have I heard of anyone who has.{page}Besides, if it looked like a swordsman, how would you know it was a dragon in the first place?{page}Monsters that resemble dragons, beasts that are rather dragonish, a woman who is just like a dragon... Those I do know.{page}...Shall I introduce you to one of those instead?",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "2062",
   "jp": "どこで聞く？",
-  "en": "",
+  "en": "Where should I ask?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "2063",
   "jp": "そりゃ南の方の　そういう話を\nいっぱい　しってそうな人が\nいるところじゃないの？{page}ふつうは　おじいちゃんとか\nくわしそうだけどね\nおじいちゃんとか　しらない？",
-  "en": "",
+  "en": "Well, down south, obviously! Wherever there's somebody who might know loads of stories like that, right?{page}Usually it's grandpas who know about that stuff. Do you know any grandpas or anything?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "20E1",
   "jp": "でんせつが聞きたい！",
-  "en": "",
+  "en": "Tell me the legend!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "20E2",
   "jp": "……しらん{page}そういうくだらん話は\nマルにでも聞け",
-  "en": "",
+  "en": "...Don't know.{page}Take that drivel to Mahl.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"

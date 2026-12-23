@@ -2,84 +2,84 @@
  {
   "id": "1936",
   "jp": "クエストが追加されました！\n「手回し車とモスマン」",
-  "en": "",
+  "en": "New quest added!\n\"The Mothmen and the Hand Crank\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1937",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1938",
   "jp": "おれたちが１０年かけて作り上げた\nこの「手回し式大発条作動機」なんだがな\nめちゃくちゃカタくてビクともしないんだよ\nだれか「おまえの他に」手ぇかしてくれる\nような男手を探してきてくれねえかな？",
-  "en": "",
+  "en": "It took us 10 years to build this hand-cranked Great Clockwork starter. But it's so damn stiff, it won't budge an inch! Can ya find us some guy, \"somebody besides you\", who'll lend us a hand?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1939",
   "jp": "マッチョなキオチョラより",
-  "en": "",
+  "en": "From Chiocciola the Muscleman",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "193A",
   "jp": "クエストクリア！\n「手回し車とモスマン」\nほうしゅう：３１１０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Mothmen and the Hand Crank\"\nReward: 3110 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A90",
   "jp": "手回し車とモスマン",
-  "en": "",
+  "en": "The Mothmen and the Hand Crank",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F2C",
   "jp": "大発条のネジまきを\n助けてくれそうな人を探す",
-  "en": "",
+  "en": "Find someone to help wind up the Great Clockwork",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F2D",
   "jp": "リベリューに話を聞く",
-  "en": "",
+  "en": "Hear what Libellu has to say",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F2E",
   "jp": "キオチョラをなぐさめる",
-  "en": "",
+  "en": "Comfort Chiocciola",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F2F",
   "jp": "モスマンの夢をコワした",
-  "en": "",
+  "en": "Shattered the Mothmen's dream",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1F30",
   "jp": "ハツジョーまき",
-  "en": "",
+  "en": "Winding the Klokwurk",
   "box": "SELECT",
   "note": "step 0, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F31",
   "jp": "おれたちが１０年かけて作り上げた\nこの「手回し式大発条作動機」\nなんだけどな{page}めちゃくちゃカタくて　ビクともしねえんだ\nだれか　手ぇかしてくれるようなヤツを\n探してきてくれねえかな？{page}…そりゃつまり　「おまえの他に」\nってことだけどよ{page}できれば　男の方がいいな\nわかくてイキがよくて　チカラの\nありそうなの　見っけてきてくれ",
-  "en": "",
+  "en": "It took us 10 years to build this thing, y'know. Our hand-cranked Great Clockwork starter.{page}But it's so damn stiff, it won't budge an inch! Can't ya go and find us somebody who'll lend a hand?{page}...And, uh, by that I mean \"somebody besides you\", y'know?{page}A guy'd be best, if ya can. Find us one who's young and lively and looks like he's got some muscle on him.",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 0"
@@ -87,14 +87,14 @@
  {
   "id": "1F32",
   "jp": "男手探してるんだけど",
-  "en": "",
+  "en": "I need a strong man...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "1F33",
   "jp": "…それを　あたしに聞いてどうすんだい{page}だいたい　キオチョラのいうことだろ？\n話半分に聞いといた方がいいよ{page}…あいつは　年がら年中\nおかしなことを考えちゃあ\nいろんなモンを引っかき回してるんだ{page}そんなヤツらのメンツが足りないからって\n真人間を　まきこまないでおくれよ？{page}せめて　リベリューにしときな",
-  "en": "",
+  "en": "...And what good is it asking ME that, sweetie?{page}Besides, this is one of Chiocciola's ideas, isn't it? Best to believe only half of what he tells you.{page}...All year round, he's thinking up something peculiar and turning everything upside down.{page}Just because that lot are short of hands, don't you go dragging decent folk into it, now.{page}If you must, make it Libellu.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -102,14 +102,14 @@
  {
   "id": "1F34",
   "jp": "男手探してるんだけど",
-  "en": "",
+  "en": "I need a strong man...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F35",
   "jp": "しってるよ！{page}っていうか　おれが　たのんでんだろ？{page}せめてモスマンの村で探してくれよ",
-  "en": "",
+  "en": "I know that!{page}I mean, I'm the one who asked ya, ain't I?{page}Least ya can do is go look in Mothman Village, dammit!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 1"
@@ -117,14 +117,14 @@
  {
   "id": "1F36",
   "jp": "力をかりたいんだけど",
-  "en": "",
+  "en": "Lend us your strength",
   "box": "SELECT",
   "note": "step 2, choice when talking to つわものリベリュー"
  },
  {
   "id": "1F37",
   "jp": "かすのはいいが　なんのためだ？{page}…手回し機械で大発条を動かす？{page}なんだ　あいつら　まだそんな\nムダなことしてたのか{page}まあ　気持ちとしては\nわからんではないんだが…{page}……うむ　わかった{page}とにかく　わしがキオチョラと\n話してみようじゃないか\n{FA80}は　後で…{page}…そうだな　あいつを\nなぐさめてやってくれ",
-  "en": "",
+  "en": "I don't mind lending it, but what for?{page}...To start the Great Clockwork with a hand-cranked machine?{page}Good grief. Are those two still wasting their time on that?{page}Well, it's not that I don't understand how they feel...{page}...Hmm. Very well.{page}Suppose I have a talk with Chiocciola, then. And you, {FA80}, afterwards...{page}...Yes. Go and comfort the fellow, would you?",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 2"
@@ -132,14 +132,14 @@
  {
   "id": "1F38",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 3, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F39",
   "jp": "だ…　だいじょうぶだよ{page}こんなの　ぜんッぜん…\nたいしたことじゃねえさ{page}ただ　１０年かけて作った　おれたちの\n「手回し式大発条作動機」が\nたんなるムダだって　わかっただけでな{page}……ぐぐぐッ{page}まあ　おれも自分が　アニキみたいに\nなれるとは思わなかったけどよ{page}…気合いだけじゃ　どうにもならねえ\nことって　あるんだなあ…",
-  "en": "",
+  "en": "I-I'm fine, dammit!{page}This ain't... This is no big deal... No big deal at all!{page}It's just, that hand-cranked Great Clockwork starter we spent 10 years on... Turns out it was all for nothin', that's all.{page}...Hnnngh!{page}Well, it's not like I ever figured I could be like my big brother, y'know...{page}...Guess there's some things guts alone just can't fix, y'know...",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 3"
@@ -147,14 +147,14 @@
  {
   "id": "1F3A",
   "jp": "……ムダ？",
-  "en": "",
+  "en": "...For nothing?",
   "box": "SELECT",
   "note": "step 3, choice when talking to つわものリベリュー"
  },
  {
   "id": "1F3B",
   "jp": "ムダに決まってるだろう？{page}手回し機械をつないだくらいで\n大発条は動いたりしない{page}もし発条が回ったところで\nそれは動いたのではなく　ただ\n「手の力で」　回ったというだけだ{page}大発条を動かそうとしているのは\nその動力を使いたいためであって…{page}手で動かすくらいなら\n大発条はいらないじゃないか",
-  "en": "",
+  "en": "Of course it's for nothing.{page}You won't start the Great Clockwork just by hooking a hand crank up to it.{page}Even if the clockwork did go round, that wouldn't mean it had started. It would only be turning \"by hand\".{page}The reason to start the Great Clockwork is to use the power it makes...{page}If you're going to turn it by hand, you don't need a Great Clockwork at all, do you?",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "297A",
   "jp": "男手探してるんだけど",
-  "en": "",
+  "en": "I need a strong man...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのマジョリノ"
  },
  {
   "id": "297B",
   "jp": "おれかよ！？{page}ここにいるんだから\nさいしょから数に入ってるだろ？{page}それにな　おれは\nただの「男」じゃねえよ{page}「男の中の男」だぜ！？\nいぇっふ～ッ♪",
-  "en": "",
+  "en": "Who, me!?{page}I'm standin' right here, so I've been counted in from the start, right?{page}And listen, I ain't just any old \"man\"!{page}I'm a MAN among men! Yee-hoo!♪",
   "speaker": "ネジ回しのマジョリノ",
   "box": "TALK",
   "note": "step 1"
@@ -177,14 +177,14 @@
  {
   "id": "297C",
   "jp": "リベリュー？",
-  "en": "",
+  "en": "Libellu?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "297D",
   "jp": "モスマンだってのに　武器をふり回して\nよろこんでたようなヤツだよ？{page}キオチョラと同じようなモンさ{page}おまけに　わかいころ　大発条について\nいろいろ調べてたハズだからね{page}…おにあいじゃないか",
-  "en": "",
+  "en": "He's a Mothman, and yet he used to be happy as anything swinging a weapon about, you know?{page}He's no different from Chiocciola.{page}And what's more, if I remember rightly, he looked into all sorts of things about the Great Clockwork when he was young.{page}...Well, now. Aren't they just made for each other?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -192,14 +192,14 @@
  {
   "id": "297E",
   "jp": "男手探してるんだけど",
-  "en": "",
+  "en": "I need a strong man...",
   "box": "SELECT",
   "note": "step 1, choice when talking to どろんこフォルミカ"
  },
  {
   "id": "297F",
   "jp": "いや　ムリ{page}それだけは　ムリ{page}というか　イヤ\nぼくを数に入れないで",
-  "en": "",
+  "en": "Uh, no. Can't.{page}Anything but that. I just can't.{page}Or, well, I don't want to. Don't count me in.",
   "speaker": "どろんこフォルミカ",
   "box": "TALK",
   "note": "step 1"
@@ -207,14 +207,14 @@
  {
   "id": "2980",
   "jp": "男手探してるんだけど",
-  "en": "",
+  "en": "I need a strong man...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "2981",
   "jp": "うせろ　虫ケラ！！",
-  "en": "",
+  "en": "Get lost, bug!!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"

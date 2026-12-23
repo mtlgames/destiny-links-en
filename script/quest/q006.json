@@ -2,28 +2,28 @@
  {
   "id": "1203",
   "jp": "スパイを調べろ！",
-  "en": "",
+  "en": "Investigate the Spy!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1242",
   "jp": "あやしいヤツを調べる",
-  "en": "",
+  "en": "Look into suspicious characters",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1243",
   "jp": "スパイを調べろ",
-  "en": "",
+  "en": "Investigate the spy",
   "box": "SELECT",
   "note": "step 0, choice when talking to チェメント村長"
  },
  {
   "id": "1244",
   "jp": "なあ…　さいきん　この島に\n王国から送りこまれたスパイが\nいるらしいって話は　聞いたか？{page}ほら　人がふえてきてるしさ\n中には　やたらと調べ回るヤツが\nいたりするんだよ{page}えらい　いろんなとこに行きたがったり\nみょうに　こまごまと集めてたりな{page}それに　ほら　フラダル卿って\nなんかウラで　いろいろやってそうだろ？{page}スパイが　どんなヤツなのかまでは\nしらないんだけどな{page}あやしいヤツがいないか　ちょっと\nみんなに聞いてみてくれないか？",
-  "en": "",
+  "en": "Say... Have you heard the talk about a spy on this island? Sent by the Kingdom, they say.{page}We're getting more and more people here, see, and some of 'em go around poking their noses into everything.{page}They wanna go to all kinds of places, or they collect every weird little thing.{page}And, well, you know Lord Fladal. Doesn't he seem like he's up to all sorts behind the scenes?{page}What kind of person this spy is, though, I've got no idea.{page}Could you ask around a bit and see if there's anybody suspicious?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 0"
@@ -31,21 +31,21 @@
  {
   "id": "1245",
   "jp": "スパイをつきとめる",
-  "en": "",
+  "en": "Track down the spy",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1246",
   "jp": "後ろ暗いところは？",
-  "en": "",
+  "en": "Anything to hide?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1247",
   "jp": "スパイが　わしを調べとるだと？\nバカなことをいわんでくれ\nわしは調べられてこまるようなことは…{page}……あるな{page}いやあ…　あるある\nけっこういっぱいあるわい\nこれはマズいぞ　{FA80}{page}ここで本国にタレこまれて\n調査が中止にでもなったら\nつぎこんだもんが　まるゾンじゃ{page}よし！　消そうじゃないか\nキレイさっぱり消してしまえば\nなにもかもマルくおさまる！{page}ではキミは　そのスパイとやらを\nしばらく足止めしといてくれ！{page}わしはその間に　いろいろと\n消すじゅんびをしとくからな",
-  "en": "",
+  "en": "A spy, investigating me? Don't talk such rot! I've nothing whatsoever that I'd mind being investi...{page}...Oh. I have.{page}Ohhh dear... I have, I have. Quite a lot of it, in fact! This is bad, {FA80}!{page}If somebody tattles to them back home and the survey is called off, everything I've sunk into it goes down the drain!{page}Right! Then we erase! Wipe it all out, nice and clean, and our troubles are over!{page}Now, my dear friend, you keep this spy fellow busy for a while!{page}Meanwhile, I'll be getting everything ready for the erasing.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -53,14 +53,14 @@
  {
   "id": "1248",
   "jp": "スパイってしってる？",
-  "en": "",
+  "en": "Know about a spy?",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "1249",
   "jp": "スパイ…　ですか？\nいえ　思い当たるようなことは\nなにも　ありませんが…{page}うたがう理由はともかく　本国は\n今こんな島にスパイを送りこむほどの\nヒマも予算も　ないと思いますよ{page}気になるようでしたら　フラダル卿\n本人に　聞いてみてはいかがですか？",
-  "en": "",
+  "en": "A spy...? No, I'm afraid nothing at all comes to mind...{page}Whatever your reasons for suspecting one, I doubt they have the time or the budget back home to send a spy to an island like this.{page}If it bothers you, why not ask Lord Fladal himself?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -68,14 +68,14 @@
  {
   "id": "124A",
   "jp": "スパイってだれ？",
-  "en": "",
+  "en": "Who's the spy?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "124B",
   "jp": "スパイがだれかってことは\nええと…　やっぱり　どこか\nあやしいトコがあるヤツだよな{page}アメイジアに来ようって人間なら\nなんか用があるハズだよな？{page}でも　スパイはそんなに\nいそがしくしてたら調べられないだろ？{page}だから　探検家とか傭兵ではない\n学者や研究者でもない\nスタッフでもない…{page}そういうヤツを\n見つければいいんじゃないのか？",
-  "en": "",
+  "en": "Who the spy is? Well, lemme see... It's gotta be somebody with something fishy about 'em, right?{page}Anybody who bothers to come to Amazia oughta have some business here, yeah?{page}But a spy can't go snooping if he's that busy, can he?{page}So it's not an explorer or a mercenary, not a scholar or a researcher, not one of the staff...{page}Just find somebody like that and you've got him, don't you think?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -83,21 +83,21 @@
  {
   "id": "1250",
   "jp": "フラダルに消すのを止めてもらう",
-  "en": "",
+  "en": "Get Fladal to call off the erasing",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1251",
   "jp": "スパイ発見",
-  "en": "",
+  "en": "I found the spy",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "1252",
   "jp": "あやしいヤツは　見つかったか？{page}そうか　もう見つかったのか\nすごいな　{FA80}！{page}仕事もしないで　昼間っから\nプラプラしてる中年男？\nじゃあ　そいつがスパイだぞ　きっと{page}スパイじゃないにしても　そんなの\nぜったいマトモなヤツじゃねえよ{page}そうそう　おれとかな……{page}……ってオイ　ちょっと待て！{page}フラダル卿が　消すじゅんびをしてる？\nえ？　なにを？{page}……おれを消す！？{page}まままま待て　落ちつけ　早まるな！\nいや　{FA80}\nそんな話聞いたら　フラダル卿を止めろよ！",
-  "en": "",
+  "en": "Find anybody suspicious?{page}What, you found him already? You're something else, {FA80}!{page}A middle-aged guy who doesn't work and loafs around in broad daylight? Then that's your spy, I betcha!{page}And even if he's not a spy, a guy like that has gotta be a real no-good, I'm tellin' ya.{page}Yeah, yeah, like me, for instance...{page}...HEY! Hold on a minute!{page}Lord Fladal's getting ready to do some erasing? Huh? Erase what?{page}...Erase ME!?{page}W-w-w-wait! Calm down! Let's not be hasty! I mean, {FA80}, if you hear a thing like that, STOP him!",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"
@@ -105,21 +105,21 @@
  {
   "id": "1255",
   "jp": "チェメントにつたえる",
-  "en": "",
+  "en": "Tell Chemento",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1256",
   "jp": "消すのはやめて",
-  "en": "",
+  "en": "Don't erase him!",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "1257",
   "jp": "なに？　スパイを消すのはやめてほしい？\nなにを言っておるんじゃ{page}わしが消したのは　見られちゃマズい\nいろんな　しょうこ品のほうじゃわい\nさっき　やっと消したとこだが…{page}紙クズの山をひっくりかえしとったら\nそこからチェメントくんの\n手書きカードが出てきたぞ？{page}「あなたのヒミツをにぎっている！」\nかなんか書いとったが\n本人の字　そのまんまでなあ…{page}チェメントくんも\nそうとうヒマなんじゃな{page}こんど　他の島に調査隊を\n向かわせるときにでも　かれも\n傭兵に　もどってもらうとするかな",
-  "en": "",
+  "en": "What? You don't want me to erase the spy? What on earth are you talking about?{page}What I erased was all sorts of evidence that mustn't be seen! I only just finished erasing it...{page}But when I turned over the mountain of waste paper, out came a card in Chemento-kun's own handwriting, eh?{page}\"I know your secret!\" or something of the sort, it said, and he hadn't even disguised his writing...{page}Chemento-kun must have a dreadful amount of time on his hands.{page}Next time I send a survey party to another island, perhaps I'll have him go back to being a mercenary, too.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -127,21 +127,21 @@
  {
   "id": "1258",
   "jp": "スパイを調査した",
-  "en": "",
+  "en": "Investigated the spy",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "1259",
   "jp": "傭兵ふっきだそうです",
-  "en": "",
+  "en": "Mercenary again, I hear",
   "box": "SELECT",
   "note": "step 4, choice when talking to チェメント村長"
  },
  {
   "id": "125A",
   "jp": "……え？　なんで！？{page}おれは　スパイじゃないって…\nん？その事じゃなくて…？{page}……！\nカードのイタズラがバレた！？{page}ええええ～ッ！\nほんの　ちょっとした\nわるふざけだったんだってば{page}む　むむむむ　ムリだって傭兵なんて！\nこの島のモンスターなんて\nとても　おれには…{page}……他の島？\nそれは　もっとムリだろ！",
-  "en": "",
+  "en": "...Huh? How come!?{page}I told you, I'm not the spy... Hm? It's not about that...?{page}...! He found out about my prank with the card!?{page}Whaaaat!? It was just a teeny little joke, I'm tellin' ya!{page}N-n-n-no way, not a mercenary! The monsters on this island are way too much for me...{page}...Another island? That's even MORE impossible!",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 4"
@@ -149,49 +149,49 @@
  {
   "id": "1297",
   "jp": "クエストが追加されました！\n「スパイを調べろ！」",
-  "en": "",
+  "en": "New quest added!\n\"Investigate the Spy!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1298",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1299",
   "jp": "さいきんこの島に　本国からの\nスパイが送りこまれたらしいぞ\nどうもフラダル卿について\n調べてるようだが…\nだれがスパイか調べてくれんか？",
-  "en": "",
+  "en": "Word is, a spy from back home was sent to this island lately. Seems to be looking into Lord Fladal... Could you find out who the spy is?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "129A",
   "jp": "村長チェメントより",
-  "en": "",
+  "en": "From Mayor Chemento",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "12AB",
   "jp": "クエストクリア！\n「スパイを調べろ！」\nほうしゅう：１０５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Investigate the Spy!\"\nReward: 1050 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "12FC",
   "jp": "スパイってだれ？",
-  "en": "",
+  "en": "Who's the spy?",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "12FD",
   "jp": "だれかは　しらんわい\nそれは　キミが調べてくれ{page}こんなせまい島じゃ　みんなに\n聞いて回れば　だれかわかるだろう？{page}やり方はまかせるんでな\nとりあえず　おさえといてくれんか\nあとは　わしがやるんでな",
-  "en": "",
+  "en": "I haven't the foggiest who it is! That's for you to find out.{page}On a tiny island like this, you need only ask around and you'll soon know who it is, eh?{page}How you do it is up to you, but keep the fellow pinned down for now, would you? I'll see to the rest.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -199,14 +199,14 @@
  {
   "id": "12FE",
   "jp": "……スパイ？",
-  "en": "",
+  "en": "...A spy?",
   "box": "SELECT",
   "note": "step 3, choice when talking to チェメント村長"
  },
  {
   "id": "12FF",
   "jp": "……たのむ　おねがい\n止めて来てください…{page}おれはスパイじゃないです…",
-  "en": "",
+  "en": "...Please. I'm beggin' you. Please go and stop him...{page}I'm not a spy, honest I'm not...",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 3"
@@ -214,14 +214,14 @@
  {
   "id": "1300",
   "jp": "傭兵？",
-  "en": "",
+  "en": "A mercenary?",
   "box": "SELECT",
   "note": "step 4, choice when talking to フラダル卿"
  },
  {
   "id": "1301",
   "jp": "チェメントくんは　もと傭兵じゃ\nしらんかったか？{page}ここに来てすぐ　ネズミにカジられて\nなきながら　インタイしたんだが…{page}今は人手がないんで　ヒマそうなら\nもういちど　きたえてやろうではないか{page}ちなみに　パーリエ先生も\n傭兵をやっとったが　あの人は\nビックリするくらい　強かったぞ？",
-  "en": "",
+  "en": "Chemento-kun used to be a mercenary. Didn't you know, eh?{page}Right after he got here, he was bitten by a rat and retired in tears...{page}We're short of hands at the moment, so if he's idle, let's whip him back into shape, I say!{page}Incidentally, Pearlie-sensei was a mercenary as well, and SHE was astonishingly strong, by my beard!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 4"
@@ -229,14 +229,14 @@
  {
   "id": "2D92",
   "jp": "スパイってだれ？",
-  "en": "",
+  "en": "Who's the spy?",
   "box": "SELECT",
   "note": "step 2, choice when talking to パーリエ先生"
  },
  {
   "id": "2D93",
   "jp": "スパイ…　ですか？{page}あいにく　しりあいに　そういう人は\nいませんけれども…{page}あら？{page}そういえば　思い出しましたけど\nチェメントさんは　昔からずっと\nスパイか探検家になりたかったそうですね{page}いまからでも　やってみたら\nいいと思うんですけれども…",
-  "en": "",
+  "en": "A spy...?{page}I'm afraid I don't know anyone like that...{page}Oh?{page}Now that you mention it, I've just remembered. I hear Chemento-san has always wanted to be a spy or an explorer.{page}I do think it would be nice if he gave it a try, even now...",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 2"
@@ -244,14 +244,14 @@
  {
   "id": "2D94",
   "jp": "スパイってだれ？",
-  "en": "",
+  "en": "Who's the spy?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこマルテン"
  },
  {
   "id": "2D95",
   "jp": "スパイって　わかんないけど\nそれ　だれのこと調べてるの？{page}…ああ　フラダル卿？{page}じゃあ…　村長かな{page}あの人　フラダル卿と　すっごく\nビミョーな　かんけいでしょ？{page}ヘコヘコしながら　なんか\nあんまりよく思ってなさそうだし…\nだから　ぼくはチェメント村長だと思うな！{page}…なんにも　コンキョはないんだけどね？",
-  "en": "",
+  "en": "I don't really get spies, but, um, who's this one spying on?{page}...Oh, Lord Fladal?{page}Then... maybe the Mayor?{page}Him and Lord Fladal are all kinda funny with each other, you know?{page}He's always bowing to him, but I guess he doesn't really like him much... So I think it's Mayor Chemento!{page}...I don't have any proof or anything, though.",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 2"
@@ -259,14 +259,14 @@
  {
   "id": "2D96",
   "jp": "スパイってだれ？",
-  "en": "",
+  "en": "Who's the spy?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "2D97",
   "jp": "しらないけど　あやしくて　ヒマそうで\nコソコソしてる人っていったら…{page}まちがいなく　チェメント村長よね？{page}だって　村ないのに村長って\nそれだけで　あやしすぎだし",
-  "en": "",
+  "en": "I don't know, but if you mean somebody shady who's got time to kill and is always sneaking around...{page}It's got to be Mayor Chemento, right?{page}I mean, he's a mayor and there's no town! That alone is way too shady!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"

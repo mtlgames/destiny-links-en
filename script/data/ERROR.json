@@ -2,31 +2,31 @@
  {
   "id": "2A1E",
   "jp": "データを読めませんでした\nでんげんを切って\nＤＳカードをさし直してください",
-  "en": "",
+  "en": "The data could not be read. Turn the power off and reinsert the DS Card.",
   "box": "ERROR"
  },
  {
   "id": "2A1F",
   "jp": "つうしんエラーです\nでんげんを切ってやりなおしてください",
-  "en": "",
+  "en": "A communication error has occurred. Turn the power off and try again.",
   "box": "ERROR"
  },
  {
   "id": "2A20",
   "jp": "エラーが発生したため\nＷｉ－Ｆｉコネクションの\nきのうを使用できません\nでんげんを切って　やり直してください",
-  "en": "",
+  "en": "An error has occurred, so the Wi-Fi Connection features can't be used. Turn the power off and try again.",
   "box": "ERROR"
  },
  {
   "id": "2A2A",
   "jp": "エラーコード",
-  "en": "",
+  "en": "Error code",
   "box": "ERROR"
  },
  {
   "id": "2CF9",
   "jp": "データを書けませんでした\nでんげんを切って\nＤＳカードをさし直してください",
-  "en": "",
+  "en": "The data could not be written. Turn the power off and reinsert the DS Card.",
   "box": "ERROR"
  }
 ]

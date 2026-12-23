@@ -2,70 +2,70 @@
  {
   "id": "1836",
   "jp": "クエストが追加されました！\n「手紙をとどけて」",
-  "en": "",
+  "en": "New quest added!\n\"Deliver My Letter\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1837",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1838",
   "jp": "これからキミが南の島ステノンに\n向かうことがあったら…\nおれのかわいい妹に　手紙を\nとどけてもらえないだろうか？\nきっと　会いたがっていると思うんだ",
-  "en": "",
+  "en": "If your travels should ever take you to Stenon, that island in the south... would you deliver a letter to my sweet little sister? I'm sure she's longing to see me.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1839",
   "jp": "ステラーのいそうろう　ゼッカより",
-  "en": "",
+  "en": "From Zecca, the Steller's freeloader",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "183A",
   "jp": "クエストクリア！\n「手紙をとどけて」\nほうしゅう：１２８０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Deliver My Letter\"\nReward: 1280 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A70",
   "jp": "手紙をとどけて",
-  "en": "",
+  "en": "Deliver My Letter",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D35",
   "jp": "ステノン島のファルファラに\n手紙をとどける",
-  "en": "",
+  "en": "Deliver the letter to Farfalla on Stenon Island",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D36",
   "jp": "ファルファラに\nゼッカの手紙をとどけた",
-  "en": "",
+  "en": "Delivered Zecca's Letter to Farfalla",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D37",
   "jp": "ステラーからの手紙",
-  "en": "",
+  "en": "A letter from a Steller",
   "box": "SELECT",
   "note": "step 0, choice when talking to のほほんゼッカ"
  },
  {
   "id": "1D38",
   "jp": "なあ　{FA80}{page}これから　南に向かうんなら\nたのみがあるんだけどな{page}もしステノンていう島に行くことがあれば\n妹に手紙をとどけてほしいんだ{page}話せば長くなるんだけど…\n聞きたいか？　そうか　そうだろうな{page}おれは　ある日とつぜん思い立って\n目の前にあった小船にとび乗り…{page}なにもかもをすてて　北へと旅立ったのさ{page}…いや　それで終わりなんだけどね{page}それで　ふるさとのみんなに\nキチンと　おわかれできなかった{page}それだけが　心のこりだったんだよ{page}妹に会ったら　おれが元気で\nくらしてると　つたえてくれないか",
-  "en": "",
+  "en": "Say, {FA80}...{page}If you're heading south from here, there's something you could do for me.{page}If you ever find yourself on an island called Stenon, I'd like you to deliver a letter to my little sister.{page}It's a long story... Want to hear it? You do? Yeah, I figured you would.{page}One day, out of the blue, I made up my mind. I leapt into a small boat that lay before my eyes...{page}...and I cast everything aside, and set off for the north.{page}...Er, no, that's it. That's the whole story.{page}So I never got to say a proper goodbye to everyone back home.{page}That's the one regret that still weighs on my heart.{page}If you see my sister, would you tell her I'm alive and well?",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1D39",
   "jp": "兄さんからの手紙です",
-  "en": "",
+  "en": "It's from big brother",
   "box": "SELECT",
   "note": "step 1, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1D3A",
   "jp": "……なにコレ？{page}「おれは　スてらーだ　シんでないぞ\nいつか　いろいろもって　アいにいく\nまってろ　ふあるふあら」{page}…なんなのよ　「ふあるふあら」って{page}こんな手紙　よこすような\nコドモのしりあい　いたかしら？{page}え…？　兄さんからって…　ウソでしょ？{page}……これ書いたの　大人なの！？{page}へえ…　かわいそうだけど　アンタの\nアニキって…　そ～うとうのバカみたいね？{page}まあ…　いいわ　わかった\nなによ　わかったってば！{page}つまりこのステラーって　アホからの\nちょうせんじょう　ってワケでしょ？{page}アンタの　バカアニキにつたえなさい{page}わたしは　にげも　隠れもしないから\nなんでも持って　かかってこいってね！{page}ちがう？　なにがちがうのよ{page}ああ…　もう　うるさい！\n用がすんだら　どっか行って！",
-  "en": "",
+  "en": "...What's THIS?{page}\"i aM STelleR. i aiNt deD yEt. sOMe daY i cOMe foR yOu wiTh aLL kiNdsa sTuff. jUSt yoU wAit, FalFalfa\"{page}...What the heck is a \"FalFalfa\"!?{page}Do I even KNOW any little kids who'd send me a letter like this?{page}Huh...? From big brother...? You're kidding, right?{page}...A GROWN-UP wrote this!?{page}Wow... I hate to break it to you, but that brother of yours... He must be a REAL idiot, huh?{page}Well... fine. I get it. What? I said I GET it!{page}So this is a challenge from some moron called Steller, right?{page}Then you go and tell that idiot brother of yours something from me!{page}I won't run and I won't hide, so he can bring whatever he likes and COME AND GET ME!{page}I've got it wrong? What do you mean, I've got it wrong!?{page}Argh... Oh, shut UP already! If you're done here, then go away!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1D3B",
   "jp": "…妹？",
-  "en": "",
+  "en": "...Your sister?",
   "box": "SELECT",
   "note": "step 1, choice when talking to のほほんゼッカ"
  },
  {
   "id": "1D3C",
   "jp": "ああ　とっても兄思いの\nかわいい妹なんだよ{page}やさしくて　たよりになる\n兄が　いなくなってから…{page}かのじょは　きっと毎日\nなきながら　くらしていただろうな{page}でも　強い子だから　今ごろ立ち直って\nけなげに生きているはずだ",
-  "en": "",
+  "en": "Yeah. She's a sweet little sister, and she just adores her big brother.{page}Ever since her kind, dependable brother went away...{page}...she must have spent every single day in tears.{page}But she's a strong girl. By now, I'm sure she's back on her feet, putting on a brave face.",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 1"

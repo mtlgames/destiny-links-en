@@ -2,77 +2,77 @@
  {
   "id": "1986",
   "jp": "クエストが追加されました！\n「みどりのひとから」",
-  "en": "",
+  "en": "New quest added!\n\"From the Green People\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1987",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1988",
   "jp": "ファフネの村にいる長老に\n「ぞうふく石」をわたしてほしいんだよ\nあまり楽しい使いにはならないと思うが\nたのめるかね？",
-  "en": "",
+  "en": "I would like you to take an Amplifier Stone to the elder in Fafne Village. I don't think it will be a very pleasant errand, but may I ask it of you?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1989",
   "jp": "プランタの長老コーリニより",
-  "en": "",
+  "en": "From Korni, Elder of the Planta",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "198A",
   "jp": "クエストクリア！\n「みどりのひとから」\nほうしゅう：６０８０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"From the Green People\"\nReward: 6080 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A9A",
   "jp": "みどりのひとから",
-  "en": "",
+  "en": "From the Green People",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FD4",
   "jp": "ファフネ人にぞうふく石をわたす",
-  "en": "",
+  "en": "Give the Amplifier Stone to the Fafne",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1FD5",
   "jp": "コーリニにほうこくする",
-  "en": "",
+  "en": "Report to Korni",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1FD6",
   "jp": "ファフネ人にぞうふく石をわたした",
-  "en": "",
+  "en": "Gave the Amplifier Stone to the Fafne",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1FD7",
   "jp": "ふるえる石",
-  "en": "",
+  "en": "The Trembling Stone",
   "box": "SELECT",
   "note": "step 0, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "1FD8",
   "jp": "たしかキミは　ファフネの村を\n通って来たんだったな{page}すまないが　そこの長老に\nわたしてほしいものがあるんだよ{page}あまり楽しい使いには\nならないと思うが　たのめるかね？",
-  "en": "",
+  "en": "You came by way of Fafne Village, if I remember rightly.{page}I'm sorry to trouble you, but there is something I would like you to give to the elder there.{page}I don't think it will be a very pleasant errand, but may I ask it of you?",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1FD9",
   "jp": "ぞうふく石おとどけ",
-  "en": "",
+  "en": "Amplifier Stone for you",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "1FDA",
   "jp": "……ふむ　しかたがないな\nここは　おれが　いったんあずかろう{page}プランタの長老につたえてくれ\nたしかに受け取ったが…{page}どうするかは\nわれわれ自身で決めるとな",
-  "en": "",
+  "en": "...Hm. I suppose there's no other way. I'll hold on to this for now.{page}Tell the elder of the Planta this. We have received it, but...{page}...what we do with it, we will decide for ourselves.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1FDB",
   "jp": "楽しい使いじゃない？",
-  "en": "",
+  "en": "Not a pleasant errand?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "1FDC",
   "jp": "これは　いわば「のろわれた石」だ{page}かれらも　すんなりと\n受け取ってはくれないだろうな{page}それは　わかるのだが…\nもう時間がないんだよ{page}長老でなくても　だれかにわたしてくれ\nそして　かれらに　つたえてほしい{page}アメイジアの民が　生きてゆくには\n大発条を動かさなくてはいけない{page}そして　それを動かしつづけるには\nファフネ人がいなければダメなんだと",
-  "en": "",
+  "en": "This is what you might call a \"cursed stone\".{page}I don't expect they will simply take it from you.{page}I do understand that, but... we have no more time.{page}It need not be the elder. Give it to any one of them. And then I want you to tell them this.{page}For the people of Amazia to live on, the Great Clockwork must be made to run.{page}And to keep it running, we cannot do without the Fafne.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1FDD",
   "jp": "受け取ってはもらった",
-  "en": "",
+  "en": "They did take it",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "1FDE",
   "jp": "ありがとう　{FA80}{page}「どうするかは　自分たちで決める」か\nそれは　そうだろうな{page}しかし　かれらなら　今が\nどういうときかも　わかっているハズだ{page}だとしたら　それでいい\n決めてもらおうじゃないか{page}……わたしが　そうしたようにな",
-  "en": "",
+  "en": "Thank you, {FA80}.{page}\"What we do with it, we will decide for ourselves\", is it? Yes, I suppose they would.{page}But they, of all people, must know what times we are living in.{page}In that case, it will do. Let them decide.{page}...Just as I did.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1FDF",
   "jp": "のろわれた石？",
-  "en": "",
+  "en": "A cursed stone?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "1FE0",
   "jp": "石が　のろわれてるかどうかは\nしらんが　大発条はのろわれてるな{page}なにしろ　１回のじこで\n２万をこえる民を　首都ごと…{page}…いや　ある意味ではアメイジアごと\nカンペキに消してしまったんだからな{page}少なくともファフネ人は　大発条に\nのろわれてるし　大発条をのろってるよ",
-  "en": "",
+  "en": "Whether the stone is cursed, I couldn't say. The Great Clockwork is, though.{page}After all, in a single accident, it took more than 20,000 people, along with the capital...{page}...No. In a sense, it wiped out Amazia itself. Completely.{page}The Fafne, at any rate, are cursed by the Great Clockwork. And we curse it right back.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "25DB",
   "jp": "ぞうふく石おとどけ",
-  "en": "",
+  "en": "Amplifier Stone for you",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "25DC",
   "jp": "悪いが　それは受け取れんな{page}間もなく　アメイジアはしずむ\nそれは何千年も前から\n決まっていたことだ{page}わるあがきをした　けっかがこのザマだ\n今さら見苦しいマネをしようとは思わん\n……持って帰ってくれ",
-  "en": "",
+  "en": "Sorry, but I can't take that.{page}Before long, Amazia will sink. That was settled thousands of years ago.{page}People struggled against it, and look where it got us. I'll not make a spectacle of myself now. ...Take it back with you.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"

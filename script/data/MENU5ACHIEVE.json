@@ -2,91 +2,91 @@
  {
   "id": "2103",
   "jp": "お金",
-  "en": "",
+  "en": "Money",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2104",
   "jp": "素材",
-  "en": "",
+  "en": "Materials",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2105",
   "jp": "シナリオ",
-  "en": "",
+  "en": "Story",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2106",
   "jp": "武器",
-  "en": "",
+  "en": "Weapons",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2107",
   "jp": "アクセサリ",
-  "en": "",
+  "en": "Accessories",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2108",
   "jp": "道具",
-  "en": "",
+  "en": "Tools",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2109",
   "jp": "地図",
-  "en": "",
+  "en": "Maps",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "210A",
   "jp": "バトル",
-  "en": "",
+  "en": "Battle",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "210B",
   "jp": "採掘",
-  "en": "",
+  "en": "Digging",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "210C",
   "jp": "ずかん",
-  "en": "",
+  "en": "Monster Guide",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "210D",
   "jp": "フレンド",
-  "en": "",
+  "en": "Friends",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "210E",
   "jp": "船",
-  "en": "",
+  "en": "Ships",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "210F",
   "jp": "船員",
-  "en": "",
+  "en": "Crew",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2110",
   "jp": "ごらく",
-  "en": "",
+  "en": "Fun",
   "box": "MENU5ACHIEVE"
  },
  {
   "id": "2111",
   "jp": "システム",
-  "en": "",
+  "en": "System",
   "box": "MENU5ACHIEVE"
  },
  {
@@ -116,7 +116,7 @@
  {
   "id": "2124",
   "jp": "見たい記録を　えらんでください",
-  "en": "",
+  "en": "Choose the record you want to look at.",
   "box": "MENU5ACHIEVE"
  }
 ]

@@ -2,7 +2,7 @@
  {
   "id": "16AE",
   "jp": "クエストが追加されました！\n「パンを作ろう！」",
-  "en": "",
+  "en": "New quest added!\n\"Let's Bake Bread!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -16,49 +16,49 @@
  {
   "id": "16B0",
   "jp": "なにはともあれ　この島に\n今　ひつようなのはパンだわ！\nコムギか　コムギっぽい植物を\nサッサと手に入れてきてちょうだい",
-  "en": "",
+  "en": "First things first! What this island needs right now is bread! Hurry up and get me some wheat, or some plant that's kind of like wheat!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16B1",
   "jp": "シェフ！　のミメットより",
-  "en": "",
+  "en": "From Mimet, the CHEF!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16B2",
   "jp": "クエストクリア！\n「パンを作ろう！」\nほうしゅう：２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Let's Bake Bread!\"\nReward: 200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A46",
   "jp": "パンを作ろう！",
-  "en": "",
+  "en": "Let's Bake Bread!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1AB9",
   "jp": "コムギ風の草を探す",
-  "en": "",
+  "en": "Look for a wheat-like plant",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1ABA",
   "jp": "元気になるために",
-  "en": "",
+  "en": "To get our pep back",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1ABB",
   "jp": "パンよ　パンだわ！{page}…なんでキョトンとしてんのよ{page}みんなが　どうもピリッとしない\n理由がわかったの！{page}それは朝食にパンがないことよ！{page}パンとタマゴに　コーヒーでもあれば\nみんな　もうチョイがんばれるわ{page}ね？　そうでしょ？{page}いいのよ　深く考えないで\nわたしが食べたいんだから{page}…というわけで　{FA80}\nわたしがパンを作るから\nコムギを探してきてちょうだい{page}なんなら「コムギっぽい草」\nとかでもいいわよ{page}じゃ　よろしくね！\n「ちりょう薬１５」あげるから\nケガしたら使うのよ！",
-  "en": "",
+  "en": "Bread! What we need is bread!{page}...What are you gawking at me for?{page}I've figured out why everybody's been so sluggish!{page}It's because there's no bread at breakfast!{page}Give them bread and eggs, and maybe some coffee, and they could all try that little bit harder.{page}Right? Don't you think so?{page}Oh, don't think about it too deeply. I'm the one who wants to eat it.{page}...So that's how it is, {FA80}. I'll bake the bread, and you go and find me some wheat.{page}Heck, even some \"wheat-like plant\" will do.{page}Okay, I'm counting on you! I'll give you this Medicine 15, so use it if you get hurt!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1ABF",
   "jp": "「ムギギムギ」を２コ\nミメットにわたす",
-  "en": "",
+  "en": "Give Mimet 2 stalks of Wheaty Wheat",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1AC0",
   "jp": "コムギっぽい草は？",
-  "en": "",
+  "en": "Any wheat-like plant?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "1AC1",
   "jp": "コムギっぽい草？\n科目が同じ　という意味ですと\nこの島にはありませんが{page}……パンを作る？{page}それでしたら　おそらく\n「ムギギムギ」という植物が\n使えるはずですよ{page}この島の森で　採掘すれば\nけっこう取れると思いますよ{page}パンを作るには　２コくらいは\nひつようになると思います\nがんばってくださいね",
-  "en": "",
+  "en": "A wheat-like plant? If you mean one of the same botanical family, there are none on this island, but...{page}...You're going to bake bread?{page}In that case, a plant called Wheaty Wheat should most likely do.{page}If you dig in this island's forest, I think you'll find quite a lot of it.{page}I believe you'll need about 2 stalks to bake bread. Good luck!",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1AC2",
   "jp": "コムギっぽい草って？",
-  "en": "",
+  "en": "What wheat-like plant?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1AC3",
   "jp": "ええとね…　しらない{page}どれが食べられる草なのかも\nぜんぜん　わかんないから\nリネアに聞いてみてもらえる？{page}あの子なら　たぶん\nここらの草を　ひととおり\nカジってみてると思うの{page}パンを作るのに　どのくらいの\n数を取ってきたらいいのかも\nちゃんと聞いといてね",
-  "en": "",
+  "en": "Well, um... no idea.{page}I haven't got a clue which plants you can even eat, so could you go and ask Linnea?{page}I figure that girl has probably had a nibble of just about every plant around here.{page}And make sure you ask her how much of it I need to bake bread, too, okay?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "1AC4",
   "jp": "ミメットに\nコムギ風な草をとどけた",
-  "en": "",
+  "en": "Delivered a wheat-like plant to Mimet",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1AC5",
   "jp": "ムギギムギ発見！",
-  "en": "",
+  "en": "Found Wheaty Wheat!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1AC6",
   "jp": "よくやったわ　{FA80}！{page}ごほうびに　どく見…　じゃなくて\nさいしょの　しさくひんは\nあなたに食べさせてあげるわ{page}…あれ？\nなんで　イヤそうなのよ\nしつれいしちゃうわね！",
-  "en": "",
+  "en": "Well done, {FA80}!{page}As your reward, you get to check it for poi-- I mean, you get to eat the very first test loaf!{page}...Huh? Why do you look like you don't want to? How rude can you get!?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "215C",
   "jp": "ムギギムギ？",
-  "en": "",
+  "en": "Wheaty Wheat?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "215D",
   "jp": "ムギに　よくにたカオリの植物です{page}アクをぬかないと　エグくて\n食べられませんけど　ちゃんと\n下ごしらえするとパンになりますよ",
-  "en": "",
+  "en": "It's a plant with a scent very much like wheat.{page}It's too bitter to eat unless you soak the harshness out of it, but if you prepare it properly, it makes bread.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2563",
   "jp": "ムギギムギだって",
-  "en": "",
+  "en": "It's Wheaty Wheat",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "2564",
   "jp": "へえ～　ムギギムギって…{page}あの　クチがひん曲がるくらい\nニガエグい　ざっそうみたいのでしょ？{page}あれ　アクぬきすると食べられるんだ…\nそれが　いくつひつようだって？{page}なるほど　２コね\nリネアがいうんなら　まちがいないわ{page}よ～し！　じゃあ　それを２コ\nバシッと取ってきてちょうだい！",
-  "en": "",
+  "en": "Ohhh, Wheaty Wheat, is it...?{page}You mean that weedy-looking stuff that's so nasty-bitter it twists your mouth out of shape?{page}Huh, so you can eat it if you soak the bitterness out... And how many do we need, did she say?{page}I see, 2 stalks. If Linnea says so, there's no mistake.{page}All riiight! Then go and get me 2 of those, chop-chop!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"

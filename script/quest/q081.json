@@ -2,84 +2,84 @@
  {
   "id": "18F6",
   "jp": "クエストが追加されました！\n「王の犬」",
-  "en": "",
+  "en": "New quest added!\n\"The King's Dog\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18F7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18F8",
   "jp": "アメイジアのどこかで　命をねらわれている\n「王の犬」を探し出して　つれてきてくれ\n手がかりは　ほとんどないが…\n名前は「クリサリデ」だ",
-  "en": "",
+  "en": "Somewhere in Amazia is the King's Dog, and someone is out to kill it. Find it and bring it here. There's next to nothing to go on, but... its name is Crisalide.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18F9",
   "jp": "図書館長マールシュトロームより",
-  "en": "",
+  "en": "From Head Librarian Mahlstrom",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18FA",
   "jp": "クエストクリア！\n「王の犬」\nほうしゅう：３４００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The King's Dog\"\nReward: 3400 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A88",
   "jp": "王の犬",
-  "en": "",
+  "en": "The King's Dog",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1EBD",
   "jp": "「王の犬」を探す",
-  "en": "",
+  "en": "Search for the King's Dog",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1EBE",
   "jp": "ステノン島で\n「王の犬」を調べる",
-  "en": "",
+  "en": "Look into the King's Dog on Stenon Island",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1EBF",
   "jp": "調べたことをマルにほうこくする",
-  "en": "",
+  "en": "Report your findings to Mahl",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1EC0",
   "jp": "王の犬を探したが\nさらわれてしまっていた",
-  "en": "",
+  "en": "Searched for the King's Dog, but it had already been carried off",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1EC1",
   "jp": "王の犬",
-  "en": "",
+  "en": "The King's Dog",
   "box": "SELECT",
   "note": "step 0, choice when talking to 図書館長のマル"
  },
  {
   "id": "1EC2",
   "jp": "たのみがある　犬を…\n「王の犬」を探して　つれてきてくれ{page}なんのことか　わからんかもしれんが\nとても大事なことだし　とても急ぐのだ{page}ホエゼーが死ぬ前にいってた\n…名前は「クリサリデ」だ",
-  "en": "",
+  "en": "There's something you can do for me. A dog... Find the King's Dog and bring it here.{page}You may not know what I'm talking about, but it's very important, and very urgent.{page}Hohesee spoke of it before he died. ...The name is Crisalide.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 0"
@@ -87,14 +87,14 @@
  {
   "id": "1EC3",
   "jp": "王の犬はどこ？",
-  "en": "",
+  "en": "Where's King's Dog?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1EC4",
   "jp": "ヤツはモスマンだで　ヘーシュコンの\n北にある　ステノン島におるだよ{page}…今でも　おるかどうかは\nわからんだどもな",
-  "en": "",
+  "en": "That one's a Mothman, so he'll be on Stenon Island, north o' Hesychon.{page}...'Course, I can't say if he's still there now.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -102,14 +102,14 @@
  {
   "id": "1EC5",
   "jp": "王の犬はどこ？",
-  "en": "",
+  "en": "Where's King's Dog?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "1EC6",
   "jp": "くわしい話は　砂漠の穴掘り男に聞け{page}よけいなものを　掘り出したのはあいつだ\n探すべき場所も　しっているだろう{page}王の犬でも　犬は犬じゃないか\nそっとしておけば　なにもなかったものを…{page}なき者にしたいヤツらも　守りたいヤツらも\nミコシに乗せたいだけのヤツらもいる{page}なんにしろ　犬の気持ちは\nおかまいなしだろうな",
-  "en": "",
+  "en": "For the details, ask the hole-digger in the desert.{page}He's the one who dug up what should have stayed buried. He'll know where to look, too.{page}Even the King's Dog is still a dog. If they had only let it lie, nothing would have happened...{page}Some want it dead. Some want to protect it. And some only want to hoist it up and parade it around.{page}Whichever they are, I doubt they care how the dog feels.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -117,14 +117,14 @@
  {
   "id": "1EC7",
   "jp": "王の犬しってる？",
-  "en": "",
+  "en": "Know the King's Dog?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ファレナ"
  },
  {
   "id": "1EC8",
   "jp": "王の犬？\nなんのこと？{page}……クリサリデ？\nクリサリデが王の犬？{page}ふざけないで！{page}クリサリデは　わたしの弟よ！\n犬じゃない！　王なんてかんけいない！{page}あの子を　どこにさらったのよ！？\nあの子になにかあったら\nぜったいに　ゆるさないから！",
-  "en": "",
+  "en": "The King's Dog? What's that?{page}...Crisalide? Crisalide is the King's Dog?{page}Don't you mock me!{page}Crisalide is my little brother! He's not a dog! And he's got nothing to do with any king!{page}Where have you taken him!? If anything happens to that boy, I will never forgive you!",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 2"
@@ -132,14 +132,14 @@
  {
   "id": "1EC9",
   "jp": "王の犬ってなに？",
-  "en": "",
+  "en": "What's a King's Dog?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1ECA",
   "jp": "しっていても　とくにならんし\nややこしくなるだけだから\nしらんほうがいいだよ？{page}どうしても　しりたかったら\nあとで　マールシュトロームに\n聞いてみると　いいだがな",
-  "en": "",
+  "en": "Knowin' won't do ya no good. It'd only make things complicated. I reckon you're better off not knowin', friend.{page}If ya just gotta know, try askin' Mahlstrom about it later on.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -147,14 +147,14 @@
  {
   "id": "1ECB",
   "jp": "王の犬はさらわれた",
-  "en": "",
+  "en": "King's Dog was taken",
   "box": "SELECT",
   "note": "step 3, choice when talking to 図書館長のマル"
  },
  {
   "id": "1ECC",
   "jp": "そうか　間に合わなかったか{page}ということは…\n今ごろエクメーネだろうな{page}…なに？\n「王の犬」とはなにかだと？{page}あの穴ほりから\nなにも聞いてないのか？{page}ちっ…　石板をわたしておいて\nヤツは　なにも\nせつめいしていないのか…{page}「王の犬」とは　王室の血を\nたやさないようにするための\n女王の「ひかえ」のことだ{page}女王が　子を生めなかったとき\n「ひかえ」が子を生む……{page}はるか昔　アメイジアが\nまだ大陸だったころの話だ{page}そのころ　ここには王室があって\n王は何代も　犬を大切にしていた{page}だが　民の力が強くなって\n王室はつぶされた{page}それから何千年も　その血を\nうけつぐものは　いないと思われていたが…{page}あの石板…\nあれは　アメイジアの家系図でな\n王家のしるしが　きざんであった{page}ステノンに落ちた　ムスキオ家の\n血の流れが書いてあった{page}つまり　今　アメイジアで王を立てる話が\n出たとしても　王のシカクがあるのは…{page}「王の犬」の血をつぐクリサリデと\nいう名前のものだけということだ",
-  "en": "",
+  "en": "I see. We were too late.{page}Which means... it'll be in Ecumene by now.{page}...What? What is the King's Dog, you ask?{page}That hole-digger didn't tell you anything?{page}Tch... He hands me the stone tablet, and he hasn't explained a thing to you...{page}The King's Dog is the queen's \"spare\", kept so that the royal blood would never die out.{page}If the queen could not bear a child, the \"spare\" would bear one...{page}This was long, long ago, when Amazia was still one continent.{page}There was a royal family here in those days, and for generations the kings took good care of their dogs.{page}But the people grew strong, and the royal family was brought down.{page}For thousands of years since, everyone believed that no one was left to carry on that blood...{page}That stone tablet... It's a family tree of Amazia. The crest of the royal house was carved on it.{page}It showed the bloodline of the Muschio family, who had come down in the world and ended up on Stenon.{page}In other words, if there were ever talk of putting a king on the throne of Amazia now...{page}...only one person would have the right to it. The one who carries on the blood of the King's Dog, by the name of Crisalide.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "1ECD",
   "jp": "犬じゃなかったの？",
-  "en": "",
+  "en": "So he's not a dog?",
   "box": "SELECT",
   "note": "step 3, choice when talking to ファレナ"
  },
  {
   "id": "1ECE",
   "jp": "……ファフネの村から　あの子を探しに？{page}ご…　ごめんなさい{page}あの子の名前がでたから\nつい　こうふんしてしまって…{page}でも　どうしてファフネの村から…？{page}わたしもクリサリデも　ヘーシュコンに\nしりあいなんて　いないはずだけど{page}とにかく　クリサリデは　もういないわ\nさらわれてしまったんだもの",
-  "en": "",
+  "en": "...You came from Fafne Village to look for him?{page}I... I'm sorry.{page}You said his name, and I just lost my head...{page}But why from Fafne Village...?{page}Neither Crisalide nor I should know a soul on Hesychon.{page}Anyway, Crisalide isn't here any more. He's been kidnapped.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 3"

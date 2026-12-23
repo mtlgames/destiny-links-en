@@ -8,25 +8,25 @@
  {
   "id": "2148",
   "jp": "へんこうする装備を　えらんでください",
-  "en": "",
+  "en": "Choose the equipment to change.",
   "box": "MENU1STATUS"
  },
  {
   "id": "2149",
   "jp": "へんこうする武器を　えらんでください",
-  "en": "",
+  "en": "Choose the weapon to change.",
   "box": "MENU1STATUS"
  },
  {
   "id": "214A",
   "jp": "へんこうするアクセサリをえらんでください",
-  "en": "",
+  "en": "Choose the accessory to change.",
   "box": "MENU1STATUS"
  },
  {
   "id": "2A5B",
   "jp": "装備中　もしくは所持数が足りないため\nえらぶことはできません",
-  "en": "",
+  "en": "You can't choose this. It's equipped, or you don't have enough of it.",
   "box": "MENU1STATUS"
  }
 ]

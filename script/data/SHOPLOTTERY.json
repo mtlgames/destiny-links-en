@@ -2,145 +2,145 @@
  {
   "id": "2BD5",
   "jp": "１６コの絵がらの中から\n５コえらんで宝クジに　ちょうせんします\nひかくてき　当りやすい宝クジです",
-  "en": "",
+  "en": "Choose 5 out of 16 pictures and try your luck in the lottery. This one is fairly easy to win.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BD6",
   "jp": "２４コの絵がらの中から\n５コえらんで宝クジに　ちょうせんします",
-  "en": "",
+  "en": "Choose 5 out of 24 pictures and try your luck in the lottery.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BD7",
   "jp": "３２コの絵がらの中から\n５コえらんで宝クジに　ちょうせんします",
-  "en": "",
+  "en": "Choose 5 out of 32 pictures and try your luck in the lottery.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BD8",
   "jp": "４０コの絵がらの中から\n５コえらんで宝クジに　ちょうせんします\nリスクは大きいですが　当れば大きいです",
-  "en": "",
+  "en": "Choose 5 out of 40 pictures and try your luck in the lottery. The risk is big, but so is the prize if you win.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BDB",
   "jp": "行動を　えらんでください",
-  "en": "",
+  "en": "Choose what to do.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BDC",
   "jp": "宝クジを　買うことができます\n当れば　いっかくせんきんのチャンス！",
-  "en": "",
+  "en": "You can buy lottery tickets. Win, and you could get rich overnight!",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BDD",
   "jp": "買いたい宝クジを　えらんでください",
-  "en": "",
+  "en": "Choose the lottery ticket you want to buy.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BDE",
   "jp": "この宝クジを　買いますか？",
-  "en": "",
+  "en": "Buy this lottery ticket?",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BDF",
   "jp": "はい　この宝クジを買います",
-  "en": "",
+  "en": "Yes, buy this ticket",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE0",
   "jp": "いいえ　買いません",
-  "en": "",
+  "en": "No, don't buy it",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE1",
   "jp": "宝クジを　買いました",
-  "en": "",
+  "en": "You've bought a lottery ticket.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE2",
   "jp": "すきな絵がらを　５つえらんでください",
-  "en": "",
+  "en": "Choose 5 pictures you like.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE3",
   "jp": "同じ絵がらを　えらぶことはできません",
-  "en": "",
+  "en": "You can't choose the same picture twice.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE4",
   "jp": "宝クジの絵がらが　きまりました",
-  "en": "",
+  "en": "The pictures on your ticket are set.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE5",
   "jp": "ちゅうせんの　じゅんびができたら\nイベントバーで　おしらせします\nお楽しみに！",
-  "en": "",
+  "en": "When the draw is ready, we'll let you know on the event bar. Look forward to it!",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE6",
   "jp": "おめでとうございます！\n１コ　ヒットしました！",
-  "en": "",
+  "en": "Congratulations!\nYou got 1 hit!",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE7",
   "jp": "おめでとうございます！\n２コ　ヒットしました！",
-  "en": "",
+  "en": "Congratulations!\nYou got 2 hits!",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE8",
   "jp": "おめでとうございます！\n３コ　ヒットしました！",
-  "en": "",
+  "en": "Congratulations!\nYou got 3 hits!",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BE9",
   "jp": "なんと！！\n４コ　ヒットしました！",
-  "en": "",
+  "en": "Wow!!\nYou got 4 hits!",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BEA",
   "jp": "パーフェクト！！\n５コ　すべてヒットしました！",
-  "en": "",
+  "en": "Perfect!!\nAll 5 are hits!",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BEB",
   "jp": "ざんねんでした\nまた　チャレンジしてください",
-  "en": "",
+  "en": "Too bad.\nTry your luck again.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BEC",
   "jp": "宝クジ屋では　料金のことなる\n数しゅるいの宝クジが売っています{page}あなたがえらんだ絵がらと\nちゅうせんでえらばれる５つの絵がらの\nどれかが同じ（ヒット）であれば　当たり{page}ヒットした絵がらが多いほど\nもらえるしょう金が\nだんだん　高くなっていきます{page}料金の高いクジほど　用意される\n絵がらの数がふえ　ヒットしにくくなるので\nよく考えて　買うクジをえらびましょう{page}なお　当たり絵がらのちゅうせんは\nクジを買ってから　しばらくすると\n行われます{page}ちゅうせんが始まる時には\nイベントバーでおしらせしますので\nそれまで　自由に行動してかまいません",
-  "en": "",
+  "en": "The Lottery Shop sells several kinds of lottery tickets at different prices.{page}If any of the pictures you chose is the same as one of the 5 pictures drawn (a hit), you win.{page}The more pictures you hit, the more prize money you get.{page}The more expensive the ticket, the more pictures there are and the harder it is to get a hit, so think carefully about which one to buy.{page}The winning pictures are drawn a little while after you buy your ticket.{page}We'll let you know on the event bar when the draw begins. Until then, you're free to do as you like.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2BF3",
   "jp": "あなたが買った宝クジが\n当たったかどうかを\n確認することができます",
-  "en": "",
+  "en": "You can check whether the lottery ticket you bought has won or not.",
   "box": "SHOPLOTTERY"
  },
  {
   "id": "2D7C",
   "jp": "お金が　たりません",
-  "en": "",
+  "en": "You don't have enough money.",
   "box": "SHOPLOTTERY"
  }
 ]

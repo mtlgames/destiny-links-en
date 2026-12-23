@@ -2,70 +2,70 @@
  {
   "id": "1A16",
   "jp": "クエストが追加されました！\n「カネメのカナモノ」",
-  "en": "",
+  "en": "New quest added!\n\"Precious, Precious Metals\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A17",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A18",
   "jp": "こんなときに　いうのもなんだが\nエクメーネに入ったら「銀のかけら」を\n１０コ　採掘してきてもらえんだろうか？\nアメイジア調査団の者たちに　少しは\nいいくらしをさせてやりたいんじゃ…",
-  "en": "",
+  "en": "I say, this may not be the best time to bring it up, but once you're inside Ecumene, could you dig up 10 Silver Nuggets for me? I'd like the good people of the Amazia Survey Team to live a little better...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A19",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A1A",
   "jp": "クエストクリア！\n「カネメのカナモノ」\nほうしゅう：６８００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Precious, Precious Metals\"\nReward: 6800 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AAC",
   "jp": "カネメのカナモノ",
-  "en": "",
+  "en": "Precious, Precious Metals",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "24BB",
   "jp": "フラダル卿に「銀のかけら」を\n１０コわたす",
-  "en": "",
+  "en": "Give Lord Fladal 10 Silver Nuggets",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "24BC",
   "jp": "フラダル卿に「金のかけら」を\n１０コわたす",
-  "en": "",
+  "en": "Give Lord Fladal 10 Gold Nuggets",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "24BD",
   "jp": "なんでうれしそう？",
-  "en": "",
+  "en": "Why so happy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "24BE",
   "jp": "ここだけの話じゃ　{FA80}{page}この前　エクメーネの港で\nモスマンの商人に会ったじゃろ？{page}かれらから聞いたんだがな…\nエクメーネのなかは　採掘すると\n金銀が　ザクザクらしいんじゃ♪{page}そこで　たのみなのだが…\nエクメーネに入ることがあったら{page}「銀のかけら」を１０コほど\n手に入れては　もらえんか？{page}いちおう　いっておくが…　わしの\nフトコロに入れるためではないぞ？",
-  "en": "",
+  "en": "This is strictly between you and me, my dear {FA80}.{page}You remember those Mothman merchants we met at the port of Ecumene the other day, eh?{page}Well, I heard it from them... They say that if you dig inside Ecumene, you'll find gold and silver by the bucketful!♪{page}And so, I was wondering if you might do me a favor... Should you happen to go into Ecumene...{page}...could you get hold of, oh, ten Silver Nuggets or so for me?{page}Let me just make one thing clear... They are NOT going to line my own pockets, you hear?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "24BF",
   "jp": "銀のかけら入手",
-  "en": "",
+  "en": "Got Silver Nuggets",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "24C0",
   "jp": "スマンな　{FA80}{page}これだけあれば　本国からの定期船で\nまともな食材を　山ほど運んでこれるわい{page}地物のニクやヤサイも\nなれると　わるくはないんだがな…{page}では　手間をかけるついでに\nもういちど　「金のかけら」も\n１０コ　たのめるだろうか？",
-  "en": "",
+  "en": "Much obliged to you, my dear {FA80}.{page}With this much, the regular ship can bring us a mountain of decent food from back home, by my beard!{page}Not that the local meat and vegetables are so bad, once you get used to them...{page}Now, while I'm putting you to all this trouble, could I ask you to go once more, and bring me ten Gold Nuggets as well?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "2C00",
   "jp": "銀のかけら？",
-  "en": "",
+  "en": "Silver Nuggets?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "2C01",
   "jp": "そうじゃ　「銀のかけら」を\n１０コほど　たのむ{page}レイオン島から　ここまで探しても\n売ってカネになるような　きんぞくは\nなかなか見当たらんでな{page}今　調査団には　カネがないのだが\n人だけは　どんどんふえておってな{page}本国から　食材やらなんやらを\nかなり運んでもらわんと足りんのだ{page}手間をかけさせるが…\nゼヒとも　たのむ",
-  "en": "",
+  "en": "Quite so. Ten Silver Nuggets or thereabouts, if you'd be so good.{page}We've searched all the way here from Leion Island, but metals that fetch any money are dashed hard to come by.{page}The Survey Team has no money just now, you see. The only thing we have more and more of is people.{page}Unless we get a good deal of food and whatnot shipped in from back home, there simply won't be enough to go around.{page}I know it's a lot of bother for you... but I beg of you, do this for me!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "2C02",
   "jp": "カネメのカナモノを\nフラダル卿にわたした",
-  "en": "",
+  "en": "Gave Lord Fladal the precious, precious metals",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2C03",
   "jp": "金のかけら入手",
-  "en": "",
+  "en": "Got the Gold Nuggets",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "2C04",
   "jp": "おお…！　さすが{FA80}\nなんというテギワのよさじゃ{page}こんなに早く　手に入れてもらえるとは\n思ってもみんかったわい{page}これだけあれば　武器屋と道具屋で\nアレとコレとアレをアレして…{page}……ふむ　イケそうじゃな{page}これで　だれもケガをせずに\nくらせるようになるのではないか{page}いや…　見とってくれ{FA80}\nわしが　きっと　そうしてみせるわい",
-  "en": "",
+  "en": "Ohh...! That's my {FA80}! I say, what splendidly quick work!{page}I never dreamed you'd get hold of them as soon as this!{page}Now, with this much, I go to the Weapon Shop and the Tool Shop, take this and that and the other, do the thing with the whatsit...{page}...Hmm, yes. I do believe it'll work.{page}With this, perhaps we can all live here without anyone getting hurt.{page}No... Just you watch, {FA80}. I'll make certain of it, by my beard!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2C05",
   "jp": "金のかけら？",
-  "en": "",
+  "en": "Gold Nuggets?",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "2C06",
   "jp": "そうなんじゃ{page}わしらが　このアメイジアで\nくらす上で　金銀宝石そのものに\nさほどの使い道はないんじゃが{page}「金のかけら」が１０コもあれば\nそのカネで　下ッパの傭兵にも\nキチンとした武器を持たせられる{page}傭兵が強くなれば　他の者たちも\n安心して　調査や研究ができるしな{page}そういうわけで　スマンが\nたのまれてくれるか？",
-  "en": "",
+  "en": "Just so, just so.{page}Gold, silver and jewels aren't much use to us in themselves, not for living here in Amazia.{page}But with ten Gold Nuggets, I'd have the money to give even our lowliest mercenaries a proper weapon.{page}And if the mercenaries grow stronger, everyone else can get on with their surveys and research without a worry.{page}So there you have it. I'm sorry to trouble you, but would you do this for me, eh?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"

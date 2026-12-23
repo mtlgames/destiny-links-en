@@ -2,121 +2,121 @@
  {
   "id": "22E8",
   "jp": "グレード１",
-  "en": "",
+  "en": "Grade 1",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22E9",
   "jp": "グレード２",
-  "en": "",
+  "en": "Grade 2",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22EA",
   "jp": "グレード３",
-  "en": "",
+  "en": "Grade 3",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22EB",
   "jp": "グレード４",
-  "en": "",
+  "en": "Grade 4",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22EC",
   "jp": "船員　１名",
-  "en": "",
+  "en": "Crew: 1",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22ED",
   "jp": "船員　２名",
-  "en": "",
+  "en": "Crew: 2",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22EE",
   "jp": "船員　３名",
-  "en": "",
+  "en": "Crew: 3",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22EF",
   "jp": "船員　４名",
-  "en": "",
+  "en": "Crew: 4",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F0",
   "jp": "船員　５名",
-  "en": "",
+  "en": "Crew: 5",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F1",
   "jp": "行動を　えらんでください",
-  "en": "",
+  "en": "Choose what to do.",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F2",
   "jp": "持っている船を　べつの船に\nかいぞうすることができます",
-  "en": "",
+  "en": "You can remodel the ship you have into a different ship.",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F3",
   "jp": "どの船にかいぞうするか　えらんでください",
-  "en": "",
+  "en": "Choose which ship to remodel it into.",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F4",
   "jp": "お金が　足りません",
-  "en": "",
+  "en": "You don't have enough money.",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F5",
   "jp": "この船に　かいぞうしますか？",
-  "en": "",
+  "en": "Remodel into this ship?",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F6",
   "jp": "はい　かいぞうします",
-  "en": "",
+  "en": "Yes, remodel it",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F7",
   "jp": "いいえ　かいぞうしません",
-  "en": "",
+  "en": "No, don't remodel it",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F8",
   "jp": "確認したい施設を　えらんでください",
-  "en": "",
+  "en": "Choose the facility you want to check.",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "22F9",
   "jp": "船のかいぞうを　いらいしました",
-  "en": "",
+  "en": "You've ordered the remodeling of your ship.",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "2402",
   "jp": "船には　グレードがあり\nこのグレードの数字が大きいほど\n船のせいのうが　よくなっていきます{page}グレードは　１から４まであり\nグレード１が　もっともひくく\nグレード４が　もっとも高いグレードです{page}所有している船のげんざいのグレードより\n高いグレードの船に　かいぞうするには\nたくさんの　お金がひつようとなります{page}しかし　所有している船と同じグレードの\n船へと　かいぞうする場合には\nひつようなお金が　すこし安くなります{page}グレードの高い船に　かいぞうすると\n元のグレードに　もどせなくなりますが\n船は大きくなり　施設もふえていきます{page}新しい船は　じょじょにふえていくので\nときどき造船所を　のぞいてみてください",
-  "en": "",
+  "en": "Ships have grades. The bigger the number of the grade, the better the ship performs.{page}Grades go from 1 to 4. Grade 1 is the lowest, and Grade 4 is the highest.{page}To remodel your ship into one with a higher grade than it has now, you need a lot of money.{page}But if you remodel it into a ship of the same grade as the one you own, you need a little less money.{page}Once you remodel into a higher-grade ship, you can't go back to the old grade, but your ship gets bigger and has more facilities.{page}New ships will be added little by little, so drop by the shipyard now and then.",
   "box": "SHOPBUILDSHIP"
  },
  {
   "id": "2CC8",
   "jp": "持っている船と　同じ船です\nこの船には　かいぞうできません",
-  "en": "",
+  "en": "This is the same ship as the one you have. You can't remodel into this ship.",
   "box": "SHOPBUILDSHIP"
  }
 ]

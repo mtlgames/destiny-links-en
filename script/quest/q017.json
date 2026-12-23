@@ -2,63 +2,63 @@
  {
   "id": "1706",
   "jp": "クエストが追加されました！\n「こわし屋フラダル！」",
-  "en": "",
+  "en": "New quest added!\n\"Fladal the Destroyer!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1707",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1708",
   "jp": "ヒジョーにキチョーな\n「発条の部品」を　どこかから\n手に入れてきてくれたまえ\nそれがないと　アメイジア調査団は\n追加予算が出ないのじゃ…！",
-  "en": "",
+  "en": "I must ask you to go and get me an EXCEEDINGLY precious Clockwork Part from somewhere or other! Without it, the Amazia Survey Team won't get its additional budget, I say...!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1709",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "170A",
   "jp": "クエストクリア！\n「こわし屋フラダル！」\nほうしゅう：１１３０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Fladal the Destroyer!\"\nReward: 1130 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A47",
   "jp": "こわし屋フラダル！",
-  "en": "",
+  "en": "Fladal the Destroyer!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D3F",
   "jp": "「発条の部品」を\nフラダルにわたす",
-  "en": "",
+  "en": "Give Fladal a Clockwork Part",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D40",
   "jp": "うしなわれた発条",
-  "en": "",
+  "en": "The lost clockwork",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1D41",
   "jp": "ま…　マズいぞ　{FA80}！\nこれは　さすがに　ヒジョーにマズい！{page}…ようやく見つけた　ものすごく\n大事なものを　ぶっこわしてしまったのだ！{page}「発条の部品」という\n発条機械の一部なのだが…{page}あれがないと　いろんな意味で\nわしは　おしまいじゃ！{page}いっしょに探してくれた調査隊のみなに\n顔向けできんというのもあるが…{page}それよりなにより　その部品を本国に送って\n追加予算を出させようと思っとったんでな{page}あれがないと　アメイジア調査団の\n予算が　足りなくなりそうなんじゃ{page}あれは　レイオン島にいた\nきょだいなモンスターが落とすと聞いておる{page}とうぜん　キケンなことを\nたのんどるのは　わかっとるが…{page}そこをなんとか　おねがいしたいんじゃ\n「発条の部品」を探してきてくれんか！",
-  "en": "",
+  "en": "Th-This is bad, {FA80}! Even for me, this is EXCEEDINGLY bad!{page}...We'd finally found a terribly important object, and I've gone and smashed it to bits!{page}It's called a Clockwork Part, a piece of a clockwork machine...{page}Without it I'm finished, I say, in more ways than one!{page}For one thing, I can't look the survey party in the eye, after they all helped me search for it...{page}But above all, I was going to send that part back home and make them cough up an additional budget, you see.{page}Without it, it looks as though the Amazia Survey Team will run short of funds.{page}I'm told it's the gigantic monster we had here on Leion Island that drops them.{page}Naturally, I'm well aware that I'm asking you to do something dangerous...{page}But I beg of you, all the same! Won't you go and find me a Clockwork Part!?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1D42",
   "jp": "フラダルに\n「発条の部品」をとどけた",
-  "en": "",
+  "en": "Delivered the Clockwork Part to Fladal",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D43",
   "jp": "発条部品を発見！",
-  "en": "",
+  "en": "Clockwork Part found!",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1D44",
   "jp": "おお…　よくやってくれた！{page}これで本国をつつけば　わが調査団の\nキビしい状態が少しは楽になるかもしれん{page}ちょっとやそっとの追加予算で\nどうにかなるような話でもないのだがな{page}それでも　ちょっとした夢くらいは\n見られるようになるだろう{page}助かったぞ　{FA80}！{page}こんどこそ　まちがいが起こらんように\nサッサと送ってしまうからな！",
-  "en": "",
+  "en": "Ohh... Splendid work, I say!{page}If I give them a poke back home with this, our Survey Team's dire straits may become a little easier to bear.{page}Not that a mere scrap of additional budget will put everything right, mind you.{page}Still, it should at least allow us to dream a little dream or two.{page}You've saved me, {FA80}!{page}This time I'll send it off at once, before anything else can go wrong!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1D45",
   "jp": "発条の部品…？",
-  "en": "",
+  "en": "Clockwork Part...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1D46",
   "jp": "そう　機械の一部とはいえ\nまぎれもないアメイジアの発条じゃ{page}それを本国に送るので　動くかどうか\n確認するのに　ちびっとネジを回したら…{page}いきなりパキッと音がして\nどんどんコゲくさくなってきてな{page}あわてて　手をはなすと　その部品は\n落っこちてハデにふっとんでしもうたんじゃ{page}きょだいモンスターからしか取れんという\nおそろしく　大事な物だったんだがな{page}まさに　一生のフカクとしか\nいいようがないわい",
-  "en": "",
+  "en": "Quite so. It may be only one piece of a machine, but it is unmistakably genuine Amazian clockwork!{page}I was about to send it back home, so I wound it up just the teensiest bit, to check whether it worked...{page}All of a sudden there was a crack, and it began to smell more and more of burning...{page}I let go in a panic, and the part fell to the floor and blew up in a most spectacular fashion.{page}And it was such a dreadfully important thing, said to come only from gigantic monsters...{page}I can only call it the blunder of a lifetime, by my beard.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"

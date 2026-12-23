@@ -2,77 +2,77 @@
  {
   "id": "1866",
   "jp": "クエストが追加されました！\n「ともだちさがして（モーム）」",
-  "en": "",
+  "en": "New quest added!\n\"Looking for a Friend (Mome)\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1867",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1868",
   "jp": "すまないが「モニモニア」まで行って\n「ミマイエルモン」というモーム人を\n探してもらえないだろうか？\nかれに確認しなければいけないことが\nある…　ような気がするんだよ",
-  "en": "",
+  "en": "I'm sorry to ask, but could you go to Monimonia and look for a Mome named Mimaielmon? There is something I must check with him... or so I feel.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1869",
   "jp": "自分の名前を思い出せない遊牧民より",
-  "en": "",
+  "en": "From a nomad who can't recall his own name",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "186A",
   "jp": "クエストクリア！\n「ともだちさがして（モーム）」\nほうしゅう：１０００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Looking for a Friend (Mome)\"\nReward: 1000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A76",
   "jp": "ともだちさがして（モーム）",
-  "en": "",
+  "en": "Looking for a Friend (Mome)",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1DBD",
   "jp": "モームの村で\nミマイエルモンを探す",
-  "en": "",
+  "en": "Look for Mimaielmon in the Mome Village",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1DBE",
   "jp": "ナゾの遊牧民にほうこくする",
-  "en": "",
+  "en": "Report to the Mystery Nomad",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1DBF",
   "jp": "ナゾの遊牧民にたのまれて\nともだちを探した",
-  "en": "",
+  "en": "Looked for a friend for the Mystery Nomad",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1DC0",
   "jp": "ともだちさがして",
-  "en": "",
+  "en": "Looking for a Friend",
   "box": "SELECT",
   "note": "step 0, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "1DC1",
   "jp": "すまないが　たのみがあるんだ{page}古い友人に　どうしても\n確認しなければいけないことがある{page}モニモニアで　「ミマイエルモン」\nというモーム人を探してくれないかな？",
-  "en": "",
+  "en": "I'm sorry, but there is something I'd like to ask of you.{page}There is something I simply must check with an old friend.{page}Would you go to Monimonia and look for a Mome named Mimaielmon?",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1DC2",
   "jp": "ミマイエルモンって？",
-  "en": "",
+  "en": "Who's Mimaielmon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1DC3",
   "jp": "ミマイエルモン…？{page}コワいひとだったかどうかは\nしらないんだけど…　あのね？{page}そのひとは　もう　ずいぶんまえに\nなくなってしまったよ{page}ざんねんだけど　ふるい　おハカを\nみたことがあるから　まちがいないとおもう",
-  "en": "",
+  "en": "Mimaielmon...?{page}I don't know if he was a scary person or not, but... um, you see...{page}He passed away. It was a very long time ago.{page}I'm sorry to say it, but I've seen his old grave, so I don't suppose there's any mistake.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1DC4",
   "jp": "ミマイエルモンは…",
-  "en": "",
+  "en": "About Mimaielmon...",
   "box": "SELECT",
   "note": "step 2, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "1DC5",
   "jp": "なくなった…？\nそうか…　それは　ざんねんだな{page}わかった　それでは仕方がない\n他の友人を思い出すしかないようだ{page}…ありがとう　{FA80}",
-  "en": "",
+  "en": "He passed away...? I see... That is a pity.{page}Very well. Then there's nothing for it. I shall have to remember some other friend.{page}...Thank you, {FA80}.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "2452",
   "jp": "ミマイエルモン？",
-  "en": "",
+  "en": "Mimaielmon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "2453",
   "jp": "そうだよ　その名前が\nいきなりアタマにひらめいたんだ{page}どんなヒトだったかは思い出せないけど\nちょっとコワい人だったのかもしれない{page}だって…　その名前を聞いたとき\nなんだか少しドキッとしたからね",
-  "en": "",
+  "en": "That's right. The name came to me all of a sudden, in a flash.{page}I can't recall what sort of person he was, but he may have been a little frightening.{page}You see... when I heard that name, my heart skipped a beat.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "2454",
   "jp": "ミマイエルモンって？",
-  "en": "",
+  "en": "Who's Mimaielmon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "2455",
   "jp": "ええ　しっております～\nあれは　おばあさんの　おばあさんの…{page}とにかくスゴく　むかしの\nおばあさんが　いっていたそうですが～{page}そのひとは　とっても　まじめで\nアタマがよくて　アメイジアの　みやこで\n「ケンキュー」を　していたそうです～{page}どうやら　そのひとがアメイジアで\nえらくなった　さいしょで　さいごの\nモームじん　みたいですね～？",
-  "en": "",
+  "en": "Why yes, I do know of him. It was my granny's granny's granny's...{page}Well, a granny from ever so long ago used to tell of him, they saaay...{page}He was a very serious person, and ever so clever, and he did something called \"ree-search\" in the capital of Amazia, it seeeems.{page}I do believe he was the first Mome ever to become important in Amazia, and the last one, tooo.",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "2456",
   "jp": "ミマイエルモンって？",
-  "en": "",
+  "en": "Who's Mimaielmon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しっかりカレルモン"
  },
  {
   "id": "2457",
   "jp": "ミマイエルモン？{page}しらないし　そんなひと\nここには　いないとおもうけど…{page}…う～ん　でもそれ　どっかで\nきいたことあるような　なまえよね？{page}ハッキリ　おもいだせないんだけど\nどこできいたんだっけ…",
-  "en": "",
+  "en": "Mimaielmon?{page}I don't know him, and I don't think there's anyone by that name here...{page}...Hmm. But you know, I feel like I've heard that name somewhere before.{page}I can't quite remember. Now where did I hear it...?",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "2458",
   "jp": "ミマイエルモンって？",
-  "en": "",
+  "en": "Who's Mimaielmon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "2459",
   "jp": "このムラには　いないわね\nほかのシマに　ひっこしたひとなのかも{page}きになるんなら　シュメールモンにでも\nきいてみたら？",
-  "en": "",
+  "en": "Nobody by that name in this village. Maybe he moved away to some other island.{page}If it bothers you that much, why don't you go and ask Shumermon?",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "2721",
   "jp": "モニモニアって？",
-  "en": "",
+  "en": "What's Monimonia?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "2722",
   "jp": "ああ　今はモニモン島って\nよばれとるところのことだなや{page}大昔には　モニモニアっちゅう\n高山だっただよ",
-  "en": "",
+  "en": "Ah, that's the place folks call Monimon Island nowadays.{page}Way back in the old days, it was a tall mountain by the name o' Monimonia.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

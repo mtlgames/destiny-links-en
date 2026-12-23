@@ -2,77 +2,77 @@
  {
   "id": "1956",
   "jp": "クエストが追加されました！\n「キレイなモスマンきたないモスマン」",
-  "en": "",
+  "en": "New quest added!\n\"Clean Mothmen, Dirty Mothmen\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1957",
   "jp": "よそ者の虫ケラめ",
-  "en": "",
+  "en": "To the outsider bug",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1958",
   "jp": "「軽い小ぶくろ」を　この村の者に\nわたしてこい　たしか名前は…\n「リノニョラ」とかいったはずだ\nサッサと行け　虫ケラ！",
-  "en": "",
+  "en": "Take this Light Pouch to someone in this village. The name was... \"Linocciola\", or something like that. Now get moving, bug!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1959",
   "jp": "ウェトゥム",
-  "en": "",
+  "en": "Vetum",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "195A",
   "jp": "クエストクリア！\n「キレイなモスマンきたないモスマン」\nほうしゅう：３２４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Clean Mothmen, Dirty Mothmen\"\nReward: 3240 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A94",
   "jp": "キレイなモスマンきたないモスマン",
-  "en": "",
+  "en": "Clean Mothmen, Dirty Mothmen",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F67",
   "jp": "小ぶくろを「リノニョラ」にわたす",
-  "en": "",
+  "en": "Give the pouch to \"Linocciola\"",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F68",
   "jp": "ウェトゥムにほうこくする",
-  "en": "",
+  "en": "Report to Vetum",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F69",
   "jp": "キオチョラに\n兄からの手紙をとどけた",
-  "en": "",
+  "en": "Delivered the letter from Chiocciola's brother to him",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F6A",
   "jp": "モスマンへとどけもの",
-  "en": "",
+  "en": "Mothman delivery",
   "box": "SELECT",
   "note": "step 0, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F6B",
   "jp": "これを　この村の者にわたせ\n名前は…　たしか「リノニョラ」だ{page}サッサと行け　虫ケラ！",
-  "en": "",
+  "en": "Give this to someone in this village. The name was... \"Linocciola\", I think.{page}Now get moving, bug!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F6C",
   "jp": "リノニョラへおとどけ",
-  "en": "",
+  "en": "For Linocciola",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F6D",
   "jp": "だれがリノニョラだよ\nマジョリノとまざってんのか？{page}…な～んだ　アニキからじゃねえか\nめずらしいこともあるもんだな{page}アニキはおれとちがって\n昔っから　すげぇアタマがよくてよ{page}今はエクメーネに入って\nラボで　はたらいてるんだ{page}おッ！　なんだよアニキ\n気がきくなァ　カネなんて入れて…{page}……{page}……「たっしゃでくらせ」！？\nオイ　なんだよこれ！{page}どういうことだよ　この手紙！？\nなあ　これじゃまるで…{page}……まるで　もう\n帰ってこないみてぇじゃねえか！？",
-  "en": "",
+  "en": "Who the heck's Linocciola? They got me mixed up with Maggiolino or somethin'?{page}...Well, whaddaya know, it's from my big brother! Now that don't happen every day.{page}My brother ain't like me, see. He's always been crazy smart, ever since we were kids.{page}He got into Ecumene, and now he's workin' in the Lab there.{page}Whoa! Look at you, big brother! Ain't you thoughtful, puttin' money in here and all...{page}...{page}...\"Take good care of yourself, always\"!? Hey, what the heck is this!?{page}What's this letter supposed to mean!? I mean, this sounds just like...{page}...just like he ain't ever comin' home again!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F6E",
   "jp": "リノニョラへおとどけ",
-  "en": "",
+  "en": "For Linocciola",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのマジョリノ"
  },
  {
   "id": "1F6F",
   "jp": "「リノニョラにわたせ」？{page}キオチョラとマジョリノで\nリノニョラってことか？\nじゃあ　半分もらっとくか…{page}…って　んなわけねえだろ！？\nいぇっふ～ッ♪{page}キオチョラあてじゃねーの？\nだいたい　おれエクメーネに\nしりあいとかいねえしさ",
-  "en": "",
+  "en": "\"Give this to Linocciola\"?{page}Chiocciola plus Maggiolino makes Linocciola, is that it? Then I'll just help myself to half...{page}...As if! Yee-hoo!♪{page}Ain't it for Chiocciola? I don't even know anybody in Ecumene, anyway.",
   "speaker": "ネジ回しのマジョリノ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1F70",
   "jp": "リノニョラへおとどけ",
-  "en": "",
+  "en": "For Linocciola",
   "box": "SELECT",
   "note": "step 1, choice when talking to どろんこフォルミカ"
  },
  {
   "id": "1F71",
   "jp": "リノニョラね…\nたぶん　あの大発条を動かしてる\nふたりのうちの　ひとりだよ{page}それか　ふたりともかな",
-  "en": "",
+  "en": "Linocciola, huh... That's probably one of the two guys cranking that Great Clockwork.{page}Or maybe it's both of them.",
   "speaker": "どろんこフォルミカ",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1F72",
   "jp": "リノニョラ？",
-  "en": "",
+  "en": "Linocciola?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F73",
   "jp": "エクメーネで手紙をわたされたときには\nリノニョラと　いっていたはずだ{page}正しいかどうかは　しらん\nあとは　おまえが自分で探せ",
-  "en": "",
+  "en": "When they handed me the letter in Ecumene, \"Linocciola\" is what they said.{page}Whether that's right, I don't know. Track him down yourself.",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "1F74",
   "jp": "とどけてきた",
-  "en": "",
+  "en": "I delivered it.",
   "box": "SELECT",
   "note": "step 2, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F75",
   "jp": "そのていどの仕事は　できて当たり前だ\n……手紙？　なんだそれは{page}エクメーネの者から　この村の人間に\nわたせといわれただけだ\n中身はしらんし　しりたくもない{page}話はこれで終わりだ\nカネを受け取ってどこへでも行け",
-  "en": "",
+  "en": "A job that small, you'd better be able to do. ...Letter? What letter?{page}Someone in Ecumene told me to get it to someone in this village, that's all. I don't know what's in it, and I don't want to know.{page}This conversation is over. Take your money and go wherever you like.",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "1F76",
   "jp": "…アニキ？",
-  "en": "",
+  "en": "...Your brother?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F77",
   "jp": "いったい　なにがあったんだよ？\nエクメーネで　なにが起きてるんだよ！？",
-  "en": "",
+  "en": "What the heck happened to him? What's goin' on over there in Ecumene!?",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 2"

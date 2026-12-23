@@ -2,91 +2,91 @@
  {
   "id": "195E",
   "jp": "クエストが追加されました！\n「消えるモスマン」",
-  "en": "",
+  "en": "New quest added!\n\"The Vanishing Mothmen\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "195F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1960",
   "jp": "エクメーネに入ったモスマンが\nどうなったか調べてもらえねえかな？\n何人も入っていって　けっきょく\nだれも帰ってこないんだよ\nどんなことでもいい　調べてくれ！",
-  "en": "",
+  "en": "Could ya find out what happened to the Mothmen who went into Ecumene? A whole bunch of 'em went in, and not one's ever come home. Anything at all, I don't care what. Just find out for me!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1961",
   "jp": "マッチョなキオチョラより",
-  "en": "",
+  "en": "From Chiocciola the Muscleman",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1962",
   "jp": "クエストクリア！\n「消えるモスマン」\nほうしゅう：銀のかけら＋７２００",
-  "en": "",
+  "en": "Quest clear!\n\"The Vanishing Mothmen\"\nReward: Silver Nuggets + 7200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A95",
   "jp": "消えるモスマン",
-  "en": "",
+  "en": "The Vanishing Mothmen",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F78",
   "jp": "消えたモスマンについて調べる",
-  "en": "",
+  "en": "Find out about the Mothmen who vanished",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F79",
   "jp": "ヘーシュコン島で\nビンネンメーアに聞く",
-  "en": "",
+  "en": "Ask Binnenmeer on Hesychon Island",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F7A",
   "jp": "クセロン島でメインゼルに聞く",
-  "en": "",
+  "en": "Ask Meinsel on Xeron Island",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F7B",
   "jp": "キオチョラにほうこくする",
-  "en": "",
+  "en": "Report to Chiocciola",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1F7C",
   "jp": "エクメーネでキオチョラの兄\n「ペルペトゥム」に会う",
-  "en": "",
+  "en": "Meet Chiocciola's brother, \"Perpetuum\", in Ecumene",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "1F7D",
   "jp": "消えるモスマン",
-  "en": "",
+  "en": "Vanishing Mothmen",
   "box": "SELECT",
   "note": "step 0, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F7E",
   "jp": "……あのな{page}エクメーネに入った　モスマンが\nどうなったか調べてもらえんかな？{page}おれが　しってるだけで　５人は\nいるのに　だれも帰ってこないんだよ{page}なにか聞いたことはないか\nなにか　しってるヤツはいないか{page}どんなちっちゃいことでもいいんだ\nなあ　たのむよ",
-  "en": "",
+  "en": "...Listen.{page}Could ya find out what happened to the Mothmen who went into Ecumene?{page}There's five of 'em just that I know about, and not one's ever come home.{page}Ain't you heard anything? Don't you know anybody who might know somethin'?{page}I don't care how small it is. C'mon, I'm beggin' ya!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 0"
@@ -94,14 +94,14 @@
  {
   "id": "1F7F",
   "jp": "消えたモスマンって？",
-  "en": "",
+  "en": "Vanished Mothmen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "1F80",
   "jp": "ウワサだけでよければ　いくらでも\n聞かせてやれるけどねえ{page}でも　しりたいのは\nそんなことじゃないだろう？{page}……あんた　ヘーシュコン島に\n行ったことはあるかい？{page}そこにいるビンネンメーアって男なら\nなにか　教えてくれるかもしれないね",
-  "en": "",
+  "en": "If rumors are all you're after, sweetie, I could tell you as many as you like.{page}But that's not what you want to know, now is it?{page}...Tell me, have you ever been to Hesychon Island?{page}There's a man there by the name of Binnenmeer. He might just have something to tell you.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -109,14 +109,14 @@
  {
   "id": "1F81",
   "jp": "帰ってこない？",
-  "en": "",
+  "en": "They don't come home?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F82",
   "jp": "ああ　ひとりも帰らねえ{page}数年にいちど　思い出したみたいに\nみじかい手紙がとどくだけだ{page}おれが　エクメーネの中を\n探せればいいんだけどな…",
-  "en": "",
+  "en": "Yeah. Not a single one of 'em.{page}Just a short letter, once every few years, like they suddenly remembered us.{page}If only I could go look around inside Ecumene myself...",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 1"
@@ -124,14 +124,14 @@
  {
   "id": "1F83",
   "jp": "消えたモスマンって？",
-  "en": "",
+  "en": "Vanished Mothmen?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "1F84",
   "jp": "……しらんぞ{page}森から出ないわしらに　モスマンが\nどうなったかなぞ　わかるわけなかろうが{page}いったいダレにいわれて来た？{page}……え　エフィメラッ！？\nあの「ステノンのマジョ」か？{page}それはマズいぞ　手ブラで帰したら\nあとでなにをされるか…{page}クセロン島でメインゼルに聞け！\nあいつなら　なにか　しってるはずだ",
-  "en": "",
+  "en": "...No idea.{page}We never leave the forest. How in blazes should we know what became of the Mothmen?{page}Who sent you here, anyway?{page}...Wh-What? EFFIMERA!? The Witch of Stenon!?{page}This is bad. If I send you back empty-handed, there's no telling what she'll do to me...{page}Ask Meinsel, on Xeron Island! He's bound to know something!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 2"
@@ -139,14 +139,14 @@
  {
   "id": "1F85",
   "jp": "消えたモスマンって？",
-  "en": "",
+  "en": "Vanished Mothmen?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1F86",
   "jp": "おお　いいトコに来ただな{page}マールシュトロームに　ガイコツの\nバケモンを　調べさしとっただども\n今　手紙がとどいただよ{page}…なあ　おめさん　あのガイコツが\nだれの骨なんか　ふしぎでなかっただか？{page}たおすと　ぞうふく石のニセモノみてえな\nタマを落とすのも　ヘンでなかっただか？{page}いやいや　そんな顔しなくてええだよ\nモスマンの話には　後でつながるでな{page}エフィメラのバアさまから聞いただが…\nどうやらエクメーネじゃ　自分らで\nぞうふく石を作り出そうとしとったらしいだ{page}できた石は　本物とずいぶんちがうだども\n小さい機械くれえなら　動かせたらしいだな{page}そんで　おめさんの話につながるだよ\n骨は　ほとんどが数千年前のモンだどもな\n…なかに　数十年前のんがあったらしいだよ{page}数十年前っちゅうのは…\nもしかしてモスマンがエクメーネから\n帰ってこなくなったころじゃないだか？",
-  "en": "",
+  "en": "Ohh, you came at just the right time, friend.{page}I had Mahlstrom lookin' into them skeleton monsters for me, and his letter's just now come.{page}...Say, friend, ain't you ever wondered whose bones them skeletons are?{page}And ain't it odd how they drop them little balls, like fake Amplifier Stones, when you beat 'em?{page}Now, now, no need to make that face. I'll get round to the Mothmen by and by.{page}I heard this from old granny Effimera, but it seems the folks in Ecumene were tryin' to make Amplifier Stones all by themselves.{page}What they got was a far cry from the real thing, but it could run a little bitty machine, or so she says.{page}Now here's where your story comes in. Most o' them bones are thousands of years old... but it seems some were only a few decades old.{page}A few decades back... Now, might that not be right around when the Mothmen stopped comin' home from Ecumene?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 3"
@@ -154,14 +154,14 @@
  {
   "id": "1F87",
   "jp": "メインゼル？",
-  "en": "",
+  "en": "Meinsel?",
   "box": "SELECT",
   "note": "step 3, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "1F88",
   "jp": "そうじゃ\nクセロン島のメインゼルに\n聞いてみろ{page}あいつなら\nなにか　しっているだろう",
-  "en": "",
+  "en": "That's right. Meinsel, on Xeron Island. Go ask him.{page}He'll know something.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 3"
@@ -169,14 +169,14 @@
  {
   "id": "1F89",
   "jp": "聞いてきた",
-  "en": "",
+  "en": "I asked around",
   "box": "SELECT",
   "note": "step 4, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F8A",
   "jp": "……クセロンのバケモノが\nエクメーネに入ったモスマンの\nなれのはて…かも？{page}なんだよ　「かも」って！\nなんのしょうこもねえじゃねえか！{page}しんじられねえよ　そんなもん\n……しんじて　たまるかよ{page}おまえに　たのみがある！\nエクメーネで　アニキに会ってくれねえか{page}エクメーネの大発条のところにある\n研究所で「ペルペトゥム」ってよばれてる{page}ヤツに「助けがいるならしらせろ」\nって　つたえてくれ　もしひつようなら\nなにがあっても　かけつけるからよ！{page}……なあ　たのむ！",
-  "en": "",
+  "en": "...The monsters on Xeron MIGHT be what's left of the Mothmen who went into Ecumene...?{page}Whaddaya mean, \"might\"!? There ain't one scrap of proof!{page}I can't believe that. ...No way am I gonna believe that!{page}I need ya to do somethin' for me! Go see my big brother in Ecumene, will ya?{page}There's a lab over by the Great Clockwork in Ecumene. He goes by \"Perpetuum\" there.{page}Tell him, \"If you need help, let me know.\" If he does, I'll come runnin', no matter what!{page}...C'mon, please!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 4"
@@ -184,14 +184,14 @@
  {
   "id": "2569",
   "jp": "ビンネンメーア？",
-  "en": "",
+  "en": "Binnenmeer?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "256A",
   "jp": "あのボウヤがグダグダいうようなら\nあたしの名前を出しなよ{page}それでもダメだったら　あたしが\nジキジキに乗りこんでやるからね",
-  "en": "",
+  "en": "If that little boy starts whining at you, just mention my name.{page}And if that doesn't do it, then I'll go barging in there in person.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -199,14 +199,14 @@
  {
   "id": "256D",
   "jp": "つまり…？",
-  "en": "",
+  "en": "Meaning...?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "256E",
   "jp": "つまり　エクメーネの人間は\n新しくバケモンを作ったんでないだか？{page}アメイジアには　昔っから\nモンスターが多かっただども{page}ここんところ　数もしゅるいも\nみょうに　ふえとるだでな",
-  "en": "",
+  "en": "Meanin', might be the folks in Ecumene went and made themselves some new monsters, don't ya reckon?{page}Amazia's always had plenty o' monsters, mind you.{page}But here lately there's been a mighty strange rise in 'em, both how many and how many kinds.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 4"
@@ -214,28 +214,28 @@
  {
   "id": "28E8",
   "jp": "キオチョラに\nでんごんをつたえる",
-  "en": "",
+  "en": "Give Chiocciola the message",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "28E9",
   "jp": "エクメーネでキオチョラの\n兄のぶじを確認した",
-  "en": "",
+  "en": "Made sure Chiocciola's brother is safe in Ecumene",
   "box": "QUESTSTEP",
   "note": "step 7 goal"
  },
  {
   "id": "28EA",
   "jp": "アニキ…？",
-  "en": "",
+  "en": "Your brother...?",
   "box": "SELECT",
   "note": "step 6, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "28EB",
   "jp": "アニキに会ってきてくれたのか！？\nで…　どうだった？{page}…ぜんぜん　にてない？\nそんなこた　どうでもいいだろうが！\nなんか　いってたか？{page}「心配するな　そのうち帰るよ」{page}「大発条　動いたぜ　いぇーい」{page}……まちがいない！\nそのさりげない　じまんのしかたは\nまさしく　おれのアニキだ！{page}ありがとよ　ホッとしたぜ{page}これは礼の「銀のかけら」５コだ\nぜひ受け取ってくれ！",
-  "en": "",
+  "en": "You went and saw my brother!? So... how was he?{page}...He don't look a thing like me? Who the heck cares about that! Did he say anything?{page}\"Don't worry, I'll be home one of these days.\"{page}\"The Great Clockwork's running! Woo-hoo!\"{page}...No doubt about it! Slippin' in a little brag like that... That's my big brother, all right!{page}Thanks. That's a real load off my mind.{page}Here's 5 Silver Nuggets for your trouble. Go on, take 'em!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 6"
@@ -243,14 +243,14 @@
  {
   "id": "28EC",
   "jp": "助けがいるか？",
-  "en": "",
+  "en": "Do you need help?",
   "box": "SELECT",
   "note": "step 5, choice when talking to ペルペトゥム研究員"
  },
  {
   "id": "28ED",
   "jp": "……助け？　なんの助けです？{page}キオチョラが心配してる？{page}…ああ\nわたしの手紙を運んでくれたのは\nあなただったんですね{page}…いや　おはずかしいかぎりです{page}理想のために　島も村も民族も\nすてたつもりだったんですが\n弟が　ちょっと心配だったもので…{page}…………えぇ？{page}大発条を　手で動かそうとして\nいたんですか？{page}…また　なんというアホなことを！{page}あなたにも　つたえたとおり\nわたしたちは　のぞんで\nこの場所に　あつまっています{page}大発条は　あなたたちのおかげで\nブジ動かすことができましたが\nまだ　ほうっていくわけにはいきません{page}…そんなわけで　しばらくは\nここに　のこるつもりです{page}もうしわけないですが　弟には\n「心配するな　そのうち帰るよ」と\nつたえておいてください{page}あぁ　それと……{page}「大発条　動いたぜ　いぇーい」{page}…も　よろしくおねがいします",
-  "en": "",
+  "en": "...Help? Help with what, may I ask?{page}Chiocciola is worried about me?{page}...Ah. So you are the one who carried my letter.{page}...Dear me, how very embarrassing.{page}I thought I had given up my island, my village and my people for the sake of an ideal, but I was a little worried about my brother...{page}......I beg your pardon?{page}He was trying to turn the Great Clockwork by HAND?{page}...Honestly, what an utterly idiotic thing to do!{page}As I believe I told you, we have gathered in this place of our own free will.{page}Thanks to all of you, we got the Great Clockwork running safely, but we cannot simply leave it alone just yet.{page}...And so I intend to stay here for the time being.{page}I'm sorry to trouble you, but please tell my brother, \"Don't worry, I'll be home one of these days.\"{page}Ah, and one more thing...{page}\"The Great Clockwork's running! Woo-hoo!\"{page}...Do pass that along as well, if you would.",
   "speaker": "ペルペトゥム研究員",
   "box": "TALK",
   "note": "step 5"
@@ -258,14 +258,14 @@
  {
   "id": "28EE",
   "jp": "ペルペトゥム？",
-  "en": "",
+  "en": "Perpetuum?",
   "box": "SELECT",
   "note": "step 5, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "28EF",
   "jp": "みょうな名前だろ？{page}よくわかんねえけど　エクメーネではたらく\nモスマンたちは　みんな名前を\nかえちまうみたいなんだ{page}エクメーネで　なにしてんだかしらねえけど\nムリしてねえか　すげえ気になるんだ{page}おれ　ずっとあいつに助けられてきたから\nもしこまってたら　助けてえんだ{page}だから…　たのむ\n行ってきてくれたら…{page}カネはないから　かわりに\n「銀のかけら」を５コ　わたすぜ",
-  "en": "",
+  "en": "Weird name, ain't it?{page}I don't really get it, but seems like all the Mothmen who work in Ecumene go and change their names.{page}I dunno what he's up to in there, but it's really eatin' at me, whether he's pushin' himself too hard.{page}He's been helpin' me out my whole life. So if he's in trouble, I wanna help him.{page}So... please. If you'll go see him for me...{page}I ain't got any money, but I'll give ya 5 Silver Nuggets instead.",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 5"
@@ -273,14 +273,14 @@
  {
   "id": "28F0",
   "jp": "心配いらない？",
-  "en": "",
+  "en": "No need to worry?",
   "box": "SELECT",
   "note": "step 6, choice when talking to ペルペトゥム研究員"
  },
  {
   "id": "28F1",
   "jp": "ええ　もちろんいりませんよ{page}苦しくもないし　つらくもない\nだいいち　のぞんで始めたことです{page}確かに　家に帰りたいと思うことも\nありますが……{page}アメイジアが　しずんでしまったら\n元も子もないですからね{page}あなたたちのおかげで\n大発条を動かすことができて\n本当に　カンシャしています{page}もうしばらくは　ここで\nがんばりたいと思います",
-  "en": "",
+  "en": "None at all, of course.{page}I am neither suffering nor unhappy. To begin with, I started this because I wanted to.{page}Certainly, there are times when I'd like to go home...{page}But if Amazia were to sink, there would be no home to go to.{page}It is thanks to all of you that we were able to start the Great Clockwork. I'm truly grateful.{page}I intend to keep working hard here for a while yet.",
   "speaker": "ペルペトゥム研究員",
   "box": "TALK",
   "note": "step 6"

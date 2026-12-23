@@ -2,1129 +2,1129 @@
  {
   "id": "0D6A",
   "jp": "パワー強化１",
-  "en": "",
+  "en": "Power Boost 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D6B",
   "jp": "攻撃力が上がる\n性能：★",
-  "en": "",
+  "en": "Raises attack.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D6C",
   "jp": "パワー強化２",
-  "en": "",
+  "en": "Power Boost 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D6D",
   "jp": "攻撃力が上がる\n性能：★★",
-  "en": "",
+  "en": "Raises attack.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D6E",
   "jp": "パワー強化３",
-  "en": "",
+  "en": "Power Boost 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D6F",
   "jp": "攻撃力が上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises attack.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D70",
   "jp": "パワー強化４",
-  "en": "",
+  "en": "Power Boost 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D71",
   "jp": "攻撃力が上がる\n性能：★★★★",
-  "en": "",
+  "en": "Raises attack.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D72",
   "jp": "パワー強化５",
-  "en": "",
+  "en": "Power Boost 5",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D73",
   "jp": "攻撃力が上がる\n性能：★★★★★",
-  "en": "",
+  "en": "Raises attack.\nEffect: ★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D74",
   "jp": "パワー強化６",
-  "en": "",
+  "en": "Power Boost 6",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D75",
   "jp": "攻撃力が上がる\n性能：★★★★★★",
-  "en": "",
+  "en": "Raises attack.\nEffect: ★★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D76",
   "jp": "パワー強化７",
-  "en": "",
+  "en": "Power Boost 7",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D77",
   "jp": "攻撃力が上がる\n性能：★★★★★★★",
-  "en": "",
+  "en": "Raises attack.\nEffect: ★★★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D79",
   "jp": "リチャージ強化１",
-  "en": "",
+  "en": "Recharge Boost 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D7A",
   "jp": "スキルのリチャージが短くなる\n性能：★",
-  "en": "",
+  "en": "Shortens the recharge of skills.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D7B",
   "jp": "リチャージ強化２",
-  "en": "",
+  "en": "Recharge Boost 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D7C",
   "jp": "スキルのリチャージが短くなる\n性能：★★",
-  "en": "",
+  "en": "Shortens the recharge of skills.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D7D",
   "jp": "リチャージ強化３",
-  "en": "",
+  "en": "Recharge Boost 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D7E",
   "jp": "スキルのリチャージが短くなる\n性能：★★★",
-  "en": "",
+  "en": "Shortens the recharge of skills.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D7F",
   "jp": "リチャージ強化４",
-  "en": "",
+  "en": "Recharge Boost 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D80",
   "jp": "スキルのリチャージが短くなる\n性能：★★★★",
-  "en": "",
+  "en": "Shortens the recharge of skills.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D81",
   "jp": "集中力強化１",
-  "en": "",
+  "en": "Focus Boost 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D82",
   "jp": "クリティカル発生りつが上がる\n性能：★",
-  "en": "",
+  "en": "Raises the critical hit rate.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D83",
   "jp": "集中力強化２",
-  "en": "",
+  "en": "Focus Boost 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D84",
   "jp": "クリティカル発生りつが上がる\n性能：★★",
-  "en": "",
+  "en": "Raises the critical hit rate.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D85",
   "jp": "集中力強化３",
-  "en": "",
+  "en": "Focus Boost 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D86",
   "jp": "クリティカル発生りつが上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises the critical hit rate.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D8A",
   "jp": "傭兵強化１",
-  "en": "",
+  "en": "Mercenary Boost 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D8B",
   "jp": "傭兵アクションのダメージが上がる\n性能：★",
-  "en": "",
+  "en": "Raises the damage of mercenary actions.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D8C",
   "jp": "傭兵強化２",
-  "en": "",
+  "en": "Mercenary Boost 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D8D",
   "jp": "傭兵アクションのダメージが上がる\n性能：★★",
-  "en": "",
+  "en": "Raises the damage of mercenary actions.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D8E",
   "jp": "傭兵強化３",
-  "en": "",
+  "en": "Mercenary Boost 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D8F",
   "jp": "傭兵アクションのダメージが上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises the damage of mercenary actions.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D90",
   "jp": "傭兵強化４",
-  "en": "",
+  "en": "Mercenary Boost 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D91",
   "jp": "傭兵アクションのダメージが上がる\n性能：★★★★",
-  "en": "",
+  "en": "Raises the damage of mercenary actions.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D92",
   "jp": "プライスダウン１",
-  "en": "",
+  "en": "Price Down 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D93",
   "jp": "傭兵をよび出す時の料金が安くなる\n性能：★",
-  "en": "",
+  "en": "Lowers the fee for calling a mercenary.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D94",
   "jp": "プライスダウン２",
-  "en": "",
+  "en": "Price Down 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D95",
   "jp": "傭兵をよび出す時の料金が安くなる\n性能：★★",
-  "en": "",
+  "en": "Lowers the fee for calling a mercenary.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D96",
   "jp": "プライスダウン３",
-  "en": "",
+  "en": "Price Down 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D97",
   "jp": "傭兵をよび出す時の料金が安くなる\n性能：★★★",
-  "en": "",
+  "en": "Lowers the fee for calling a mercenary.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D98",
   "jp": "プライスダウン４",
-  "en": "",
+  "en": "Price Down 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D99",
   "jp": "傭兵をよび出す時の料金が安くなる\n性能：★★★★",
-  "en": "",
+  "en": "Lowers the fee for calling a mercenary.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D9A",
   "jp": "斬ガード１",
-  "en": "",
+  "en": "Slash Guard 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D9B",
   "jp": "斬属性に強くなる\n性能：★",
-  "en": "",
+  "en": "Raises resistance to Slash attacks.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D9C",
   "jp": "斬ガード２",
-  "en": "",
+  "en": "Slash Guard 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D9D",
   "jp": "斬属性に強くなる\n性能：★★",
-  "en": "",
+  "en": "Raises resistance to Slash attacks.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D9E",
   "jp": "斬ガード３",
-  "en": "",
+  "en": "Slash Guard 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0D9F",
   "jp": "斬属性に強くなる\n性能：★★★",
-  "en": "",
+  "en": "Raises resistance to Slash attacks.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA0",
   "jp": "斬ガード４",
-  "en": "",
+  "en": "Slash Guard 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA1",
   "jp": "斬属性に強くなる\n性能：★★★★",
-  "en": "",
+  "en": "Raises resistance to Slash attacks.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA2",
   "jp": "斬ガード５",
-  "en": "",
+  "en": "Slash Guard 5",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA3",
   "jp": "斬属性に強くなる\n性能：★★★★★",
-  "en": "",
+  "en": "Raises resistance to Slash attacks.\nEffect: ★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA4",
   "jp": "打ガード１",
-  "en": "",
+  "en": "Strike Guard 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA5",
   "jp": "打属性に強くなる\n性能：★",
-  "en": "",
+  "en": "Raises resistance to Strike attacks.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA6",
   "jp": "打ガード２",
-  "en": "",
+  "en": "Strike Guard 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA7",
   "jp": "打属性に強くなる\n性能：★★",
-  "en": "",
+  "en": "Raises resistance to Strike attacks.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA8",
   "jp": "打ガード３",
-  "en": "",
+  "en": "Strike Guard 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DA9",
   "jp": "打属性に強くなる\n性能：★★★",
-  "en": "",
+  "en": "Raises resistance to Strike attacks.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DAA",
   "jp": "打ガード４",
-  "en": "",
+  "en": "Strike Guard 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DAB",
   "jp": "打属性に強くなる\n性能：★★★★",
-  "en": "",
+  "en": "Raises resistance to Strike attacks.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DAC",
   "jp": "打ガード５",
-  "en": "",
+  "en": "Strike Guard 5",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DAD",
   "jp": "打属性に強くなる\n性能：★★★★★",
-  "en": "",
+  "en": "Raises resistance to Strike attacks.\nEffect: ★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DAE",
   "jp": "突ガード１",
-  "en": "",
+  "en": "Pierce Guard 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DAF",
   "jp": "突属性に強くなる\n性能：★",
-  "en": "",
+  "en": "Raises resistance to Pierce attacks.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB0",
   "jp": "突ガード２",
-  "en": "",
+  "en": "Pierce Guard 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB1",
   "jp": "突属性に強くなる\n性能：★★",
-  "en": "",
+  "en": "Raises resistance to Pierce attacks.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB2",
   "jp": "突ガード３",
-  "en": "",
+  "en": "Pierce Guard 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB3",
   "jp": "突属性に強くなる\n性能：★★★",
-  "en": "",
+  "en": "Raises resistance to Pierce attacks.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB4",
   "jp": "突ガード４",
-  "en": "",
+  "en": "Pierce Guard 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB5",
   "jp": "突属性に強くなる\n性能：★★★★",
-  "en": "",
+  "en": "Raises resistance to Pierce attacks.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB6",
   "jp": "突ガード５",
-  "en": "",
+  "en": "Pierce Guard 5",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB7",
   "jp": "突属性に強くなる\n性能：★★★★★",
-  "en": "",
+  "en": "Raises resistance to Pierce attacks.\nEffect: ★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB8",
   "jp": "燃焼ガード１",
-  "en": "",
+  "en": "Fire Guard 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DB9",
   "jp": "燃焼属性に強くなる\n性能：★",
-  "en": "",
+  "en": "Raises resistance to Fire attacks.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DBA",
   "jp": "燃焼ガード２",
-  "en": "",
+  "en": "Fire Guard 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DBB",
   "jp": "燃焼属性に強くなる\n性能：★★",
-  "en": "",
+  "en": "Raises resistance to Fire attacks.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DBC",
   "jp": "燃焼ガード３",
-  "en": "",
+  "en": "Fire Guard 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DBD",
   "jp": "燃焼属性に強くなる\n性能：★★★",
-  "en": "",
+  "en": "Raises resistance to Fire attacks.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DBE",
   "jp": "燃焼ガード４",
-  "en": "",
+  "en": "Fire Guard 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DBF",
   "jp": "燃焼属性に強くなる\n性能：★★★★",
-  "en": "",
+  "en": "Raises resistance to Fire attacks.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC0",
   "jp": "燃焼ガード５",
-  "en": "",
+  "en": "Fire Guard 5",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC1",
   "jp": "燃焼属性に強くなる\n性能：★★★★★",
-  "en": "",
+  "en": "Raises resistance to Fire attacks.\nEffect: ★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC2",
   "jp": "冷却ガード１",
-  "en": "",
+  "en": "Cold Guard 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC3",
   "jp": "冷却属性に強くなる\n性能：★",
-  "en": "",
+  "en": "Raises resistance to Cold attacks.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC4",
   "jp": "冷却ガード２",
-  "en": "",
+  "en": "Cold Guard 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC5",
   "jp": "冷却属性に強くなる\n性能：★★",
-  "en": "",
+  "en": "Raises resistance to Cold attacks.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC6",
   "jp": "冷却ガード３",
-  "en": "",
+  "en": "Cold Guard 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC7",
   "jp": "冷却属性に強くなる\n性能：★★★",
-  "en": "",
+  "en": "Raises resistance to Cold attacks.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC8",
   "jp": "冷却ガード４",
-  "en": "",
+  "en": "Cold Guard 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DC9",
   "jp": "冷却属性に強くなる\n性能：★★★★",
-  "en": "",
+  "en": "Raises resistance to Cold attacks.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DCA",
   "jp": "冷却ガード５",
-  "en": "",
+  "en": "Cold Guard 5",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DCB",
   "jp": "冷却属性に強くなる\n性能：★★★★★",
-  "en": "",
+  "en": "Raises resistance to Cold attacks.\nEffect: ★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DCC",
   "jp": "電気ガード１",
-  "en": "",
+  "en": "Volt Guard 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DCD",
   "jp": "電気属性に強くなる\n性能：★",
-  "en": "",
+  "en": "Raises resistance to Volt attacks.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DCE",
   "jp": "電気ガード２",
-  "en": "",
+  "en": "Volt Guard 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DCF",
   "jp": "電気属性に強くなる\n性能：★★",
-  "en": "",
+  "en": "Raises resistance to Volt attacks.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD0",
   "jp": "電気ガード３",
-  "en": "",
+  "en": "Volt Guard 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD1",
   "jp": "電気属性に強くなる\n性能：★★★",
-  "en": "",
+  "en": "Raises resistance to Volt attacks.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD2",
   "jp": "電気ガード４",
-  "en": "",
+  "en": "Volt Guard 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD3",
   "jp": "電気属性に強くなる\n性能：★★★★",
-  "en": "",
+  "en": "Raises resistance to Volt attacks.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD4",
   "jp": "電気ガード５",
-  "en": "",
+  "en": "Volt Guard 5",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD5",
   "jp": "電気属性に強くなる\n性能：★★★★★",
-  "en": "",
+  "en": "Raises resistance to Volt attacks.\nEffect: ★★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD6",
   "jp": "オールガード１",
-  "en": "",
+  "en": "All Guard 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD7",
   "jp": "すべての攻撃属性に強くなる\n性能：★",
-  "en": "",
+  "en": "Raises resistance to every type of attack.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD8",
   "jp": "オールガード２",
-  "en": "",
+  "en": "All Guard 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DD9",
   "jp": "すべての攻撃属性に強くなる\n性能：★★",
-  "en": "",
+  "en": "Raises resistance to every type of attack.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DDA",
   "jp": "オールガード３",
-  "en": "",
+  "en": "All Guard 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DDB",
   "jp": "すべての攻撃属性に強くなる\n性能：★★★",
-  "en": "",
+  "en": "Raises resistance to every type of attack.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DDC",
   "jp": "オールガード４",
-  "en": "",
+  "en": "All Guard 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DDD",
   "jp": "すべての攻撃属性に強くなる\n性能：★★★★",
-  "en": "",
+  "en": "Raises resistance to every type of attack.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DDE",
   "jp": "ヤケド予防１",
-  "en": "",
+  "en": "Burn Prevention 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DDF",
   "jp": "状態異常：ヤケドになりにくくなる\n性能：★",
-  "en": "",
+  "en": "Lowers your chance of suffering Burn.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE0",
   "jp": "ヤケド予防２",
-  "en": "",
+  "en": "Burn Prevention 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE1",
   "jp": "状態異常：ヤケドになりにくくなる\n性能：★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Burn.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE2",
   "jp": "ヤケド予防３",
-  "en": "",
+  "en": "Burn Prevention 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE3",
   "jp": "状態異常：ヤケドになりにくくなる\n性能：★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Burn.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE4",
   "jp": "ヤケド予防４",
-  "en": "",
+  "en": "Burn Prevention 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE5",
   "jp": "状態異常：ヤケドになりにくくなる\n性能：★★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Burn.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE6",
   "jp": "トウケツ予防１",
-  "en": "",
+  "en": "Freeze Prevention 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE7",
   "jp": "状態異常：トウケツになりにくくなる\n性能：★",
-  "en": "",
+  "en": "Lowers your chance of suffering Freeze.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE8",
   "jp": "トウケツ予防２",
-  "en": "",
+  "en": "Freeze Prevention 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DE9",
   "jp": "状態異常：トウケツになりにくくなる\n性能：★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Freeze.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DEA",
   "jp": "トウケツ予防３",
-  "en": "",
+  "en": "Freeze Prevention 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DEB",
   "jp": "状態異常：トウケツになりにくくなる\n性能：★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Freeze.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DEC",
   "jp": "トウケツ予防４",
-  "en": "",
+  "en": "Freeze Prevention 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DED",
   "jp": "状態異常：トウケツになりにくくなる\n性能：★★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Freeze.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DEE",
   "jp": "シビレ予防１",
-  "en": "",
+  "en": "Shock Prevention 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DEF",
   "jp": "状態異常：シビレになりにくくなる\n性能：★",
-  "en": "",
+  "en": "Lowers your chance of suffering Shock.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF0",
   "jp": "シビレ予防２",
-  "en": "",
+  "en": "Shock Prevention 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF1",
   "jp": "状態異常：シビレになりにくくなる\n性能：★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Shock.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF2",
   "jp": "シビレ予防３",
-  "en": "",
+  "en": "Shock Prevention 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF3",
   "jp": "状態異常：シビレになりにくくなる\n性能：★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Shock.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF4",
   "jp": "シビレ予防４",
-  "en": "",
+  "en": "Shock Prevention 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF5",
   "jp": "状態異常：シビレになりにくくなる\n性能：★★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Shock.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF6",
   "jp": "ネムリ予防１",
-  "en": "",
+  "en": "Sleep Prevention 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF7",
   "jp": "状態異常：ネムリになりにくくなる\n性能：★",
-  "en": "",
+  "en": "Lowers your chance of suffering Sleep.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF8",
   "jp": "ネムリ予防２",
-  "en": "",
+  "en": "Sleep Prevention 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DF9",
   "jp": "状態異常：ネムリになりにくくなる\n性能：★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Sleep.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DFA",
   "jp": "ネムリ予防３",
-  "en": "",
+  "en": "Sleep Prevention 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DFB",
   "jp": "状態異常：ネムリになりにくくなる\n性能：★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Sleep.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DFC",
   "jp": "ネムリ予防４",
-  "en": "",
+  "en": "Sleep Prevention 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DFD",
   "jp": "状態異常：ネムリになりにくくなる\n性能：★★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering Sleep.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DFE",
   "jp": "かんぜん予防１",
-  "en": "",
+  "en": "Total Prevention 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0DFF",
   "jp": "すべての状態異常になりにくくなる\n性能：★",
-  "en": "",
+  "en": "Lowers your chance of suffering any status ailment.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E00",
   "jp": "かんぜん予防２",
-  "en": "",
+  "en": "Total Prevention 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E01",
   "jp": "すべての状態異常になりにくくなる\n性能：★★",
-  "en": "",
+  "en": "Lowers your chance of suffering any status ailment.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E02",
   "jp": "かんぜん予防３",
-  "en": "",
+  "en": "Total Prevention 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E03",
   "jp": "すべての状態異常になりにくくなる\n性能：★★★",
-  "en": "",
+  "en": "Lowers your chance of suffering any status ailment.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E04",
   "jp": "ヤケド技能１",
-  "en": "",
+  "en": "Burn Skill 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E05",
   "jp": "ヤケドをあたえるスキルの\n発生りつが上がる\n性能：★",
-  "en": "",
+  "en": "Raises the Burn chance of skills that cause Burn.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E06",
   "jp": "ヤケド技能２",
-  "en": "",
+  "en": "Burn Skill 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E07",
   "jp": "ヤケドをあたえるスキルの\n発生りつが上がる\n性能：★★",
-  "en": "",
+  "en": "Raises the Burn chance of skills that cause Burn.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E08",
   "jp": "ヤケド技能３",
-  "en": "",
+  "en": "Burn Skill 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E09",
   "jp": "ヤケドをあたえるスキルの\n発生りつが上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises the Burn chance of skills that cause Burn.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E0A",
   "jp": "ヤケド技能４",
-  "en": "",
+  "en": "Burn Skill 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E0B",
   "jp": "ヤケドをあたえるスキルの\n発生りつが上がる\n性能：★★★★",
-  "en": "",
+  "en": "Raises the Burn chance of skills that cause Burn.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E0C",
   "jp": "トウケツ技能１",
-  "en": "",
+  "en": "Freeze Skill 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E0D",
   "jp": "トウケツをあたえるスキルの\n発生りつが上がる\n性能：★",
-  "en": "",
+  "en": "Raises the Freeze chance of skills that cause Freeze.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E0E",
   "jp": "トウケツ技能２",
-  "en": "",
+  "en": "Freeze Skill 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E0F",
   "jp": "トウケツをあたえるスキルの\n発生りつが上がる\n性能：★★",
-  "en": "",
+  "en": "Raises the Freeze chance of skills that cause Freeze.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E10",
   "jp": "トウケツ技能３",
-  "en": "",
+  "en": "Freeze Skill 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E11",
   "jp": "トウケツをあたえるスキルの\n発生りつが上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises the Freeze chance of skills that cause Freeze.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E12",
   "jp": "トウケツ技能４",
-  "en": "",
+  "en": "Freeze Skill 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E13",
   "jp": "トウケツをあたえるスキルの\n発生りつが上がる\n性能：★★★★",
-  "en": "",
+  "en": "Raises the Freeze chance of skills that cause Freeze.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E14",
   "jp": "シビレ技能１",
-  "en": "",
+  "en": "Shock Skill 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E15",
   "jp": "シビレをあたえるスキルの\n発生りつが上がる\n性能：★",
-  "en": "",
+  "en": "Raises the Shock chance of skills that cause Shock.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E16",
   "jp": "シビレ技能２",
-  "en": "",
+  "en": "Shock Skill 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E17",
   "jp": "シビレをあたえるスキルの\n発生りつが上がる\n性能：★★",
-  "en": "",
+  "en": "Raises the Shock chance of skills that cause Shock.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E18",
   "jp": "シビレ技能３",
-  "en": "",
+  "en": "Shock Skill 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E19",
   "jp": "シビレをあたえるスキルの\n発生りつが上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises the Shock chance of skills that cause Shock.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E1A",
   "jp": "シビレ技能４",
-  "en": "",
+  "en": "Shock Skill 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E1B",
   "jp": "シビレをあたえるスキルの\n発生りつが上がる\n性能：★★★★",
-  "en": "",
+  "en": "Raises the Shock chance of skills that cause Shock.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E1C",
   "jp": "ネムリ技能１",
-  "en": "",
+  "en": "Sleep Skill 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E1D",
   "jp": "ネムリをあたえるスキルの\n発生りつが上がる\n性能：★",
-  "en": "",
+  "en": "Raises the Sleep chance of skills that cause Sleep.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E1E",
   "jp": "ネムリ技能２",
-  "en": "",
+  "en": "Sleep Skill 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E1F",
   "jp": "ネムリをあたえるスキルの\n発生りつが上がる\n性能：★★",
-  "en": "",
+  "en": "Raises the Sleep chance of skills that cause Sleep.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E20",
   "jp": "ネムリ技能３",
-  "en": "",
+  "en": "Sleep Skill 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E21",
   "jp": "ネムリをあたえるスキルの\n発生りつが上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises the Sleep chance of skills that cause Sleep.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E22",
   "jp": "ネムリ技能４",
-  "en": "",
+  "en": "Sleep Skill 4",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E23",
   "jp": "ネムリをあたえるスキルの\n発生りつが上がる\n性能：★★★★",
-  "en": "",
+  "en": "Raises the Sleep chance of skills that cause Sleep.\nEffect: ★★★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E24",
   "jp": "かんぜん技能１",
-  "en": "",
+  "en": "Total Skill 1",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E25",
   "jp": "状態異常をあたえるスキルの\n発生りつが上がる\n性能：★",
-  "en": "",
+  "en": "Raises the ailment chance of skills that cause status ailments.\nEffect: ★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E26",
   "jp": "かんぜん技能２",
-  "en": "",
+  "en": "Total Skill 2",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E27",
   "jp": "状態異常をあたえるスキルの\n発生りつが上がる\n性能：★★",
-  "en": "",
+  "en": "Raises the ailment chance of skills that cause status ailments.\nEffect: ★★",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E28",
   "jp": "かんぜん技能３",
-  "en": "",
+  "en": "Total Skill 3",
   "box": "PASSIVESKILL"
  },
  {
   "id": "0E29",
   "jp": "状態異常をあたえるスキルの\n発生りつが上がる\n性能：★★★",
-  "en": "",
+  "en": "Raises the ailment chance of skills that cause status ailments.\nEffect: ★★★",
   "box": "PASSIVESKILL"
  }
 ]

@@ -2,63 +2,63 @@
  {
   "id": "173E",
   "jp": "クエストが追加されました！\n「鉄を手に入れろ！」",
-  "en": "",
+  "en": "New quest added!\n\"Get Some Iron!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "173F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1740",
   "jp": "今まで　だまってきたが　もうムリじゃ\nキミが「真鉄」を入手できんと\n船も武器も建物も　なにもかも\n石と木で作ることになる…！\n「真鉄」が手に入る場所を調べてきてくれ！",
-  "en": "",
+  "en": "I have held my tongue until now, but no longer! Unless you can obtain True Iron, we shall be making ships, weapons, buildings, the whole lot, out of stone and wood...! Go and find out where True Iron can be had!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1741",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1742",
   "jp": "クエストクリア！\n「鉄を手に入れろ！」\nほうしゅう：３２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Get Some Iron!\"\nReward: 3200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A50",
   "jp": "鉄を手に入れろ！",
-  "en": "",
+  "en": "Get Some Iron!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E42",
   "jp": "南の島で「真鉄」を探し出す",
-  "en": "",
+  "en": "Find True Iron on the southern islands",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E43",
   "jp": "鉄を手に入れろ",
-  "en": "",
+  "en": "Get some iron",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1E44",
   "jp": "キミのおかげで　なんとか南へ\n向かうことができるようになったな！{page}そこで…　キミには　ヒジョーに\nじゅうような仕事をおねがいしたい{page}大さわぎになると思って　今まで\nず～っと　だまっておったがな{page}実は…　わが調査団には　もう\nひとっカケラも「真鉄」がないんじゃ！{page}いや…　「鉄のはへん」ならあるんだが\n「真鉄」でなければ　使えんのじゃ{page}ウワサによれば　アメイジアの南は\n北より　ずっと発展しとったらしいからな\n鉄くらいはゴロゴロころがっとるらしい{page}どのあたりで　「真鉄」が取れるのか\n調査してきてくれんか？",
-  "en": "",
+  "en": "Thanks to you, we can finally make our way south!{page}And so... I have a job of the UTMOST importance for you.{page}I knew it would cause an uproar, so I have kept it quiet all this time, but...{page}The truth is... our Survey Team hasn't so much as a CRUMB of True Iron left!{page}Oh, we do have Iron Shards. But nothing except True Iron will do, you see.{page}Rumor has it that southern Amazia was far more advanced than the north. They say iron, at least, is simply lying about all over the place!{page}Would you go and find out whereabouts True Iron can be had?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1E45",
   "jp": "「鉄はない」と\nフラダルにほうこくする",
-  "en": "",
+  "en": "Report to Fladal that there is no iron",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E47",
   "jp": "鉄がほしいんだけど？",
-  "en": "",
+  "en": "Got any iron?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1E48",
   "jp": "クズ鉄でよければ　そのへんに\nゴロゴロしとるだよ{page}うすらデッカい鉄のカタマリが\nドーンとつっ立ってるくらいだでな{page}……ほしいのは「真鉄」？{page}よくわからんだども　つまり\nなんかの素材にしたいだか？{page}じゃあ　「鉄のはへん」を\n加工するしかないだな",
-  "en": "",
+  "en": "If scrap iron'll do ya, there's heaps of it lyin' around here.{page}Why, there's even a whoppin' great lump of iron just standin' there, plain as day.{page}...It's True Iron yer after?{page}Don't rightly know what that is, but I reckon ya want it for makin' somethin'?{page}Then ya ain't got no choice but to work it up from Iron Shards.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1E49",
   "jp": "鉄がない…？",
-  "en": "",
+  "en": "No iron...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1E4A",
   "jp": "むろん　王国からこちらへ\nあるていどの鉄材は運んだんじゃ{page}しかし　ここまで多くの武器や船が\nひつようになるとは思わんかったのでな{page}たちまちソコをついてしまったわい{page}いくつか「どうのはへん」を採掘して\nなんとかしてきたんだが　どうはヤワくてな{page}このまま　素材用の「真鉄」が\nなくなれば　どこかで調査を\n中止しなければイカンかもしれん{page}たのむ　{FA80}\n「真鉄」がどこで取れるのか\n調べてきてくれ",
-  "en": "",
+  "en": "Naturally, we shipped a certain amount of iron over from the Kingdom.{page}But I never dreamed we would need this many weapons and ships, you see.{page}We hit the bottom of the barrel in no time at all!{page}We've been scraping by on a few Copper Shards we dug up, but copper is such feeble stuff.{page}If we run out of True Iron for our materials, we may well have to call off the whole survey at some point.{page}I beg you, {FA80}! Find out where True Iron can be had!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1E4B",
   "jp": "鉄がほしいんだけど？",
-  "en": "",
+  "en": "Got any iron?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1E4C",
   "jp": "テツ？{page}わるいけど　ぼくらは\nほとんど　もってないんだ{page}もってるのも　あんまり\nいいテツじゃないしね{page}もっと　ミナミのほうで\nきいたほうが　いいんじゃないのかな？",
-  "en": "",
+  "en": "Iron?{page}Sorry, but we have hardly any, you see.{page}And what we do have isn't very good iron.{page}I suppose you'd do better to ask further south?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 1"
@@ -118,28 +118,28 @@
  {
   "id": "2D16",
   "jp": "「鉄のはへん」を合成して\n「真鉄」を８コ　フラダルにわたす",
-  "en": "",
+  "en": "Synthesize Iron Shards and give Fladal 8 pieces of True Iron",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2D17",
   "jp": "調査団のために\n「真鉄」を８コ手に入れた",
-  "en": "",
+  "en": "Got 8 pieces of True Iron for the Survey Team",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2D18",
   "jp": "真鉄を手に入れた",
-  "en": "",
+  "en": "I got the True Iron",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "2D19",
   "jp": "おお…　すばらしいッ！{page}キミの運んでくれた　この鉄は\nありがたく使わせてもらうぞ{page}これでようやく　鉄のクギと\n金具を使えるようになるな！{page}あやうく　船も武器も建物も\nすべて木と骨と石で作るところじゃった{page}さあ　礼を受け取ってくれ\nよくやってくれた　{FA80}！",
-  "en": "",
+  "en": "Oh... Splendid!{page}I shall put this iron you've brought us to good use, and most gratefully!{page}At long last, we can use iron nails and fittings again!{page}We came within a whisker of building our ships, our weapons and everything else out of wood, bone and stone.{page}Now then, do accept your reward. Well done, {FA80}!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -147,14 +147,14 @@
  {
   "id": "2D1A",
   "jp": "南の島に真鉄はない",
-  "en": "",
+  "en": "No True Iron there",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "2D1B",
   "jp": "……なに！？{page}アメイジアでも「鉄のはへん」を\n合成するしかないと……{page}そうか　あんな文明が\nあるくらいなので　わしはてっきり{page}鉄など　イモくらいカンタンに\n掘り出せるのかと思っとったわい{page}こうなったら　あれじゃ{page}「素材合成屋」で　「鉄のはへん」を\n「真鉄」に　合成するしかないな{page}すまんが　力をかしてくれ{page}「真鉄」１コを作るのに　たしか\n「鉄のはへん」は１０コいるハズじゃ{page}…となると　８の１０で…{page}「鉄のはへん」８０コを　合成して\n「真鉄」を８コ　作ってきてもらえんか？",
-  "en": "",
+  "en": "...What!?{page}Even in Amazia, there's no way but to synthesize it from Iron Shards...?{page}I see... With a civilization like that about, I quite assumed...{page}...that one could dig up iron as easily as potatoes!{page}Well then, there's only one thing for it.{page}We must have a Synthesis Shop turn Iron Shards into True Iron.{page}I'm sorry to ask, but do lend me a hand.{page}To make one piece of True Iron takes 10 Iron Shards, if I recall.{page}...Which means 8 times 10 is...{page}Could you have 80 Iron Shards synthesized, and bring me 8 pieces of True Iron?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -162,14 +162,14 @@
  {
   "id": "2D1C",
   "jp": "鉄のはへん８０コ…？",
-  "en": "",
+  "en": "80 Iron Shards...?",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "2D1D",
   "jp": "いや　わかるぞ{FA80}\nむろん　いいたいことは\n実に　よくわかる{page}しかし　どうにもならんのだ{page}「真鉄」なしに　調査団は\nもう　どうにもならんところまで\n来ておるのじゃ{page}その上　それをレイオン島の者に\n聞かせるわけにもいかんだろう{page}たのむ\n「鉄のはへん」８０コを　合成して\n「真鉄」を８コ　作ってきてくれ！",
-  "en": "",
+  "en": "Now, now, I understand, {FA80}. Naturally, I know just what you want to say. I know it only too well.{page}But there's simply nothing to be done!{page}Without True Iron, the Survey Team is well and truly at the end of its rope!{page}And what's more, we can hardly let the people of Leion Island hear of it, now can we?{page}I beg you! Have 80 Iron Shards synthesized, and bring me 8 pieces of True Iron!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -177,14 +177,14 @@
  {
   "id": "2D22",
   "jp": "鉄のはへん集めたよ",
-  "en": "",
+  "en": "I got the Iron Shards",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "2D23",
   "jp": "おお…　いつもながら\nすまんな　{FA80}{page}「鉄のはへん」も　そこまでになると\n手に入れるのもタイヘンだっただろう？{page}キミには　いつも\n世話になってばかりなんじゃが…{page}どっかで「素材合成屋」を\nとっつかまえて　そいつを\n「真鉄」に合成してきてくれんか",
-  "en": "",
+  "en": "Ohh... I'm obliged to you as ever, {FA80}.{page}It must have been quite a task to lay hands on that many Iron Shards, eh?{page}I know I'm forever leaning on you, but...{page}Could you nab a Synthesis Shop Clerk somewhere and have those turned into True Iron for me?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -192,14 +192,14 @@
  {
   "id": "2D24",
   "jp": "「真鉄」の入手法",
-  "en": "",
+  "en": "How to get True Iron",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "2D25",
   "jp": "こちらでは　「真鉄」という\nよび方は　せんだども…{page}ようするに　素材用にする\n鉄のことでないだか？{page}そのへんのことは　アメイジアでも\nおめさんの国でも　そんなに\nかわらないと思うだよ{page}「鉄のはへん」を　ヤマほど\nとかして　かためて作るだ{page}おめさんのまわりに\n「鉄のはへん」を「真鉄」に\n合成できる人間や施設はねぇだか？",
-  "en": "",
+  "en": "We don't go callin' it \"True Iron\" round here, but...{page}What ya mean is iron that's fit for makin' things, ain't it?{page}I reckon that works much the same in Amazia as it does in yer own country.{page}Ya melt down a whole mountain o' Iron Shards and let it set hard.{page}Ain't there nobody round ya, or no place, that can synthesize Iron Shards into True Iron?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -207,14 +207,14 @@
  {
   "id": "2D26",
   "jp": "鉄がほしいんだけど？",
-  "en": "",
+  "en": "Got any iron?",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "2D27",
   "jp": "……鉄？{page}この村にある鉄は　あの\nたよりにならんモリくらいだぞ？{page}ちなみに　カニを　思いっきり\nぶんなぐっただけで\nグンニャリ曲がるんだがな{page}まあ　「鉄のはへん」くらいなら\nここでも　たまに見かけるが…{page}それをどうしたら　ちゃんとした\n鉄になるかは　わからんな{page}もう少し南の方で\n聞いてみたらどうだ？",
-  "en": "",
+  "en": "...Iron?{page}The only iron in this village, I'll have you know, is in that useless harpoon.{page}Which, incidentally, bends like a noodle if you so much as give a crab one good whack.{page}Well, we do come across the odd Iron Shard here, too...{page}But how one makes proper iron out of it, I couldn't tell you.{page}Why not try asking a little further south?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"

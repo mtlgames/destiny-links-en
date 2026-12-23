@@ -93,7 +93,8 @@ def main():
     ap.add_argument("--out", type=Path, default=OUT)
     a = ap.parse_args()
     check()
-    entries = extract.load()
+    import layout  # it measures with the font this module writes
+    entries = layout.load()
     if a.qa:
         qa = json.loads(Path(a.qa).read_text(encoding="utf-8"))
         if unknown := qa.keys() - {e["id"] for e in entries}:

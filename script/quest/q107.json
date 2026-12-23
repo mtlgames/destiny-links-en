@@ -2,70 +2,70 @@
  {
   "id": "19C6",
   "jp": "クエストが追加されました！\n「さけぶくさばな」",
-  "en": "",
+  "en": "New quest added!\n\"The Screaming Plants\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19C7",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19C8",
   "jp": "長老のコーリニから　なにか　おねがいが\nあるそうなので　会っていただけますか？\nようやく　あなたの気持ちが\nつたわったんだと思うのですが…\nちょっと様子がヘンなのが気になりますね",
-  "en": "",
+  "en": "It seems our elder, Korni, has a favor to ask of you. Would you go and see him? I do think your feelings have finally reached him, but he is acting a little strangely, and that worries me.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19C9",
   "jp": "プランタのビッチェニーですの♪",
-  "en": "",
+  "en": "Yours truly, Vicheny of the Planta♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19CA",
   "jp": "クエストクリア！\n「さけぶくさばな」\nほうしゅう：７７５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Screaming Plants\"\nReward: 7750 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA2",
   "jp": "さけぶくさばな",
-  "en": "",
+  "en": "The Screaming Plants",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "253C",
   "jp": "コーリニに会う",
-  "en": "",
+  "en": "Go and see Korni",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "253D",
   "jp": "「発条ユニット」を２コ\nコーリニにわたす",
-  "en": "",
+  "en": "Give Korni 2 Clockwork Units",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "253E",
   "jp": "さけぶくさばな",
-  "en": "",
+  "en": "The Screaming Plants",
   "box": "SELECT",
   "note": "step 0, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "253F",
   "jp": "……{FA80}さん\nあなたに用があるとのことですので\nコーリニと　会ってもらえますか？{page}よかったですね…{page}これはきっと　ようやく\nわかってくれたんだと思いますわ♪{page}もんだいは　コーリニの様子が\nなんだか　おかしいことなんですけど…",
-  "en": "",
+  "en": "...{FA80}-san, Korni says he has some business with you. Would you go and see him?{page}I'm so glad for you...{page}I'm certain this means he has finally come to understand!♪{page}The only trouble is, Korni seems to be acting a little oddly...",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "2540",
   "jp": "用って？",
-  "en": "",
+  "en": "You wanted me?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2541",
   "jp": "これは…　もしかしたら\n意外に思われるかもしれんがな{page}プランタには　すべての草木や\n花の声が聞こえるわけではない{page}話ができるもの　できないもの\n話そうとするもの　そうでないもの\n草花にもいろいろいるし{page}わかいプランタより　わたしのような\nオイボレの方が　よく聞こえる{page}……なんの話か　わかるかね？{page}今　アメイジアの植物たちが\nいっせいに声を上げている\nわれわれを　せめているんだよ{page}なぜ　なかまを見すてるのかと{page}そこで　キミにたのみたいことがある\n「発条ユニット」を２コ\n取ってきてもらえないだろうか{page}もし　聞いてくれるのであれば\nキミのねがいをかなえようじゃないか",
-  "en": "",
+  "en": "This may come as a surprise to you.{page}We Planta cannot hear the voice of every tree, plant and flower.{page}Some can talk and some cannot. Some want to talk and some do not. Plants come in all sorts, you see.{page}And an old wreck like me hears them better than the young Planta do.{page}...Do you know what I'm getting at?{page}At this very moment, the plants of Amazia are crying out, all at once. They are accusing us.{page}\"Why do you abandon your own kind?\" they say.{page}So there is something I want you to do. Could you go and get me 2 Clockwork Units?{page}If you'll do that for me, then I shall grant your wish.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -88,21 +88,21 @@
  {
   "id": "2775",
   "jp": "大発条の天使に神だのみをする",
-  "en": "",
+  "en": "Pray to the angel at the Great Clockwork for help",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2996",
   "jp": "見すてる…？",
-  "en": "",
+  "en": "Abandon...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2997",
   "jp": "そうだ　われわれは　数千年前\n大発条なしには　だれも\n生きられないとわかった　あのとき…{page}多くを助けるため　アメイジアの一部を\n見ごろしにすることに決めたのだ{page}それが　１号大発条をすえるハズだった\nレイオニア…　げんざいの　レイオン島だ{page}そして　今　われわれは　ふたたび\n大発条にすがって生きのびようとしている{page}それはつまり　もういちど\nかれらを見すてるということだ{page}……意外かね？{page}おそらく　いちばんモロいのは\n「岩の上に乗せたゴミ」でしかない\nステノン島だと思われているのだろうが…{page}はじめに　くずれるのが\nレイオン島であることは　まちがいない{page}１号大発条の計画が　土台だけで\n止まったのは　レイオニアの地下が\nほぼ中空であることがわかったからだ{page}キミのなかまが　島に\n村を作らなかったのは幸運だったな{page}そんなことをしていたら\n今ごろは　みな海の中だっただろう",
-  "en": "",
+  "en": "Yes. Thousands of years ago, when we learned that no one could live without the Great Clockworks...{page}...we decided to leave one part of Amazia to die, in order to save the many.{page}That was Leionia, where Great Clockwork No. 1 was to be set in place... The Leion Island of today.{page}And now, once again, we mean to cling to the Great Clockworks to survive.{page}In other words, we are abandoning them a second time.{page}...Does that surprise you?{page}No doubt everyone thinks the most fragile of all is Stenon Island, which is nothing but \"trash piled on top of a rock\"...{page}But the first to crumble will be Leion Island. Of that there is no doubt.{page}The plan for Great Clockwork No. 1 stopped at the foundations, because they found that the ground under Leionia is almost entirely hollow.{page}It's lucky your friends never built a village on that island.{page}If they had, they would all be at the bottom of the sea by now.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "2998",
   "jp": "発条ユニット入手",
-  "en": "",
+  "en": "Got Clockwork Units",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2999",
   "jp": "たしかに　受け取ったよ\nこれで　われわれの…{page}そして　キミたちのなかまがいる\nレイオン島も　大発条がある他の島と\n同じような状態にできるだろう{page}ただし…{page}そのときには　いいことだけではなく\nわるいことや　こまったことも　すべて\n同じような状態になると思ってほしい{page}こまったことだが\nそのくらいは仕方あるまい{page}それでな…　じつは　もうひとつだけ\nやってほしいことがあるのだ{page}大発条のところにいる　プランタの天使に\nわれわれ　アメイジアの民を\n助けてくれと　たのんできてはもらえんか",
-  "en": "",
+  "en": "Yes, these will do nicely. With these, Leion Island, where our own kind...{page}...and your friends are, can be put in much the same state as the other islands, the ones that have a Great Clockwork.{page}However...{page}When that happens, it won't be only the good things. The bad things and the troubles will all be much the same, too. Bear that in mind.{page}It's a nuisance, but that much we shall have to live with.{page}Now then... As it happens, there is just one more thing I'd like you to do.{page}There is an angel of the Planta over at the Great Clockwork. Could you go and beg it to save us, the people of Amazia?",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2A36",
   "jp": "発条ユニットって？",
-  "en": "",
+  "en": "Clockwork Units?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2A37",
   "jp": "機械としては　大発条とほぼ同じだが\nはるかに小さいものだ{page}どこにあるのかは　わからないな{page}キミは　そういうことについて\nくわしい人間をしらないかね？{page}わたしに　わかっているのは…{page}大発条のないレイオン島を　ささえるには\n計算上　発条ユニットが　２コ\nひつようだということだけだ",
-  "en": "",
+  "en": "As a machine, it is almost the same as a Great Clockwork, only far smaller.{page}Where to find one, I don't know.{page}You wouldn't happen to know a human who is well versed in such things, would you?{page}All I know is this...{page}By my calculations, it will take 2 Clockwork Units to hold up Leion Island, which has no Great Clockwork.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2A38",
   "jp": "発条ユニットって？",
-  "en": "",
+  "en": "Clockwork Units?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "2A39",
   "jp": "ああ　それはつまり　大発条の\nちっちゃいヤツのことでないだか？{page}大きくない大発条だで\nそれは　ただの発条かもしれんだな{page}わしは　見たことも聞いたことも\nないだども　前にいっぺん…{page}エフィメラのバアさんが\nどこかから仕入れたらしいだよ",
-  "en": "",
+  "en": "Ah, would that be one o' them teeny-tiny Great Clockworks?{page}'Course, a Great Clockwork that ain't great might just be a plain ol' clockwork, I reckon.{page}I ain't never seen nor heard of one myself, but there was this one time...{page}Seems ol' Granny Effimera got one in stock from somewhere or other.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "2A85",
   "jp": "発条ユニットって？",
-  "en": "",
+  "en": "Clockwork Units?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "2A86",
   "jp": "おや　あんたが　たおしたとき\nテラーどうとかいうバケモンは\nそれを落とさなかったかね？{page}前にあたしは　あのバケモンがいた場所に\n転がってるのを拾ったんだよ\nあれは　いいカネになったねえ…{page}まあ　そんなことは　どうでもいいんだ{page}あたしらにはウンザリする話だけど\nあんたには　いいしらせがあるよ{page}あの　テラーなんだかってモンスターは\nまた　あの場所に　あらわれたんだ{page}なんべんたおされても　すぐに\n代わりが　あらわれるってハナシだよ{page}また　あんたに\nたよるしかないようだねえ？",
-  "en": "",
+  "en": "Well, well. When you beat that monster, Terror-whatsit, didn't it drop one of those, sweetie?{page}I once picked one up myself, just lying about where that monster used to be. Fetched me a pretty penny, that did...{page}But never mind that, now.{page}It's a wearisome tale for us, but it's good news for you.{page}That Terror-thingummy monster has turned up again, in the very same place.{page}They say that however many times you beat it, another one pops up to take its place.{page}Dearie me, it looks like we'll just have to rely on you again, won't we?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -170,14 +170,14 @@
  {
   "id": "2A87",
   "jp": "用って？",
-  "en": "",
+  "en": "You wanted me?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2A88",
   "jp": "どういう用があるのかまでは\nわかりませんけれども…{page}コーリニは　あなたに\nおねがいしたいことがあると\nいっていました{page}そして…　それは\nとても大事なことなのだと",
-  "en": "",
+  "en": "I couldn't tell you what sort of business it is, I'm afraid...{page}Korni said there is something he would like to ask of you.{page}And... that it is something very important.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 1"
@@ -185,21 +185,21 @@
  {
   "id": "2C8F",
   "jp": "くずれるレイオン島をささえよう\nという計画に手をかした",
-  "en": "",
+  "en": "Helped with the plan to hold up the crumbling Leion Island",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2C90",
   "jp": "おねがい！",
-  "en": "",
+  "en": "You wanted a favor?",
   "box": "SELECT",
   "note": "step 3, choice when talking to まんまるアニモーン"
  },
  {
   "id": "2C91",
   "jp": "……アメイジアが　しずむから\nどうにかしてほしい？{page}なんの話だ　それは？\nこのプランタの天使　アニモーンと\nなんのかんけいがあるのだ？{page}……いや　おねがいといわれれば\nいちおう　聞くだけ聞いてはおくが…\nしかし…　なあ？{page}天使にも　できることと\nできないことがあるし　やっていいことと\nいけないこともあるんだ{page}だからな…{page}……あんまり期待するなよ？",
-  "en": "",
+  "en": "...Amazia's sinking, so you want me to do something about it?{page}What are you talking about? And what has that to do with Anemone, angel of the Planta?{page}...Well, if you're begging me, I'll hear you out, at least, but... I mean... come on.{page}There are things even an angel can do, and things he can't. Things he's allowed to do, and things he's not.{page}So, look...{page}...Don't get your hopes up too much, all right?",
   "speaker": "まんまるアニモーン",
   "box": "TALK",
   "note": "step 3"
@@ -207,14 +207,14 @@
  {
   "id": "2C92",
   "jp": "…天使？",
-  "en": "",
+  "en": "...An angel?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2C93",
   "jp": "いや　もちろん\nしんじているわけではないし\nそれほど　乗り気でもないんだが{page}しかし…　このさい　えりごのみを\nしている場合ではないのでな{page}できることは　なんでもやるし\nたのめるものは　なんでもたのむ{page}……そうするしかないのだ{page}ああ　そうそう…{page}その「プランタの天使」とやらは\nブサイクでブアイソウな太った中年で\n大発条のところに　いつも　いるそうだ{page}……{page}……わたしが　いうのもなんだが\nそれは本当に天使なのか？",
-  "en": "",
+  "en": "Oh, I don't believe in it, of course, and I'm none too keen on the idea...{page}But at this point, we are in no position to be choosy.{page}We'll do whatever we can do, and ask whomever we can ask.{page}...We have no other choice.{page}Ah, yes, one more thing...{page}This so-called \"angel of the Planta\" is said to be fat, middle-aged, ugly and surly, and always hanging about the Great Clockwork.{page}...{page}...I'm hardly one to talk, but is that really an angel?",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 3"

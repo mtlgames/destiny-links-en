@@ -2,77 +2,77 @@
  {
   "id": "198E",
   "jp": "クエストが追加されました！\n「ひよくなつち」",
-  "en": "",
+  "en": "New quest added!\n\"Rich Soil\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "198F",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1990",
   "jp": "レイオン島の「ノーマルクレイ」を\n５コ　クセロン島のオアシスにいる\nプラールくんに　とどけてもらえませんか\nやっていただければ　かならずや\nコーリニを　セットクしてみせます！",
-  "en": "",
+  "en": "Could you take 5 lumps of Normal Clay from Leion Island to Pral-kun, at the oasis on Xeron Island? If you do, I will persuade Korni without fail!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1991",
   "jp": "プランタのシェーミアです",
-  "en": "",
+  "en": "This is Shemya of the Planta",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1992",
   "jp": "クエストクリア！\n「ひよくなつち」\nほうしゅう：６０００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Rich Soil\"\nReward: 6000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A9B",
   "jp": "ひよくなつち",
-  "en": "",
+  "en": "Rich Soil",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FE1",
   "jp": "「ノーマルクレイ」を５コ\nクセロン島のプラールにとどける",
-  "en": "",
+  "en": "Take 5 lumps of Normal Clay to Pral on Xeron Island",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1FE2",
   "jp": "アィディオン島のプランタ\nシェーミアにほうこく",
-  "en": "",
+  "en": "Report to Shemya, one of the Planta on Aidion Island",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1FE3",
   "jp": "プラールに\n「ノーマルクレイ」をとどけた",
-  "en": "",
+  "en": "Delivered the Normal Clay to Pral",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1FE4",
   "jp": "セットク作戦！",
-  "en": "",
+  "en": "Operation Persuasion!",
   "box": "SELECT",
   "note": "step 0, choice when talking to きまじめシェーミア"
  },
  {
   "id": "1FE5",
   "jp": "あなたは　たしか\nレイオン島から来たんでしたね？{page}もしレイオンにもどることがあれば\nおねがいしたいことがあるんです{page}「ノーマルクレイ」という土を\n５コ　クセロン島のオアシスにいる\nプラールくんに　とどけてもらえませんか{page}お手数おかけしますが　それをきっかけに\nコーリニをセットクするつもりですので\nどうか　よろしくおねがいします",
-  "en": "",
+  "en": "You came from Leion Island, if I am not mistaken. Is that correct?{page}If you ever go back to Leion, there is something I would like you to do.{page}Could you take 5 lumps of a soil called Normal Clay to Pral-kun, at the oasis on Xeron Island?{page}I realize it is a lot of trouble, but I intend to use it as an opening to persuade Korni. I would be most grateful for your help.",
   "speaker": "きまじめシェーミア",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1FE6",
   "jp": "ノーマルクレイだよ～",
-  "en": "",
+  "en": "Here's Normal Clay!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "1FE7",
   "jp": "……うわあ　すごい土だね\nこんなにゆたかで　みずみずしい土\nぼく　はじめて見たよ{page}このへんは岩と砂がほとんどだしね\nこれは　{FA80}が？{page}……え？\nアィディオンのなかまから？{page}本当に　どうもありがとう\nきっと　いつか会いに行くからねって\nつたえてもらえる？",
-  "en": "",
+  "en": "...Wow, this soil is amazing! It's so rich and so moist! I've never seen anything like it.{page}It's nearly all rocks and sand around here. Did you bring this, {FA80}?{page}...Huh? It's from my friends on Aidion?{page}Thank you so, so much! Can you tell them I'll come and see them someday, for sure?",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1FE8",
   "jp": "ノーマルクレイ？",
-  "en": "",
+  "en": "Normal Clay?",
   "box": "SELECT",
   "note": "step 1, choice when talking to きまじめシェーミア"
  },
  {
   "id": "1FE9",
   "jp": "ヘーシュコンと　レイオンの土が\nものすごく　ゆたかなことは\nアメイジアでは　有名なんですよ{page}そういう　ゆたかな土が\nプラールくんには　ひつようなんです{page}オアシスとはいえ　砂漠に長くいては\nあまりまともなエイヨウなど\n取れないでしょうからね{page}このままクセロンにいたら\nかれは　確実に死んでしまいます\nそれだけは　どうしてもさけなくては{page}われわれは　のこり少ないなかまを\nうしなうわけには　いかないんです",
-  "en": "",
+  "en": "The soils of Hesychon and Leion are extremely rich. That is well known in Amazia.{page}Pral-kun needs fertile earth of that kind.{page}It may be an oasis, but after a long time in the desert, he cannot be getting much in the way of proper nutrition.{page}If he remains on Xeron as things are, he will certainly die. That is the one thing we must prevent.{page}There are very few of us left. We cannot afford to lose even one.",
   "speaker": "きまじめシェーミア",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1FEA",
   "jp": "プラールからのお礼",
-  "en": "",
+  "en": "Pral says thank you",
   "box": "SELECT",
   "note": "step 2, choice when talking to きまじめシェーミア"
  },
  {
   "id": "1FEB",
   "jp": "ごくろうさまでした\nプラールくんは　よろこんでましたか？{page}そうですか\nきっと　会いに来ると…{page}本当に　そうなってほしいものですね\nその日が来るように　われわれも\nいろいろとがんばらないといけませんね{page}ありがとうございます\nそれではこれから　わたしがキッチリと\nコーリニをセットクしてみせます",
-  "en": "",
+  "en": "Thank you for your trouble. Was Pral-kun pleased?{page}I see. He will come and see us, for sure...{page}I truly hope that he does. We will have to work hard at a number of things ourselves, so that the day will come.{page}Thank you very much. And now I will go and persuade Korni, thoroughly and properly.",
   "speaker": "きまじめシェーミア",
   "box": "TALK",
   "note": "step 2"

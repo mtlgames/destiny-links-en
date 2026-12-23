@@ -2,77 +2,77 @@
  {
   "id": "18C6",
   "jp": "クエストが追加されました！\n「ライブラリーに入れるもの」",
-  "en": "",
+  "en": "New quest added!\n\"Something for the Library\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18C7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18C8",
   "jp": "レイオン島に　なにかめずらしい本が\nあるようなら持ってきてくれ　もしそれが\n本当にいい物なら　ファフネ人がほこる\nアメイジアで　さいだい・さいこうの\n図書館に　おさめてやらんでもないぞ？",
-  "en": "",
+  "en": "If there are any unusual books on Leion Island, bring them to me. Should they prove truly good, I might deign to place them in the pride of the Fafne, the biggest and best library in Amazia.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18C9",
   "jp": "図書館長マールシュトロームより",
-  "en": "",
+  "en": "From Head Librarian Mahlstrom",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18CA",
   "jp": "クエストクリア！\n「ライブラリーに入れるもの」\nほうしゅう：２２５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Something for the Library\"\nReward: 2250 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A82",
   "jp": "ライブラリーに入れるもの",
-  "en": "",
+  "en": "Something for the Library",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E77",
   "jp": "レイオン島で本を探す",
-  "en": "",
+  "en": "Look for a book on Leion Island",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E78",
   "jp": "植物ずかんをマルにとどける",
-  "en": "",
+  "en": "Deliver the Plant Guide to Mahl",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E79",
   "jp": "本の虫に本をとどけた",
-  "en": "",
+  "en": "Delivered a book to the bookworm",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E7A",
   "jp": "本をさがせ",
-  "en": "",
+  "en": "Find a book",
   "box": "SELECT",
   "note": "step 0, choice when talking to 図書館長のマル"
  },
  {
   "id": "1E7B",
   "jp": "……おまえに　仕事をやる{page}いいか　カンちがいするなよ\nこれはメレにたのまれたからだからな！{page}まあいい　いずれにせよ\nこれは　よそ者にピッタリの仕事だ{page}あ～　実は　ファフネ人は　ちょっと\nふつうじゃないほど　本がすきでな{page}とくに他の文化を持ったヤツらの\n作った書物に目がないんだ{page}アメイジアにある書物のほとんどは\nここの図書館に集めてあるんだが…{page}どうも　ありきたりでつまらん{page}そこで…　だ\nおまえらの村に　なにか本はないか？{page}文字さえ書いてあれば　なんでもいいが\nなにかの研究書なら　高く買い取るぞ",
-  "en": "",
+  "en": "...I have a job for you.{page}Don't get the wrong idea. I'm only doing this because Meere asked me to!{page}Well, never mind. Either way, it's the perfect job for an outsider.{page}Ahem. The fact is, we Fafne are fond of books. To a degree that is not quite normal.{page}We have a particular weakness for works written by people of other cultures.{page}Nearly every book in Amazia has been collected in this library, but...{page}They're all so commonplace. It's dull.{page}And so... Are there any books in that village of yours?{page}Anything will do, as long as it has writing in it. But if it's a research work of some kind, I'll pay a high price.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1E7C",
   "jp": "本がほしいんだけど",
-  "en": "",
+  "en": "I'm looking for a book",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "1E7D",
   "jp": "本と研究が　大すきな先住民…？{page}さすが古代文明の地　アメイジア\nそんな人たちがいるんですね{page}その中には　わたしみたいに\n植物ずきな人もいたりするんでしょうか？{page}そう考えると　ワクワクしますね！{page}わたし　書物は持ってないですが\nここで作った「植物ずかん」ならあります{page}どの草が食べられて　どの草が\n食べられないかは頭に入ってるので…{page}これでよければ持って行ってください",
-  "en": "",
+  "en": "Natives who love books and research...?{page}So there are people like that here. That's Amazia for you, the land of an ancient civilization.{page}Might some of them be fond of plants, like me, I wonder?{page}It's exciting just to think about it!{page}I'm afraid I don't own any books, but I do have a Plant Guide that I made here.{page}I already know by heart which plants can be eaten and which can't, so...{page}If this will do, please take it with you.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1E7E",
   "jp": "本を持ってきた！",
-  "en": "",
+  "en": "I brought you a book!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "1E7F",
   "jp": "……なんだ　これは？　しんじられんな{page}「食べる」という　もくてきのためだけに\n植物をえらびだしているのか{page}ヤバンでゴウマンで身勝手な発想だが…\nこれは　はじめて聞く考え方ではある{page}この絵も　うまくはないが\nよく　とくちょうを　とらえている{page}…素晴らしいな　これはぜひとも\nライブラリーに加えさせてもらおう{page}その子に　つたえてくれ{page}キミが　ファフネに来たら\nえらい学者になれる…とな",
-  "en": "",
+  "en": "...What is this? I can't believe it.{page}They select plants for the sole purpose of \"eating\" them?{page}A barbaric, arrogant, selfish idea... And yet, it is a way of thinking I have never come across before.{page}The drawings aren't skillful, but they capture the features well.{page}...Magnificent. I simply must add this to the library.{page}Give the author a message.{page}Tell her that if she came to the Fafne, she could become a great scholar.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "24F2",
   "jp": "本がほしいんだけど",
-  "en": "",
+  "en": "I'm looking for a book",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "24F3",
   "jp": "「モンスターずかん」なら　あるけど\nひとつしかないから　あげられないわね{page}リネアなら　なにか\n持ってるかもしれないわよ？",
-  "en": "",
+  "en": "I've got a Monster Guide, but it's my only one, so I can't give it away.{page}Linnea might have something, though!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "24F4",
   "jp": "本がほしいんだけど",
-  "en": "",
+  "en": "I'm looking for a book",
   "box": "SELECT",
   "note": "step 1, choice when talking to パーリエ先生"
  },
  {
   "id": "24F5",
   "jp": "たいせつな本を　２さつだけ\n持ってきているんですが…{page}おわたしするわけにはいきません\n……見られると　はずかしいですし",
-  "en": "",
+  "en": "I did bring just two books with me, ones that are very dear to me...{page}But I'm afraid I couldn't possibly hand them over. ...It would be so embarrassing if anyone saw them.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "24F6",
   "jp": "本…？",
-  "en": "",
+  "en": "A book...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "24F7",
   "jp": "ヒマなときに　読むものがないと\nイライラしたりしないか？{page}それはファフネ人だけなのか？",
-  "en": "",
+  "en": "When you have time on your hands and nothing to read, doesn't it get on your nerves?{page}Or is that only us Fafne?",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"

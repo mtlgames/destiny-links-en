@@ -2,63 +2,63 @@
  {
   "id": "1886",
   "jp": "クエストが追加されました！\n「なかまにつたえて」",
-  "en": "",
+  "en": "New quest added!\n\"Tell My People\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1887",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1888",
   "jp": "プランタのなかまがいるっていう\n「アィディオン」に行くことがあったら\nぼくの手紙をとどけてもらえるかな？\n「なかまのところに行きたいな」って\n書いてあるんだ♪",
-  "en": "",
+  "en": "If you ever go to Aidion, where the other Planta are, can you take them my letter? It says, \"I want to come and be with my people.\"♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1889",
   "jp": "オアシスのプラールより",
-  "en": "",
+  "en": "From Pral at the oasis",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "188A",
   "jp": "クエストクリア！\n「なかまにつたえて」\nほうしゅう：４８６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Tell My People\"\nReward: 4860 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A7A",
   "jp": "なかまにつたえて",
-  "en": "",
+  "en": "Tell My People",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1DE6",
   "jp": "アィディオンのなかまに\n手紙をとどける",
-  "en": "",
+  "en": "Take the letter to the Planta in Aidion",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1DE9",
   "jp": "なかまにつたえて",
-  "en": "",
+  "en": "Tell My People",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "1DEA",
   "jp": "もし　アィディオンに行くことがあったら\nなかまに　この手紙をとどけてほしいんだ{page}とくべつ　いそいでいるわけじゃないから\n気がむいたときでいいから……ね？",
-  "en": "",
+  "en": "If you ever go to Aidion, I want you to give this letter to my people there.{page}There's no big hurry or anything. Just whenever you feel like it is fine... okay?",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 0"
@@ -66,28 +66,28 @@
  {
   "id": "2460",
   "jp": "プラールにほうこくする",
-  "en": "",
+  "en": "Report to Pral",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2461",
   "jp": "プラールの手紙を\nなかまのプランタにわたした",
-  "en": "",
+  "en": "Gave Pral's Letter to his fellow Planta",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2462",
   "jp": "手紙をわたしたよ",
-  "en": "",
+  "en": "I delivered the letter",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "2463",
   "jp": "わーい　ありがとう！\nそれで　なんていってた？{page}…ふ～ん\nもっと　大きくならないと\nいけないのかぁ…{page}まぁ　いつか会えるんだったら\nあわてることないね！{page}しばらくの間\nここで　のんびりしてるよ",
-  "en": "",
+  "en": "Yaaay! Thank you! So, so, what did they say?{page}...Ohhh. I have to get bigger first, huh...{page}Oh, well. If I'll get to meet them someday, there's no need to rush!{page}I'll just stay here and take it easy for a while.",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 2"
@@ -95,14 +95,14 @@
  {
   "id": "2464",
   "jp": "プラールからの手紙",
-  "en": "",
+  "en": "A letter from Pral",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2465",
   "jp": "プラール？\nああ　かれがどうかしたのか？\n…手紙をあずかっている？{page}ふむふむ…\nこの手紙には「なかまのところに行きたい」\nというようなことが書いてあるんだが…{page}かれは　まだ小さいから\n今すぐというのは　むずかしいだろうな{page}ここまで　運ぶにしても\nその前に　根がカレてしまうだろう{page}まぁ　…あと数百年もすれば\nかれも大きくなるだろうし\nいつか　この島にくることができるだろう{page}そのときまで　あわてずに\n待っていてくれと　つたえてくれたまえ",
-  "en": "",
+  "en": "Pral? Ah, yes. Has something happened to him? ...You have a letter from him?{page}Hm, hm... It says here that he would like to come and be with his people, or words to that effect...{page}He is still small. I fear it would be difficult just now.{page}Even if someone were to carry him here, his roots would wither along the way.{page}Well... give it a few hundred years, and he will have grown. Then he can come to this island one day.{page}Kindly tell him not to hurry, and to wait until that time comes.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "2468",
   "jp": "手紙って？",
-  "en": "",
+  "en": "What's in the letter?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "2469",
   "jp": "そのうち\n会いに行きたいなーとか\nみんな元気？　とか…{page}そんなことが書いてある\nだけなんだけどね",
-  "en": "",
+  "en": "Just stuff like, \"I want to come see you sometime,\" and \"Is everybody doing okay?\"...{page}That's all it says, really.",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "246A",
   "jp": "数百年も先なの？",
-  "en": "",
+  "en": "Hundreds of years?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "246B",
   "jp": "たしかに　キミたち人間からすれば\nとてつもない時間と感じるだろうが…{page}われわれプランタにとって\n数百年というのは\nそんなに長いものではないんだよ",
-  "en": "",
+  "en": "To you humans, I dare say it does feel like a tremendous length of time...{page}But to us Planta, you see, a few hundred years is not so very long.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"

@@ -2,70 +2,70 @@
  {
   "id": "16C6",
   "jp": "クエストが追加されました！\n「フラダル卿にワイルドなキバを！」",
-  "en": "",
+  "en": "New quest added!\n\"Wild Fangs for Lord Fladal!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16C7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16C8",
   "jp": "わしがワイルドに生まれかわるため\nキミの助けが　ひつようなんじゃ\n「おれたキバ」を５コ\nワイルドにゲットしてきてくれ！",
-  "en": "",
+  "en": "If I'm to be reborn the wild way, I need your help, I say! Go and get me 5 Broken Fangs, wildly!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16C9",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16CA",
   "jp": "クエストクリア！\n「フラダル卿にワイルドなキバを！」\nほうしゅう：２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Wild Fangs for Lord Fladal!\"\nReward: 200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A4A",
   "jp": "フラダル卿にワイルドなキバを！",
-  "en": "",
+  "en": "Wild Fangs for Lord Fladal!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B53",
   "jp": "「おれたキバ」を５コ\nフラダルにわたす",
-  "en": "",
+  "en": "Give Fladal 5 Broken Fangs",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B54",
   "jp": "コーディエルから礼金を受け取る",
-  "en": "",
+  "en": "Collect the reward from Cordiel",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B55",
   "jp": "ワイルドなフラダル",
-  "en": "",
+  "en": "Wild Fladal",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1B56",
   "jp": "今　すごいことを考えたぞ！{page}……う～む\nわしは　天才かもしれん{page}いいか{FA80}　これは\nまだ　だれにも　いってはいかんぞ\nアイディアを取られるかもしれん{page}実は　わしの入れ歯が\nこわれかけとるんだがな\nそこで思いついたんじゃ{page}モンスターのキバを素材にして\n加工すれば　強くてカッコいい\n入れ歯が　できるのではないか？{page}ワイルドな感じで　もう\n女の子にもモテモテな\nチョイワル　フラダルじゃ{page}…たのむ　{FA80}\nどっかで「おれたキバ」を\n５コ　手に入れてきてくれ！",
-  "en": "",
+  "en": "I say, I've just thought of something tremendous!{page}...Hmmm. I may very well be a genius.{page}Now listen, {FA80}. You mustn't tell a soul about this yet, eh? Somebody might steal my idea.{page}The truth is, my false teeth are about to fall apart. And that's when it came to me!{page}If one took monster fangs as the material and worked them, couldn't one make dentures that are strong AND dashing?{page}With that wild look, I'll be Fladal, a bit of a rogue and a hit with the girls, by my beard!{page}...I beg you, {FA80}! Go and get me 5 Broken Fangs from somewhere!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1B78",
   "jp": "キバを手に入れた！",
-  "en": "",
+  "en": "Got the fangs!",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1B79",
   "jp": "おお　よしよし　待っとったぞ\nでかした　{FA80}！{page}こいつで　スゴい入れ歯ができたら\n次は本国に送って\n大もうけを　しようではないか{page}その　あかつきには　むろん\nキミもビジネスパートナーじゃ！\nむはははは…{page}ああ　そうそう…　わるいが\n礼金はコーディエルくんから\n受け取ってもらえるかな？{page}今　調査団の会計作業中なので\nここの金庫にはカネがないんじゃ",
-  "en": "",
+  "en": "Ohh, good, good, I've been waiting for you. Well done, {FA80}!{page}Once these have been made into magnificent dentures, we'll send some back home next and make an absolute fortune, eh?{page}And when that day dawns, you shall of course be my business partner! Mwahahaha...{page}Ah, yes, yes... I'm sorry, but would you collect your reward from Cordiel-kun?{page}We're in the middle of doing the Survey Team's accounts, so there's no money in the safe here.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1B94",
   "jp": "キバ？",
-  "en": "",
+  "en": "Fangs?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1B95",
   "jp": "たのむぞ　{FA80}\nわしが　ほしいのは　じょうぶで\n加工しやすそうな　「おれたキバ」じゃ{page}それで入れ歯を作ったら　わしはもう\nショボくれたじいさん　ではない！{page}……ハズじゃ{page}上下左右と　よびパーツで\n５コほど持ってきてくれ　たのむぞ！",
-  "en": "",
+  "en": "I'm counting on you, {FA80}! What I want are Broken Fangs, good and sturdy and easy to work.{page}Once I've had dentures made from them, I shall be a shabby old man no longer!{page}...Or so I trust.{page}Upper, lower, left, right, and one to spare, so bring me 5 or so. I'm counting on you, eh?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "2164",
   "jp": "フラダルに\n「おれたキバ」をとどけた",
-  "en": "",
+  "en": "Delivered the Broken Fangs to Fladal",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2165",
   "jp": "キバの礼金くださいな",
-  "en": "",
+  "en": "Fang reward, please!",
   "box": "SELECT",
   "note": "step 2, choice when talking to コーディエル"
  },
  {
   "id": "2166",
   "jp": "おつかれさまでした\nお礼金は　こちらになりますね{page}ところで…　そのキバは\nなにに使うんでしょうか？{page}フラダル卿は　ヒミツだといって\n教えてくれないんですが…{page}…あら　ヒミツなんですか？",
-  "en": "",
+  "en": "Well done, and thank you. Here is your reward.{page}By the way... what are those fangs going to be used for?{page}Lord Fladal says it's a secret and won't tell me...{page}...Oh? So it's a secret, is it?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 2"

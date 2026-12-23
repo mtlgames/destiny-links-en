@@ -2,70 +2,70 @@
  {
   "id": "19F6",
   "jp": "クエストが追加されました！\n「サーベルと神様」",
-  "en": "",
+  "en": "New quest added!\n\"The Saber and the God\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19F7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19F8",
   "jp": "昔　われわれのサイダンをこわして\n神様を食ってしまった　にっくき敵\nスノーサーベルから「サーベルタスク」を\n５コ取ってきてもらえんか？\nそれを使ってサイダンを作り直したいのだ",
-  "en": "",
+  "en": "Long ago, the hated Snow Saber smashed our altar and ate our god! As leader, I hereby ask you to bring me 5 Saber Tusks from that foe. With them, we shall rebuild the altar!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19F9",
   "jp": "ステラーのリーダー　イポより",
-  "en": "",
+  "en": "From Ipo, leader of the Steller",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19FA",
   "jp": "クエストクリア！\n「サーベルと神様」\nほうしゅう：１０００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Saber and the God\"\nReward: 1000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA8",
   "jp": "サーベルと神様",
-  "en": "",
+  "en": "The Saber and the God",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2403",
   "jp": "「サーベルタスク」を５コ\nイポにわたす",
-  "en": "",
+  "en": "Give Ipo 5 Saber Tusks",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2404",
   "jp": "ステラー族のサイダンを\n作る手助けをした",
-  "en": "",
+  "en": "Helped the Steller build their altar",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2405",
   "jp": "神様のために",
-  "en": "",
+  "en": "For the god",
   "box": "SELECT",
   "note": "step 0, choice when talking to リーダーのイポ"
  },
  {
   "id": "2406",
   "jp": "ステラー族には　ず～っと\nしんじている神様がいるんだがな{page}その神様は　もう長いこと\nすがたを見せてくれんのだ{page}バチアタリなモンスターが　サイダンを\nこわして　神様を食ってしまったからな{page}ステラー族にとって長年のカタキだった\nそいつは　スノーサーベルというのだ{page}ここはなんとしても　ヤツのキバで\nサイダンを作り直さなくてはイカン{page}ヤツのキバ　「サーベルタスク」を\n５コ　取ってきてもらえんか",
-  "en": "",
+  "en": "We Steller have a god, you see. A god we have believed in for a loooong, long time.{page}But it has been ages now since our god last showed itself to us.{page}That's because an ungodly monster smashed our altar and ate our god!{page}That sworn enemy of the Steller, our foe for many a year, is called the Snow Saber.{page}As leader, I hereby declare that the altar must be rebuilt, and with that brute's own fangs!{page}So... could you maybe go and get me 5 of its fangs? They're called Saber Tusks.",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "2407",
   "jp": "サーベルタスク入手！",
-  "en": "",
+  "en": "Got the Saber Tusks!",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "2408",
   "jp": "よくやってくれた　{FA80}！{page}コレでサイダンを作って　今度こそ\nちゃんと　おむかえするのだ！{page}神様は名を　プランタというのだ\nそのうち会わせてやるからな～♪",
-  "en": "",
+  "en": "Well done indeed, {FA80}!{page}With these, I shall build the altar, and this time we shall give our god a proper welcome!{page}Our god's name is Planta. I'll introduce you one of these days!♪",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "2409",
   "jp": "神様を食う…？",
-  "en": "",
+  "en": "Ate your god...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "240A",
   "jp": "神様を食い荒らす　バチアタリな\nモンスターは　ものすごく多いのだ{page}むしろステラーのように　あがめ\nたてまつる方が　めずらしいくらいだな",
-  "en": "",
+  "en": "There are a great many ungodly monsters that go around gobbling up gods.{page}In fact, it's folk like us Steller, who revere and worship them, that are the rare ones.",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"

@@ -2,28 +2,28 @@
  {
   "id": "2D8C",
   "jp": "また　キサマか！\n虫ケラめ！{page}パスを持たないやつは\nだれであろうと　ここには入れないと\nいったはずだ！",
-  "en": "",
+  "en": "You again! Filthy bug!{page}I told you, nobody gets in here without a pass, no matter who they are!",
   "speaker": "黒服トリートゥム",
   "box": "DEMO0897"
  },
  {
   "id": "2D8D",
   "jp": "……ん？{page}その手に持っている\nみょうなニオイを出しているものは\nなんだ？{page}こっちへ　よこせ！\nさもないと　いたいめにあうぞ！",
-  "en": "",
+  "en": "...Hm?{page}What's that in your hand? That thing giving off the funny smell?{page}Hand it over! Or you're going to get hurt!",
   "speaker": "黒服レケントゥム",
   "box": "DEMO0897"
  },
  {
   "id": "2D8E",
   "jp": "…うっ！\nなんだ　このアマずっぱいニオイは？{page}頭が　クラクラしやがる…",
-  "en": "",
+  "en": "...Ugh! What is this sweet-and-sour smell?{page}My head... it's spinning...",
   "speaker": "黒服レケントゥム",
   "box": "DEMO0897"
  },
  {
   "id": "2D8F",
   "jp": "ち　ちくしょう！\nキサマ　なにをした！{page}……うぉぉぉ！",
-  "en": "",
+  "en": "D-damn you! What did you do to me!?{page}...Uwooooh!",
   "speaker": "黒服トリートゥム",
   "box": "DEMO0897"
  }

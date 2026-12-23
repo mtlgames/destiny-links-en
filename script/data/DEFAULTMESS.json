@@ -2,241 +2,241 @@
  {
   "id": "24FE",
   "jp": "じゃまするぜ！",
-  "en": "",
+  "en": "Comin' aboard!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "24FF",
   "jp": "フッ…　やっかいになるぜ",
-  "en": "",
+  "en": "Heh... I'll be stickin' around.",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2500",
   "jp": "にゅうこうさせていただきます！",
-  "en": "",
+  "en": "Requesting permission to enter port!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2501",
   "jp": "きたよ～！",
-  "en": "",
+  "en": "I'm heeere!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2502",
   "jp": "おじゃまするわよ～！",
-  "en": "",
+  "en": "Coming in, ready or not!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2503",
   "jp": "ハァ～イ　きてあげたわよ！",
-  "en": "",
+  "en": "Hiii! I came all this way just for you!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2504",
   "jp": "おじゃましま～す！",
-  "en": "",
+  "en": "Hellooo! Pardon me!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2505",
   "jp": "しばらくやっかいになる…",
-  "en": "",
+  "en": "I shall be in your care for a while...",
   "box": "DEFAULTMESS"
  },
  {
   "id": "250A",
   "jp": "ごきぼうどおり　サポートしにきたぜ！",
-  "en": "",
+  "en": "Here to back ya up, just like ya wanted!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "250B",
   "jp": "こまったときは　えんりょなく",
-  "en": "",
+  "en": "If you're ever in a jam, don't be shy.",
   "box": "DEFAULTMESS"
  },
  {
   "id": "250C",
   "jp": "いつでも　よべよ！",
-  "en": "",
+  "en": "Gimme a shout anytime!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "250D",
   "jp": "よっ！　しばらくやっかいになるぜ",
-  "en": "",
+  "en": "Yo! I'll be hangin' around for a while.",
   "box": "DEFAULTMESS"
  },
  {
   "id": "250E",
   "jp": "こまったことがあれば",
-  "en": "",
+  "en": "If you ever run into trouble,",
   "box": "DEFAULTMESS"
  },
  {
   "id": "250F",
   "jp": "いつでも　よんでくれ　フッ…",
-  "en": "",
+  "en": "call me anytime. Heh...",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2510",
   "jp": "ちょうさだんのいらいをうけ　ほんごくから",
-  "en": "",
+  "en": "At the Survey Team's request, I have hurried",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2511",
   "jp": "あなたをすくうため　はせさんじました！",
-  "en": "",
+  "en": "here from back home to come to your rescue!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2512",
   "jp": "こまったときは　いつでもよんでください！",
-  "en": "",
+  "en": "If you are ever in trouble, call me anytime!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2513",
   "jp": "こんにちは！　うみをわたって",
-  "en": "",
+  "en": "Hello! I came all the way across the sea",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2514",
   "jp": "きみのサポートに　きました♪",
-  "en": "",
+  "en": "to back you up♪",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2515",
   "jp": "ピンチのときは　ボクのことおもいだしてね",
-  "en": "",
+  "en": "When you're in a pinch, think of me, okay?",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2516",
   "jp": "しばらく　やっかいになりにきたわよ",
-  "en": "",
+  "en": "I've come to stay with you for a while!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2517",
   "jp": "うでには　じしんがあるから",
-  "en": "",
+  "en": "I'm good at what I do, you know,",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2518",
   "jp": "ピンチのときは　たよりにしてちょうだい",
-  "en": "",
+  "en": "so when you're in a pinch, count on me!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2519",
   "jp": "ハァイ！",
-  "en": "",
+  "en": "Hiii!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "251A",
   "jp": "あなたのサポートにきてあげたわよ～",
-  "en": "",
+  "en": "I came to back you up, lucky you!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "251B",
   "jp": "こまったら　えんりょなくよびなさい",
-  "en": "",
+  "en": "If you're in trouble, don't you dare be shy about calling me!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "251C",
   "jp": "おまねきくださり　ありがとうございます！",
-  "en": "",
+  "en": "Thank you very much for inviting me!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "251D",
   "jp": "おやくにたてるかわかりませんが",
-  "en": "",
+  "en": "I don't know if I'll be of any use, but...",
   "box": "DEFAULTMESS"
  },
  {
   "id": "251E",
   "jp": "こまったときは　いつでもよんでください",
-  "en": "",
+  "en": "please call me anytime you're in trouble.",
   "box": "DEFAULTMESS"
  },
  {
   "id": "251F",
   "jp": "はるか　とおくから",
-  "en": "",
+  "en": "From far, far away...",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2520",
   "jp": "きみのサポートにやってきた…",
-  "en": "",
+  "en": "I have come to lend you my support...",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2521",
   "jp": "ピンチのときは　えんりょなくよびたまえ",
-  "en": "",
+  "en": "In a pinch, do not hesitate to call on me.",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2522",
   "jp": "ヨッシャー！　おれのでばんだな！",
-  "en": "",
+  "en": "All RIGHT! My turn, is it!?",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2523",
   "jp": "フッ…　おれのでばんだな！",
-  "en": "",
+  "en": "Heh... Looks like it's my turn!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2524",
   "jp": "おたすけいたします！",
-  "en": "",
+  "en": "Allow me to assist you!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2525",
   "jp": "ボクのでばんだね　まいどあり～",
-  "en": "",
+  "en": "My turn, huh? Thanks for your business!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2526",
   "jp": "わたしのでばんのようね！",
-  "en": "",
+  "en": "Looks like it's my turn!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2527",
   "jp": "ハァ～イ　サポートいきま～す！",
-  "en": "",
+  "en": "Hiii! Backup, coming right up!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2528",
   "jp": "サポートうけたまわりました！",
-  "en": "",
+  "en": "Support request received! I'm on my way!",
   "box": "DEFAULTMESS"
  },
  {
   "id": "2529",
   "jp": "いざ　すけだちいたす！",
-  "en": "",
+  "en": "Have at them! I shall join the fray!",
   "box": "DEFAULTMESS"
  }
 ]

@@ -2,77 +2,77 @@
  {
   "id": "1966",
   "jp": "クエストが追加されました！\n「しずむ群島」",
-  "en": "",
+  "en": "New quest added!\n\"The Sinking Islands\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1967",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1968",
   "jp": "「大発条の動かし方」を調べてもらえんか？\nこのステノンは　島全体がくずれて\n今にも海にしずもうとしている\n止める方法は　ここが大陸だった時代と\n同じく　大発条を動かすしかないんだ",
-  "en": "",
+  "en": "Could you find out how to run the Great Clockwork? All of Stenon is crumbling, about to sink into the sea. The only way to stop it is to run the Great Clockwork, just as in the days when this was a continent.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1969",
   "jp": "つわものリベリューより",
-  "en": "",
+  "en": "From Mighty Libellu",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "196A",
   "jp": "クエストクリア！\n「しずむ群島」\nほうしゅう：４２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Sinking Islands\"\nReward: 4200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A96",
   "jp": "しずむ群島",
-  "en": "",
+  "en": "The Sinking Islands",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F8B",
   "jp": "マルに話を聞く",
-  "en": "",
+  "en": "Talk to Mahl",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F8C",
   "jp": "リベリューにほうこくする",
-  "en": "",
+  "en": "Report to Libellu",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F8D",
   "jp": "大発条の動かし方を聞いた",
-  "en": "",
+  "en": "Learned how to run the Great Clockwork",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F8E",
   "jp": "大発条の動かし方",
-  "en": "",
+  "en": "The Great Clockwork",
   "box": "SELECT",
   "note": "step 0, choice when talking to つわものリベリュー"
  },
  {
   "id": "1F8F",
   "jp": "いきなりですまんが…\n大発条の動かし方を調べてもらえんか{page}むろん　キオチョラたちのやっていた\nようなものではなく「本当の動かし方」だ{page}……実はな{page}あらためて島を回って　わかったんだが\n前にくらべて　かなり海面が上がっているし\nかなりのいきおいで　くずれてきてもいる{page}ここが海にしずむのは\n時間のもんだいなんだよ{page}ただ…　何年か前に\n「大発条が動けば　しずむ島を止められる」\nという話を聞いたことがあるんだ{page}ファフネの村にいる　マールシュトローム\nという男を探してくれ　かれならきっと\n大発条の動かし方もわかるだろう",
-  "en": "",
+  "en": "Sorry to spring this on you, but could you find out how to run the Great Clockwork?{page}Not the sort of thing Chiocciola and his friend were up to, of course. I mean the REAL way to run it.{page}...The truth is...{page}I took another walk around the island, and I saw that the sea is a good deal higher than before. The land is crumbling at quite a pace, too.{page}It's only a matter of time before this place sinks into the sea.{page}But... some years ago, I heard it said that if the Great Clockwork runs, it can stop the islands from sinking.{page}Look for a man called Mahlstrom in Fafne Village. If anyone knows how to run the Great Clockwork, it'll be him.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F90",
   "jp": "大発条の動かし方は？",
-  "en": "",
+  "en": "The Great Clockworks?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "1F91",
   "jp": "また　大発条の動かし方か…\nこんどは　だれが聞きたいって？{page}……リベリュー？{page}それは　もしかして　あの\nおそろしくウデの立つ　モスマンの武人か？{page}ほお…　かれは昔から死に急いでいたから\nまだ生きているとは　思ってもみなかったな{page}…かれになら　話してもいいだろう\nいろいろと世話になったからな{page}大発条そのものは「ぞうふく石」さえ\n入れれば　すぐ動かせるようになるだろう{page}あとは　エクメーネに入り\n大発条の根元にある「ラボ」という\n研究施設で　起動そうさを行うだけだ{page}カンタンだ　なにもむずかしくはない\n部屋に入れば起動用の機械がある\nもし　そこまで行ければの話だがな{page}ラボに入ろうとしたモスマンが\nもう何人も　エクメーネに\nわたったまま帰ってこないらしいぞ？{page}じさつこういだよ{page}リベリューほどのウデなら\nどうかわからんがな",
-  "en": "",
+  "en": "How to run the Great Clockwork, again... Who wants to know this time?{page}...Libellu?{page}Would that be the Mothman warrior? The one who's frighteningly good with a sword?{page}Hm... He was always in a hurry to die. I never imagined he'd still be alive.{page}...Him, I suppose I can tell. He did a lot for me, once.{page}The Great Clockwork itself should be ready to run as soon as you put in an Amplifier Stone.{page}Then you just enter Ecumene and carry out the start-up in the Lab, a research facility at the foot of the Great Clockwork.{page}Simple. Nothing difficult about it. Go into the room and there's a machine for starting it up. If you can get that far, that is.{page}I hear a good number of Mothmen have crossed to Ecumene to get into the Lab, and none of them have come home.{page}It's suicide.{page}Though with skills like Libellu's, who knows.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F92",
   "jp": "マールシュトローム？",
-  "en": "",
+  "en": "Mahlstrom?",
   "box": "SELECT",
   "note": "step 1, choice when talking to つわものリベリュー"
  },
  {
   "id": "1F93",
   "jp": "そう　マルともよばれている{page}わしが行ければいいんだが\n前に長老とモメたんで　ファフネの\n村には　顔を出せないんだよ",
-  "en": "",
+  "en": "That's right. They also call him Mahl.{page}I'd go myself if I could, but I had a quarrel with the elder a while back, so I can't show my face in Fafne Village.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1F94",
   "jp": "大発条の動かし方",
-  "en": "",
+  "en": "The Great Clockwork",
   "box": "SELECT",
   "note": "step 2, choice when talking to つわものリベリュー"
  },
  {
   "id": "1F95",
   "jp": "なるほど　エクメーネの大発条まで\n行ければ　起動そうさができるワケだ\nこちらで聞いたウワサと同じだな{page}何人ものモスマンがエクメーネに\n入ったまま　もどらないのも事実だ{page}それでも　行かなければいけない\nわれわれには　もう時間がないからな",
-  "en": "",
+  "en": "I see. So if someone can reach the Great Clockwork in Ecumene, they can start it up. That matches the rumors I've heard here.{page}It's also true that a good number of Mothmen have gone into Ecumene and never returned.{page}Even so, someone has to go. We have no time left.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1F96",
   "jp": "なんで急に？",
-  "en": "",
+  "en": "Why so suddenly?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "1F97",
   "jp": "……急に　大発条について\n話すようになったのが　ふしぎか？{page}モスマンから　たのまれたのであれば\nことわるわけにもいかんだろう{page}長老でさえ　ああ見えて\nステノンのことは気にしている{page}なにしろ　ステノンの住人は　もう\n大発条なしでは　生きていけないという\nところまできているんだからな{page}大発条が動いているエクメーネをのぞけば\nどこの島も　かなりの早さでしずんでいる{page}かなりあぶないのが\n海からの高さがないクセロン\nだが　もっとも　まずいのはステノンだ{page}あれは　もともと島ではなく　海中の岩に\nつみあげたゴミの山でしかないんだ\nいつ　くずれてもおかしくない{page}しかし　他も同じようなものだな{page}このままだと　ぶじに生きのこれるのは\nもと高山だったモニモン島くらいだろう{page}あとは　せいぜい…\n海の中でもくらせる　ステラーか",
-  "en": "",
+  "en": "...You find it strange that I've suddenly started talking about the Great Clockwork?{page}If it's a Mothman who's asking, I can hardly refuse.{page}Even the elder worries about Stenon, though he doesn't look it.{page}After all, it's come to the point where the people of Stenon can't survive without the Great Clockwork.{page}Except for Ecumene, where the Great Clockwork is running, every one of the islands is sinking fairly fast.{page}Xeron is in real danger, since it barely rises above the sea. But the worst off is Stenon.{page}It was never an island to begin with. It's nothing but a mountain of trash piled up on some rocks in the sea. It could collapse at any time.{page}Then again, the others aren't much better.{page}At this rate, the only one likely to come through in one piece is Monimon Island, which used to be a high mountain.{page}Apart from that... the Steller, I suppose. They can live in the sea.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2D9A",
   "jp": "なにしてるの？",
-  "en": "",
+  "en": "What're you doing?",
   "box": "SELECT",
   "note": "step 0, choice when talking to つわものリベリュー"
  },
  {
   "id": "2D9B",
   "jp": "…シュタプ{page}たしか　ヘーシュコン島にいた\nわかものだったな…{page}かれも　大発条の動かし方を\n研究していたはず……{page}もしや　すでにそのヒミツを\nつきとめたのだろうか？{page}早くしなければ　アメイジアは…{page}…………{page}…ん？{page}い　いつから　そこに？{page}いや　なに！\nただのひとりごとだよ\n気にしないでくれ",
-  "en": "",
+  "en": "...Stap.{page}He was that young man on Hesychon Island, if I recall...{page}He was studying how to run the Great Clockwork, too...{page}Could it be that he's already worked out its secret?{page}If we don't hurry, Amazia will...{page}......{page}...Hm?{page}H-How long have you been standing there?{page}No, no, it's nothing! I was only talking to myself. Pay it no mind.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 0"

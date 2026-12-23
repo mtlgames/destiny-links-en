@@ -2,14 +2,14 @@
  {
   "id": "1613",
   "jp": "ガール・ミーツ・ミート！",
-  "en": "",
+  "en": "Girl Meets Meat!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "16B6",
   "jp": "クエストが追加されました！\n「ガール・ミーツ・ミート！」",
-  "en": "",
+  "en": "New quest added!\n\"Girl Meets Meat!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -23,42 +23,42 @@
  {
   "id": "16B8",
   "jp": "ミートパイにする　おニクがほしいの\nなんのニクでもいいんだけど\nマズいおニクを使ったら　パイの\n素材が全部ムダになっちゃうから\n「おいしいニク」を２コ　持ってきて！",
-  "en": "",
+  "en": "I want some meat to put in a meat pie. Any kind will do, but if I use bad meat, all the other ingredients go to waste. So bring me 2 pieces of tasty meat!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16B9",
   "jp": "シェフ！　のミメットより",
-  "en": "",
+  "en": "From Mimet, the CHEF!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16BA",
   "jp": "クエストクリア！\n「ガール・ミーツ・ミート！」\nほうしゅう：２５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Girl Meets Meat!\"\nReward: 250 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1BE5",
   "jp": "おいしいニクがなにか調べる",
-  "en": "",
+  "en": "Find out what tasty meat is",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1BE6",
   "jp": "島でさいこうのニク",
-  "en": "",
+  "en": "The island's top meat",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1BE7",
   "jp": "ねえ　{FA80}\nパイ食べたくない？{page}それも　アツアツで\nスパイシーでジューシーな\nボリュームたっぷりのミートパイ！{page}食べたいわよね？　ね～？{page}少なくとも　わたしは食べたいわ\nそれが　じゅうようなトコなのよ{page}パイ生地は　どうにかなるわ\nもんだいは　「ミート」の方ね\nなにか探してきてほしいんだけど…{page}できるだけ　おいしい　おニク！\n２コくらいは　ほしいわ{page}じゃあ　そういうことで\nよろしくね！",
-  "en": "",
+  "en": "Hey, {FA80}, don't you want to eat some pie?{page}And I mean a piping hot, spicy, juicy, great big filling meat pie!{page}You want some, don't you? Don't yooou?{page}Well, I want some, at least. And that's the part that matters.{page}The crust I can manage. The problem is the \"meat\" part. I need you to go and find me something...{page}The tastiest meat you can get! I want at least 2 pieces.{page}So that's settled. I'm counting on you!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1BE8",
   "jp": "「グラスネズミート」を２コ\nミメットにわたす",
-  "en": "",
+  "en": "Give Mimet 2 pieces of Grass Ratmeat",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1BE9",
   "jp": "さいこうのニクは？",
-  "en": "",
+  "en": "What's the best meat?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1BEA",
   "jp": "……ミートパイ用のニク？{page}それなら　いちばんの\nオススメは「ソウゲンネズミ」ね{page}あれ？　なんで\nそんなヘンな顔してるの？{page}ネズミなら　やわらかくて味もいいし\n手に入れるのもカンタンでしょ？{page}食べてるエサも　しんせんだし\nすんでるとこもキレイだから\nクサみもなくて　おいしいのよ",
-  "en": "",
+  "en": "...Meat for a meat pie?{page}In that case, my number one pick is Meadow Rat!{page}Huh? Why are you making such a funny face?{page}Rat's nice and tender, it tastes good, and it's easy to get, right?{page}What they eat is fresh, and where they live is clean, so there's no gamy smell at all. They're delicious!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1BEB",
   "jp": "おいしいニクって？",
-  "en": "",
+  "en": "What's tasty meat?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1BEC",
   "jp": "わたしに聞かれても　しらないわよ{page}ここの生き物で　なにが\n食べられるかもわかんないのに…{page}動物やらモンスターのことなら\nくわしいのは　ルチルじゃない？{page}あの子なら　なんかしってるでしょ\nオススメを聞いてきてちょうだい",
-  "en": "",
+  "en": "Don't ask ME. How should I know?{page}I don't even know which of the creatures here you can eat...{page}If it's animals or monsters, isn't Rutile the one who knows all about them?{page}She's bound to know something. Go and ask her what she recommends!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "1BED",
   "jp": "ミメットに\nパイ用ネズミートをとどけた",
-  "en": "",
+  "en": "Delivered the rat meat for the pie to Mimet",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1BEE",
   "jp": "さいこうのニク入手！",
-  "en": "",
+  "en": "Got the best meat!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1BEF",
   "jp": "あら　さすが{FA80}\nこんなに早いとは思わなかったわ\nそれ　なんのおニク？{page}……ネズミ？\nへえ…　いいじゃない{page}前に聞いたんだけど　これ\nすっごく　おいしいんだって{page}他に　ニクが食べられそうな\nモンスターはドラゴノボアくらいだけど…{page}かなり　きょうぼうで　あぶないし\nニクも　なんだかニオイがキツいし\nカタくてニガくてスジっぽいらしいわ{page}まあ　とにかくこれで　がんばって\nおいしいミートパイを作るわね\n期待してて！",
-  "en": "",
+  "en": "Well, well, that's {FA80} for you! I didn't think you'd be this quick. So, what kind of meat is it?{page}...Rat? Ooh... Not bad at all!{page}I heard about this stuff before. They say it's incredibly tasty.{page}The only other monster around with meat you might be able to eat is the Dragonoboar...{page}But they're pretty vicious and dangerous, and I hear the meat smells strong, and it's tough and bitter and stringy.{page}Well, anyway, I'll get to work with this and make a delicious meat pie. Just you wait!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1BF0",
   "jp": "おいしいニク……",
-  "en": "",
+  "en": "Tasty meat...",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1BF1",
   "jp": "せかして悪いんだけど…\n早く持ってきてもらえないと\nバターとタマゴが　くさっちゃうの{page}おいしい　おニクを２コくらい\n早めにおねがいね？",
-  "en": "",
+  "en": "Sorry to rush you, but... if you don't bring it soon, my butter and eggs are going to go bad!{page}About 2 pieces of tasty meat, and make it quick, okay?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"

@@ -2,63 +2,63 @@
  {
   "id": "16F6",
   "jp": "クエストが追加されました！\n「アオジル飲みたい！」",
-  "en": "",
+  "en": "New quest added!\n\"I Want Green Juice!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16F7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16F8",
   "jp": "ケンコウのために「アオジル」\nとやらを飲みたいと思っておるのだが\nその素材を探してもらえるかな？\n探す前に　まずは安全のため　リネアから\n飲めそうな植物を聞いてみてくれたまえ",
-  "en": "",
+  "en": "For the sake of my health, I should like to drink this so-called Green Juice. I say, would you find me the ingredients? But first, for safety's sake, do ask Linnea which plants look drinkable!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16F9",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16FA",
   "jp": "クエストクリア！\n「アオジル飲みたい！」\nほうしゅう：アオジル＋２５０",
-  "en": "",
+  "en": "Quest clear!\n\"I Want Green Juice!\"\nReward: Green Juice + 250 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A44",
   "jp": "アオジル飲みたい！",
-  "en": "",
+  "en": "I Want Green Juice!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1C07",
   "jp": "アオジル素材についてリネアに聞く",
-  "en": "",
+  "en": "Ask Linnea about ingredients for Green Juice",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1C08",
   "jp": "ラ・アオジル",
-  "en": "",
+  "en": "La Green Juice",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1C09",
   "jp": "ところで　キミは日ごろ\nケンコウに気をつかっているかね？{page}…いないのかね！\nそれはダメなんじゃないのかね！？{page}ちなみに　わしは　まったく\n気をつかっていなかったわけだが\n今　ようやく目がさめたんじゃ{page}ウワサによると「アオジル」という\n植物のジュースが　かなりキクらしいのだ{page}それが　ゼヒ飲みたい\nいや…　飲まなくてはイカン{page}そこで　植物を取ってきてくれんか\nどくがない草なら　なんでもいいぞ{page}ミメットには　もう話してあるし……\n…あ　いや待て{FA80}{page}ちょっと気になったんで　いちおう\n先にリネアから話を聞いてきてくれ{page}…では　たのんだぞ！",
-  "en": "",
+  "en": "By the way, do you take care of your health from day to day, eh?{page}...You don't!? I say, that won't do at all, will it!?{page}I myself, incidentally, never took the slightest care of mine, but now at last my eyes have been opened!{page}Rumor has it that a plant juice called Green Juice works absolute wonders.{page}I should dearly like to drink it. No... I simply MUST drink it!{page}So, would you go and fetch me some plants? Any herb will do, as long as it's not poisonous.{page}I've already had a word with Mimet, so... ...Ah, no, wait, {FA80}!{page}Something bothers me a little. Just in case, go and hear what Linnea has to say first.{page}...Right, I'm counting on you!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -66,28 +66,28 @@
  {
   "id": "1C0A",
   "jp": "「アンコウバナ」を５コ\nミメットにわたす",
-  "en": "",
+  "en": "Give Mimet 5 Anglerblooms",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1C0B",
   "jp": "フラダルとアオジルを飲む",
-  "en": "",
+  "en": "Drink the Green Juice with Fladal",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1C0C",
   "jp": "アオジルの素材って？",
-  "en": "",
+  "en": "Green Juice from what?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "1C0D",
   "jp": "ええと…　その前に　まず\nアオジルって　なんでしょうか？{page}……植物をすりつぶして　飲む？\n実ではなく…　葉をですか？{page}なんでまた　そんなことを…{page}う～ん…　このあたりにある葉で\nナマでも食べられるものといえば…{page}そうですね　「アンコウバナ」でしたら\n少なくとも　どくはありませんよ{page}ええと……\nあまりオススメは　しませんけど",
-  "en": "",
+  "en": "Um... before we get to that, what exactly is Green Juice?{page}...You grind up a plant and drink it? Not the fruit... but the leaves?{page}Why in the world would anyone do that...?{page}Hmmm... If we're talking about leaves from around here that can be eaten raw...{page}Let me see. Anglerbloom, at least, isn't poisonous.{page}Um... I can't say I really recommend it, though.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1C0E",
   "jp": "アンコウバナ入手",
-  "en": "",
+  "en": "Got the Anglerblooms",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1C0F",
   "jp": "……あれ？{page}素材って「アンコウバナ」なの？\nそれ…　ちょっとキビしい味らしいけど{page}……まあ　いいや\n飲むの　わたしじゃないしね{page}じゃあ　「アオジル」ができたら\nフラダルおじさんとこに持ってくわ{page}アンタもそこに行っててね\n…にげちゃダメよ？{page}おじさんが　ひとりで飲んで\nなんかあったらマズいからね",
-  "en": "",
+  "en": "...Huh?{page}The ingredient is Anglerbloom? I hear that stuff tastes... kind of brutal.{page}...Oh, well. It's not like I'm the one drinking it.{page}Okay, once the Green Juice is done, I'll take it over to old Uncle Fladal.{page}You go there too and wait. ...And no running away, got it?{page}It'd be bad if the old guy drank it all by himself and something happened to him, wouldn't it?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "1C10",
   "jp": "なんでリネア？",
-  "en": "",
+  "en": "Why Linnea?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1C11",
   "jp": "いや…　どうやらニガくてマズい\n草の方が　ケンコウにいいらしいんだが…{page}それにしても　死なないていどには\nしとかんとイカンからな{page}リネアなら　少なくとも\n飲めそうな物を教えてくれるだろう{page}ミメットに　なにかを持って行く前に\nまず　リネアに聞いてくれたまえ",
-  "en": "",
+  "en": "Well, you see... it appears that the nasty, bitter herbs are the ones that are good for you...{page}Even so, we must keep it to a level that won't kill me, eh?{page}Linnea can at least tell us what looks drinkable.{page}Before you take anything to Mimet, do ask Linnea first, if you'd be so kind.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1C12",
   "jp": "アオジル……",
-  "en": "",
+  "en": "Green Juice...",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1C13",
   "jp": "アオジル？{page}ああ　フラダルおじさんに　そんなこと\nいわれたけど…　そもそも　それ　なに？{page}……クサの　しる？\nなにそれ　そのままじゃない{page}なんでも思いつきだけで始めるんだから\nこまったもんよね　あのおじさんも{page}まぁ　飲めそうな植物素材を５コくらい\n持ってくれば　なんでも作るけどね",
-  "en": "",
+  "en": "Green Juice?{page}Oh, right, Uncle Fladal did say something about that... But what IS it, anyway?{page}...Juice made of greens? What, so it's exactly what it sounds like?{page}He starts everything on a whim, that old guy. What are we going to do with him?{page}Well, bring me about 5 plants that look drinkable, and I'll make it, whatever it is.",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -140,21 +140,21 @@
  {
   "id": "1C8A",
   "jp": "フラダルにアオジルをとどけた",
-  "en": "",
+  "en": "Delivered the Green Juice to Fladal",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1C9D",
   "jp": "アオジル…",
-  "en": "",
+  "en": "Green Juice...",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "1C9E",
   "jp": "……ご　ごくろう！　今ミメットが\nこいつを　とどけに来てくれたぞ{page}これぞ「アオジル」じゃ！\nさ…　さあ　キミもためしたまえ{page}…とはいえ　なんというのかね\nこのドローリとした　ゲルっぽい…{page}いやいや　ここは　あえて\nグッと　いくべきではないかね？{page}…しッかし…　なんじゃ　この\nぬれた犬小屋のようなニオイと\nコポコポわきあがる　ナゾのアワは{page}{FA80}　飲まんのか{page}え？　わしから？\nしかたがないのう…{page}んぐ……{page}……うぷッ　ぉえッ！{page}の…　のうミソの　おくのあたりが\nこう…　ミキミキッというような音を\n立てるくらいに　マズいな{page}いや　ぢ…　実に　げんごうに\nいいんだが　わるいんだが\nよぐ　わがらん　……ぢる　…ぢゃ{page}なんが　声が…　おがじいぞ！？{page}……お？　なんで　ボロボロ\nないとるんじゃ　キミは？{page}なにやら　見たこともないような\nブッサイクな顔に　なっとるぞ！？",
-  "en": "",
+  "en": "...G-Good work! Mimet came by just now and delivered this.{page}Behold, the Green Juice! C-Come now, you must try some too!{page}...That said, how shall I put it? This thick, gloopy, gel-like...{page}No, no! Surely this is the time to be bold and down it in one, eh?{page}...But I say... what IS this smell, like a wet doghouse? And this mystery froth, bubbling up and up...?{page}{FA80}, aren't you going to drink?{page}Eh? Me first? Oh, very well...{page}Glug...{page}...Urp! Bleurgh!{page}I-It's so vile that somewhere at the back of my brain, something is going... crick, crack...{page}Do, it's... id's truly good for by health... or bad for by health... I cad't quide tell... wid dis... juice...{page}Sobethig's wrog... with by voice!?{page}...Oh? Why are you crying your eyes out, eh? And I say, I've never seen a face as hideous as the one you're making!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "1CB3",
   "jp": "アンコウバナ？",
-  "en": "",
+  "en": "Anglerbloom?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "1CB4",
   "jp": "ナマの植物で　飲み物を作るんでしたら\n安全なのは「アンコウバナ」くらいです{page}もし加工していいなら　他にいろいろと\nオススメも　できるんですけど…{page}数は５コもあれば足りるでしょう{page}ちなみにアンコウバナは　どくこそ\nないですが　かなりニガエグいですよ？",
-  "en": "",
+  "en": "If you're making a drink from raw plants, Anglerbloom is about the only safe one.{page}If you don't mind processing them first, I could recommend all sorts of others, but...{page}As for how many, 5 should be enough.{page}Incidentally, Anglerbloom may not be poisonous, but it is quite nasty-bitter, you know.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 2"
@@ -177,14 +177,14 @@
  {
   "id": "1CBC",
   "jp": "シェフの意見は？",
-  "en": "",
+  "en": "The chef's opinion?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1CBD",
   "jp": "そうね…　いちおう\n今のうちに　いっとくわ{page}これ　どくがないのはホショウするけど\n味までは　せきにん持てないからね？{page}なんか　あったときのために\n{FA80}も　この後ちゃんと\nフラダルおじさんの部屋まで行ってね？{page}あと　クサいから\n飲むのは　部屋の中だけにしてね？{page}……ね♪",
-  "en": "",
+  "en": "Let's see... I'd better tell you this now, while I still can.{page}I guarantee there's no poison in this, but I can't take responsibility for the taste, okay?{page}In case something happens, you make sure you go to Uncle Fladal's room after this too, {FA80}.{page}And it stinks, so only drink it inside his room, all right?{page}...Okay?♪",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 3"

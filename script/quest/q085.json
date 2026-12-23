@@ -2,77 +2,77 @@
  {
   "id": "1916",
   "jp": "クエストが追加されました！\n「大発条をもういちど」",
-  "en": "",
+  "en": "New quest added!\n\"Start the Great Clockwork Again\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1917",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1918",
   "jp": "こっそりナイショでおねがいしたいんだけど\n大発条の動かし方を　どこかのだれかから\n聞いてきてもらえないかな？\nこんな島の大発条はどうでもいいんだけど\nぼくはクセロンで首都を作り直したいんだ！",
-  "en": "",
+  "en": "This has to stay a secret, but could you find somebody, somewhere, who can tell you how to start a Great Clockwork? I couldn't care less about the one on this dump of an island. I want to rebuild the capital on Xeron!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1919",
   "jp": "ファフネ人のシュタプより",
-  "en": "",
+  "en": "From Stap of the Fafne",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "191A",
   "jp": "クエストクリア！\n「大発条をもういちど」\nほうしゅう：２７００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Start the Great Clockwork Again\"\nReward: 2700 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A8C",
   "jp": "大発条をもういちど",
-  "en": "",
+  "en": "Start the Great Clockwork Again",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2194",
   "jp": "大発条の動かし方を調べる",
-  "en": "",
+  "en": "Find out how to start a Great Clockwork",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2195",
   "jp": "シュタプにほうこくする",
-  "en": "",
+  "en": "Report to Stap",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2196",
   "jp": "わか者のバカな夢をあきらめさせた",
-  "en": "",
+  "en": "Made a young man give up his foolish dream",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2197",
   "jp": "大発条をもういちど",
-  "en": "",
+  "en": "The Great Clockwork?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "2198",
   "jp": "だれにもナイショにしてほしいんだけど\nきみに　たのみたいことがあるんだ{page}大発条の動かし方を\n調べてもらえないだろうか？{page}なんのためにって…　それは\nもちろん　ぼくが動かすためだよ{page}ここの大発条じゃないよ\nこんな島はどうなったっていいんだ{page}今のファフネ人は　なにもせずに\nただ死ぬときを待っているだけだ\nしずみたければ　しずめばいい{page}ぼくはこんな島を出てクセロンに行く{page}そこで　首都メガニアを作り直して\nかつての　命と光にあふれた\nアメイジア文明を取りもどすんだ{page}クセロンの大発条を動かすことは\nその第一歩なんだよ\n…わかるだろ？",
-  "en": "",
+  "en": "You can't tell anyone about this, but there's something I want you to do.{page}Could you find out how to start a Great Clockwork?{page}What for...? So that I can start it, obviously.{page}Not the one here. I don't care what happens to this island.{page}The Fafne today don't do anything. They're just waiting around to die. If they want to sink, let them sink.{page}I'm getting off this island, and I'm going to Xeron.{page}I'll rebuild Megania, the capital, and bring back the Amazian civilization, full of life and light like it used to be.{page}Starting Xeron's Great Clockwork is the first step. ...You get it, right?",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "2199",
   "jp": "大発条の動かし方は？",
-  "en": "",
+  "en": "The Great Clockworks?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "219A",
   "jp": "おめさん……\nそれは　だれにいわれただ？\nまあ　聞くまでもないだども{page}今でも動くんか　どうやったら動くんか\n動かすべきなんか　動けばなにが起こるんか\nだれにもわからんから　こまっとるのに…{page}だいたい　動かし方をしりたいとかいうて\n自分では探しも調べもせんようなヤツに\nだれが教えると思うだ？{page}大発条が動いていた大陸時代の\n「いい部分」は　しっとっても\n「わるい部分」は考えんだかな？{page}世の中は　なんもかんも\nみんな　かわっちまったっちゅうのに{page}大発条が回っただけで　アメイジア文明が\n丸ごと　もどってくと思っとるんだったら\nそら　よっぽど　めでたいアタマだなや{page}シュタプにいってくれんだかな\nバカな夢見てないで大人になれってな",
-  "en": "",
+  "en": "Friend... Who put ya up to this? Well, I reckon I needn't ask.{page}Does it still run? How d'ya start it? Should it be started? What happens if it does? Nobody knows, and that's the whole trouble...{page}And besides, a fella says he wants to know how to start it, but won't do a lick o' lookin' or studyin' himself. Who does he think's gonna teach him?{page}He knows all about the \"good parts\" o' the days when Amazia was one continent and the Great Clockwork was runnin'. Don't he ever think about the \"bad parts\"?{page}The world's changed. Everything in it, every last bit...{page}If he figures the whole Amazian civilization's gonna come back just 'cause a Great Clockwork goes round, well, he must be mighty soft in the head.{page}Would ya tell Stap somethin' for me? Tell him to quit dreamin' fool dreams and grow up.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "219B",
   "jp": "大人になれって",
-  "en": "",
+  "en": "He says to grow up.",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "219C",
   "jp": "……メインゼルさんが？{page}あの人にだけは　いわれたくないけどな{page}村も家族もなかまも仕事も　みんなすてて\nアメイジアの遺跡を掘りに出かけたまま\n何十年も帰らないような人にさ{page}……ふん　わかったよ\nぼくは　ずっとここにいるんだ{page}きっと　ここで死ぬまで\nくすぶってるしかないんだよ",
-  "en": "",
+  "en": "...Meinsel-san said that?{page}He's the last person I want to hear that from.{page}He threw away his village, his family, his friends, his job, everything, and went off to dig up the ruins of Amazia. He hasn't been home in decades.{page}...Hmph. Fine. I get it. I'll just stay here forever.{page}I guess all I can do is rot away here until I die.",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "2778",
   "jp": "……わからない",
-  "en": "",
+  "en": "...I don't know.",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "2779",
   "jp": "メインゼルさんにも\nそういわれたんだよね…{page}もし大発条を動かすにしても　おまえには\n足りないものが多すぎないかって{page}それ　どういう意味だろ？{page}そんなこといわれたって　ぼくには\nなにをどうしたらいいのか\nぜんぜん　わかんないんだよ{page}大発条さえ動けば　みんな目をさます\nきっと世の中がうまく行くようになるんだ{page}だから　おねがい！\n動かし方を調べてきて！",
-  "en": "",
+  "en": "Meinsel-san told me the same thing, you know...{page}\"Even if you're gonna start the Great Clockwork, ain't there too much you're missin'?\" he said.{page}What's that supposed to mean?{page}He can say that all he likes. I don't have a clue what I'm supposed to do, or how.{page}If the Great Clockwork would just start, everyone would wake up. I'm sure the world would start going right.{page}So please! Go and find out how to start it!",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "277A",
   "jp": "大発条の動かし方は？",
-  "en": "",
+  "en": "The Great Clockworks?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "277B",
   "jp": "おまえ自身が　しりたいのか？\n見たところ　そんな風ではないな{page}だれからいわれた？{page}……いえないか\nでは　こちらも教えられないな{page}それとな　大発条を動かしたいなら\nメガニアがどうなったかを見ることだ\nアメイジア文明がたどった道をな",
-  "en": "",
+  "en": "Is it you who wants to know? It doesn't look that way to me.{page}Who put you up to it?{page}...You can't say? Then I can't tell you, either.{page}One more thing. If you want to start the Great Clockwork, go and see what became of Megania. See the road the Amazian civilization went down.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "277C",
   "jp": "大発条の動かし方は？",
-  "en": "",
+  "en": "The Great Clockworks?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "277D",
   "jp": "そんなことは　しらんし\nしりたくもない{page}だいいち　しっていても\n教えるわけがないだろうが{page}首都が消えたメガニア…\n今のクセロンを見るだけで十分だ\nあれは　ふれるべきではない",
-  "en": "",
+  "en": "I don't know, and I don't want to know.{page}And even if I did, what makes you think I'd tell you?{page}Megania, the capital that vanished... One look at Xeron as it is now is enough. That thing should not be touched.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "27E9",
   "jp": "いっしょに島を出る？",
-  "en": "",
+  "en": "Leave here with me?",
   "box": "SELECT",
   "note": "step 0, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "27EA",
   "jp": "……えッ？{page}で…　出るワケないでしょ\nなんでそんなこというの？{page}わたしが「よそ者」だから\nあなたと同じだとでも思った？{page}わたしは「よそ者のファフネ人」\nあなたとは　ちがうの{page}……でも　まあ　わたしも\nヒトのこといえないわよね{page}どこかから　よそ者が来ると\nいつも思っちゃうの{page}もしかして　自分と\n近い人なんじゃないかって{page}わるいクセよね\nそんなワケないじゃない…　ねえ？{page}もう行ってよ　{FA80}{page}……楽しかったわ",
-  "en": "",
+  "en": "...Huh?{page}Wh-What? Of course I'm not leaving. Why would you say a thing like that?{page}Did you think I was like you, just because I'm an outsider?{page}I'm a Fafne who's an outsider. That's not the same as you.{page}...But, well, I guess I'm not one to talk.{page}Whenever an outsider turns up from somewhere, I always catch myself thinking...{page}...maybe this one's somebody like me.{page}It's a bad habit. As if that could ever be true... Right?{page}Just go already, {FA80}.{page}...It was fun.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 0"

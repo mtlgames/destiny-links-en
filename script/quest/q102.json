@@ -2,70 +2,70 @@
  {
   "id": "199E",
   "jp": "クエストが追加されました！\n「フンもとむ」",
-  "en": "",
+  "en": "New quest added!\n\"Dung Wanted\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "199F",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19A0",
   "jp": "コーリニをセットクするんでしたら\nかれの　まわりから攻めることですね！\n共生する花たちのために「なにかのフン」\n７０コを持ってきていただけますか？\nこれで　きっとイチコロですッ♪",
-  "en": "",
+  "en": "If you mean to persuade Korni, you must win over those around him! Would you bring me 70 pieces of Something Dung for his symbiotic flowers? He won't stand a chance!♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19A1",
   "jp": "プランタのビッチェニーですの♪",
-  "en": "",
+  "en": "Yours truly, Vicheny of the Planta♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19A2",
   "jp": "クエストクリア！\n「フンもとむ」\nほうしゅう：５７５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Dung Wanted\"\nReward: 5750 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A9D",
   "jp": "フンもとむ",
-  "en": "",
+  "en": "Dung Wanted",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FF7",
   "jp": "「なにかのフン」を７０コ\nビッチェニーにわたす",
-  "en": "",
+  "en": "Give 70 pieces of Something Dung to Vicheny",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1FF8",
   "jp": "プランタの長老のために\n「なにかのフン」を取ってきた",
-  "en": "",
+  "en": "Got the Something Dung for the Elder of the Planta",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1FF9",
   "jp": "セットク作戦！",
-  "en": "",
+  "en": "Operation Persuasion!",
   "box": "SELECT",
   "note": "step 0, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "1FFA",
   "jp": "おねがいがあるんですけれども\nよろしいですか？{page}どこかで「なにかのフン」を　７０コ\n取ってきてもらえないでしょうか{page}いえ…　べつに　わたしが\nフンずきというワケではないんです{page}それは　コーリニのためですね{page}本人はヒリョウをほしがりませんが\nかれと共生する植物のケンコウのためには\nどうしても　それだけひつようなんです{page}そして　力をかしていただければ\n{FA80}さんと　お話するように\nわたしから　強力に　セットクしてみます{page}……ですから　どうか　おねがいします",
-  "en": "",
+  "en": "There is something I should like to ask of you, if I may?{page}Would you be so good as to gather 70 pieces of Something Dung from somewhere?{page}No, no... It isn't that I have any particular fondness for dung, you understand.{page}It is for Korni's sake.{page}He doesn't care for fertilizer himself, but the plants that live in symbiosis with him simply must have that much to stay healthy.{page}And if you lend me your help, {FA80}-san, I shall persuade him most forcefully to have a talk with you.{page}...So please, won't you?",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1FFB",
   "jp": "フン入手！",
-  "en": "",
+  "en": "Got the dung!",
   "box": "SELECT",
   "note": "step 1, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "1FFC",
   "jp": "……ありがとうございます！\nこんなに　いっぱい\nタイヘンだったでしょう？{page}では　わたしは　これを使って\nかならずコ－リニを　セットクしてみます{page}期待していてくださって\nけっこうですよ♪",
-  "en": "",
+  "en": "...Oh, thank you! Such a lot of it! It must have been so much trouble for you.{page}Now I shall put this to use and persuade Korni without fail.{page}You may look forward to it!♪",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1FFD",
   "jp": "フン？",
-  "en": "",
+  "en": "Dung?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "1FFE",
   "jp": "…ええ　フンです{page}老いたプランタは　ほとんどが\n他の植物と共生していますから…{page}そうなると　とくべつなエイヨウが\nひつようになるんです{page}もちろん　なくても死にはしませんが\nしだいに共生植物が　はなれていきます{page}そうなると　木ハダが荒れて根が細くなり\n葉が落ち実が落ち　エダがクサる…{page}……と　つたえられていますね{page}プランタは　長いと何千年も生きますから\nできるだけキレイにしたいと思うものです{page}ボロボロのすがたで長生きというのも\nかなりミジメなものですからね？{page}かといって　長老ともあろう者が\n見た目ごときに　アレコレなやむのも\nみっともないと思っているようで…{page}……いろいろめんどうなヒトなんです",
-  "en": "",
+  "en": "...Yes. Dung.{page}Nearly all old Planta live in symbiosis with other plants, you see...{page}And that calls for a rather special sort of nourishment.{page}One doesn't die without it, of course, but little by little, the symbiotic plants drift away.{page}Then the bark grows rough, the roots grow thin, the leaves drop, the fruit drops, the branches rot...{page}...Or so the story goes.{page}A Planta may live for thousands of years, so naturally one wishes to stay as lovely as one can.{page}To live a long life looking like a wreck would be rather miserable, wouldn't it?{page}And yet he seems to think it unbecoming for an elder, of all people, to fret over something as trifling as his looks...{page}...He is a difficult person in all sorts of ways.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 1"

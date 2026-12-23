@@ -2,73 +2,73 @@
  {
   "id": "273D",
   "jp": "決定すると　けいやくすることができます",
-  "en": "",
+  "en": "Confirm to sign a contract.",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2753",
   "jp": "お金が　たりません",
-  "en": "",
+  "en": "You don't have enough money.",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2754",
   "jp": "この船員と　けいやくしますか？",
-  "en": "",
+  "en": "Sign a contract with this crew member?",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2755",
   "jp": "はい　けいやくします",
-  "en": "",
+  "en": "Yes, sign the contract",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2756",
   "jp": "いいえ　けいやくしません",
-  "en": "",
+  "en": "No, don't sign",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2757",
   "jp": "この船員と　けいやくしました",
-  "en": "",
+  "en": "You've signed a contract with this crew member.",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2758",
   "jp": "船の定員をオーバーしています\nけいやくする船員のかわりに\n船から　おろす船員を　えらんでください",
-  "en": "",
+  "en": "Your ship is over its crew limit. Choose a crew member to let go in place of the one you're signing.",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2759",
   "jp": "船からおろす船員を　えらんでください",
-  "en": "",
+  "en": "Choose the crew member to let go.",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "275A",
   "jp": "この船員を　船からおろしますか？",
-  "en": "",
+  "en": "Let this crew member go from your ship?",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "275B",
   "jp": "はい　おろします",
-  "en": "",
+  "en": "Yes, let them go",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "275C",
   "jp": "いいえ　おろしません",
-  "en": "",
+  "en": "No, don't let them go",
   "box": "SHOPCREWCONTRACT"
  },
  {
   "id": "2774",
   "jp": "港の西がわには\nときどき「定期船」にのって\n「船員」とよばれる人たちがやってきます{page}この船員たちは　お金をしはらい\n「けいやく」することで\nあなたの船にやとうことができます{page}船員は　それぞれ能力があり\nあなたの船にやとうと\nその能力をはっきしてくれます{page}船員たちが　どんな能力を\n持っているかは　話しかけた後\n下画面で確認してみてください{page}ただし　船にやとえる人数は\n船ごとに決まっており　その数より多くは\nやとうことはできません{page}その場合は　新しい船員をやとうかわりに\nだれかをおろすひつようがあります{page}船からおろした船員は　また定期船で\nやってくるのを　待たないとなりませんので\nよく考えて　おろす船員をえらんでください{page}もし　あなたにフレンドがいた場合\nフレンドの船も　のぞいてみてください{page}船員の中には　フレンドの船に\nのっていても　その能力を\nりようできる場合があります",
-  "en": "",
+  "en": "Now and then, people called \"crew members\" come to the west side of the port on the \"regular ship\".{page}Pay these crew members and sign a \"contract\", and you can hire them for your ship.{page}Each crew member has an ability. Hire them for your ship, and they'll put that ability to use for you.{page}To see what ability a crew member has, talk to them and then check the bottom screen.{page}But each ship has a set number of people you can hire for it, and you can't hire any more than that.{page}In that case, you have to let someone go in exchange for hiring a new crew member.{page}You'll have to wait for the regular ship to bring them back, so think carefully about who to let go.{page}If you have any friends, take a look at their ships, too.{page}With some crew members, you can use their ability even when they're aboard a friend's ship.",
   "box": "SHOPCREWCONTRACT"
  }
 ]

@@ -2,77 +2,77 @@
  {
   "id": "1856",
   "jp": "クエストが追加されました！\n「王家のカケラ」",
-  "en": "",
+  "en": "New quest added!\n\"A Royal Fragment\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1857",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1858",
   "jp": "気の重い話でスマンだども\nヘーシュコン島まで行って\nマールシュトロームっちゅうエラぶった\n本の虫に　石板をわたしてほしいだ\nグダグダいうたらシバいてええだよ！",
-  "en": "",
+  "en": "Sorry to load ya with a gloomy job, but I need ya to go to Hesychon Island and hand a tablet to a stuck-up bookworm name o' Mahlstrom. If he grumbles, go ahead and wallop him!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1859",
   "jp": "アインザ・穴掘り・メインゼルより",
-  "en": "",
+  "en": "From Einsa \"Digger\" Meinsel",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "185A",
   "jp": "クエストクリア！\n「王家のカケラ」\nほうしゅう：２０００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"A Royal Fragment\"\nReward: 2000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A74",
   "jp": "王家のカケラ",
-  "en": "",
+  "en": "A Royal Fragment",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D8F",
   "jp": "マルに石板をわたす",
-  "en": "",
+  "en": "Give the tablet to Mahl",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D90",
   "jp": "メインゼルにほうこくする",
-  "en": "",
+  "en": "Report to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D91",
   "jp": "ナゾの石板を\nファフネの村にとどけた",
-  "en": "",
+  "en": "Delivered the Mystery Tablet to the Fafne Village",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1D92",
   "jp": "王家のカケラ",
-  "en": "",
+  "en": "A Royal Fragment",
   "box": "SELECT",
   "note": "step 0, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D93",
   "jp": "わしは　ちょっと考えたんだども…{page}ヤモリのトコでめっけた　ぞうふく石は\nファフネには　見せん方がいいかもしれん{page}見せるにしても　もう少し自分で\n調べてみてからにするだよ{page}ただ　それはそれとしてな\nもうひとつベツに　ヘーシュコン島まで\n行ってもらいたい用があるだよ{page}ヘーシュコンにある　ファフネの村で\n「本の虫」を　つかまえてだな\nこの「ナゾの石板」を　わたしてほしいだ{page}せかすようで　スマンのだけんども\nけっこう　急ぎの用だでな\n気持～ち　早めで　たのむだ",
-  "en": "",
+  "en": "I've been doin' a bit o' thinkin'...{page}That Amplifier Stone we found at the gecko's place... Might be best not to show it to the Fafne.{page}Or if I do show 'em, it'll be after I've studied it some more myself.{page}But that's that, and this is this. I got another errand that needs ya to go all the way to Hesychon Island.{page}In the Fafne Village on Hesychon, I want ya to catch hold of \"the bookworm\" and give him this Mystery Tablet.{page}I hate to rush ya, but it's a fairly urgent matter. So if ya could make it just a weeee bit on the quick side, I'd be obliged.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1D94",
   "jp": "メインゼルからです…",
-  "en": "",
+  "en": "It's from Meinsel...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "1D95",
   "jp": "あの死にぞこないが　なにを…？{page}おい　こんな石板なんて　ここに\n持ちこまれたところで調べる気は…{page}……？{page}…ふむ　そういうことか{page}ところでおまえは\nこれが　なにか　わかるか？{page}わかるのなら　口外しないことだ\nわからないなら　そのまましらずにいろ{page}それが身のためだぞ\nメインゼルにも　いっておくんだな{page}よけいなことにクビを突っこむと\nミジメな　すがたで死ぬことになるとな{page}……用がすんだら　うせろ",
-  "en": "",
+  "en": "What does that old relic want? Isn't he dead yet...?{page}Listen. You can bring a slab like this in here, but I have no intention of studying...{page}...?{page}...Hm. So that's what this is.{page}Tell me. Do you know what this is?{page}If you do, don't breathe a word of it. If you don't, stay ignorant.{page}It's for your own good. And tell Meinsel this, too.{page}Stick your neck into what doesn't concern you, and you'll die a miserable death.{page}...If you're finished here, get lost.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1D96",
   "jp": "王家のカケラ",
-  "en": "",
+  "en": "A Royal Fragment",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1D97",
   "jp": "「よけいなことにクビを突っこむな」\n「ミジメな死に方をするぞ」{page}…とか　いわれたんでないだか？\nふん…　なさけないだな　あいつら{page}くちグセまでエクメーネの\nマネしかできないだか…{page}とにかく　ごくろうさんだったなや{page}ほんで　なんかええこと\nあったんでないかね{page}……なかっただか？\nいや　そんなはずないだよ{page}ほんだば　こんど　あの村に行ったら\nなんか　かわっとると思うだよ{page}それは　まちがいないだ！",
-  "en": "",
+  "en": "\"Don't stick yer neck into what doesn't concern ya.\" \"You'll die a miserable death.\"{page}...That's about what he told ya, ain't it? Hmph... What a sorry bunch.{page}Even their pet phrases are nothin' but copies of Ecumene's...{page}Anyhow, thank ya kindly for yer trouble.{page}So, did anything good come of it?{page}...No? Nah, that can't be right.{page}Then next time ya visit that village, I reckon ya'll find somethin's changed.{page}No doubt about it!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "2483",
   "jp": "本の虫はどこ？",
-  "en": "",
+  "en": "Where's the bookworm?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ひねくれのコラ"
  },
  {
   "id": "2484",
   "jp": "……出て行ってください",
-  "en": "",
+  "en": "...Please leave.",
   "speaker": "ひねくれのコラ",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "2485",
   "jp": "本の虫はどこ？",
-  "en": "",
+  "en": "Where's the bookworm?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "2486",
   "jp": "石板か…　イヤな予感がするな{page}おまけに　持ってきたのは\n口のきき方もしらない　よそ者だ{page}……まあ　いいや　どうでも{page}「本の虫」っていうのは\nその先にいる図書館長の「マル」だ",
-  "en": "",
+  "en": "A tablet, huh... I've got a bad feeling about this.{page}And on top of that, it's brought by some outsider with no manners.{page}...Oh, well. Whatever.{page}\"The bookworm\" is Mahl, the head librarian. He's just up ahead.",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "27D2",
   "jp": "石板をだれにわたす？",
-  "en": "",
+  "en": "Who gets the tablet?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "27D3",
   "jp": "名前は　マールシュトローム\nっちゅうんだがね{page}メシより　ナニより本がスキっちゅう\nちょっとおかしいんでないかってヤツでな{page}わしがあの村にいたころは　エラそうで\nクチうるさい　小生意気なガキだったんだが{page}今は　いったい　どうなっとるだか…{page}まあ　この石板を見たら　どういうことかは\nわかると思うだで　よろしく　たのむだ",
-  "en": "",
+  "en": "Fella by the name o' Mahlstrom.{page}Loves books more'n food, more'n anything. Makes ya wonder if he's quite right in the head.{page}Back when I lived in that village, he was a snooty, naggin', cocky little brat...{page}Wonder what's become of him now...{page}Well, one look at this tablet and I reckon he'll know what it's about. So I'm leavin' it to ya, friend.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "2BF4",
   "jp": "本の虫はどこ？",
-  "en": "",
+  "en": "Where's the bookworm?",
   "box": "SELECT",
   "note": "step 1, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "2BF5",
   "jp": "虫？{page}ああ　それなら…\n図書館のとこにいるマルのことね{page}むかしは　ちっちゃいくせに\nこまっしゃくれて　ひねくれた\nうっとうしいガキだったらしいわよ{page}……{page}…ねえ　なんでそこで\nわたしの方を見るわけ？",
-  "en": "",
+  "en": "A worm?{page}Oh, in that case... you mean Mahl, over at the library.{page}They say that back when he was little, he was a cheeky, twisted, annoying brat.{page}...{page}...Hey. Why exactly are you looking at ME?",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "2D46",
   "jp": "死ぬって…？",
-  "en": "",
+  "en": "What do you mean, die?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "2D47",
   "jp": "だまれ　よそ者\nクチをとじて　さっさとうせろ！{page}だまってクセロンに帰って\nあの穴掘り男に　つたえればいいんだ{page}よけいなことにクビを突っこむと\nミジメな　すがたで死ぬことになるとな{page}……さあ　行け！",
-  "en": "",
+  "en": "Silence, outsider. Shut your mouth and get lost!{page}Just go back to Xeron without another word, and give that digger my message.{page}Stick your neck into what doesn't concern you, and you'll die a miserable death.{page}...Now go!",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -185,14 +185,14 @@
  {
   "id": "2D48",
   "jp": "ファフネを落とす方法",
-  "en": "",
+  "en": "Winning over the Fafne",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "2D49",
   "jp": "そんなもんはねえだよ{page}まあ　なんべんも顔出してるうちに\nなんとかなるんでないだか？{page}なんとかならんでも　それはそれで\nべつに　ええんでないかね？{page}それじゃ　とりあえず早いとこ\n石板をマールシュトロームに\nおっつけてきといてくれんだか？{page}わしのカンでは　そうしたら\nなんかいいことがあるだよ",
-  "en": "",
+  "en": "Ain't no such trick.{page}Well, keep on showin' yer face there, and I reckon it'll work out somehow.{page}And if it don't work out, well, that ain't so bad either, is it?{page}Now then, for starters, could ya go and foist that tablet on Mahlstrom, the sooner the better?{page}I got a hunch that once ya do, somethin' good'll come of it.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

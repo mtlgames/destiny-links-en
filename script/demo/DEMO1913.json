@@ -2,21 +2,21 @@
  {
   "id": "1283",
   "jp": "お帰りなさい{FA80}さん！{page}ありがとうございます！\nきっと　たおしていただけると\n思っていましたッ！{page}{FA80}さんは　やっぱり\n聞いてた通りの…　いえ　それいじょうの\nスゴうで傭兵さんだったんですねッ♪{page}おまけに…　思いがけない人まで\n命びろいをしたみたいですよ？{page}ちゃんと会ってお礼をいいたいって\nず～っと　待ってたんです{page}ねッ　チェルモンくん？",
-  "en": "",
+  "en": "Welcome back, {FA80}-san!{page}Thank you so much! I just KNEW you'd be able to beat it!{page}{FA80}-san, you really are just what I'd heard... No, you're an even more amazing ace mercenary than that!♪{page}And what's more... it seems you saved the life of someone we never expected!{page}He's been waiting ages and ages, because he wants to meet you and thank you properly.{page}Isn't that right, Chermon-kun?",
   "speaker": "エルバ",
   "box": "DEMO1913"
  },
  {
   "id": "1284",
   "jp": "{FA80}　どうもありがと～！\nホントに　もうダメかとおもった！{page}となりのシマから　ここまで\nながされちゃったんだけど　もりのおくに\nはいってみたら　あのムシがいて…{page}ちかくで　ず～っとガジガジいってるから\nぜんッぜん　にげられなくて\nいっしょうけんめい　かくれてたの{page}あのとき　やっつけてくれなかったら\nきっと　ぼく　たべられちゃってた！{page}{FA80}は　ぼくの\nいのちの　おんじんだよ～！{page}こんど　モームのムラまで\nあそびにきてね？\nちゃんと　おれいをしたいから！{page}…ね？",
-  "en": "",
+  "en": "Thank you so, so much, {FA80}! I really, really thought I was done for!{page}I got washed all the way here from the next island, and I went deep into the forest, and that bug was there...{page}It kept going chomp, chomp right near me, so I couldn't get away at all! I was hiding as hard as I could!{page}If you hadn't beaten it for me, I bet it would've eaten me all up!{page}{FA80}, you saved my life!{page}Come and visit the Mome Village sometime, okay? I want to thank you properly!{page}...Okay?",
   "speaker": "ちびっこチェルモン",
   "box": "DEMO1913"
  },
  {
   "id": "15E7",
   "jp": "あんなに明るく話してましたけど\nホントはあの子もタイヘンなんですよ{page}チェルモンくんは　船がこわれてしまって\n自分の住む「モームの村」まで\n帰れなくなってしまったようなんです{page}とりあえずは　この島で\nくらしてもらうしかないと思うんですが\nあんなに小さいのに　かわいそうですね{page}わたしたちに　助けてあげられる\n方法があったらいいんですけど…{page}……あッ　そういえば\n{FA80}さん\nおつかれのところ　すみませんが…{page}フラダル卿から話があるそうですので\nちょっと　しつむ室まで\n顔を出していただけますか？",
-  "en": "",
+  "en": "He was chatting away so cheerfully, but the truth is, that boy's having a hard time, too.{page}Chermon-kun's boat was wrecked, and it seems he can't get back to the \"Mome Village\" where he lives.{page}For now, he'll just have to live here on this island, but he's so little... The poor thing.{page}If only there were some way we could help him...{page}...Oh! That reminds me, {FA80}-san. I'm sorry to ask when you must be tired, but...{page}Lord Fladal says he has something to discuss with you. Could you stop by the Office for a moment?",
   "speaker": "エルバ",
   "box": "DEMO1913"
  }

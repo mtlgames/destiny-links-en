@@ -2,70 +2,70 @@
  {
   "id": "19CE",
   "jp": "クエストが追加されました！\n「長老のせおうもの」",
-  "en": "",
+  "en": "New quest added!\n\"The Elder's Burden\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19CF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19D0",
   "jp": "キミにひつような「かぐわしいエキス」の\n調合に入るが　そのためには　この島の\nプランタから　力をかりなくてはいけない\nキミが自分で　たのんできてくれたまえ\nまずはリアースカからだ",
-  "en": "",
+  "en": "I shall now start mixing the Fragrant Extract you need. But for that, we must borrow the strength of the Planta on this island. Go and ask them yourself. Start with Riaska.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19D1",
   "jp": "プランタの長老コーリニより",
-  "en": "",
+  "en": "From Korni, Elder of the Planta",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19D2",
   "jp": "クエストクリア！\n「長老のせおうもの」\nほうしゅう：かぐわしいエキス＋１４０００",
-  "en": "",
+  "en": "Quest clear!\n\"The Elder's Burden\"\nReward: Fragrant Extract + 14,000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA3",
   "jp": "長老のせおうもの",
-  "en": "",
+  "en": "The Elder's Burden",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2544",
   "jp": "リアースカに\n「力をかしてくれ」とたのむ",
-  "en": "",
+  "en": "Ask Riaska to lend you his strength",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2545",
   "jp": "長老コーリニに\n「ナゾのタネ」をわたす",
-  "en": "",
+  "en": "Give the Mystery Seed to Elder Korni",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2546",
   "jp": "かぐわしいエキス…",
-  "en": "",
+  "en": "Fragrant Extract...",
   "box": "SELECT",
   "note": "step 0, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2547",
   "jp": "わかっているとも\nすぐに調合に入るが…{page}それには　この島のプランタから\n力を　かしてもらわなければいかんのだ{page}まずはリアースカからだ{page}「力をかしてほしい」といえば\nわかってもらえるだろう",
-  "en": "",
+  "en": "Yes, yes, I know. I'll start mixing it right away, but...{page}For that, the Planta of this island must lend us their strength.{page}Start with Riaska.{page}Tell him, \"I want you to lend me your strength,\" and he should understand.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "2548",
   "jp": "力をかりたいんだけど",
-  "en": "",
+  "en": "Lend us your strength",
   "box": "SELECT",
   "note": "step 1, choice when talking to いんぎんリアースカ"
  },
  {
   "id": "2549",
   "jp": "もちろん　よろこんで\nおてつだいさせていただきますよ{page}イコジになってたコーリニも\nようやく気がかわったようですね\nよかった　よかった…{page}ええと…　しかしですね{page}調べてみると　かれの気持ちも\nわからないではないのです{page}わたしには　そんな気がします{page}では　この「ナゾのタネ」を\nコーリニのところまでお持ちください",
-  "en": "",
+  "en": "But of course! I'd be only too delighted to help.{page}It seems that stubborn old Korni has finally had a change of heart. Wonderful, wonderful...{page}Er... That being said...{page}Having looked into the matter, I can't say I don't understand how he feels.{page}That is how it strikes me, at any rate.{page}Now then, please take this Mystery Seed along to Korni.",
   "speaker": "いんぎんリアースカ",
   "box": "TALK",
   "note": "step 1"
@@ -88,21 +88,21 @@
  {
   "id": "2A3A",
   "jp": "シェーミアに\n「力をかしてくれ」とたのむ",
-  "en": "",
+  "en": "Ask Shemya to lend you his strength",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2A3B",
   "jp": "…行ってきた",
-  "en": "",
+  "en": "...I went there",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2A3C",
   "jp": "そうか　リアースカから\n「ナゾのタネ」をもらったか？{page}では　それを　こちらにもらおう{page}くれたものは小さなタネだが　これは\nかれにとって　けして小さなものではない\nリアースカに　かんしゃするんだな{page}次は　シェーミアだな\n「力をかりたい」と　たのんでくるがいい{page}かれが　「かぐわしいエキス」のために\nあきらめなければいけないものは\nキミが考えているより　ずっと重いものだ",
-  "en": "",
+  "en": "So Riaska gave you a Mystery Seed, did he?{page}Then I'll take it off your hands.{page}What he gave you is a small seed, but to him it is no small thing at all. Be grateful to Riaska.{page}Shemya is next. Go and tell him you want to borrow his strength.{page}What he must give up for the sake of the Fragrant Extract weighs far more than you imagine.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -110,21 +110,21 @@
  {
   "id": "2A3D",
   "jp": "長老コーリニに\n「ナゾのタネ」をわたす",
-  "en": "",
+  "en": "Give the Mystery Seed to Elder Korni",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2A3E",
   "jp": "力をかりたいんだけど",
-  "en": "",
+  "en": "Lend us your strength",
   "box": "SELECT",
   "note": "step 3, choice when talking to きまじめシェーミア"
  },
  {
   "id": "2A3F",
   "jp": "ええ　けっこうですよ{page}この「ナゾのタネ」を　コーリニに\nわたしていただけますか？{page}それと…　これは　わたしからの\nおねがいなんですけれども{page}エクメーネに入られるんでしたら\n「ストボー」を助けていただけませんか{page}ストボーは　プランタの大発条研究者で\nエクメーネの研究ラボにいます{page}自分から入ったのか　エクメーネの人間に\n取りこまれたのかは　わかりませんが\nずっと　もどってこないのです{page}それいらい　かれと話したのは\nビッチェニーだけなのですが{page}「アィディオンに帰る気はない　自分は\nやらなければいけないことがある」\n……と　いっていたそうです{page}これは　わたしのカンなのですが\nおそらく　かれは　そこで…{page}…コーリニが　そしてプランタが\nうしなったものを　取りかえそうと\nしているんだと思うのです",
-  "en": "",
+  "en": "Yes, certainly.{page}Would you please give this Mystery Seed to Korni?{page}In addition... this is a favor I would like to ask of you myself.{page}If you are going to enter Ecumene, could you please help Stobo?{page}Stobo is a Planta who researches the Great Clockworks. He is in the research lab in Ecumene.{page}Whether he went in of his own accord or was taken in by the humans of Ecumene, I do not know, but he has never come back.{page}Since then, the only one who has spoken with him is Vicheny.{page}According to her, he said, \"I have no intention of returning to Aidion. There is something I must do.\"{page}This is only my intuition, but I suspect that what he is doing there...{page}...is trying to recover what Korni, and the Planta, have lost.",
   "speaker": "きまじめシェーミア",
   "box": "TALK",
   "note": "step 3"
@@ -132,21 +132,21 @@
  {
   "id": "2A40",
   "jp": "ビッチェニーに\n「力をかしてくれ」とたのむ",
-  "en": "",
+  "en": "Ask Vicheny to lend you her strength",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2A41",
   "jp": "…行ってきた",
-  "en": "",
+  "en": "...I went there",
   "box": "SELECT",
   "note": "step 4, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2A42",
   "jp": "さいごは　ビッチェニーだ{page}できれば　キミは「力をかしてほしい」\nという言葉の意味を　ちゃんと考えて\n話してもらえるだろうか{page}かのじょの花は　もう　さかない\nいちどは　止めようと思ったんだがな{page}それでもかまわないと　わらっていたよ",
-  "en": "",
+  "en": "Vicheny is the last.{page}If you can, I'd like you to think carefully about what the words \"lend me your strength\" mean before you speak to her.{page}Her flower will never bloom again. I did think of stopping her, once.{page}She laughed, and said she didn't mind.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 4"
@@ -154,21 +154,21 @@
  {
   "id": "2A43",
   "jp": "長老コーリニに\n「ナゾのタネ」をわたす",
-  "en": "",
+  "en": "Give the Mystery Seed to Elder Korni",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2A44",
   "jp": "力をかりたいんだけど",
-  "en": "",
+  "en": "Lend us your strength",
   "box": "SELECT",
   "note": "step 5, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2A45",
   "jp": "もちろんですわ\nさいしょから　そのつもりですもの{page}この「ナゾのタネ」をお持ちくださいな{page}あなたのおかげで　かたくなだった\nコーリニの気持ちも　ずいぶん\nかわってきたようなんです{page}ところで　この「かぐわしいエキス」が\nどういうものかは　ごぞんじですか？{page}……ゲンカクを見せる？{page}ええ　そうです　もんだいは　それが\nどういうゲンカクか　という部分なんです{page}エクメーネを守る門番の目を　そらすのに\n使うと聞いていますけれども　そのとき\n気をつけていただきたいことがあるんです{page}それがまさに　コーリニが\n人間を　しんじられなくなった\nいちばんの　げんいんなんです",
-  "en": "",
+  "en": "But of course. I meant to from the very beginning.{page}Do take this Mystery Seed with you.{page}Thanks to you, even that obstinate Korni seems to have had quite a change of heart.{page}By the way, do you know what sort of thing this Fragrant Extract is?{page}...It makes you see visions?{page}Yes, that's right. The trouble is what kind of visions they are.{page}I hear you mean to use it to distract the guards at the gate of Ecumene. When you do, there is something I'd like you to be careful about.{page}It is the very thing that, more than any other, made Korni lose his faith in humans.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 5"
@@ -176,21 +176,21 @@
  {
   "id": "2A46",
   "jp": "ビッチェニーから\n「かぐわしいエキス」を受け取る",
-  "en": "",
+  "en": "Get the Fragrant Extract from Vicheny",
   "box": "QUESTSTEP",
   "note": "step 7 goal"
  },
  {
   "id": "2A47",
   "jp": "ナゾのタネって…",
-  "en": "",
+  "en": "The Mystery Seeds...",
   "box": "SELECT",
   "note": "step 6, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2A48",
   "jp": "インブリディアという植物が\nつけるタネで{page}ゆたかな土と　ヒリョウがあれば\nプランタに育つハズのものだ",
-  "en": "",
+  "en": "They are the seeds of a plant called the Imbridia.{page}Given rich soil and fertilizer, they ought to grow into Planta.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 6"
@@ -198,14 +198,14 @@
  {
   "id": "2BB4",
   "jp": "力をかりる…？",
-  "en": "",
+  "en": "Borrow strength...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2BB5",
   "jp": "そうだ{page}「かぐわしいエキス」を作るには\nキミが取ってきたという\n「グリーンツリー」の他に…{page}プランタにとって　とても\n大事なものを　もらわなければいけない{page}おそらく　みんな\nこころよく　わたしてくれるだろうが\nキミからも　キチンとたのんでくれ{page}…そうしなければいけないのだ",
-  "en": "",
+  "en": "That's right.{page}To make the Fragrant Extract, besides the Green Tree you say you brought back...{page}...we need to be given something that is very precious to the Planta.{page}I expect they will all hand it over gladly, but I want you to ask them properly yourself.{page}...That is how it must be done.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -213,14 +213,14 @@
  {
   "id": "2BBD",
   "jp": "長老の気持ち…？",
-  "en": "",
+  "en": "The Elder's feelings?",
   "box": "SELECT",
   "note": "step 2, choice when talking to いんぎんリアースカ"
  },
  {
   "id": "2BBE",
   "jp": "かれは　今のクセロン島が\nまだ首都メガニアとよばれていたころ\nそこに住んでいたのだそうです{page}かれは　当時まだわかい\nプランタの研究者で　たくさんの\n人間たちにかこまれながら…{page}…「大発条の機能向上」について\n研究をしていたのです{page}聞きおぼえがありませんか？{page}首都といっしょに　すべて跡形もなく\n消えてしまった　「エクメーネ計画」\nそれこそ　かれの加わっていたものでした{page}かれは　なぜ生きているのか\nなぜ　あれほどまでに\n人間と大発条を　きらうのか{page}それは　うらぎられたからです\n少なくとも　かれはそう思っています{page}もっとも親しく　もっともソンケイしていた\n研究者から　そのとき　かれはいわれました{page}「機能向上計画は　アィディオンから行う\nおまえは先に行って待っていろ」と{page}……それが　２５００年前のことです",
-  "en": "",
+  "en": "They say he used to live on what is now Xeron Island, back when it was still known as the capital, Megania.{page}He was a young Planta researcher in those days, surrounded by a great many humans...{page}...and he was researching a \"performance upgrade\" for the Great Clockworks, you see.{page}Does that ring a bell, perhaps?{page}The Ecumene Project, which vanished without a trace, along with the entire capital. That is precisely what he was a part of.{page}Why is he still alive? Why does he loathe humans and the Great Clockworks quite so much?{page}Because he was betrayed. That's how he sees it, at the very least.{page}The researcher he was closest to, the one he respected most of all, said this to him at the time.{page}\"We will run the performance upgrade from Aidion. You go on ahead and wait for me.\"{page}...That was 2500 years ago.",
   "speaker": "いんぎんリアースカ",
   "box": "TALK",
   "note": "step 2"
@@ -228,14 +228,14 @@
  {
   "id": "2BBF",
   "jp": "ビッチェニーの花？",
-  "en": "",
+  "en": "Vicheny's flower?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2BC0",
   "jp": "同じ植物ではあっても\n草と木と花では　生きる時間が\nまったくちがうんだよ{page}わたしは木で　シェーミアは草\nリアースカとビッチェニーは花だ{page}花は　ほんの短い間しか　さかない\n次に花開くのは　自分のタネから\n生まれた新しい世代でしかないのだが…{page}キミが受け取ろうとしているのが\nそのタネだ",
-  "en": "",
+  "en": "We may all be plants, but grasses, trees and flowers live by entirely different clocks.{page}I am a tree. Shemya is a grass. Riaska and Vicheny are flowers.{page}A flower blooms for only the briefest while. The next to blossom can only be the new generation, born from its seed...{page}And what you are about to be given is that seed.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 5"
@@ -243,14 +243,14 @@
  {
   "id": "2BC1",
   "jp": "あきらめること？",
-  "en": "",
+  "en": "What must he give up?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2BC2",
   "jp": "「かぐわしいエキス」は\n「夢を食う」といわれているんだよ{page}それには　いくつか意味があってな{page}エキスをつきつけられると　ゲンカクを\n見せられ　キオクがコンランするという意味{page}ゲンカクでひどいモノを見て　その後の\n性格が　ゆがんでしまうという意味{page}そして　もうひとつは…{page}どのプランタも大事に守っている\n自分の「夢」を　素材にしなければ\n作ることができないという意味だ{page}……わかるかね？",
-  "en": "",
+  "en": "The Fragrant Extract is said to \"eat dreams\".{page}That has several meanings, you see.{page}One is that when the Extract is thrust at you, it shows you visions and throws your memories into confusion.{page}One is that seeing something dreadful in those visions leaves your character twisted ever after.{page}And the other one is...{page}...that it cannot be made without using, as a material, the \"dream\" that every Planta guards so dearly.{page}...Do you understand?",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 3"
@@ -258,21 +258,21 @@
  {
   "id": "2BC3",
   "jp": "「かぐわしいエキス」を手に入れた",
-  "en": "",
+  "en": "Obtained the Fragrant Extract",
   "box": "QUESTSTEP",
   "note": "step 8 goal"
  },
  {
   "id": "2BC4",
   "jp": "かぐわしいエキス…",
-  "en": "",
+  "en": "Fragrant Extract...",
   "box": "SELECT",
   "note": "step 7, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2BC5",
   "jp": "ええ　できてますよ\nこちらをお持ちくださいな",
-  "en": "",
+  "en": "Yes, it's all ready. Do take it with you.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 7"
@@ -280,14 +280,14 @@
  {
   "id": "2BC6",
   "jp": "なくしたもの…？",
-  "en": "",
+  "en": "What you lost...?",
   "box": "SELECT",
   "note": "step 4, choice when talking to きまじめシェーミア"
  },
  {
   "id": "2BC7",
   "jp": "発条文明が大きく発展していたころも\nそれが消えてしまった後も{page}このアメイジアには　プランタの\nいる場所がなかったんです{page}うやまわれ　とうとばれ\n神とよぶ者まで　いるのですが…{page}それは　ある意味で　モンスターと\nかわらない　あつかいでしかなかった{page}なぜか　わかりますか？{page}首都メガニアが　跡形もなく\nふきとんだとき　プランタだけが\nそこに「いなかったから」です{page}むろん　そこにいた者　とくに\nジコを起こしたとされるファフネ人たちは\nひどい　あつかいを受けてきました{page}しかし　それでも　ファフネ人は\n当事者として　そこにいることはできた\nプランタはちがうんです{page}コーリニが　なかまを　すてたのか\nなかまに　すてられたのか\nにげたのか　にがしてもらったのか…{page}いずれにせよ　そのときからプランタは\nアメイジアの「よそ者」となったのです{page}だれも　われわれを　同じ地に生きる\nなかまとは思っていない",
-  "en": "",
+  "en": "Both when the clockwork civilization was at its height, and after it had vanished...{page}...there was no place in Amazia for the Planta.{page}We are revered and venerated, and there are even those who call us gods. However...{page}In a sense, that was no different from being treated as monsters.{page}Do you know why?{page}Because when the capital, Megania, was blown away without a trace, the Planta alone \"were not there\".{page}Those who were there, of course, and above all the Fafne, who are said to have caused the accident, have been treated terribly.{page}Even so, the Fafne could at least stand there as people who had been part of it. For the Planta, it is different.{page}Did Korni abandon his friends, or did his friends abandon him? Did he run away, or did someone help him get away...?{page}Whichever it was, from that moment on, the Planta became the \"outsiders\" of Amazia.{page}Nobody thinks of us as friends who live on the same land.",
   "speaker": "きまじめシェーミア",
   "box": "TALK",
   "note": "step 4"
@@ -295,14 +295,14 @@
  {
   "id": "2BC8",
   "jp": "みんなにタネもらった",
-  "en": "",
+  "en": "Got everyone's seeds",
   "box": "SELECT",
   "note": "step 6, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2BC9",
   "jp": "そうか　「ナゾのタネ」をもらえたか\nでは　すぐに調合しよう{page}「かぐわしいエキス」は　できあがりしだい\nビッチェニーにわたしておく\nキミは　かのじょから受け取りたまえ{page}みんな　キミに期待しているようだ{page}エクメーネに入ると決めたからには\nさいごまで　やりとげてほしい{page}ここにいるみんなの\nさいごのタネを使ったのだからな",
-  "en": "",
+  "en": "So they gave you the Mystery Seeds. Then I'll start mixing at once.{page}As soon as the Fragrant Extract is ready, I'll leave it with Vicheny. You may collect it from her.{page}Everyone seems to have high hopes for you.{page}Now that you've decided to enter Ecumene, I want you to see it through to the very end.{page}After all, we have used the last seeds of everyone here.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 6"
@@ -310,14 +310,14 @@
  {
   "id": "2BCA",
   "jp": "さいごのタネって…",
-  "en": "",
+  "en": "The last seeds...?",
   "box": "SELECT",
   "note": "step 7, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2BCB",
   "jp": "文字通りの意味だよ{page}あれは本来　プランタが\nシソンを　のこすためのタネだ{page}ムダには　しないでほしい",
-  "en": "",
+  "en": "I mean it quite literally.{page}By rights, those seeds are how the Planta leave descendants behind.{page}Don't let them go to waste.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 7"
@@ -325,14 +325,14 @@
  {
   "id": "2BF8",
   "jp": "気をつけること…？",
-  "en": "",
+  "en": "Be careful of what...?",
   "box": "SELECT",
   "note": "step 6, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2BF9",
   "jp": "「かぐわしいエキス」が　キクのは\n気負ってる相手だけなんです{page}ケイカイしてる　キンチョウしてる\nコウフンしてる　ドウヨウしてる\nそういう相手ですね{page}落ち着いているヒトには　ほとんど\nなにも　えいきょうが出ません{page}ですから　使うときには　まず\nご自分が落ち着くことです{page}……そして　もうひとつ{page}ゲンカクを見せたい相手いがいに\nけして近づかないこと{page}もし　その人が　れいせいさを\nうしなっていたら　なおさらです{page}いいですね？　これは本当に\nひどい夢を見せてしまいますからね{page}わかいころのコーリニも　だれかに\nこの「かぐわしいエキス」をつきつけられて\nモウロウとしたまま　この島まで運ばれ…{page}気がついたときには\nすべてが終わっていたんです{page}そのとき見た夢のキオクで　今でも\nときおり　うなされています",
-  "en": "",
+  "en": "The Fragrant Extract only works on someone who is all worked up.{page}Someone who is wary, or tense, or excited, or upset. That sort of person.{page}On people who are calm, it has hardly any effect at all.{page}So when you use it, the first thing is to be calm yourself.{page}...And one more thing.{page}Never go near anyone but the one you mean to show the visions to.{page}All the more so if that other person has lost their composure.{page}You will remember that, won't you? This truly does give people terrible dreams.{page}When Korni was young, someone thrust this very Fragrant Extract at him, too. He was carried to this island in a daze...{page}...and by the time he came to himself, everything was already over.{page}Even now, the memory of the dream he saw then makes him moan in his sleep from time to time.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 6"

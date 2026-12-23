@@ -2,147 +2,147 @@
  {
   "id": "26AB",
   "jp": "ルカン　もどらないわね？\nもう　ずいぶんたつけど…",
-  "en": "",
+  "en": "Lukan isn't back yet, is he? It's been ages now, though...",
   "speaker": "てんねんクリニエ",
   "box": "DEMO0393"
  },
  {
   "id": "26AC",
   "jp": "どうりで　しずかだとおもった{page}このまま　帰ってこない方が\nうるさくなくて　いいわ",
-  "en": "",
+  "en": "No wonder it's been so quiet.{page}I'd be happier if he never came back. No more racket.",
   "speaker": "小りこうなクー",
   "box": "DEMO0393"
  },
  {
   "id": "26AD",
   "jp": "モニモンまで　おそなえもの\n買いに行ったんだろ？{page}船で　出かけてたから\n流されたのかもしれないな",
-  "en": "",
+  "en": "He went all the way to Monimon to buy offerings, didn't he?{page}He left by boat, so perhaps... the waves have carried him off...",
   "speaker": "きどり屋デファン",
   "box": "DEMO0393"
  },
  {
   "id": "26AE",
   "jp": "どんどん　流されてほしいわ{page}でもアイツ　ざんねんながら\n泳ぎだけはトクイなのよね…",
-  "en": "",
+  "en": "Let them carry him farther. And farther.{page}Sadly, swimming's the one thing he's good at...",
   "speaker": "小りこうなクー",
   "box": "DEMO0393"
  },
  {
   "id": "26AF",
   "jp": "ヒトゴトながら　ヒドイこと\nいってるな　あいつら…",
-  "en": "",
+  "en": "It's no business of mine, but those two do say some awful things...",
   "speaker": "リーダーのイポ",
   "box": "DEMO0393"
  },
  {
   "id": "26B0",
   "jp": "ルカンって　いっつもクーのこと\nひどく　からかってたからね{page}でも　あいつにかぎって　オボレたりは\nしないだろうし　しんぱいないだろ",
-  "en": "",
+  "en": "Well, Lukan never did miss a chance to tease Coo, did he?{page}Still, he's the last one who'd drown, so why worry, hm?",
   "speaker": "ひにく屋ルートル",
   "box": "DEMO0393"
  },
  {
   "id": "26B1",
   "jp": "しかし　アイツも　遊びに行った\nワケではないんだしな{page}ステラーのリーダーとして\nこのイポさまが　探しに行くか！",
-  "en": "",
+  "en": "Still, it's not as if he went off to play.{page}As leader of the Steller, I, the great Ipo, shall hereby go and look for him!",
   "speaker": "リーダーのイポ",
   "box": "DEMO0393"
  },
  {
   "id": "26B2",
   "jp": "お～う　待たせたな！\n今　もどったぞー！",
-  "en": "",
+  "en": "HEEEY! Kept ya waitin', huh! I'm back!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0393"
  },
  {
   "id": "26B3",
   "jp": "……帰ってきちゃった\nだれも　待ってないのに…",
-  "en": "",
+  "en": "...He came back. And nobody was even waiting...",
   "speaker": "小りこうなクー",
   "box": "DEMO0393"
  },
  {
   "id": "26B4",
   "jp": "あら…　そちらの方は？",
-  "en": "",
+  "en": "Oh... And who might this be?",
   "speaker": "てんねんクリニエ",
   "box": "DEMO0393"
  },
  {
   "id": "26B5",
   "jp": "おう！　船で流れたとき荷物を\nモニモンでぬれたら人間がな？",
-  "en": "",
+  "en": "YEAH! See, when I got boated by the waves, I cargoed the wet on Monimon and a human, right?",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0393"
  },
  {
   "id": "26B6",
   "jp": "なにいってんのか　わかんないわよ\n…どこの　だれなの？",
-  "en": "",
+  "en": "I have no idea what you're saying. ...Who is this, and from where?",
   "speaker": "小りこうなクー",
   "box": "DEMO0393"
  },
  {
   "id": "26B7",
   "jp": "こいつは　{FA80}だ！",
-  "en": "",
+  "en": "This here's {FA80}!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0393"
  },
  {
   "id": "26B8",
   "jp": "ホラ　{FA80}　こっちが\nおナカマの　ステラー族だぞ！",
-  "en": "",
+  "en": "Look, {FA80}! These here are my buddies, the Steller!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0393"
  },
  {
   "id": "26B9",
   "jp": "モニモンって　いってたけど\nこのひと　モームじゃないでしょ？",
-  "en": "",
+  "en": "You did say Monimon, but this isn't a Mome, is it?",
   "speaker": "小りこうなクー",
   "box": "DEMO0393"
  },
  {
   "id": "26BA",
   "jp": "モームの村で　乗っけてもらった\nレイオン島の　レイオン人だ！",
-  "en": "",
+  "en": "Gave me a ride from Mome Village! A Leionian from Leion Island!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0393"
  },
  {
   "id": "26BB",
   "jp": "レイオンじん？　聞いたことないな",
-  "en": "",
+  "en": "A Leionian? Never heard of them.",
   "speaker": "きどり屋デファン",
   "box": "DEMO0393"
  },
  {
   "id": "26BC",
   "jp": "おれも　しらん！{page}でも　レイオン人は　いいヤツだぞ\nまあ　なかよくしてやってくれ！",
-  "en": "",
+  "en": "Me neither!{page}But Leionians are good people! So be nice, all of ya!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0393"
  },
  {
   "id": "26BD",
   "jp": "それは　わかったけどな\nおそなえもの　買えたのか？",
-  "en": "",
+  "en": "That's all well and good, but did you manage to buy the offerings?",
   "speaker": "きどり屋デファン",
   "box": "DEMO0393"
  },
  {
   "id": "26BE",
   "jp": "おう　買ったけど　わすれてきたぞ！",
-  "en": "",
+  "en": "YEAH! I bought 'em, but I forgot 'em there!",
   "speaker": "やんちゃなルカン",
   "box": "DEMO0393"
  },
  {
   "id": "26BF",
   "jp": "…アンタ　なにしに行ったのよ…",
-  "en": "",
+  "en": "...Then what did you even GO for...?",
   "speaker": "小りこうなクー",
   "box": "DEMO0393"
  }

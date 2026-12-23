@@ -2,28 +2,28 @@
  {
   "id": "1332",
   "jp": "フラダル卿にエコロなキバを！",
-  "en": "",
+  "en": "Eco Fangs for Lord Fladal!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1337",
   "jp": "「ポカポカの木」を５コ\nフラダルにわたす",
-  "en": "",
+  "en": "Give Fladal 5 pieces of Basking Wood",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1338",
   "jp": "エコロなフラダル",
-  "en": "",
+  "en": "Eco-friendly Fladal",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1339",
   "jp": "ああ　そうそう…　ちょっとキミに\nいっておかねばならんことがある{page}前に　ワイルドだのチョイワルだの\nモテモテだの　つい　そういった\nタワゴトを　いってしまったがな{page}実は　ここだけのハナシ　わしは　そういう\nうわついたことは　にあわん男じゃ{page}どうのはへんの入れ歯は　重くて\nクチが開けられんかったとか　かむたび\nベロがチギられそうでコワかったとか…{page}そういうこととは\nまったく　かんけいないぞ？{page}わしは　もっと大人の落ち着いた\nふんいきを　ただよわせて\nおだやかにエコロに　くらしたい{page}そこで…　キミに「ポカポカの木」という\n素材を５コ　持ってきてもらいたいんじゃ{page}こんどは　だいじょうぶじゃ\nモテ…　いや　その…　あれじゃ{page}とても　いい入れ歯ができるだろう\nそれでは　たのむぞ！",
-  "en": "",
+  "en": "Ahh, yes, yes... There's something I really must tell you.{page}I may have let slip some nonsense earlier about being wild, or a bit of a rogue, or a hit with the ladies...{page}But just between you and me, that sort of frivolity doesn't suit a man like me.{page}Now, the Copper Shard dentures being so heavy I couldn't open my mouth, or my fearing for my tongue at every bite...{page}That has nothing whatsoever to do with it, eh?{page}I wish to live a calm, eco-friendly life, with a more mature and settled air about me.{page}And so... I'd like you to bring me 5 pieces of a material called Basking Wood.{page}This time it'll be all right! The ladies will... No, er... That is to say...{page}They'll make a very fine set of dentures, I'm sure. I'm counting on you, then!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -31,56 +31,56 @@
  {
   "id": "16D6",
   "jp": "クエストが追加されました！\n「フラダル卿にエコロなキバを！」",
-  "en": "",
+  "en": "New quest added!\n\"Eco Fangs for Lord Fladal!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16D7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16D8",
   "jp": "わしがナチュラルに生まれかわるため\nキミの助けが　ひつようなんじゃ\n「ポカポカの木」を５コ\nナチュラルにゲットしてきてくれ！",
-  "en": "",
+  "en": "If I'm to be reborn the natural way, I need your help, I say! Go and get me 5 pieces of Basking Wood, naturally!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16D9",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16DA",
   "jp": "クエストクリア！\n「フラダル卿にエコロなキバを！」\nほうしゅう：３００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Eco Fangs for Lord Fladal!\"\nReward: 300 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1BD4",
   "jp": "フラダルに\n「ポカポカの木」をとどけた",
-  "en": "",
+  "en": "Delivered the Basking Wood to Fladal",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1BD5",
   "jp": "ポカポカの木あった！",
-  "en": "",
+  "en": "Got the Basking Wood!",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1BD6",
   "jp": "いや　どうもありがとう！{page}まったく　わしとしたことが\nさいしょから　こうすりゃよかったんじゃ{page}ここらの木は　かるくて　じょうぶで\n水をはじくし　色ツヤも　かおりもいい\nとくにいいのが　このポカポカの木でな{page}まさに　入れ歯にするために\n生まれたような素材じゃな\nよ～し　これでいこうではないか！{page}金庫に　カネがもどったのでな\n礼金はこちらではらうぞ\nごくろうだったな　{FA80}",
-  "en": "",
+  "en": "I say, thank you so much!{page}Good heavens, how unlike me. I should have done this from the very start!{page}The trees around here are light and sturdy. They shed water, and their gloss and scent are lovely, too. And the best of all is this Basking Wood.{page}It's a material simply born to be made into dentures, by my beard! Riiight, let's go with this!{page}There's money in the safe again, so I'll pay your reward myself. Splendid work, {FA80}!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1BD7",
   "jp": "ポカポカの木？",
-  "en": "",
+  "en": "Basking Wood?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "1BD8",
   "jp": "いやはや　回り道をしたもんじゃ{page}モンスターのキバや　鉱石が\nよい入れ歯になど　なるはずもない{page}やはり　時代は　木じゃな\nぬくもり感と手作り感　おまけに\nナチュラル感もたっぷりじゃ{page}たのむぞ　{FA80}\nわしはきっと　生まれかわれる\nそんな気がするんじゃ{page}……ああ　そうそう　数は\n５コくらい　ほしいところだな",
-  "en": "",
+  "en": "Dear, oh dear, what a long way around I've taken.{page}As if monster fangs or ore could ever make good dentures!{page}No, these days it's all about wood, eh? It has warmth, it has that handmade feel, and it's simply brimming with naturalness!{page}I'm counting on you, {FA80}. I'm sure I can be born anew. I feel it in my bones!{page}...Ah, yes, yes. As for how many, I'd like about 5 pieces.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"

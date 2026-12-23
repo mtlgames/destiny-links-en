@@ -2,70 +2,70 @@
  {
   "id": "17FE",
   "jp": "クエストが追加されました！\n「死神でんでんむし」",
-  "en": "",
+  "en": "New quest added!\n\"The Reaper Snail\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17FF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1800",
   "jp": "われわれステラー族が　おそれ…\nいや　いみキラっているモンスター\nアイススネイルを　たいじしてくれ\n「アイススパイク」５コで　たいじ\nしてくれたとみとめる！　たのむぞ！",
-  "en": "",
+  "en": "There is a monster that we Steller fear... No, that we LOATHE! Defeat the Ice Snails for us! Bring 5 Ice Spikes, and I shall recognize them as defeated! I'm counting on you!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1801",
   "jp": "ステラーのリーダー　イポより",
-  "en": "",
+  "en": "From Ipo, leader of the Steller",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1802",
   "jp": "クエストクリア！\n「死神でんでんむし」\nほうしゅう：１６００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Reaper Snail\"\nReward: 1600 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A69",
   "jp": "死神でんでんむし",
-  "en": "",
+  "en": "The Reaper Snail",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1C76",
   "jp": "「アイススパイク」を５コ\nイポにわたす",
-  "en": "",
+  "en": "Give 5 Ice Spikes to Ipo",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1C77",
   "jp": "ステラーがおそれる\nカタツムリをたいじした",
-  "en": "",
+  "en": "Defeated the snails that the Steller fear",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1C78",
   "jp": "死神でんでんむし",
-  "en": "",
+  "en": "The Reaper Snail",
   "box": "SELECT",
   "note": "step 0, choice when talking to リーダーのイポ"
  },
  {
   "id": "1C79",
   "jp": "リーダーとして　ぜひとも\nたのみたいことがあるのだが…{page}どうくつの　おくに住むモンスター\n「アイススネイル」をたいじしてくれんか？{page}あんなの　たいしたモンスターでは\nないと思うかもしれんがな{page}…まあ　じっさいアレそのものは\nさほど　むずかしい相手ではないのだ{page}しかし　ヤツらがいるところには\n死人のタマシイが集まってくるという\nステラーのいいつたえがあってな{page}べ…　べつに　ゆうれいがコワいとか\nそういうわけでは…　ないぞ？{page}とりあえず　「アイススパイク」を５コ\n取ってきてくれたら　それで十分だからな{page}まあ　とにかく……　よろしく　たのむ！",
-  "en": "",
+  "en": "As leader, there is something I simply must ask of you...{page}There are monsters living deep in the cave. Ice Snails! Would you go and defeat them for me?{page}You may think a thing like that isn't much of a monster.{page}...And, well, it's true. The snail itself is not such a tough opponent.{page}However! We Steller have a legend. Wherever those things are, it is said, the souls of the dead come together...{page}N-Not that I'm scared of ghosts or anything... All right?{page}For now, just bring me 5 Ice Spikes. That will be plenty.{page}So, well, anyway... I'm counting on you!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1C7A",
   "jp": "死神をたいじした",
-  "en": "",
+  "en": "I beat the reapers",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "1C7B",
   "jp": "おお　よくやった　{FA80}！\n素晴らしいぞ！{page}ステラーを代表して\nごほうびを　やろうではないか！{page}……それはそれとして　ギモンなんだが\nレイオンの人間にコワいものはないのか？",
-  "en": "",
+  "en": "Ohh, well done, {FA80}! Splendid!{page}On behalf of all the Steller, I hereby grant you a reward!{page}...That aside, I do wonder. Is there nothing you Leion people are scared of?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1C7C",
   "jp": "死人のタマシイ？",
-  "en": "",
+  "en": "Souls of the dead?",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "1C7D",
   "jp": "それがどんなものかは　しらん\n見たことはないし見たくもないからな！{page}いっておくが　ステラー族は\nおくびょう者などではないぞ！？{page}しんじてコワがってるのではなく\nなっとくできんようなモノがイヤなのだ",
-  "en": "",
+  "en": "What they're like, I do not know. I've never seen one, and I don't WANT to see one!{page}And let me tell you, we Steller are no cowards! Got that!?{page}It's not that we believe in them and we're scared. We just don't like things that make no sense!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"

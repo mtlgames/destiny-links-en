@@ -2,35 +2,35 @@
  {
   "id": "2709",
   "jp": "わ～い　助けに来てくれたんだ～♪\n待ってたよ～！{page}……あれれッ？　なんで人間なの？{page}ああ…　うん　たしかにポーチカは\n「かわりのヒトが行く」っていってたけど…{page}人間が来るって意味だったんだね？\nなんにしても　わざわざどうもありがとう{page}でもね　ぼく　このオアシスから出ると\nアツくて　たおれちゃいそうなの{page}なかまのところに行くには\nどうしたらいいのかな…？{page}……船？{page}でも　ぼくらって　シオ風あびると\nすぐヘニョヘニョになっちゃうし…",
-  "en": "",
+  "en": "Yaaay! You came to help me!♪ I've been waiting and waiting!{page}...Huh? Why are you a human?{page}Oh... yeah. Pochka did say \"somebody else will go instead,\" but...{page}He meant a human was coming, huh? Anyway, thank you for coming all this way.{page}But you know, if I leave this oasis, it's so hot I think I'll fall over.{page}How can I get to where my friends are...?{page}...A ship?{page}But when salty wind blows on us, we go all floppy right away...",
   "speaker": "ちっちゃなプラール",
   "box": "DEMO0493"
  },
  {
   "id": "271C",
   "jp": "おッ？　おめさん　いったい\nだれとしゃべってるだ？{page}その草　わしが育てとるだでな\nイジメたらイカンだよ～？",
-  "en": "",
+  "en": "Oh? Who in the world are ya talkin' to, friend?{page}I'm growin' that plant there, so don't ya go pickin' on it, now.",
   "speaker": "穴掘りメインゼル",
   "box": "DEMO0493"
  },
  {
   "id": "271D",
   "jp": "おじさん　ぼくの声は\n聞こえないみたいだけど…{page}お水とか土とか運んでくれて\nすご～く　やさしいんだよ{page}ず～っと　なんか調べてるみたいで\nよく　むずかしい話をしてくるんだけど…{page}ぼくには　ぜんぜん　わかんないの",
-  "en": "",
+  "en": "I don't think this mister can hear my voice, but...{page}He brings me water and dirt and stuff, and he's suuuper nice.{page}He's been studying something for ages and ages, and he tells me lots of hard things...{page}I don't get any of it.",
   "speaker": "ちっちゃなプラール",
   "box": "DEMO0493"
  },
  {
   "id": "271E",
   "jp": "おや…？{page}おめさん　よく見ると　やけに\nしっかりした武器を持っとるだな？{page}……なに　傭兵しとるだか！？{page}いやはや　わたりに船とは\nこのことでないだか！？{page}おめさん　このわしに\nやとわれてはくれんだかねッ！？{page}今は　ちょっと取りこんどるだども\n後で　ゼヒやってほしいことがあるだ！{page}むろん　礼はするだよ！{page}それに　なんなら　そこにある\n食べごろの草も　おめさんにやるだ！{page}ほんなら　たのむだよ！",
-  "en": "",
+  "en": "Well, now...?{page}Lookin' closer, that's a mighty solid weapon ya got there, friend.{page}...What's that? Yer a mercenary!?{page}Well, I'll be! If that ain't a stroke o' luck!{page}Say, would ya let me hire ya, friend!?{page}I've got my hands full just now, but there's somethin' I'd sure like ya to do for me later!{page}I'll pay ya for it, o' course!{page}And if ya like, I'll throw in that plant there too. It's just ripe for eatin'!{page}Well then, I'm countin' on ya!",
   "speaker": "穴掘りメインゼル",
   "box": "DEMO0493"
  },
  {
   "id": "271F",
   "jp": "…え？　なに？　どしたの？\nヨウヘイって…　なに？{page}それより　食べごろの草って…\n……ぼく！？",
-  "en": "",
+  "en": "...Huh? What? What's going on? What's a... mercenary?{page}Never mind that! The plant that's ripe for eating... is that ME!?",
   "speaker": "ちっちゃなプラール",
   "box": "DEMO0493"
  }

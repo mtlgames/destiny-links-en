@@ -2,630 +2,630 @@
  {
   "id": "074E",
   "jp": "石くれで作られた　しっそなゆびわ\n指にはめることで　防御力が少しだけ上がる",
-  "en": "",
+  "en": "A plain ring made from a lump of stone. Slipping it on a finger raises defense just a little.",
   "box": "ACCYTEXT",
   "note": "about 石のゆびわ"
  },
  {
   "id": "08F8",
   "jp": "ジュエルカミキリの体の一部から作られた\nトゲトゲしい　見た目のゆびわ\nジュエルカミキリのような攻撃性が身につく",
-  "en": "",
+  "en": "A spiky ring made from part of a Jewel Longhorn. It gives you the beetle's aggression.",
   "box": "ACCYTEXT",
   "note": "about ジュエルリング"
  },
  {
   "id": "08FA",
   "jp": "カニの体の一部から作られたゆびわ\nカニがハサミで　えものをねらうように\n次の攻撃が　素早く出せるようになる",
-  "en": "",
+  "en": "A ring made from part of a crab. Your next attack comes faster, like a crab snapping at prey.",
   "box": "ACCYTEXT",
   "note": "about クラブリング"
  },
  {
   "id": "08FC",
   "jp": "キラキラと光る　キレイなゆびわ\nヒカリバナの発する　どくとくの光を宿し\nその光は　持ち主に力をあたえる",
-  "en": "",
+  "en": "A pretty, glittering ring. It holds the Glowbloom's peculiar light, which gives its owner power.",
   "box": "ACCYTEXT",
   "note": "about トゥインクリング"
  },
  {
   "id": "08FE",
   "jp": "剣士の戦骨をけずり出して作られたゆびわ\nこのゆびわをつければ　剣士のように\n強く速い攻撃ができるようになるといわれる",
-  "en": "",
+  "en": "A ring carved from a Fencer's War Bone. They say it lets you strike hard and fast like a fencer.",
   "box": "ACCYTEXT",
   "note": "about 剣士のゆびわ"
  },
  {
   "id": "0900",
   "jp": "海の力が　宿るといわれるゆびわ\n友人との友情が　海より深いということを\nしめすために　おくりものとしても使われる",
-  "en": "",
+  "en": "Said to hold the power of the sea. Also given as a gift to show a friendship deeper than the ocean.",
   "box": "ACCYTEXT",
   "note": "about アクアリング"
  },
  {
   "id": "0902",
   "jp": "ジャングルゴリの体の一部から作られた\nパワフルなオーラを　はなつゆびわ\n指にはめると　力があふれてくる",
-  "en": "",
+  "en": "A ring made from part of a Jungle Gorilla. It gives off a mighty aura and fills you with strength.",
   "box": "ACCYTEXT",
   "note": "about ゴリラリング"
  },
  {
   "id": "0904",
   "jp": "とてもじょうぶな　植物のせんいを\nあみこんで作られたゆびわ\n持ち主に　野生の力をあたえるといわれる",
-  "en": "",
+  "en": "A ring woven from very tough plant fibers. Said to give its owner the power of the wild.",
   "box": "ACCYTEXT",
   "note": "about プラントリング"
  },
  {
   "id": "0906",
   "jp": "なかまいしきの強い　ゼンブナガザルの\n体の一部から作られたゆびわ\n指にはめると　とたんに友情にあつくなる",
-  "en": "",
+  "en": "Made from part of the All-Long Monkey, which sticks by its pack. Put it on and you're instantly a loyal friend.",
   "box": "ACCYTEXT",
   "note": "about モンキーリング"
  },
  {
   "id": "0908",
   "jp": "岩のようにかたい素材で作られたゆびわ\n友人とのキズナのかたさを表すために\nかたく　こわれにくい素材を集めて作られる",
-  "en": "",
+  "en": "A ring as hard as rock. Tough, unbreakable materials are used to show how solid a friendship is.",
   "box": "ACCYTEXT",
   "note": "about 岩石のゆびわ"
  },
  {
   "id": "090A",
   "jp": "アサシンギアの力を　げんかいまで\n引き出すことに　せいこうしたゆびわ\nギアの力で　攻撃を素早く出せるようになる",
-  "en": "",
+  "en": "A ring that draws out the full power of the Assassin Gear. The gear lets you attack faster.",
   "box": "ACCYTEXT",
   "note": "about ギアリング"
  },
  {
   "id": "090C",
   "jp": "けんぶをまうときに　用いられるゆびわ\n持ち主は　高等なけんぶをまうように\nモンスターの急所を突くことができる",
-  "en": "",
+  "en": "A ring worn for sword dances. Its owner can strike a monster's weak spots as if in a masterful dance.",
   "box": "ACCYTEXT",
   "note": "about けんぶのゆびわ"
  },
  {
   "id": "090E",
   "jp": "ダンシングギアとシャドウギア\nニつのギアが組みこまれたゆびわ\nギア同士が共鳴し　大きな力を生み出す",
-  "en": "",
+  "en": "A ring with two gears, a Dancing Gear and a Shadow Gear. They resonate and create great power.",
   "box": "ACCYTEXT",
   "note": "about ツインギアリング"
  },
  {
   "id": "0910",
   "jp": "イワアンキモが　ふんだんに使われた\n活力みなぎるゆびわ\n持ち主だけでなく　なかまにも力をあたえる",
-  "en": "",
+  "en": "A ring bursting with vigor, made with plenty of Rock Angler Liver. It empowers allies as well.",
   "box": "ACCYTEXT",
   "note": "about バイタルリング"
  },
  {
   "id": "0912",
   "jp": "金・銀・チタンといった　めずらしい金属が\nあしらわれた　かちの高いゆびわ\nおくりものとしても　ひじょうにこのまれる",
-  "en": "",
+  "en": "A valuable ring set with rare metals: gold, silver and titanium. Also very popular as a gift.",
   "box": "ACCYTEXT",
   "note": "about レアメタルリング"
  },
  {
   "id": "0914",
   "jp": "多くの骨でかざりたてられたゆびわ\nたとえ骨になったとしても友人であるという\n人びとの強いねがいが　こめられている",
-  "en": "",
+  "en": "A ring decorated with many bones. It holds a heartfelt wish: to stay friends even as skeletons.",
   "box": "ACCYTEXT",
   "note": "about ボーンリング"
  },
  {
   "id": "0916",
   "jp": "名手とよばれる人物が　このんで使うゆびわ\nこのゆびわを装備することで\n武器を　たくみにあつかえるようになる",
-  "en": "",
+  "en": "A favorite of people known as masters. Wear it to handle your weapon with great skill.",
   "box": "ACCYTEXT",
   "note": "about 名手のゆびわ"
  },
  {
   "id": "0918",
   "jp": "真どう・真鉄・真銀といった高い強度を持つ\n合成金属から作り出されたゆびわ\n生成に　くろうをともなうが　かちも高い",
-  "en": "",
+  "en": "Made of strong alloys: True Copper, True Iron and True Silver. It's hard to make, but worth a lot.",
   "box": "ACCYTEXT",
   "note": "about 合金のゆびわ"
  },
  {
   "id": "091A",
   "jp": "材料の素材すべてが　緑色をしたゆびわ\n持ち主に　強い野生の力をあたえ\n強く素早い攻撃を　かのうとする",
-  "en": "",
+  "en": "Every material in this ring is green. It gives its owner strong wild power for hard, fast attacks.",
   "box": "ACCYTEXT",
   "note": "about 緑一色のゆびわ"
  },
  {
   "id": "091C",
   "jp": "コウモリをしたがえる　ジョオウコウモリの\n体の一部から作られたゆびわ\nなかまの力を　ぞうふくさせる能力を持つ",
-  "en": "",
+  "en": "A ring made from part of a Queen Bat, the ruler of bats. It can amplify the power of your allies.",
   "box": "ACCYTEXT",
   "note": "about 女王のゆびわ"
  },
  {
   "id": "091E",
   "jp": "甲虫の体内で作られる金属で作られた\n思わず見とれてしまうような　美しいゆびわ\n装備することで　急所を攻撃しやすくなる",
-  "en": "",
+  "en": "A captivating ring of metal formed inside a beetle. It makes weak spots easier to hit.",
   "box": "ACCYTEXT",
   "note": "about 甲虫のゆびわ"
  },
  {
   "id": "0920",
   "jp": "銀色の素材を組み合わせて作られたゆびわ\n銀の持つ　みちなる力は　ゆびわの持ち主\nだけでなく　なかまにも強い力をさずける",
-  "en": "",
+  "en": "A ring of silver-colored materials. Silver's unknown power strengthens its owner and allies alike.",
   "box": "ACCYTEXT",
   "note": "about 銀細工のゆびわ"
  },
  {
   "id": "0922",
   "jp": "広い砂漠で　なかまとはぐれないように\n昔から目じるしとして用いられてきたゆびわ\n強いキズナをしめす　ゆびわとしてしられる",
-  "en": "",
+  "en": "Long used as a marker so companions don't get lost in the vast desert. Known as a sign of strong bonds.",
   "box": "ACCYTEXT",
   "note": "about 砂漠のゆびわ"
  },
  {
   "id": "0924",
   "jp": "いろんなきんにくを　あみこんで作られた\nとてもめずらしいゆびわ\n指にはめると　すさまじい力があふれてくる",
-  "en": "",
+  "en": "A very rare ring woven from all sorts of muscles. Put it on and tremendous strength wells up.",
   "box": "ACCYTEXT",
   "note": "about マッスルリング"
  },
  {
   "id": "0926",
   "jp": "大理石・プラチナ・ダイヤモンドといった\n古今東西のきちょうな品で作られた　ゆびわ\nおくりものとしても　よろこばれる一品",
-  "en": "",
+  "en": "Made of treasures from all times and places, like marble, platinum and diamond. A welcome gift.",
   "box": "ACCYTEXT",
   "note": "about ノーブルリング"
  },
  {
   "id": "0928",
   "jp": "とてもきちょうな　真のりゅうりんを\n勝者の戦骨に　はりつけて作られるゆびわ\nまるでリュウのような力と速さが手に入る",
-  "en": "",
+  "en": "A Victor's War Bone covered in precious True Dragonscale. It gives you a dragon's power and speed.",
   "box": "ACCYTEXT",
   "note": "about リュウリング"
  },
  {
   "id": "092A",
   "jp": "ガーデンガードのセンサーが組みこまれた\nとても機械てきなゆびわ\n敵の急所を　ねらいやすくなる",
-  "en": "",
+  "en": "A very mechanical ring with a Garden Guard's sensor built in. It helps you aim for weak spots.",
   "box": "ACCYTEXT",
   "note": "about ガードリング"
  },
  {
   "id": "092C",
   "jp": "みちの金属であるミステリスチールに\n赤・青・緑の美しい宝石をあしらったゆびわ\n持ち主とそのなかまに　強大な力をさずける",
-  "en": "",
+  "en": "Red, blue and green gems set in the unknown metal Mystery Steel. Gives you and your allies mighty power.",
   "box": "ACCYTEXT",
   "note": "about 三色リング"
  },
  {
   "id": "092E",
   "jp": "強い生命力を持つエキスや神木などを\n組み合わせて作られた究きょくのゆびわ\n持ち主に人間ばなれした力をさずける",
-  "en": "",
+  "en": "The ultimate ring, made of sacred wood and extracts full of life. It grants superhuman power.",
   "box": "ACCYTEXT",
   "note": "about 生命のゆびわ"
  },
  {
   "id": "0930",
   "jp": "クモバチの糸と　ヤシの実のせんいを\nポカポカの木に　何重にもまきつけたうでわ\n斬攻撃を　にぶらせる能力を持つ",
-  "en": "",
+  "en": "Spider Wasp Silk and Coconut fiber wound many times around Basking Wood. It dulls Slash attacks.",
   "box": "ACCYTEXT",
   "note": "about クモバチのうでわ"
  },
  {
   "id": "0932",
   "jp": "ジュエルカミキリのコウラをけずり出して\n作られた　じょうぶなうでわ\n弱い打撃では　ビクともしない",
-  "en": "",
+  "en": "A sturdy wristlet carved from the shell of a Jewel Longhorn. Weak Strike attacks won't budge it.",
   "box": "ACCYTEXT",
   "note": "about ジュエルリスト"
  },
  {
   "id": "0934",
   "jp": "ソウゲンネズミのシッポを何重にも\nあみこんで作られた　じょうぶなうでわ\n突攻撃に強い　とくちょうを持つ",
-  "en": "",
+  "en": "A sturdy band woven from layer upon layer of Meadow Rat tails. It's strong against Pierce attacks.",
   "box": "ACCYTEXT",
   "note": "about マウスバンド"
  },
  {
   "id": "0936",
   "jp": "ドラゴノボアのキバを　組みこむことで\n耐火性を高めたうでわ\nうでにまくことで　燃焼攻撃に強くなる",
-  "en": "",
+  "en": "A wristlet with Dragonoboar tusks built in to resist fire. Wear it to stand up to Fire attacks.",
   "box": "ACCYTEXT",
   "note": "about ドラゴノリスト"
  },
  {
   "id": "0938",
   "jp": "ウロコのかけらが　しきつめられた\n耐冷性を持つうでわ\nうでにまくことで　冷却攻撃に強くなる",
-  "en": "",
+  "en": "A cold-resistant bangle covered in bits of scale. Wear it to stand up to Cold attacks.",
   "box": "ACCYTEXT",
   "note": "about ウロコのうでわ"
  },
  {
   "id": "093A",
   "jp": "電気を通しやすい　どうで作られたうでわ\nどうが電気を　きゅうしゅうするため\n持ち主を　電気攻撃から守ることができる",
-  "en": "",
+  "en": "A bangle made of copper, which conducts electricity. It absorbs Volt attacks to protect its owner.",
   "box": "ACCYTEXT",
   "note": "about どうのうでわ"
  },
  {
   "id": "093C",
   "jp": "冷却攻撃に強い　ウロコのかけらと\n斬攻撃に耐えうる　強度を持つ素材を\n組み合わせて作られたうでわ",
-  "en": "",
+  "en": "A bangle that joins bits of scale, strong against Cold attacks, with a material that withstands Slash.",
   "box": "ACCYTEXT",
   "note": "about 魚人のうでわ"
  },
  {
   "id": "093E",
   "jp": "コウモリの翼で　作られたうでわ\nとてもかたく　打撃ではビクともしない\n電気攻撃に強い　とくちょうもあわせ持つ",
-  "en": "",
+  "en": "A band made of Bat Wing. It's so hard that Strike attacks don't budge it, and it also resists Volt.",
   "box": "ACCYTEXT",
   "note": "about バットバンド"
  },
  {
   "id": "0940",
   "jp": "とても燃えにくい木である　カザンボクと\n突攻撃に強い　コウラを組み合わせたうでわ",
-  "en": "",
+  "en": "A bracer that joins Volcano Wood, which hardly burns, with a shell strong against Pierce attacks.",
   "box": "ACCYTEXT",
   "note": "about カザンブレイサー"
  },
  {
   "id": "0942",
   "jp": "まるで本物の氷のように　冷たいうでわ\nうでわから　はなたれる冷気が\n冷却攻撃をよせつけない",
-  "en": "",
+  "en": "A bangle as cold as real ice. The chill it gives off keeps Cold attacks away.",
   "box": "ACCYTEXT",
   "note": "about 氷のうでわ"
  },
  {
   "id": "0944",
   "jp": "ねつをとおしにくい\n氷雪の青土で作られたうでわ\n燃焼攻撃に強い耐性を持つ",
-  "en": "",
+  "en": "A bangle made of Icy Blue Earth, which lets little heat through. It strongly resists Fire attacks.",
   "box": "ACCYTEXT",
   "note": "about 青土のうでわ"
  },
  {
   "id": "0946",
   "jp": "ウォールゴーレムの体の一部から作られた\nとても　がんじょうなうでわ\n電気攻撃に対して　高い耐性を持つ",
-  "en": "",
+  "en": "A very solid wristlet made from part of a Wall Golem. It has high resistance to Volt attacks.",
   "box": "ACCYTEXT",
   "note": "about ゴーレムリスト"
  },
  {
   "id": "0948",
   "jp": "旧メガニア文明で　作られていたうでわ\nとても異様なもようが　ちょうこくされ\nいろんな攻撃から　持ち主を守るといわれる",
-  "en": "",
+  "en": "A bangle from the old Megania civilization, carved with bizarre patterns. Said to ward off many attacks.",
   "box": "ACCYTEXT",
   "note": "about メガニアのうでわ"
  },
  {
   "id": "094A",
   "jp": "ピジョンフェザーと　モンキーフルーツから\n取れるせんいを用いて　作られたうでわ\nうでにつけると　体があたたかくなる",
-  "en": "",
+  "en": "A band made of Pigeon Feather and fibers from Monkey Fruit. Wearing it warms you up.",
   "box": "ACCYTEXT",
   "note": "about ピジョンバンド"
  },
  {
   "id": "094C",
   "jp": "打撃に強い　ジャングルゴリの皮と\n電撃に強い　ハーピーの羽毛から作られた\nしょうげきに強いうでわ",
-  "en": "",
+  "en": "An impact-resistant band of Jungle Gorilla hide, strong against Strike, and Volt-resistant Harpy down.",
   "box": "ACCYTEXT",
   "note": "about ショックバンド"
  },
  {
   "id": "094E",
   "jp": "ナガザルのシッポから　作られたうでわ\nシッポをまきつけた　水分をふくむ木の力で\n高い耐火性と突攻撃への耐性をあわせ持つ",
-  "en": "",
+  "en": "A Long Monkey tail wound around moist wood. It resists both Fire and Pierce attacks well.",
   "box": "ACCYTEXT",
   "note": "about テイルリスト"
  },
  {
   "id": "0950",
   "jp": "ロックバードの体の一部から作られた\n岩のように　がんじょうなうでわ\n強い斬攻撃から　身を守るため装備される",
-  "en": "",
+  "en": "A bracer as solid as rock, made from part of a Rockbird. It's worn to guard against strong Slash attacks.",
   "box": "ACCYTEXT",
   "note": "about ロックブレイサー"
  },
  {
   "id": "0952",
   "jp": "オークの骨にオークのシッポをまきつけた\nとてもワイルドなうでわ\n打撃では　ビクともしない強度を持つ",
-  "en": "",
+  "en": "A very wild bangle: an Orc Bone with an Orc Tail wound around it. Strike attacks won't budge it.",
   "box": "ACCYTEXT",
   "note": "about オークのうでわ"
  },
  {
   "id": "0954",
   "jp": "かたい素材に　ミノタウロスの皮を\n何重にも　まきつけて作られたうでわ\n突攻撃をはじく　とくちょうを持つ",
-  "en": "",
+  "en": "A band of hard material wound with many layers of Minotaur hide. It repels Pierce attacks.",
   "box": "ACCYTEXT",
   "note": "about ミノタウバンド"
  },
  {
   "id": "0956",
   "jp": "メタルガニのコウラをけずり出し\nメタルタウロスのツノと組み合わせたうでわ\nひじょうに強度が高く　どんな攻撃にも強い",
-  "en": "",
+  "en": "Carved Metal Crab shell joined with a Metal Taurus horn. Extremely tough against any attack.",
   "box": "ACCYTEXT",
   "note": "about メタルブレイサー"
  },
  {
   "id": "0958",
   "jp": "燃焼攻撃に強い　ボルガノアゲハの羽と\n冷却攻撃に強い　ユウレイアゲハの羽が\nあしらわれた　美しいうでわ",
-  "en": "",
+  "en": "A lovely band with Volcano Swallowtail wings to resist Fire and Ghost Swallowtail wings for Cold.",
   "box": "ACCYTEXT",
   "note": "about アゲハバンド"
  },
  {
   "id": "095A",
   "jp": "寒さや電気に強い土から作られたうでわ\n冷却攻撃や電気攻撃を大地のごとく\nきゅうしゅうし　持ち主を守る",
-  "en": "",
+  "en": "A bangle of soil that resists cold and electricity. Like the earth, it absorbs Cold and Volt attacks.",
   "box": "ACCYTEXT",
   "note": "about 大地のうでわ"
  },
  {
   "id": "095C",
   "jp": "キレイなケイブクリスタルが　あしらわれた\nキラキラとかがやく　美しいうでわ\n燃えにくく　電気に強い素材で作られている",
-  "en": "",
+  "en": "A beautiful, sparkling wristlet set with pretty Cave Crystal. Its material resists Fire and Volt.",
   "box": "ACCYTEXT",
   "note": "about クリスタルリスト"
  },
  {
   "id": "095E",
   "jp": "真銀・真金といった　とても高級な金属に\n高級羽ぼうきをつけた　ゴージャスなうでわ\nあらゆる攻撃から持ち主を守るといわれる",
-  "en": "",
+  "en": "A gorgeous bangle of True Silver and True Gold with a Fine Duster. Said to guard against every attack.",
   "box": "ACCYTEXT",
   "note": "about 金銀のうでわ"
  },
  {
   "id": "0960",
   "jp": "高い耐冷性と強度を持つ素材を組み合わせて\n作られた　青いうでわ\n冷却攻撃と斬攻撃をしりぞける能力を持つ",
-  "en": "",
+  "en": "A blue bracer made of tough, cold-resistant materials. It can repel Cold and Slash attacks.",
   "box": "ACCYTEXT",
   "note": "about ブルーブレイサー"
  },
  {
   "id": "0962",
   "jp": "天女がつけていたといわれる　美しいうでわ\nキレイな宝石が　ちりばめられている\n見た目からイメージできない強度をほこる",
-  "en": "",
+  "en": "A lovely bangle said to be a celestial maiden's. It's studded with gems and far tougher than it looks.",
   "box": "ACCYTEXT",
   "note": "about 天女のうでわ"
  },
  {
   "id": "0964",
   "jp": "真っ赤に燃え上がるような色の\nルビーがあしらわれたうでわ\n燃焼攻撃と突攻撃をしりぞける力を持つ",
-  "en": "",
+  "en": "A bangle set with Rubies as red as a blazing fire. It has the power to repel Fire and Pierce attacks.",
   "box": "ACCYTEXT",
   "note": "about ルビーのうでわ"
  },
  {
   "id": "0966",
   "jp": "とても　きちょうな金属であるハイチタンを\nおしむことなく使用した　ぜいたくなうでわ\nきわめて高い強度を有する",
-  "en": "",
+  "en": "A luxurious wristlet that spares no expense on the very precious High Titanium. It's extremely strong.",
   "box": "ACCYTEXT",
   "note": "about ハイチタンリスト"
  },
  {
   "id": "0968",
   "jp": "白金をふくむヤシの実のせんいを\n何重にも　まきつけて作られたうでわ\nあらゆる攻撃を　しりぞける力を持つ",
-  "en": "",
+  "en": "A bracer wound with many layers of coconut fiber that contains platinum. It can repel every attack.",
   "box": "ACCYTEXT",
   "note": "about 白金ブレイサー"
  },
  {
   "id": "096A",
   "jp": "ドッグギアとドッグオイルによって\nしゃくねつの空気を作り出すうでわ\n強い燃焼攻撃と突攻撃を防ぐ力を持つ",
-  "en": "",
+  "en": "A bracer that makes scorching air with a Dog Gear and Dog Oil. It blocks strong Fire and Pierce attacks.",
   "box": "ACCYTEXT",
   "note": "about ドッグブレイサー"
  },
  {
   "id": "096C",
   "jp": "みつりんと氷穴の王者の素材から作られた\nとてもいさましく　いげんにみちたうでわ\nその力で斬攻撃と冷却攻撃から持ち主を守る",
-  "en": "",
+  "en": "Bold and majestic, made from the champions of jungle and ice cave. Its power wards off Slash and Cold.",
   "box": "ACCYTEXT",
   "note": "about 王者のうでわ"
  },
  {
   "id": "096E",
   "jp": "外部の電気やしょうげきを　きゅうしゅうし\nエレキホイールの力で　はっさんするうでわ\n電気や打撃から持ち主を守ることができる",
-  "en": "",
+  "en": "It absorbs electricity and impacts, and an Electro Wheel releases them. Guards against Volt and Strike.",
   "box": "ACCYTEXT",
   "note": "about イカズチのうでわ"
  },
  {
   "id": "0970",
   "jp": "美しい花が　あしらわれたくびわ\nジュエルフラワーの出す　ミツが\n持ち主を　ヤケドから守る",
-  "en": "",
+  "en": "A pendant decorated with beautiful flowers. The nectar of the Jewel Flower protects you from Burn.",
   "box": "ACCYTEXT",
   "note": "about 花の首かざり"
  },
  {
   "id": "0972",
   "jp": "とてもあたたかいくびわ\n首にまくと　体がポカポカしてくるので\nトウケツにかかりにくくなる",
-  "en": "",
+  "en": "A very warm choker. Put it around your neck and you feel so toasty that you're less prone to Freeze.",
   "box": "ACCYTEXT",
   "note": "about ポカポカチョーク"
  },
  {
   "id": "0974",
   "jp": "電気のシビレから　身を守るくびわ\nどうが　電気をきゅうしゅうするので\n持ち主は　シビレにかかりにくくなる",
-  "en": "",
+  "en": "A collar that protects you from electricity. The copper absorbs it, so you're less prone to Shock.",
   "box": "ACCYTEXT",
   "note": "about どうのくびわ"
  },
  {
   "id": "0976",
   "jp": "アオダケをつなぎ合わせたくびわ\n青くさいニオイをはなつので\n首にまけば　ネムリにかかりにくくなる",
-  "en": "",
+  "en": "A pendant of linked Green Bamboo. It smells so grassy that wearing it makes you less prone to Sleep.",
   "box": "ACCYTEXT",
   "note": "about 竹の首かざり"
  },
  {
   "id": "0978",
   "jp": "かざんガメの皮で作られたくびわ\n火の力を宿す　皮の力によって\nヤケドの攻守力が　高められる",
-  "en": "",
+  "en": "A necklace of Volcano Turtle hide. The hide's fire power boosts your power to inflict and resist Burn.",
   "box": "ACCYTEXT",
   "note": "about カザンネックレス"
  },
  {
   "id": "097A",
   "jp": "マーマンの目玉を　つなぎ合わせたくびわ\n目玉が発する　あやしいかがやきによって\nネムリの攻守力が　高められる",
-  "en": "",
+  "en": "A collar of linked Merman eyeballs. Their eerie gleam boosts your power to inflict and resist Sleep.",
   "box": "ACCYTEXT",
   "note": "about ギョガンのくびわ"
  },
  {
   "id": "097C",
   "jp": "われた貝殻をステラーの古糸でつないだ\nとてもかわいらしいくびわ\nシビレの攻守力が　高められる",
-  "en": "",
+  "en": "A very cute pendant: a Broken Seashell on Old Steller Thread. Boosts power to inflict and resist Shock.",
   "box": "ACCYTEXT",
   "note": "about 貝殻の首かざり"
  },
  {
   "id": "097E",
   "jp": "フリーズストーンから作られたくびわ\nフリーズストーンの宿す　冷気の力で\nトウケツの攻守力が　高められる",
-  "en": "",
+  "en": "A choker of Freeze Stone. The chill inside it boosts your power to inflict and resist Freeze.",
   "box": "ACCYTEXT",
   "note": "about フリーズチョーク"
  },
  {
   "id": "0980",
   "jp": "ドクロにキバが　つなぎ合わされたくびわ\n持ち主を　あらゆる　わざわいから守り\n相手に　わざわいをあたえるといわれる",
-  "en": "",
+  "en": "A collar of a skull and fangs. Said to keep its owner from all harm and bring harm to foes.",
   "box": "ACCYTEXT",
   "note": "about ドクロのくびわ"
  },
  {
   "id": "0982",
   "jp": "砂漠の宝といわれる　デザートジュエルが\nあしらわれた　見事なくびわ\n持ち主を　あらゆる　わざわいから守る",
-  "en": "",
+  "en": "A splendid pendant set with the Desert Jewel, treasure of the desert. Keeps its owner from all harm.",
   "box": "ACCYTEXT",
   "note": "about 砂の首かざり"
  },
  {
   "id": "0984",
   "jp": "ナガザルの目玉と　ドクロをつないだ\nとてもグロテスクなくびわ\nネムリの攻守力が　大きく高められる",
-  "en": "",
+  "en": "A grotesque choker of a Long Monkey Eye and a skull. Greatly boosts power to inflict and resist Sleep.",
   "box": "ACCYTEXT",
   "note": "about サルガンチョーク"
  },
  {
   "id": "0986",
   "jp": "ドッグオイルがしみこんだ\nとても油くさいくびわ\nヤケドの攻守力が　大きく高められる",
-  "en": "",
+  "en": "A very oily-smelling necklace soaked in Dog Oil. Greatly boosts power to inflict and resist Burn.",
   "box": "ACCYTEXT",
   "note": "about オイルネックレス"
  },
  {
   "id": "0988",
   "jp": "モスマンに古くから　つたえられるくびわ\nモスマンのドクロと古糸で作られ\nトウケツの攻守力が　大きく高められる",
-  "en": "",
+  "en": "An old Mothman heirloom of Mothman skull and old thread. Greatly boosts power to inflict and resist Freeze.",
   "box": "ACCYTEXT",
   "note": "about モスマンチョーク"
  },
  {
   "id": "098A",
   "jp": "電気をはなち　自身も電気に高い耐性を持つ\nハーピーのツメで作られたくびわ\nシビレの攻守力が　大きく高められる",
-  "en": "",
+  "en": "Made from the claws of Harpies, which emit and resist electricity. Greatly boosts power to inflict and resist Shock.",
   "box": "ACCYTEXT",
   "note": "about ハーピーのくびわ"
  },
  {
   "id": "098C",
   "jp": "ギガントフラワーの草皮から作られたくびわ\n草皮からにじみ出る成分が　持ち主の\n状態異常をあたえる力を　高めるといわれる",
-  "en": "",
+  "en": "A pendant of Gigant Flower hide. What seeps out is said to boost its owner's power to inflict ailments.",
   "box": "ACCYTEXT",
   "note": "about 空中花の首かざり"
  },
  {
   "id": "098E",
   "jp": "持ち主を　あらゆる状態異常から守り\nモンスターを状態異常にかかりやすくする\nきせきのような能力を持つくびわ",
-  "en": "",
+  "en": "A miraculous choker. It protects its owner from every ailment and makes monsters more prone to them.",
   "box": "ACCYTEXT",
   "note": "about ミラクルチョーク"
  },
  {
   "id": "0990",
   "jp": "真どう・真銀といった合成金属を\n合成糸でつなぎ合わせたくびわ\nあらゆる状態異常に強い　とくちょうを持つ",
-  "en": "",
+  "en": "A collar of alloys like True Copper and True Silver, joined with synthetic thread. Resists every ailment.",
   "box": "ACCYTEXT",
   "note": "about 合成のくびわ"
  },
  {
   "id": "0992",
   "jp": "発条の部品が組みこまれたくびわ\nモンスターを　あらゆる状態異常に\nかかりやすくする能力を持つ",
-  "en": "",
+  "en": "A necklace with a Clockwork Part built in. It makes monsters more prone to every ailment.",
   "box": "ACCYTEXT",
   "note": "about ギアネックレス"
  },
  {
   "id": "0994",
   "jp": "ホワイトクレイにドラゴノタスクを\nまぜ合わせて作られた　土でできたくびわ\nヤケドの攻守力が　ひじょうに高くなる",
-  "en": "",
+  "en": "An earthen pendant of White Clay mixed with Dragono Tusk. Hugely boosts power to inflict and resist Burn.",
   "box": "ACCYTEXT",
   "note": "about 白い首かざり"
  },
  {
   "id": "0996",
   "jp": "どうくつにいる　コウモリのうぶ毛と\n冷たい魚人のウロコを組み合わせたくびわ\nトウケツの攻守力が　ひじょうに高くなる",
-  "en": "",
+  "en": "A necklace of cave Bat Down and cold Merman Scale. Hugely boosts power to inflict and resist Freeze.",
   "box": "ACCYTEXT",
   "note": "about ケイブネックレス"
  },
  {
   "id": "0998",
   "jp": "たくさんのパールが　あしらわれたくびわ\n電気に強いといわれる　パールの力で\nシビレの攻守力が　ひじょうに高くなる",
-  "en": "",
+  "en": "Set with many a Pearl, said to resist electricity. Hugely boosts power to inflict and resist Shock.",
   "box": "ACCYTEXT",
   "note": "about パールの首かざり"
  },
  {
   "id": "099A",
   "jp": "死してなお　動きつづけるガイコツの\nおんねんが　しみついたくびわ\nネムリの攻守力が　ひじょうに高くなる",
-  "en": "",
+  "en": "Steeped in the grudge of skeletons that move even in death. Hugely boosts power to inflict and resist Sleep.",
   "box": "ACCYTEXT",
   "note": "about ガイコツチョーク"
  },
  {
   "id": "099C",
   "jp": "強い　ほのおの力を宿したモンスターの\n素材から作り出されたくびわ\nきわめて高い　ヤケドの攻守力を有する",
-  "en": "",
+  "en": "A chain made from monsters that hold strong fire power. Gives extreme power to inflict and resist Burn.",
   "box": "ACCYTEXT",
   "note": "about バーンチェイン"
  },
  {
   "id": "099E",
   "jp": "こごえるような冷たさの　深海で生きていた\n太古の貝殻から作られたくびわ\nきわめて高い　トウケツの攻守力を有する",
-  "en": "",
+  "en": "An Ancient Seashell from the freezing deep sea. Gives extreme power to inflict and resist Freeze.",
   "box": "ACCYTEXT",
   "note": "about 深海の首かざり"
  },
  {
   "id": "09A0",
   "jp": "エレキスパイクとエレキホイールを\nマシーンケーブルで　せつぞくしたくびわ\nきわめて高い　シビレの攻守力を有する",
-  "en": "",
+  "en": "An Electro Spike and Electro Wheel joined by Machine Cable. Extreme power to inflict and resist Shock.",
   "box": "ACCYTEXT",
   "note": "about エレキネックレス"
  },
  {
   "id": "09A2",
   "jp": "深いネムリをさそう　ほうしを持つ\nギガントフラワーの大花から作られたくびわ\nきわめて高い　ネムリの攻守力を有する",
-  "en": "",
+  "en": "Made from a Gigant Flower's bloom, whose spores bring deep sleep. Extreme power to inflict and resist Sleep.",
   "box": "ACCYTEXT",
   "note": "about ほうしのくびわ"
  },
  {
   "id": "09A4",
   "jp": "この世で　もっとも美しい鉱石である\nダイヤモンドが　あしらわれたくびわ\nだれもが　うらやむかがやきをはなつ",
-  "en": "",
+  "en": "A pendant set with Diamond, the most beautiful mineral in the world. Its sparkle is the envy of all.",
   "box": "ACCYTEXT",
   "note": "about ダイヤの首かざり"
  },
  {
   "id": "09A6",
   "jp": "赤・青・緑のエキスから作られた\nすべての状態異常に強い成分を持つ\nとても　役立つくびわ",
-  "en": "",
+  "en": "A very useful chain made from red, blue and green extracts. It's strong against every ailment.",
   "box": "ACCYTEXT",
   "note": "about トリプルチェイン"
  },
  {
   "id": "09A8",
   "jp": "めずらしいエキスがぬられたくびわ\nそのエキスの成分により\nモンスターは　状態異常にかかりやすくなる",
-  "en": "",
+  "en": "A necklace coated with a rare extract. What's in it makes monsters more prone to ailments.",
   "box": "ACCYTEXT",
   "note": "about エキスネックレス"
  }

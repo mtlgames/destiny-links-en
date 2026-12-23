@@ -2,77 +2,77 @@
  {
   "id": "19DE",
   "jp": "クエストが追加されました！\n「プランタをもとめて」",
-  "en": "",
+  "en": "New quest added!\n\"In Search of the Planta\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19DF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19E0",
   "jp": "プランタを探しに行くんだろ？\nそれには　まず情報を集めないとね\n海のどこかにある　ヒッソリと\nしずかな島だって話だよ\n昔の話だから　ファフネ人に聞いてみな",
-  "en": "",
+  "en": "Off to look for the Planta, are you, sweetie? Then you'll need to gather some information first. It's a quiet little island hidden away somewhere in the sea, they say. That's an old, old story, so go and ask the Fafne.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19E1",
   "jp": "真っ正直な商人のエフィメラだよ",
-  "en": "",
+  "en": "Effimera, the perfectly honest trader",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19E2",
   "jp": "クエストクリア！\n「プランタをもとめて」\nほうしゅう：４５００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"In Search of the Planta\"\nReward: 4500 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA5",
   "jp": "プランタをもとめて",
-  "en": "",
+  "en": "In Search of the Planta",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "21CD",
   "jp": "「プランタの島」について\nファフネ人に聞く",
-  "en": "",
+  "en": "Ask the Fafne about the island of the Planta",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "21CE",
   "jp": "「アィディオン」について\nマルに話を聞く",
-  "en": "",
+  "en": "Ask Mahl about Aidion",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "21CF",
   "jp": "プランタの島\nアィディオンをつきとめた",
-  "en": "",
+  "en": "Found out where Aidion, the island of the Planta, is",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "21D0",
   "jp": "プランタの島？",
-  "en": "",
+  "en": "The Planta's island?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "21D1",
   "jp": "ああ　この海のどこかに\nヒッソリと　うかんだ島って話だ{page}昔は　その島に人も　けっこう\n住んでたって聞いてるけどね{page}今じゃ　どこにあるかもわからない\nだれも行ったことはない島なのさ{page}昔の話だ　しってるとしたら…{page}……ファフネ人くらいかねえ？",
-  "en": "",
+  "en": "Ah, yes. They say it's an island tucked away all quiet-like, somewhere out in this sea.{page}I hear a fair few people used to live there, too, once upon a time.{page}Nowadays nobody even knows where it is. It's an island no one's ever been to, sweetie.{page}It's an old, old story. If anybody knows, it'd be...{page}...the Fafne, I suppose?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "21F6",
   "jp": "プランタの島って？",
-  "en": "",
+  "en": "The Planta's island?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "21F7",
   "jp": "プランタの島…\nああ　アィディオンか{page}たしか　それはおまえに\n調べてもらったんだと思うがな{page}アィディオン島のくわしい場所は\nわしにもわからんのだが…{page}古い時代にはツミビトを流して\n死ぬまでとじこめる場所だったのだ{page}図書館には　なにかそのころの\n文書があるんではないか？{page}マルにでも聞いてみろ",
-  "en": "",
+  "en": "The island of the Planta... Ah. Aidion.{page}If I remember right, you're the one who looked into that for me.{page}Where Aidion Island is, exactly, I don't know either...{page}In the old days, it was where they shipped criminals off to. Locked them up there till they died.{page}The library ought to have some papers from those times. No?{page}Go ask Mahl or somebody.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "2228",
   "jp": "アィディオンって？",
-  "en": "",
+  "en": "What does Aidion mean?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "2229",
   "jp": "おまえは　なんでまた\nそんなところに行きたがるんだ？{page}アィディオンは　大昔にツミビトを流した\n「行ったら帰れない」ハナレ小島だぞ？{page}……なに？{page}今は　「みどりのひと」が\nそこでくらしてるのか{page}…ふむ　なるほど考えたな\nあそこなら　もう人は来ないだろうし\nしずかな　くらしができる{page}行くのなら　ここから西の方角だ{page}「みどりのひと」に会えたら\nよろしくつたえてくれよ",
-  "en": "",
+  "en": "Why on earth would you want to go to a place like that?{page}Aidion is a remote little island where they shipped criminals in ancient times. You go there, you don't come back.{page}...What?{page}The Green People are living there now?{page}...Hm. I see. Clever of them. Nobody is likely to go there now. They can live in peace and quiet.{page}If you're going, it's west of here.{page}If you meet the Green People, give them my regards.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "28E0",
   "jp": "プランタの島って？",
-  "en": "",
+  "en": "The Planta's island?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "28E1",
   "jp": "「みどりのひと」が住む島か{page}そんなものを　しっていたら\nわしがいちばん先に行っているさ{page}……わしが教えてほしいくらいだ",
-  "en": "",
+  "en": "The island where the Green People live, eh?{page}If I knew a thing like that, I'd have been the first one to go there.{page}...I wish somebody would tell ME.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "28E4",
   "jp": "プランタの島って？",
-  "en": "",
+  "en": "The Planta's island?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "28E5",
   "jp": "……島？{page}今「みどりのひと」が\nどこで　どうしているのかなど…{page}このヘーシュコンには　なにひとつ\nつたわってきていないぞ？{page}すがたを見たという話もなければ\nウワサでさえ聞こえてこないがな",
-  "en": "",
+  "en": "...An island?{page}Where the Green People are now, or what they're doing...{page}Not one word of that has reached us here on Hesychon.{page}No one says they've seen them. I don't even hear rumors.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"

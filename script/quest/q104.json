@@ -2,77 +2,77 @@
  {
   "id": "19AE",
   "jp": "クエストが追加されました！\n「ふるえる石」",
-  "en": "",
+  "en": "New quest added!\n\"The Trembling Stone\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19AF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19B0",
   "jp": "クセロンの大発条まで行って\nそこにいる人間に「ぞうふく石」を\nとどけてもらえんかね？\nおそらく　わたせばわかるだろう\nすべては　かれが始めたことなのだから",
-  "en": "",
+  "en": "Would you go to the Great Clockwork on Xeron and take an Amplifier Stone to the person there? I expect he will understand once you give it to him. He is the one who began it all, after all.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19B1",
   "jp": "プランタの長老コーリニより",
-  "en": "",
+  "en": "From Korni, Elder of the Planta",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19B2",
   "jp": "クエストクリア！\n「ふるえる石」\nほうしゅう：７０９０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Trembling Stone\"\nReward: 7090 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A9F",
   "jp": "ふるえる石",
-  "en": "",
+  "en": "The Trembling Stone",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2007",
   "jp": "クセロンの大発条で\nぞうふく石をわたしてくる",
-  "en": "",
+  "en": "Hand over the Amplifier Stone at the Great Clockwork on Xeron",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2008",
   "jp": "プランタの長老コーリニに\nほうこくする",
-  "en": "",
+  "en": "Report to Korni, Elder of the Planta",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2009",
   "jp": "クセロンでまよっている遊牧民に\nぞうふく石をわたした",
-  "en": "",
+  "en": "Gave the Amplifier Stone to the nomad lost on Xeron",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "200B",
   "jp": "ふるえる石",
-  "en": "",
+  "en": "The Trembling Stone",
   "box": "SELECT",
   "note": "step 0, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "200C",
   "jp": "いきなりだが　クセロンの大発条まで\n急いで行ってはもらえんかね？{page}そして　そこにいる人間に\nこの石を　わたしてほしいのだ\nおそらく　わたせばわかるだろう{page}……かれが　始めたことなのだから",
-  "en": "",
+  "en": "This is sudden, but would you hurry to the Great Clockwork on Xeron for me?{page}I want you to give this stone to the person there. I expect he will understand once you do.{page}...He is the one who began it, after all.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "200D",
   "jp": "石おとどけ",
-  "en": "",
+  "en": "A stone for you",
   "box": "SELECT",
   "note": "step 1, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "200E",
   "jp": "……！？{page}このぼくに　こんなものをわたすなんて\nどうかしているな　コーリニは{page}これを使って　大発条をもういちど\n動くようにしろってことだとしたら…{page}あいつは　きっと\nおかしくなったんだろうな",
-  "en": "",
+  "en": "...!?{page}To hand a thing like this to me, of all people... Korni must be out of his mind.{page}If he means for me to use this to start the Great Clockwork again...{page}...then I suppose he really has gone mad.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "200F",
   "jp": "だれにわたす？",
-  "en": "",
+  "en": "Who do I give it to?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2010",
   "jp": "ミマイエルモンだよ{page}メガニアの遊牧民　大発条の番人\nモームゆいいつ　さいだいの天才\nかれのよび方は　いろいろあるがな{page}われわれは　もういちど\n大発条を動かすつもりだ\nそうしなければいけないのだよ{page}今やらなければ　アメイジアは\nすべてが海にしずんでしまう{page}プランタはほとんどが死にたえたのだ\nしずむならそれでもいいと思っていたが…\nサザンフラワーが教えてくれた{page}他のプランタは　死んだわけではないと\n今ならまだ間に合うとね{page}そのためには　クセロンで　まよっている\nあの男に　手をかしてもらいたいのだ\nそして…　できれば　キミにも",
-  "en": "",
+  "en": "Mimaielmon.{page}The nomad of Megania. The keeper of the Great Clockwork. The Momes' one and only, and greatest, genius. He goes by many names.{page}We mean to run the Great Clockwork once more. We have no choice but to do so.{page}If we do not do it now, all of Amazia will sink into the sea.{page}Nearly all the Planta have died out. I had thought that if we were to sink, then so be it. But... the Southern Flowers told me something.{page}They said that the other Planta are not dead, and that there is still time, if we act now.{page}For that, I want the help of that man, lost out there on Xeron. And... if possible, yours too.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "2011",
   "jp": "おかしくなった？",
-  "en": "",
+  "en": "You've gone mad?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2012",
   "jp": "しってるよ　そんなことは\nたしかに　おかしくなったんだろうな{page}なにはともあれ　ありがとう{page}かれが受け取ったんだとしたら\nもう　だいじょうぶだろうな\nきっと　キチンとやってくれる{page}……あとは　キミだ{page}キミたちレイオン島民は\nただ大発条の…{page}アメイジア文明のヒミツを\n調べたいだけなのかもしれんがな{page}そのためには　エクメーネに\n入らなくてはいけないようだぞ？{page}あの砦の外には　もう遺跡しか\nのこってはいないのだ{page}キミが手を　かしてくれるというなら\nエクメーネに入れるよう取り計らおう{page}ただ　ながめていたいだけなのであれば\nすぐにアメイジアを　はなれた方がいい\nわれわれとともに　しずみたくなければな{page}さあ　どうする？",
-  "en": "",
+  "en": "I know, I know. I suppose I really have gone mad.{page}Be that as it may, thank you.{page}If he accepted the stone, then all should be well. I'm sure he'll see it done properly.{page}...That leaves you.{page}Perhaps all you people of Leion Island want is to study the secrets of the Great Clockworks...{page}...of Amazian civilization.{page}But for that, it seems you'll have to get inside Ecumene, won't you?{page}Outside that fortress, there is nothing left now but ruins.{page}If you're willing to lend us a hand, I'll arrange for you to get into Ecumene.{page}But if all you want is to stand and watch, you had better leave Amazia at once. Unless you care to sink along with us.{page}Well? What will it be?",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2013",
   "jp": "大発条",
-  "en": "",
+  "en": "The Great Clockwork",
   "box": "SELECT",
   "note": "step 2, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "2014",
   "jp": "ひとつ聞いておきたいんだが\nキミは　どこまでこれに\nかかわるつもりなのかな？{page}カタチも　のこらない\nミジメな死に方をしたくないのなら\n早めに手を引いた方がいい{page}……ん？\nふしぎそうな顔をしているようだが\nしらなかったのかな？{page}今でも大発条からサラサラと\nこぼれ落ちつづけている　この\nクセロンの砂はね{page}ぼうそうした　ぞうふく石に食われた\nアメイジア人の　のこりカスなんだよ",
-  "en": "",
+  "en": "There's one thing I'd like to ask you. Just how deeply do you mean to get involved in this?{page}If you don't want to die a wretched death that leaves not even a shape behind, you'd best pull out early.{page}...Hm? You look puzzled. Could it be that you didn't know?{page}This sand of Xeron, still trickling down from the Great Clockwork even now, you see...{page}It's what is left of the Amazians who were eaten when the Amplifier Stones ran wild.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2776",
   "jp": "石おとどけ",
-  "en": "",
+  "en": "A stone for you",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "2777",
   "jp": "これは…　ぞうふく石でないだか？\nいやはや　いいツヤだなや…{page}こんなにキチンと整った\nぞうふく石は　はじめて見るだよ！{page}だども　こんなモン　わしがもらっても\nみがくくらいしかできないだよ{page}だれにたのまれたんだか　しらんだども\nなんかのまちがいでないだか？",
-  "en": "",
+  "en": "This here... Ain't this an Amplifier Stone? Well, I'll be, that's a mighty fine shine...{page}I ain't never seen an Amplifier Stone in such perfect shape!{page}But even if ya gave it to me, friend, all I could do with a thing like this is polish it.{page}I dunno who asked ya to bring it, but I reckon there's been some kinda mistake.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "2D9E",
   "jp": "石おとどけ",
-  "en": "",
+  "en": "A stone for you",
   "box": "SELECT",
   "note": "step 1, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "2D9F",
   "jp": "その石を　わたしに？{page}……ううむ　もうしわけない{page}古い友人たちと　かんけいが\nあったような気がするんだが\nどうしても　おもいだせないんだ…{page}…すまない\n今のわたしに　それは受け取れない{page}なんとか　友人たちのことが\nわかればよいのだが…",
-  "en": "",
+  "en": "That stone... is for me?{page}...Hmm. I'm terribly sorry.{page}I have a feeling it had something to do with some old friends of mine, but I simply can't remember...{page}...Forgive me. I can't accept it, not as I am now.{page}If only I could find out about those friends of mine...",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 1"

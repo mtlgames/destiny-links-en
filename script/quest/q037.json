@@ -2,84 +2,84 @@
  {
   "id": "1796",
   "jp": "クエストが追加されました！\n「けしてしまいたいの」",
-  "en": "",
+  "en": "New quest added!\n\"I Want It Erased, I Do\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1797",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1798",
   "jp": "おクスリをつくるのに「カンミグサ」を\n５コ　とってきてほしいの\nもし　とってきてくれたら　きっと\nペルモン　{FA80}を\nしんじられるようになるとおもうの",
-  "en": "",
+  "en": "Permon needs 5 Sweetgrass to make medicine, she does. If you bring them, then Permon thinks she can trust {FA80}, she does.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1799",
   "jp": "モームのペルモンなの",
-  "en": "",
+  "en": "From Permon the Mome, it is",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "179A",
   "jp": "クエストクリア！\n「けしてしまいたいの」\nほうしゅう：８６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"I Want It Erased, I Do\"\nReward: 860 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A5C",
   "jp": "けしてしまいたいの",
-  "en": "",
+  "en": "I Want It Erased, I Do",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B34",
   "jp": "「カンミグサ」を５コ\nペルモンにわたす",
-  "en": "",
+  "en": "Give 5 Sweetgrass to Permon",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B35",
   "jp": "「ヒカリバナ」を３コ\nペルモンにわたす",
-  "en": "",
+  "en": "Give 3 Glowbloom to Permon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B36",
   "jp": "シュメールモンに話を聞く",
-  "en": "",
+  "en": "Hear what Shumermon has to say",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1B37",
   "jp": "ペルモンとアルンに話を聞く",
-  "en": "",
+  "en": "Hear what Permon and Alun have to say",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1B3A",
   "jp": "けしてしまいたいの",
-  "en": "",
+  "en": "You want it erased?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B3B",
   "jp": "あのね…　おクスリつくるのに\n「カンミグサ」を５コ　とってきてほしいの{page}ペルモンは　どこもわるくないけど\nでも　おクスリいるの\n……どうしても　いるの",
-  "en": "",
+  "en": "Um... Permon wants 5 Sweetgrass to make medicine, she does.{page}Nothing's wrong with Permon. But she needs medicine, she does. ...She really, really does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 0"
@@ -87,14 +87,14 @@
  {
   "id": "1B3C",
   "jp": "カンミグサ入手！",
-  "en": "",
+  "en": "Got the Sweetgrass!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B3D",
   "jp": "ありがとう…　なの\nもうひとつ　「ヒカリバナ」を\n３コ　もってきてほしいの{page}そしたら…{page}…そしたら　{FA80}のこと\nしんじてみようとおもうの",
-  "en": "",
+  "en": "Permon says thank you... she does. Permon wants one more thing. She wants 3 Glowbloom, she does.{page}And then...{page}...And then Permon will try to trust {FA80}, she will.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -102,14 +102,14 @@
  {
   "id": "1B3E",
   "jp": "ヒカリバナ入手！",
-  "en": "",
+  "en": "Got the Glowbloom!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B3F",
   "jp": "どうも　ありがとうなの！{page}やくそくどおり　ペルモン\n{FA80}のこと　しんじるの！\nおはなしだって　ちゃんとするの{page}じゃあ　シュメールモンのところに\nその「ヒカリバナ」\nもっていってほしいの{page}カンミグサは\nもう　とどけたから…{page}おクスリ　つくってもらって\nはやく　けさないといけないの{page}…え？　なにを　けすかって……？{page}……アルンなの",
-  "en": "",
+  "en": "Permon thanks you very, very much, she does!{page}Permon promised, so Permon trusts {FA80} now, she does! She'll even talk to you properly, she will!{page}Now Permon wants you to take that Glowbloom to Shumermon, she does.{page}He's already got the Sweetgrass, he has...{page}He has to make the medicine, and then Permon has to hurry and do the erasing, she does.{page}...Huh? Erase what...?{page}...Alun, it is.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"
@@ -117,14 +117,14 @@
  {
   "id": "1B40",
   "jp": "ところで…何の薬？",
-  "en": "",
+  "en": "So... what medicine?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B41",
   "jp": "……けすクスリなの{page}「ヒカリバナ」は　この\nモニモンどうくつの　おくにあるの…",
-  "en": "",
+  "en": "...It's medicine for erasing, it is.{page}Glowbloom grows deep inside Monimon Cave, on this island, it does...",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"
@@ -132,14 +132,14 @@
  {
   "id": "1B42",
   "jp": "薬は？",
-  "en": "",
+  "en": "How's the medicine?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1B43",
   "jp": "ペルモンがいってたヤツ？\nヒカリバナさえ　もらえばもうスグだよ{page}ああ　もってきてくれたの？\nじゃあ　いますぐつくるね…\n…でもコレ　なんのクスリだろ？{page}へえ　けすクスリっていってたの…{page}……けッ　けす！？{page}アルンを　けすって…\nつまり　それ　どくってこと！？{page}ダメだよ　なんで　とめないの！？\nペルモンにいって　すぐ　やめさせないと！\nイヤそれより　まずアルンに…{page}……ん？{page}でも　ヒカリバナも　カンミグサも\nべつに　どくではないハズだけど…{page}ねぇ　{FA80}\nもうすこし　くわしい　じじょうを\nしらべてきてもらえないかな？{page}ぼくは　そのあいだに\nこのクスリのききめを\nしらべておくよ{page}ほんとに　アルンをけすつもりなら\nそんなクスリを　つくるわけには\nいかないからね",
-  "en": "",
+  "en": "The one Permon was talking about? Once I have the Glowbloom, it won't take a minute.{page}Oh, you've brought it? Then I'll make it right away... But what is this medicine for, I wonder?{page}Oh, she said it was for erasing...{page}...E-erasing!?{page}Erasing Alun... You mean this is POISON!?{page}That's no good! Why didn't you stop her!? We have to tell Permon to give this up right now! No, wait, first we should warn Alun...{page}...Hm?{page}But Glowbloom isn't poisonous, and neither is Sweetgrass. At least, they shouldn't be...{page}Say, {FA80}, could you go and find out a little more about what's going on?{page}While you do that, I'll look into what this medicine does.{page}If she really does mean to erase Alun, then I can't very well make it for her, you see.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 3"
@@ -147,14 +147,14 @@
  {
   "id": "1B44",
   "jp": "…アルンを消す！？",
-  "en": "",
+  "en": "...Erase Alun!?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B45",
   "jp": "……けすの\nそうしなきゃ　いけないの{page}だって…　そうしないと\nアルン　モームになれないの{page}かえりたくても　かえれなくて\nわすれたいけど　わすれられないの{page}だから…　ずっと　おちつかなくて\nいつも　うわのそらなの",
-  "en": "",
+  "en": "...Permon will erase him, she will. She has to, she does.{page}Because... if she doesn't, Alun can't be a Mome, he can't.{page}He wants to go home, but he can't. He wants to forget, but he can't, he can't.{page}So... he's never at peace. His mind is always far away, it is.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 3"
@@ -162,28 +162,28 @@
  {
   "id": "2182",
   "jp": "シュメールモンと話す",
-  "en": "",
+  "en": "Talk to Shumermon",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2183",
   "jp": "ペルモンの手紙を\nアルンにわたす",
-  "en": "",
+  "en": "Give Permon's Letter to Alun",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2184",
   "jp": "薬はどうなったの？",
-  "en": "",
+  "en": "And the medicine?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2185",
   "jp": "ああ　アレね\nいれちがいになっちゃったけど\nさっきペルモンに　わたしてきたよ{page}……きおくを　けすクスリ？\nいや　そんなんじゃなかったよ{page}クスリのホンには　たしかに\n「ムカシワスレ」っていう\nナマエで　のってるんだけど…{page}すごくニガくて　カラダがあったまる\nおちゃ　みたいなものだったよ\nカゼとネツと　オネショにきくんだって{page}あんまりマズいから　むかしのことも\nわすれちゃう　ってくらいのイミかな？{page}「きおくは　ゆっくり　きえてくから\nあせらず　しんじて　まつように！」\nって　いっといた{page}……ウソは　ついてないよね？{page}それでさ　わるいけど\nあとで　アルンに　このてがみを\nわたしておいてくれないかな{page}ペルモンから　あずかってって\nいわれてたんだけど　かれが\nもっているべきだとおもうんだ",
-  "en": "",
+  "en": "Oh, that. You must have just missed each other. I gave it to Permon a moment ago.{page}...Medicine that erases memories? No, it was nothing like that.{page}It is in the medicine book, you see, under the name \"Bygone-Be-Gone\"...{page}But it's more like a tea, really. Terribly bitter, and it warms you up. It's good for colds, fevers and wetting the bed, apparently.{page}I suppose the name means it tastes so bad, you'd even forget the old days?{page}I told her, \"The memories will fade slowly, so don't rush. Believe, and wait!\"{page}...That's not a lie, is it?{page}Oh, and I'm sorry to ask, but could you give this letter to Alun later?{page}Permon asked me to look after it, but I think he's the one who ought to have it.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 5"
@@ -191,14 +191,14 @@
  {
   "id": "2186",
   "jp": "消されるらしいよ？",
-  "en": "",
+  "en": "Hear you'll be erased?",
   "box": "SELECT",
   "note": "step 4, choice when talking to まいごのアルン"
  },
  {
   "id": "2187",
   "jp": "うん　しってた{page}…というよりも\nあれは　ぼくが　たのんだんだ{page}消すのは　ぼくじゃなく…\nいや　ある意味　ぼく　そのものかな{page}つまりね　ぼくのキオク…\n昔の思い出を消すんだよ{page}すべて消して　みんなわすれて\nこの村に来てからのことだけ\nおぼえていたら　そしたら…{page}モームみたいになれるかなって\nそう思ったんだよ{page}だから　シュメールモンに\nたのんでくれないかな\nあの薬を　作ってほしいって",
-  "en": "",
+  "en": "Yeah. I knew.{page}...Or rather, I'm the one who asked for it.{page}It's not me that gets erased... Well, no. In a way, maybe it is me, exactly.{page}My memories, you see... I'm going to erase the memories of my old life.{page}If I erased it all, forgot everyone, and only remembered the time since I came to this village, then...{page}Then maybe I could be like a Mome. That's what I thought.{page}So, could you ask Shumermon for me? Ask him to make that medicine...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 4"
@@ -206,14 +206,14 @@
  {
   "id": "2188",
   "jp": "なんで消すの？",
-  "en": "",
+  "en": "Why erase him?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 内気なペルモン"
  },
  {
   "id": "2189",
   "jp": "…あなたにはわからないの{page}アルン　モームのムラにきて　すぐ\nたおれて　すごいネツだしたの{page}くるしそうだから　ペルモンが\nてを　にぎっててあげたの{page}モニョモニョいうの　きいてたら\nなに　いってるか　わかったの{page}…アルン　ずっと\nごめんなさいって　いってたの{page}なんでアルン　レイオンを　でたの？\nなんで　だれも　さがしにこないの？\nなんでアルン　ずっと　ひとりなの？{page}アルン　いいひとなの\nとっても　やさしいひとなの{page}アルンが　かなしくなるなら\nレイオンのことなんて　ぜんぶみんな\nわすれちゃっていいの！{page}ペルモン　モームだから\nだれも　キライになっちゃダメって\nちっちゃいころから　いわれてたの{page}でも　アルンを　いじめたんなら…{page}レイオンのひとなんか　だいッキライなの！",
-  "en": "",
+  "en": "...You wouldn't understand, you wouldn't.{page}Right after Alun came to the Mome village, he fell down. He had an awful fever, he did.{page}He looked like he was hurting. So Permon held his hand, she did.{page}He was mumbling and mumbling. Permon listened, and then she knew what he was saying, she did.{page}...And all the time, Alun was saying he was sorry, he was.{page}Why did Alun leave Leion? Why does nobody come to look for him? Why is Alun always alone, why is he?{page}Alun is a good person, he is. He's a very, very kind person, he is.{page}If it makes Alun sad, then he can forget Leion, and everything and everyone in it, he can!{page}Permon is a Mome. So ever since she was tiny, they told her she mustn't hate anybody, they did.{page}But if they were mean to Alun...{page}Then Permon HATES the people of Leion, she does!",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 4"
@@ -221,14 +221,14 @@
  {
   "id": "218A",
   "jp": "なんでうれしそう？",
-  "en": "",
+  "en": "Why so happy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to しっかりカレルモン"
  },
  {
   "id": "218B",
   "jp": "あのね　{FA80}？\nペルモンちゃんから　あなたに\nおねがいがあるんだって{page}きいてあげて？{page}もしかしたら　たいしたハナシじゃ\nないかもしれないけど…{page}そうだとしても　わたしたちには\nすご～く　だいじなことなの\n…おねがいね？",
-  "en": "",
+  "en": "Listen, {FA80}. Permon-chan has something she'd like you to do for her.{page}Will you hear her out?{page}It might turn out to be nothing much, but...{page}Even if it is, it matters an awful lot to us. ...So please, all right?",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 0"
@@ -236,14 +236,14 @@
  {
   "id": "219D",
   "jp": "カンミグサ？",
-  "en": "",
+  "en": "Sweetgrass?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "219E",
   "jp": "{FA80}のいた　レイオンとうや\nこのシマのどうくつにも　はえてる\nあまいシルをだすクサなの{page}それが　ほしいの…",
-  "en": "",
+  "en": "It grows on Leion Island, where {FA80} was, and in the cave on this island too. It's a grass with sweet juice, it is.{page}Permon wants some, she does...",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -251,14 +251,14 @@
  {
   "id": "219F",
   "jp": "モームになりたい？",
-  "en": "",
+  "en": "You want to be a Mome?",
   "box": "SELECT",
   "note": "step 5, choice when talking to まいごのアルン"
  },
  {
   "id": "21A0",
   "jp": "……うん{page}はじめて　自分のいる場所を\n見つけたみたいな感じなんだよ{page}ぼくは　ここにいたいんだ\nモームってよばれたいんだよ",
-  "en": "",
+  "en": "...Yeah.{page}It feels like I've found the place where I belong, for the first time in my life.{page}I want to be here. I want people to call me a Mome.",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 5"
@@ -266,14 +266,14 @@
  {
   "id": "21A8",
   "jp": "薬…",
-  "en": "",
+  "en": "The medicine...",
   "box": "SELECT",
   "note": "step 3, choice when talking to まいごのアルン"
  },
  {
   "id": "21A9",
   "jp": "薬草を持ってきてくれたんだね\nどうもありがとう　{FA80}{page}じゃあ　シュメールモンに\nたのみに行かないと……",
-  "en": "",
+  "en": "You brought the herbs, didn't you? Thank you so much, {FA80}.{page}Well then, I'd better go and ask Shumermon...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 3"
@@ -281,14 +281,14 @@
  {
   "id": "22D9",
   "jp": "ふたりと話す？",
-  "en": "",
+  "en": "Talk to them both?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "22DA",
   "jp": "いますぐ　とめなきゃ\nしんじゃうってことはないけど\nでも　ちょっと　きになるね{page}ふたりに　なにがあったのか\nしらべてもらえるかな？",
-  "en": "",
+  "en": "Nobody's going to die if we don't stop them this instant, but... it does bother me a little, you see.{page}Could you find out what happened between those two?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 4"
@@ -296,14 +296,14 @@
  {
   "id": "2953",
   "jp": "なんでうれしそう？",
-  "en": "",
+  "en": "Why so happy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "2954",
   "jp": "ええ　うれしいわ{page}ペルモンちゃんが　ようやく\nココロをひらいてくれそうなの{page}というか…　ココロをゆるしても\nダイジョウブかなって\nおもったみたいなの{page}だれに…　って　なんで\nヒトゴトみたいにいってるの\nあなたによ？{page}ペルモンちゃんから　なにか\nおねがいがあるんだって\nきいてきてくれる？",
-  "en": "",
+  "en": "Yes, I'm so pleased!{page}Permon-chan finally looks ready to open her heart.{page}Or, well... it's more that she's decided it might be safe to let someone in.{page}Let who in...? Why are you talking as if it's got nothing to do with you? It's YOU, silly.{page}Permon-chan says there's something she wants you to do. Go and ask her what it is, will you?",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 0"
@@ -311,14 +311,14 @@
  {
   "id": "2955",
   "jp": "なんでうれしそう？",
-  "en": "",
+  "en": "Why so happy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "2956",
   "jp": "うれしいというより\nホッとしましたね～{page}ずっと　あなたをケイカイしていた\nペルモンちゃんが　ようやく\nしんようするきになったみたいです～{page}あのコの　おハナシ\nきいてもらえます～？",
-  "en": "",
+  "en": "I'm not so much happy as reeeally relieved, you know...{page}Permon-chan was on her guard with you all this time, and now it seems she's finally ready to trust you...{page}Won't you pleeease listen to what the dear girl has to say?",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 0"
@@ -326,21 +326,21 @@
  {
   "id": "2959",
   "jp": "アルンを消すのに\nちょっとだけ手をかした",
-  "en": "",
+  "en": "Lent a little hand in erasing Alun",
   "box": "QUESTSTEP",
   "note": "step 7 goal"
  },
  {
   "id": "295A",
   "jp": "おとどけものです",
-  "en": "",
+  "en": "Special delivery!",
   "box": "SELECT",
   "note": "step 6, choice when talking to まいごのアルン"
  },
  {
   "id": "295B",
   "jp": "……ペルモンの手紙？{page}モームの手紙って　絵文字みたいで\nあんまりよくわかんないんだけど…{page}……？{page}「あルん　れイおん　おうコく\nおおキいふね　よウへー　ぼうし\nしタてやさん　ちょっキ　てブくろ」{page}なんだろ　これ？{page}「すき　ふるイト　もうふ\nだいすき　ムギギムギ　おだんご\nケイブメープル　シロップ…」{page}これ…　ぼくだ{page}ぼくの話してきたことと\nぼくのスキだって　いったもの…{page}「アオダケやきイも　すき\nうた　たきビ　かンみグサちゃ\nすき　ほしクサふトん」{page}全部　ぼくがわすれようとして\nいたものばかりだ…\nなんで　こんなことが書いて…{page}「ぜんぶ　あルんの\nたイセつな　もの」{page}「けしちゃ　いけないもの」{page}……{page}……ぼくは　バカだ{page}ペルモン…　ホントは　ぼくに\nわすれてほしかったワケじゃないんだ{page}ぼくが　後ろばっかり見てるのを\nやめてほしかっただけなんだ…{page}ぼく…　ペルモンの気持ちを\nぜんぜん　しらないまま\nバカなこと　たのんでいたんだ…",
-  "en": "",
+  "en": "...Permon's letter?{page}Mome letters look like little pictures, so I can't really read them all that well...{page}...?{page}\"aLun. LeioN. kiNgdom. bigg SHip. merSenary. hat. tayLor. vesT. gLuvs.\"{page}What is this?{page}\"LiKes: oLd tHread. bLanket. LOVES: Wheaty Wheat. dumpLings. Cave Maple sirup...\"{page}This... is me.{page}The things I've talked about. The things I said I liked...{page}\"yams baKed in Green Bamboo, Likes too. sonGs. bonfiRe. Sweetgrass tea. Likes: haY bed.\"{page}It's all the things I was trying to forget... Why would she write all this down...?{page}\"ALL aLun's preshus things.\"{page}\"things that musT NOT be erased.\"{page}...{page}...I'm such an idiot.{page}Permon... She never really wanted me to forget.{page}She just wanted me to stop looking back all the time...{page}And I... I had no idea how Permon felt, and I asked her for something so stupid...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 6"
@@ -348,14 +348,14 @@
  {
   "id": "295C",
   "jp": "アルンを消した？",
-  "en": "",
+  "en": "Did you erase Alun?",
   "box": "SELECT",
   "note": "step 6, choice when talking to 内気なペルモン"
  },
  {
   "id": "295D",
   "jp": "けしたかったの　ホントなの\nでも　できなかったの{page}あの　おクスリ　ただの\nおちゃと　とりかえちゃったの{page}ムラも　ウチも　ナカマも　みんな\nわすれちゃうのが　どんなキモチか…{page}…かんがえたら　できなかったの",
-  "en": "",
+  "en": "Permon really did want to erase it all, she did. But she couldn't, she couldn't.{page}That medicine... Permon swapped it for plain old tea, she did.{page}Your village, your home, your friends... What does it feel like to forget them all...?{page}...Permon thought about it, and then she couldn't do it, she couldn't.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 6"
@@ -363,14 +363,14 @@
  {
   "id": "2AC2",
   "jp": "ペルモンの手紙？",
-  "en": "",
+  "en": "Permon's letter?",
   "box": "SELECT",
   "note": "step 6, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2AC3",
   "jp": "うん{page}なかみは　もちろん\nよんでないけどね{page}でも　アルンあての　てがみを\nぼくに　あずけるのってヘンでしょ？{page}なんか　おもいつめたカオで\nわたされちゃったしさ…{page}アルンあてなんだから\nアルンが　もってるべきだよ",
-  "en": "",
+  "en": "Mm.{page}I haven't read what's inside, of course.{page}But it's odd to leave a letter for Alun with me, don't you think?{page}And she looked so terribly serious when she handed it over, you see...{page}It's addressed to Alun, so Alun is the one who should have it.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 6"
@@ -378,14 +378,14 @@
  {
   "id": "2DAE",
   "jp": "本当に消していいの？",
-  "en": "",
+  "en": "Is erasing him right?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 内気なペルモン"
  },
  {
   "id": "2DAF",
   "jp": "アルンが　それで\nくるしまなくなるなら…{page}…きっと\nそれで　いいの",
-  "en": "",
+  "en": "If it means Alun won't hurt anymore...{page}...Then it's all right. Permon is sure it is, she is.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 5"

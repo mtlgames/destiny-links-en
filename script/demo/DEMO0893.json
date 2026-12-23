@@ -2,56 +2,56 @@
  {
   "id": "2712",
   "jp": "荷物はハシに　よせろ　虫ケラ！",
-  "en": "",
+  "en": "Move your cargo to the side, bug!",
   "speaker": "黒服トリートゥム",
   "box": "DEMO0893"
  },
  {
   "id": "29C9",
   "jp": "両手は　なにも持たず\n見えるところに出しておけ　虫ケラ！",
-  "en": "",
+  "en": "Nothing in your hands! Keep them where I can see them, bug!",
   "speaker": "黒服レケントゥム",
   "box": "DEMO0893"
  },
  {
   "id": "29CA",
   "jp": "エクメーネに入る者は　パスを出して\n名前と番号をいえ　虫ケラ！",
-  "en": "",
+  "en": "Anyone entering Ecumene, show your pass and state your name and number, bug!",
   "speaker": "黒服トリートゥム",
   "box": "DEMO0893"
  },
  {
   "id": "29CD",
   "jp": "…なあ　なんだか　あいつら\nヤケにピリピリしてねえか？{page}いつにもまして\n虫ケラ虫ケラいってるし…",
-  "en": "",
+  "en": "...Hey, don't those guys seem awful jumpy to you?{page}It's \"bug\" this and \"bug\" that, even more than usual...",
   "speaker": "ボヤキ屋プシケ",
   "box": "DEMO0893"
  },
  {
   "id": "29CE",
   "jp": "それはそうだろう　なんせステノンで\n黒服がひとり　おそわれたらしくてな",
-  "en": "",
+  "en": "Well, they would be. I hear a blacksuit got himself attacked over on Stenon, you see.",
   "speaker": "かつぎ屋ルッチョラ",
   "box": "DEMO0893"
  },
  {
   "id": "29CF",
   "jp": "グダグダしゃべってないで\n動け　虫ケラ！",
-  "en": "",
+  "en": "Quit your yapping and move, bug!",
   "speaker": "黒服トリートゥム",
   "box": "DEMO0893"
  },
  {
   "id": "29D0",
   "jp": "おかしな動きをしたら　その場で\nブチのめすぞ　虫ケラ！",
-  "en": "",
+  "en": "One funny move and I'll flatten you on the spot, bug!",
   "speaker": "黒服レケントゥム",
   "box": "DEMO0893"
  },
  {
   "id": "29D1",
   "jp": "いいか　おぼえておけ　虫ケラ！\nパスに　もんだいがあったら…{page}おまえらの人生を　村ごと\nふみつぶしてやるからな　虫ケラ！",
-  "en": "",
+  "en": "Listen up and remember this, bug! If there's any problem with your pass...{page}...I'll stamp out your whole life, and your village along with it, bug!",
   "speaker": "黒服トリートゥム",
   "box": "DEMO0893"
  }

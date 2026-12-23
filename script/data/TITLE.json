@@ -2,61 +2,61 @@
  {
   "id": "2470",
   "jp": "新しくゲームを始めると　セーブする時に\n今までのデータが　すべて消えてしまいます\nそれでも　新しくゲームを始めますか？",
-  "en": "",
+  "en": "If you start a new game, all your current data will be erased when you save. Start a new game anyway?",
   "box": "TITLE"
  },
  {
   "id": "2471",
   "jp": "はい　新しくゲームを始めます",
-  "en": "",
+  "en": "Yes, start a new game.",
   "box": "TITLE"
  },
  {
   "id": "2472",
   "jp": "いいえ　始めません",
-  "en": "",
+  "en": "No, don't start.",
   "box": "TITLE"
  },
  {
   "id": "2473",
   "jp": "今まで登録したフレンドのデータも\nセーブする時に　すべて消えてしまいます\nそれでも　新しくゲームを始めますか？",
-  "en": "",
+  "en": "All your registered friend data will also be erased when you save. Start a new game anyway?",
   "box": "TITLE"
  },
  {
   "id": "2474",
   "jp": "はい　新しくゲームを始めます",
-  "en": "",
+  "en": "Yes, start a new game.",
   "box": "TITLE"
  },
  {
   "id": "2475",
   "jp": "いいえ　始めません",
-  "en": "",
+  "en": "No, don't start.",
   "box": "TITLE"
  },
  {
   "id": "2476",
   "jp": "セーブデータが　こわれています",
-  "en": "",
+  "en": "The save data is corrupted.",
   "box": "TITLE"
  },
  {
   "id": "2478",
   "jp": "セーブデータが　こわれていたため\nデータを　ロードできませんでした",
-  "en": "",
+  "en": "The save data is corrupted and could not be loaded.",
   "box": "TITLE"
  },
  {
   "id": "2D74",
   "jp": "ＤＳ本体の　Ｗｉ－Ｆｉユーザー情報が\n消えた　かのうせいがあります",
-  "en": "",
+  "en": "The Wi-Fi user information on this DS system may have been erased.",
   "box": "TITLE"
  },
  {
   "id": "2D75",
   "jp": "Ｗｉ－Ｆｉコネクション設定で\nせつぞく先の　設定をご確認ください",
-  "en": "",
+  "en": "Please check your connection settings in the Wi-Fi Connection setup.",
   "box": "TITLE"
  }
 ]

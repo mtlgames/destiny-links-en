@@ -2,70 +2,70 @@
  {
   "id": "1A1E",
   "jp": "クエストが追加されました！\n「フラダル船アメイジアを行く」",
-  "en": "",
+  "en": "New quest added!\n\"Fladal's Ship Sails Amazia\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A1F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A20",
   "jp": "本国へ　「調査ほうこく書」を\nおくらねばならんので　キミにも\nきょうりょくしてもらいたい！\nとりあえず　「モニモン島」の調査が\nおわったら　顔をだしてくれ",
-  "en": "",
+  "en": "I'm obliged to send survey reports back home, and I'd like you to lend me a hand with them! For now, come and show your face once you've finished surveying Monimon Island.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A21",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A22",
   "jp": "クエストクリア！\n「フラダル船アメイジアを行く」\nほうしゅう：１０８００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Fladal's Ship Sails Amazia\"\nReward: 10,800 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AAD",
   "jp": "フラダル船アメイジアを行く",
-  "en": "",
+  "en": "Fladal's Ship Sails Amazia",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "24C5",
   "jp": "フラダル卿にモニモン島の\n調査ほうこくをする",
-  "en": "",
+  "en": "Give Lord Fladal your survey report on Monimon Island",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "24C6",
   "jp": "フラダル卿にプシュクロン島の\n調査ほうこくをする",
-  "en": "",
+  "en": "Give Lord Fladal your survey report on Psychron Island",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "24C7",
   "jp": "レイオン島調査！",
-  "en": "",
+  "en": "Leion Island survey!",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "24C8",
   "jp": "レイオン島を調査する上での\n「キモ」は　なんといっても…{page}アメイジアさいだいの宝\n「夢のゼンマイ」を見つけることじゃ{page}王国の科学を一気に向上させ\n人のくらしを　よりよいものにする\nすばらしい大発明らしいのでな{page}本国からも　しつこく\nサイソクされとるし{page}わしとしても　ゼヒ手に入れて\n持ち帰りたいと思っておる{page}調べてみて　ここに「夢のゼンマイ」が\nないとなったら　アメイジアの中心部へ\n向かってもらうことになるんだが…{page}……もんだいは　そこじゃ{page}かつて　この島に流れ着いた\n船乗りの話から　ここまでの海路は\nわかっとったものの…{page}アメイジアの中心である　南西方向への\n海路は　これから調べねばならん{page}まわりの海は　波が荒い上に岩だらけでな\nヘタに動けば　船ごとバラバラだわい{page}まあ　なやんどってもしかたがない\nここを調査しとるうちに　なにかわかるだろ",
-  "en": "",
+  "en": "The heart of the matter in surveying Leion Island, I say, is without a doubt...{page}...to find Amazia's greatest treasure, the dream mainspring!{page}They say it's a marvelous invention, one that would push the Kingdom's science ahead in a single bound and make people's lives better.{page}The folks back home keep badgering me about it, too.{page}And I should very much like to get hold of it and take it home myself.{page}If we search and find that the dream mainspring isn't here, I'll have to ask you to head for the center of Amazia...{page}...and THERE lies the problem.{page}We knew the sea route this far from the tale of a sailor who once washed up on this island...{page}...but the route to the southwest, to the center of Amazia, we have yet to find for ourselves.{page}The seas around here are rough and riddled with rocks. One careless move, and we'd be smashed to bits, ship and all!{page}Ah, well, there's no use fretting. We're bound to learn something while we survey this place.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "24C9",
   "jp": "調査ほうこく！",
-  "en": "",
+  "en": "Survey report!",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "24CA",
   "jp": "おぉ　さっそく\n調査ほうこくにきてくれたか！\nまずは　「モニモン島」じゃな{page}…ふむふむ\nなるほど{page}どうくつのおくには\nそんなおそろしいコウモリが\nおるのか！{page}…うむ　ありがとう\n{FA80}！\n大したモンじゃ！{page}次は\n「プシュクロン島」の\n調査ほうこくじゃな{page}よろしくたのむぞ！",
-  "en": "",
+  "en": "Oho, here with a survey report already! Let's begin with Monimon Island, then.{page}...Hm, hm. I see, I see.{page}I say! There's a bat as dreadful as THAT at the back of the cave!?{page}...Very good. Thank you, {FA80}! You're really quite something!{page}Next comes your survey report on Psychron Island.{page}I'm counting on you!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -88,42 +88,42 @@
  {
   "id": "2A12",
   "jp": "フラダル卿にクセロン島の\n調査ほうこくをする",
-  "en": "",
+  "en": "Give Lord Fladal your survey report on Xeron Island",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2A13",
   "jp": "フラダル卿にヘーシュコン島の\n調査ほうこくをする",
-  "en": "",
+  "en": "Give Lord Fladal your survey report on Hesychon Island",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2A14",
   "jp": "アメイジアの調査がおわったら\nフラダル卿の話を聞く",
-  "en": "",
+  "en": "Hear what Lord Fladal has to say when the survey of Amazia is over",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2A15",
   "jp": "「調査ほうこく書」は\nおくらないことになった",
-  "en": "",
+  "en": "The survey reports won't be sent after all",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2A16",
   "jp": "エクメーネへ！",
-  "en": "",
+  "en": "To Ecumene!",
   "box": "SELECT",
   "note": "step 5, choice when talking to フラダル卿"
  },
  {
   "id": "2A17",
   "jp": "とうとう　アメイジアの本山へ\n乗りこむことになるが…{page}なにやら　思ってもみんかったことに\nなってきとるなあ…？{page}アメイジアにくらす先住民の気持ちが\nこんなにも　バラバラになっとるとは\n考えてもおらんかったわい{page}大発条の話だけでいっても\nひつような者と　ふような者がおって\nスキな者と　キライな者がおる{page}ひつようなのに　ニクむ者もおれば\nふようなのに　ほしがる者もおるしな{page}そんななかで　ハタから見たら\nわしらはいったい\nどういう立場になっとるんじゃ？{page}乗りかかった船…　いや\nしずみかけた船に乗ってしまって\nいつの間にやら　こんなとこにおる{page}わしは　もうアメイジアに\n攻めこんどるような気分になっとる\nというか……{page}もはや「ような」ではなく\nカンペキに「攻めこんどる」としか\nいいようがないんだがの{page}……さて　わしは行くぞ\nここまで来たら　さいごまで\nアメイジア人につきあってやるわい{page}ムリに　来いというつもりはないが\nキミはどうするんじゃ？{page}イヤなら　レイオン島に帰っとるがいい\nしかし　もし来てくれるのであれば…{page}ドーンと　エクメーネのド真ん中まで\nなぐりこんでやろうではないか！",
-  "en": "",
+  "en": "So at long last we're to march into the very heart of Amazia...{page}I say, though, things have taken a turn I never dreamed of, haven't they...?{page}I had no idea that the hearts of the native peoples of Amazia were so very divided.{page}Take the Great Clockwork alone. Some need it and some don't. Some love it and some loathe it.{page}Some need it and hate it all the same, and some have no need of it, yet want it.{page}And in the midst of all that, what must WE look like from the outside? Where on earth do we stand, eh?{page}They say once you're aboard, you see the voyage through... No, it was a sinking ship we boarded, and before I knew it, here we were.{page}I've begun to feel as if we were something like invaders in Amazia. Or rather...{page}...never mind \"something like\". There's no other word for it now. We ARE invading, plain and simple.{page}...Well, I'm going. Having come this far, I'll stand by these Amazians to the very end, by my beard!{page}I've no intention of forcing you to come. But what will you do, eh?{page}If you'd rather not, you may go back to Leion Island. But if you will come with me...{page}...then let's go crashing in, right into the very middle of Ecumene!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 5"
@@ -131,14 +131,14 @@
  {
   "id": "2A18",
   "jp": "調査ほうこく！",
-  "en": "",
+  "en": "Survey report!",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "2A19",
   "jp": "おぉ　調査ほうこくか\n待っておったぞ{page}今回は\n「プシュクロン島」じゃったな{page}…ふむふむ{page}しかし　こうして見ると\nほんとうに　雪と氷ばかり\nなんじゃな{page}王国にいるときは\nまさか　「雪と氷の島」があるなど\n思ってもみなかったわい{page}こんなところに生き物がすんで\nおるとは　アメイジアとは\nふしぎなところじゃのう…{page}…うむ　ありがとう\n{FA80}！\n今回も　大したモンじゃ！{page}次は\n「クセロン島」の\n調査ほうこくじゃな{page}よろしくたのむぞ！",
-  "en": "",
+  "en": "Oho, a survey report, is it? I've been waiting for you!{page}This time it was Psychron Island, eh?{page}...Hm, hm.{page}I must say, seeing it laid out like this, it really is nothing but snow and ice.{page}Back in the Kingdom, it never once crossed my mind that there might be an \"island of snow and ice\".{page}And to think that living things make their home in such a place! What a curious land Amazia is...{page}...Very good. Thank you, {FA80}! You're really quite something, this time too!{page}Next comes your survey report on Xeron Island.{page}I'm counting on you!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -146,14 +146,14 @@
  {
   "id": "2A1A",
   "jp": "調査ほうこく！",
-  "en": "",
+  "en": "Survey report!",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "2A1B",
   "jp": "おぉ　調査ほうこくか\n待っておったぞ{page}今回は\n「クセロン島」じゃったな{page}…ふむふむ{page}ガイコツのすがたをした\nモンスターが　うろつく\n遺跡か…{page}なんだか　さみしい\n場所じゃのう{page}…うむ　ありがとう\n{FA80}！{page}次は\n「へーシュコン島」の\n調査ほうこくじゃな{page}よろしくたのむぞ！",
-  "en": "",
+  "en": "Oho, a survey report, is it? I've been waiting for you!{page}This time it was Xeron Island, eh?{page}...Hm, hm.{page}Ruins where monsters in the shape of skeletons roam about...{page}It sounds like rather a lonely place, somehow.{page}...Very good. Thank you, {FA80}!{page}Next comes your survey report on Hesychon Island.{page}I'm counting on you!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -161,14 +161,14 @@
  {
   "id": "2A4B",
   "jp": "調査ほうこく！",
-  "en": "",
+  "en": "Survey report!",
   "box": "SELECT",
   "note": "step 4, choice when talking to フラダル卿"
  },
  {
   "id": "2A4C",
   "jp": "…ん？{page}そうか　調査ほうこくを\nたのんでおったのじゃな…{page}たしか　今回は\n「へーシュコン島」か{page}…………{page}……なぁ\n{FA80}{page}じつは　「調査ほうこく書」を\nおくるのを　やめてしまおうかと\n思っておるんじゃ…{page}「調査ほうこく書」を見たら\nキョウミを持った　おおぜいの人が\nアメイジアにやってくる{page}そうしたら　チェルモンくんたちや\nここにすむ　ひとびとは\nいったいどうなるんじゃろう…{page}そんなことを\n考えてしまってな…{page}おっと\nわしとしたことが\nしめっぽくなってしまったのう{page}もちろん　アメイジアの調査は\n今まで通りつづけるぞ{page}キミにも　今まで通り\nはたらいて　もらう！{page}じゃが　「調査ほうこく書」のことは\nわしの考えが　まとまるまで\nしばらく待ってくれんかの？{page}アメイジアの調査が\nひと通り終わったとき\nまた　その話をさせてくれ",
-  "en": "",
+  "en": "...Hm?{page}Ah, yes, the survey report. I did ask you for that, didn't I...?{page}If I remember rightly, this time it was Hesychon Island...{page}...{page}...I say, {FA80}...{page}To tell the truth, I've been wondering whether I shouldn't give up on sending those survey reports...{page}Once people see them, a great many will take an interest and come flocking to Amazia.{page}And then what would become of Chermon-kun and all the others who live here...?{page}That's the sort of thing I've found myself thinking about...{page}Oh, dear me. It's not like me to go all gloomy on you.{page}Naturally, our survey of Amazia goes on just as before.{page}And I'll keep YOU working just as before, too!{page}But as for the survey reports, would you give me a little while, until I've got my thoughts in order?{page}When our survey of Amazia is more or less done, let me talk to you about it again.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 4"
@@ -176,14 +176,14 @@
  {
   "id": "2A8F",
   "jp": "モニモン島調査！",
-  "en": "",
+  "en": "Monimon Island survey!",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "2A90",
   "jp": "モニモン島は　もう見て回ったかね？{page}チェルモンくんを見とったせいか\n小ぢんまりしたところかと\n思っておったが…{page}意外にデカい島のようじゃな{page}のどかな　くらしをしていそうな\nモーム人にも　いろいろと\nフクザツな事情があるらしいではないか{page}アメイジアに住んでおって　文明から\nキョリをおきたがる　というのは\nわしには　正直よくわからんが…{page}なんにせよ　かれらは\nわしら　王国の人間が会った\nはじめてのアメイジア人じゃ{page}がんばって　話しかけて\nせいぜい　なかよくなってくれ",
-  "en": "",
+  "en": "Have you had a good look around Monimon Island yet, eh?{page}Perhaps it comes of watching little Chermon-kun, but I'd pictured a snug little sort of place...{page}...and it turns out to be surprisingly huge!{page}The Momes look as if they lead a nice peaceful life, but I gather they have all sorts of complicated troubles of their own.{page}To live in Amazia, and yet want to keep civilization at arm's length... I must confess, I can't quite make sense of it...{page}Be that as it may, they are the very first Amazians that we of the Kingdom have ever met.{page}So pluck up your courage, talk to them, and make as good friends with them as you possibly can!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -191,14 +191,14 @@
  {
   "id": "2A91",
   "jp": "モニモン島調査！",
-  "en": "",
+  "en": "Monimon Island survey!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "2A92",
   "jp": "チョーサとかっていうの　すすんでる？{page}たしか…　ハツジョーを\nしらべたいんだっけ？{page}だったら　どうくつに　はいって\nマーマンが　ウジャウジャいるあたりを\nキュッて　ヒガシに　はいったトコだよ{page}ああ　そうそう…{page}フラダルって　ヒゲのおじちゃんが\n「タマには　フネにカオだせ」って\nいってたけど…{page}あのおじちゃん\nなんか　ヒマそうだよね？",
-  "en": "",
+  "en": "Is your survey thingy going well?{page}Um... You want to look at the Klokwurk, right?{page}Then go in the cave, to the place with lots and lots of Mermen, and then go zip, to the east! It's right there!{page}Oh, yeah, yeah...{page}That beardy man, Fladal, he said, \"Come and show your face on the ship once in a while.\"{page}That man... He looks like he's got nothing to do, doesn't he?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -206,14 +206,14 @@
  {
   "id": "2A9B",
   "jp": "アィディオン島へ！",
-  "en": "",
+  "en": "To Aidion Island!",
   "box": "SELECT",
   "note": "step 5, choice when talking to フラダル卿"
  },
  {
   "id": "2A9C",
   "jp": "プランタの島　アィディオンか{page}なりゆきとはいえ　なんとはなしに\n面白そうな話になってきたのう？{page}しゃべって歩ける　かしこい植物\nなんてモノがこの世に　いるなどとは\n今まで　考えたこともなかったわい{page}プランタとは　プシュクロン島と\nクセロン島で会っとるから\nもう　しんじるしかないがな{page}この目で見るまでは　ある意味で\n夢のゼンマイより　しんじがたい話じゃ{page}…まして　人間よりもかしこいという\nその植物のもとへ　助けをもとめる\nことになるとは……{page}こんどから　ヤサイを食うとき\nおかしな気分になりそうじゃ",
-  "en": "",
+  "en": "Aidion, the island of the Planta, eh?{page}We may have simply drifted into it, but I say, this is starting to sound rather interesting, isn't it?{page}Clever plants that can walk and talk! Never in all my days did I imagine there were such things in this world.{page}Mind you, we've met Planta on Psychron Island and Xeron Island, so I've no choice but to believe it now.{page}But until I saw them with my own eyes, it was, in a way, harder to believe in than the dream mainspring.{page}...And to think we'd end up going to those plants for help, when they're said to be even cleverer than humans...{page}I fear I'm going to feel most peculiar the next time I eat my vegetables.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 5"
@@ -221,14 +221,14 @@
  {
   "id": "2A9D",
   "jp": "レイオン島調査！",
-  "en": "",
+  "en": "Leion Island survey!",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "2A9E",
   "jp": "このレイオン島に調査団の母港を\n作ったまではいいんですが…{page}ざんねんながら　まだ　あまり\nかんばしい　けっかを出せていません\nつまり　ぐたいてきにいうと…{page}まだ「発条」とよばれる\nアメイジア文明が作った機械を\n見つけられないんです{page}機械どころか　歯車のハヘンすら\n見つかっていません{page}このままでは　予算を\n止められてしまいかねませんね\nこれは　どうにかしないと…{page}フラダル卿には　なにか調査計画が\nあるかもしれませんので　調査団の船に\n行ったときに　聞いてみてもらえますか？",
-  "en": "",
+  "en": "We've set up the Survey Team's home port here on Leion Island, and so far, so good...{page}...but unfortunately, we don't have much in the way of results yet. To be specific...{page}...we still haven't found any \"clockwork\", as the machines built by the Amazian civilization are called.{page}Never mind a machine. We haven't found so much as a broken bit of a gear.{page}At this rate, they may very well cut off our funding. We really must do something about it...{page}Lord Fladal may have some sort of survey plan, so could you ask him about it when you go to the Survey Team's ship?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -236,14 +236,14 @@
  {
   "id": "2A9F",
   "jp": "フラダルの仕事",
-  "en": "",
+  "en": "Fladal's job",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "2AA0",
   "jp": "本国へ「調査ほうこく書」をおくることも\nわしの仕事のひとつなんじゃ{page}島には　「こんなとくちょうがある」とか\n「こんな生き物がいる」だとか\n…そんなことを　まとめにゃならんのだ{page}じつに　めんどうな仕事なんじゃが\nやらないわけにも　いかん…{page}そこでだ\n{FA80}{page}「調査ほうこく書」を作るのを\nてつだってもらえんかね？{page}しんぱいするな！\nちゃんと　礼はする！{page}それに　キミはとくべつなことは\nしなくてもよい{page}新しい島の探検がおわったら\nたまに顔をだして　「調査ほうこく！」\nしてくれればいいだけじゃ{page}どうじゃ\nカンタンじゃろ？{page}…ということで\nまずは　「モニモン島」の\n調査ほうこくを　おねがいしたい！{page}よろしくたのむぞ！",
-  "en": "",
+  "en": "Sending survey reports back home is one of my duties, you see.{page}\"This island has such-and-such features,\" \"that sort of creature lives here\"... I have to write it all up.{page}It's a dreadful bore of a job, I tell you, but I can't very well not do it...{page}And that, {FA80}, is where you come in!{page}Won't you help me put the survey reports together?{page}Never fear! You'll be properly rewarded!{page}And you needn't do anything special.{page}Whenever you've finished exploring a new island, just show your face here and say, \"Survey report!\" That's all there is to it.{page}What do you say? Simple, eh?{page}...And so, to begin with, I'd like your survey report on Monimon Island!{page}I'm counting on you!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -251,14 +251,14 @@
  {
   "id": "2AA3",
   "jp": "プシュクロン島調査！",
-  "en": "",
+  "en": "Psychron Island survey!",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "2AA4",
   "jp": "しかし　プシュクロンというのは\n寒い島らしいのお…{page}わしは　まだ島に上がっとらんが\n話を聞くだけで　思わず\nプルプルしてくるわい{page}そういう　タイヘンなところで\nスマンのだが　プシュクロンの先住民と\nなかよくなって　話を聞いてきてくれ{page}発条とアメイジア文明についての情報\nそして　アメイジアの都があったという\n南へ向かう方法を調べてほしいのじゃ{page}船で行くには　海路を\n見つけなければイカン{page}ステラー族は　自分で泳ぐ分には\nどこでも自由に行けるらしいんだがな{page}わしらは　まさか\nそういうワケにもいくまい{page}なにか上手い方法がないか\n調べてもらえんかの？",
-  "en": "",
+  "en": "I say, though, they tell me Psychron is a dreadfully cold island...{page}I haven't set foot on it yet myself, but just hearing about it gives me the shivers. Brrr!{page}I'm sorry to ask it of you in such a harsh place, but do make friends with the native people of Psychron and hear what they have to say.{page}I want you to find out about clockwork and the Amazian civilization, and how to get to the south, where the capital of Amazia is said to have been.{page}If we're to go by ship, we simply must find a sea route.{page}The Steller, I hear, can go anywhere they please, so long as they do the swimming themselves.{page}But WE can hardly do that, now can we?{page}Could you see if there isn't some clever way around it, eh?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -266,14 +266,14 @@
  {
   "id": "2AA5",
   "jp": "プシュクロン島調査！",
-  "en": "",
+  "en": "Psychron Island survey!",
   "box": "SELECT",
   "note": "step 2, choice when talking to おすましシュシュ"
  },
  {
   "id": "2AA6",
   "jp": "どうかされましたか？\nなんだか　とっても\nおいそがしそうですけど…{page}…この島の調査をされているんですか？\nそれは　たいへんなお仕事ですね…{page}いっしょに来られた大きな船も\n調査されている　おなかまなんですよね？{page}この島は　とても寒いので\nカゼを　引かないように\nみなさんにも　おつたえください",
-  "en": "",
+  "en": "Is something the matter? You do seem to be ever so busy...{page}...You are surveying this island? My, that must be terribly hard work...{page}And everyone on that big ship you came with is a fellow surveyor too, I take it?{page}It is so very cold on this island, so do please tell them all to take care not to catch a chill.",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 2"
@@ -281,14 +281,14 @@
  {
   "id": "2AA7",
   "jp": "クセロン島調査！",
-  "en": "",
+  "en": "Xeron Island survey!",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "2AA8",
   "jp": "クセロンというのは　実に\nキョウミ深い場所じゃの{page}島の様子も　出てくるモンスターも\n今までとは　まるでちがっておるしな\nいやあ　素晴らしい…！{page}あの　くずれかけた遺跡が\nアメイジアの首都だったというのは\n本当なのか？{page}なんで　ボロボロなんじゃ？\n大発条は　どうなっておる？\nそのときの住人は…？{page}ゼヒとも　くわしい調査を\nしたいところなのだが　いかんせん\nヒトと　時間と　ちしきが足りん{page}ああ　カネもじゃな…{page}……なに　先住民の探検家がいる？\nおまけに　手助けをもとめているじゃと！？{page}それは　わるくないのう{page}{FA80}　その人物に\nできるだけ　協力してみてくれんか{page}キミは　手をかし　力をかしつつ\nその人物から　アメイジア文明について\nできるだけ多くの情報を手に入れるんじゃ{page}これは　わしらにとっても\nその探検家にとっても　おたがい\n思いがけない幸運なのではないかな？",
-  "en": "",
+  "en": "Xeron is a truly fascinating place, I must say.{page}The look of the island, the monsters that turn up, it's all completely different from anything we've seen so far. Oh, it's marvelous...!{page}Is it really true that those crumbling ruins were once the capital of Amazia?{page}Why is it all in pieces? What's become of the Great Clockwork? And the people who lived there...?{page}I'm itching to survey it all in detail, but alas, we haven't the people, the time or the knowledge.{page}Oh, and no money either...{page}...What's that? There's a native explorer there? And looking for a helping hand, to boot!?{page}I say, that's not half bad.{page}{FA80}, do try to work with this person as best you can, won't you?{page}Lend a hand, lend your strength, and while you're at it, learn as much as you possibly can about the Amazian civilization.{page}Why, this could be an unexpected stroke of luck, both for us and for that explorer, eh?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -296,14 +296,14 @@
  {
   "id": "2AAB",
   "jp": "ヘーシュコン島調査！",
-  "en": "",
+  "en": "Hesychon Island survey!",
   "box": "SELECT",
   "note": "step 4, choice when talking to フラダル卿"
  },
  {
   "id": "2AAC",
   "jp": "……話を聞くと\nいままでと　ちがった意味で\nなかなか　タイヘンそうな島じゃの{page}しかし　キミならファフネ人の\n冷たくカタくコリかたまった心も\nときほぐすことができるだろう…！{page}…いや　自分でいっておいて\nあまりの心の　こもってなさに\nビックリしとるが　それはともかく…{page}かれらが　アメイジアでも　さいこうの\n頭と体力とギジュツとレキシ記録を\n持っていることは　まちがいない{page}つまり　アメイジアの調査研究をする上で\nさけては通れん相手のようじゃな\nどうやってでも　オトすしかないわい{page}ああいう　ツンケンしたヤツらほど\nなかよくなれば　親切だったりするんじゃ\nこうなったら気合入れて…{page}……がんばってくれ！",
-  "en": "",
+  "en": "...From what I hear, this island is going to be rather hard going, in quite a different way from the others.{page}But if anyone can melt the cold, hard, frozen hearts of the Fafne, it's you...!{page}...Good gracious, I said that myself, and I'm shocked at how little I meant it. But never mind that...{page}There's no doubt that they have the finest brains, brawn, technology and historical records in all of Amazia.{page}In other words, there's no getting around them if we're to study Amazia. We'll just have to win them over, whatever it takes!{page}It's the prickly ones like that who turn out to be kind, once you've made friends with them. So let's roll up our sleeves and...{page}...off you go, and good luck to you!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 4"
@@ -311,14 +311,14 @@
  {
   "id": "2AAE",
   "jp": "エクメーネに入るには",
-  "en": "",
+  "en": "Getting into Ecumene",
   "box": "SELECT",
   "note": "step 5, choice when talking to フラダル卿"
  },
  {
   "id": "2AAF",
   "jp": "…使えん物を　つかまされた？\nあの　エフィメラとかいうバアさんにか{page}ではエクメーネに入る方法は…？{page}…なるほど　さらに取り引きを\n持ちかけてくるとはな{page}…食えんババアじゃ{page}うっかり気をゆるしたのが\nマチガイだったというワケか{page}今さら　そんなこといっても\nどうしようもないがの{page}なんかに　にとるんで\nず～っと引っかかっとったんだが\n今　ようやくわかったわい{page}あいつ　レイオン島に上陸してすぐ\nユダンして　さんざんな目にあわされた\nソウゲンネズミにソックリなんじゃ！{page}ケツでもケリ上げてやれば\n骨クズくらいは落としたかもしれんぞ{page}まあ　それはともかく…\n他に手がないんでは　その取り引きに\n乗るしかないかもしれんの{page}モスマンの村で聞いたんだが…\nステノン島で　あのバアさんより\n顔の広いヤツは　おらんそうじゃ{page}そしてな　あいつには\n手に入れられんモノなどないというのも\nみな　口をそろえて　いっておったぞ？",
-  "en": "",
+  "en": "...You were palmed off with something useless? By that old woman, Effimera, was it?{page}Then how are we to get into Ecumene...?{page}...I see. So now she comes to you with yet another deal...{page}...The crafty old bat!{page}So our mistake was to let our guard down around her, eh?{page}Not that it does us any good to say so now.{page}You know, she reminded me of something, and it's been nagging at me all this time. I've only just put my finger on it!{page}Right after we landed on Leion Island, I got careless, and a certain creature gave me a perfectly awful time... She's the spitting image of that Meadow Rat!{page}If you'd given her a good kick in the backside, she might at least have dropped some Bone Scraps.{page}Well, be that as it may... If there's no other way, we may just have to go along with that deal of hers.{page}I did hear something in the Mothman Village... They say nobody on Stenon Island knows more people than that old woman.{page}And what's more, they all told me, every last one, that there's nothing she can't get her hands on!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 5"
@@ -326,14 +326,14 @@
  {
   "id": "2AB0",
   "jp": "ステノン島ってどう？",
-  "en": "",
+  "en": "How's Stenon Island?",
   "box": "SELECT",
   "note": "step 5, choice when talking to フラダル卿"
  },
  {
   "id": "2AB1",
   "jp": "あのステノンというのは\nエラいゴチャゴチャした島じゃな{page}まるで　自分の部屋におるみたいで\nじつは　けっこう落ち着くわい{page}そんなことより　もんだいは　ここの\nダレに聞けば　エクメーネへの\n行き方がわかるか　ということじゃ{page}かたっパシから聞いて回るというのも\nひとつの手ではあるんだが…{page}なんか　わしがのぞいてみたかぎり\nちょっと気をぬいたら　身ぐるみ\nハガされそうな人間ばかりだったのう…{page}ここは　キミにまかせようではないか{page}わしは　おぼっちゃん育ちなんでな\nこういうところはニガテなんじゃ",
-  "en": "",
+  "en": "That Stenon is one almighty jumble of an island, I must say.{page}It's just like being in my own room. To tell the truth, I feel quite at home there!{page}But never mind that. The question is, whom do we ask to find out how to get to Ecumene?{page}Going around and asking everyone in sight would be one way to do it, but...{page}...from the peek I took, they all looked like the sort who'd have the shirt off your back the moment you dropped your guard...{page}I believe I'll leave this one to you.{page}I had a very sheltered upbringing, you see. I'm no good at all in places like that.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 5"
@@ -341,14 +341,14 @@
  {
   "id": "2D28",
   "jp": "調査ほうこく！",
-  "en": "",
+  "en": "Survey report!",
   "box": "SELECT",
   "note": "step 5, choice when talking to フラダル卿"
  },
  {
   "id": "2D29",
   "jp": "……ふう{page}「アメイジア人」という人間がいて\n「アメイジア」というデカい国が\nあるもんだとばかり思っとったが…{page}ようするに　ここいらの　いろいろ\nバラバラでグシャグシャなのを\nすべて　ひっくるめて……{page}それが「アメイジア」というわけじゃな{page}王国で夢見ておった「楽園」とは\nまったくサッパリちっとも\nにてもにつかん　場所だったが{page}まあ…　これはこれで\nわしは　キライではないの{page}…そうそう\nいぜん　キミにおねがいした\n「調査ほうこく書」のことじゃが…{page}やっぱり　おくらんことにした{page}せっかく落ちついたアメイジアを\nまた　さわがしくすることも\nないじゃろうと思ってな{page}しばらくは　新しいアメイジアを\nしずかに　見守ろうではないか{page}とりあえず　{FA80}…{page}よくやってくれたな！",
-  "en": "",
+  "en": "...Whew.{page}I'd always taken it for granted that there was a people called the \"Amazians\", and a great big country called \"Amazia\"...{page}But when all's said and done, you take all these bits and pieces around here, the whole higgledy-piggledy mess of them, lump them together, and...{page}...THAT is \"Amazia\", isn't it?{page}It's not remotely, not one bit, not in the very least like the \"paradise\" we dreamed of back in the Kingdom...{page}But, well... I must say, I don't dislike it, just the way it is.{page}...Ah, yes, yes. About those survey reports I asked you to help me with a while ago...{page}I've decided not to send them after all.{page}Amazia has settled down at long last. I don't see any need to go stirring it all up again.{page}For now, let's you and I quietly watch over the new Amazia.{page}At any rate, {FA80}...{page}...well done indeed!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 5"

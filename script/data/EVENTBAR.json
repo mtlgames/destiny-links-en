@@ -2,1213 +2,1213 @@
  {
   "id": "002E",
   "jp": "はじめてのクエスト！\n～まずは造船係員と話してみましょう～",
-  "en": "",
+  "en": "Your first quest!\n-Start by talking to the Shipyard Clerk-",
   "box": "EVENTBAR"
  },
  {
   "id": "002F",
   "jp": "～まずは造船係員と話してみましょう～",
-  "en": "",
+  "en": "-Start by talking to the Shipyard Clerk-",
   "box": "EVENTBAR"
  },
  {
   "id": "0030",
   "jp": "船内の造船係員に話しかけて\n船の登録てつづきをすませてください",
-  "en": "",
+  "en": "Talk to the Shipyard Clerk on board and complete the registration of your own ship.",
   "box": "EVENTBAR"
  },
  {
   "id": "0031",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "03F8",
   "jp": "船がかんせいしたよ！\n～港に見に行ってみましょう～",
-  "en": "",
+  "en": "Your ship is finished!\n-Go and see it at the port-",
   "box": "EVENTBAR"
  },
  {
   "id": "03F9",
   "jp": "～港に見に行ってみましょう～",
-  "en": "",
+  "en": "-Go and see it at the port-",
   "box": "EVENTBAR"
  },
  {
   "id": "03FA",
   "jp": "港は\nフラダル船がある　西がわの港と\nあなたの船がある　東がわの港の\n２かしょあるので注意しましょう",
-  "en": "",
+  "en": "Take note that there are two ports: the west port, where Fladal's Ship is, and the east port, where your own ship is.",
   "box": "EVENTBAR"
  },
  {
   "id": "03FB",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "05BC",
   "jp": "調査団の人が待ってるよ！\n～キャンプ地に行ってみましょう～",
-  "en": "",
+  "en": "The Survey Team is waiting for you!\n-Let's go to the campsite-",
   "box": "EVENTBAR"
  },
  {
   "id": "05BD",
   "jp": "～キャンプ地に行ってみましょう～",
-  "en": "",
+  "en": "-Let's go to the campsite-",
   "box": "EVENTBAR"
  },
  {
   "id": "05BE",
   "jp": "アメイジアには　さまざまな人たちが\n調査や研究のためにやってきています\n港の北からキャンプ地に向かってみましょう",
-  "en": "",
+  "en": "All sorts of people have come to Amazia for surveys and research. Head for the campsite from the north side of the port.",
   "box": "EVENTBAR"
  },
  {
   "id": "05BF",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "05C4",
   "jp": "島の人たちとなかよくなろう！\n～いろんな人と話をしてみましょう～",
-  "en": "",
+  "en": "Make friends with the islanders!\n-Try talking to all sorts of people-",
   "box": "EVENTBAR"
  },
  {
   "id": "05C5",
   "jp": "～いろんな人と話をしてみましょう～",
-  "en": "",
+  "en": "-Try talking to all sorts of people-",
   "box": "EVENTBAR"
  },
  {
   "id": "05C6",
   "jp": "島にいる人から　クエストを受けられます\nクエストをどんどんクリアしていくと\n島の人たちと　なかよくなれます\nそれまでは　聞けなかったような\nきちょうな情報も聞けるかもしれません",
-  "en": "",
+  "en": "You can take on quests from people on the island. The more quests you clear, the better friends you'll be with the islanders. They may even share valuable information they wouldn't tell you before.",
   "box": "EVENTBAR"
  },
  {
   "id": "05C7",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "060B",
   "jp": "採掘ポイントを発見！\n～採掘ポイントってなに？～",
-  "en": "",
+  "en": "Dig spot discovered!\n-What's a dig spot?-",
   "box": "EVENTBAR"
  },
  {
   "id": "060C",
   "jp": "～採掘ポイントってなに？～",
-  "en": "",
+  "en": "-What's a dig spot?-",
   "box": "EVENTBAR"
  },
  {
   "id": "060D",
   "jp": "キラキラ光る地面　それが採掘ポイントです\n採掘ポイントで　道具のスコップを使うと\n素材が手に入ります\nまずはスコップを手に入れて\n採掘にチャレンジしてみましょう！",
-  "en": "",
+  "en": "A patch of glittering ground is a dig spot. Use a Shovel there to get materials. First get yourself a Shovel, then try your hand at digging!",
   "box": "EVENTBAR"
  },
  {
   "id": "060E",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "064A",
   "jp": "モンスターとそうぐう！\n～モンスターをたおそう！～",
-  "en": "",
+  "en": "Monster encounter!\n-Defeat the monsters!-",
   "box": "EVENTBAR"
  },
  {
   "id": "064B",
   "jp": "～モンスターをたおそう！～",
-  "en": "",
+  "en": "-Defeat the monsters!-",
   "box": "EVENTBAR"
  },
  {
   "id": "064C",
   "jp": "モンスターをたおすと素材が手に入ります\n手に入れた素材はアイテムのもとになるので\n素材を集めて　船の施設で\n強い武器やアクセサリを作ってみましょう",
-  "en": "",
+  "en": "Defeat monsters to get materials. Items are made from these, so collect them and use the facilities on your ship to make strong weapons and accessories.",
   "box": "EVENTBAR"
  },
  {
   "id": "064D",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "12AF",
   "jp": "フラダル卿にほうこくしましょう！\n～港へはメニューからすぐにもどれます～",
-  "en": "",
+  "en": "Report to Lord Fladal!\n-The Menu takes you straight back to port-",
   "box": "EVENTBAR"
  },
  {
   "id": "12B0",
   "jp": "～港へはメニューからすぐにもどれます～",
-  "en": "",
+  "en": "-The Menu takes you straight back to port-",
   "box": "EVENTBAR"
  },
  {
   "id": "12B1",
   "jp": "とうばつ　おめでとうございます！\nフラダル卿への　ほうこくをおわすれなく！\nもと来た道を　もどることもできますが\nお急ぎでしたら　メニュー画面から\n「港へもどる」をえらんでください",
-  "en": "",
+  "en": "Congratulations on your victory! Don't forget to report to Lord Fladal! You can walk back the way you came, but if you're in a hurry, choose \"Return to Port\" on the Menu screen.",
   "box": "EVENTBAR"
  },
  {
   "id": "12B2",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "12B3",
   "jp": "新しい島に行けるようになりました！\n～「ワールドマップ」を開いてみよう！～",
-  "en": "",
+  "en": "You can now travel to a new island!\n-Try opening the \"World Map\"!-",
   "box": "EVENTBAR"
  },
  {
   "id": "12B4",
   "jp": "～「ワールドマップ」を開いてみよう！～",
-  "en": "",
+  "en": "-Try opening the \"World Map\"!-",
   "box": "EVENTBAR"
  },
  {
   "id": "12B5",
   "jp": "メニュー画面の「ワールドマップ」から\n新しい島に行けるようになりました！\nワールドマップを見られる場所であれば\nどこからでも他の島に　いどうできます",
-  "en": "",
+  "en": "You can now travel to a new island from the \"World Map\" on the Menu screen! You can move to other islands from anywhere the World Map can be opened.",
   "box": "EVENTBAR"
  },
  {
   "id": "12B6",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "12EE",
   "jp": "傭兵アクションが使えるようになりました！\n～ピンチのときはＸボタンでよびだそう～",
-  "en": "",
+  "en": "You can now use mercenary actions!\n-X Button: call a mercenary in a pinch-",
   "box": "EVENTBAR"
  },
  {
   "id": "12EF",
   "jp": "～ピンチのときはＸボタンでよびだそう～",
-  "en": "",
+  "en": "-X Button: call a mercenary in a pinch-",
   "box": "EVENTBAR"
  },
  {
   "id": "12F0",
   "jp": "ダンジョンの中でＸボタンをおすことで\n港にいる傭兵をよびだせるようになりました\n傭兵アクションを使うには　傭兵の強さに\n見合ったお金がひつようですが\nとても強力なサポートをしてくれます",
-  "en": "",
+  "en": "Press the X Button in a dungeon to call in a mercenary who is at the port. A mercenary action costs money to match the mercenary's strength, but the support you get is very powerful.",
   "box": "EVENTBAR"
  },
  {
   "id": "12F1",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "163A",
   "jp": "調査団からのおしらせ\n～バッテリーが少なくなってきています～",
-  "en": "",
+  "en": "A notice from the Survey Team\n-The battery is running low-",
   "box": "EVENTBAR"
  },
  {
   "id": "163B",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR"
  },
  {
   "id": "163C",
   "jp": "バッテリーが　少なくなってきたようです\nそろそろ　「じゅうでん」したほうが\nよいかもしれません",
-  "en": "",
+  "en": "The battery seems to be running low. It may be a good idea to recharge it soon.",
   "box": "EVENTBAR"
  },
  {
   "id": "163D",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "163E",
   "jp": "調査団からのおしらせ\n～しばらくセーブされていません～",
-  "en": "",
+  "en": "A notice from the Survey Team\n-You haven't saved for a while-",
   "box": "EVENTBAR"
  },
  {
   "id": "163F",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR"
  },
  {
   "id": "1640",
   "jp": "長い時間　セーブしていないようです\nセーブは　あなたの大事な記録となります\nこまめにセーブすることを\nおすすめします",
-  "en": "",
+  "en": "It seems you haven't saved for a long time. Your save is a precious record of your journey. We recommend saving often.",
   "box": "EVENTBAR"
  },
  {
   "id": "1641",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "1642",
   "jp": "～レアモンスター情報～\nレイオンの森で\nレアゴノボアを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Leion Forest:\nRareagonoboar spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1643",
   "jp": "レアゴノボアを発見！",
-  "en": "",
+  "en": "Rareagonoboar spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1644",
   "jp": "いた～！！\nレイオンの森で　金色にかがやく\nレアゴノボアを見つけたぜ！\nにげないうちに\nさっさと　しとめちまいな！",
-  "en": "",
+  "en": "There it is!! I've spotted a Rareagonoboar in Leion Forest, shinin' like gold! Hurry up an' bag it before it gets away!",
   "box": "EVENTBAR"
  },
  {
   "id": "1645",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1646",
   "jp": "～レアモンスター情報～\nレイオンの森で\nグランドドラゴンを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Leion Forest:\nGrand Dragon spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1647",
   "jp": "グランドドラゴンを発見！",
-  "en": "",
+  "en": "Grand Dragon spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1648",
   "jp": "ドドドド　ドラゴンだ～！！\nレイオンの森で　ウワサの\nグランドドラゴンを見つけたぜ！\nすげぇ　火をはくから\n気をつけろよ！",
-  "en": "",
+  "en": "D-D-D-D-DRAGON!! I've spotted the Grand Dragon everyone's talkin' about in Leion Forest! It breathes one heck of a fire, so watch yerself!",
   "box": "EVENTBAR"
  },
  {
   "id": "1649",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "164A",
   "jp": "～レアモンスター情報～\nモニモンどうくつで\nトビオトウオを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Monimon Cavern:\nFlying Buzzfish spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "164B",
   "jp": "トビオトウオを発見！",
-  "en": "",
+  "en": "Flying Buzzfish spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "164C",
   "jp": "いたぜ　いたぜ！！\nモニモンどうくつで　ずっと探していた\nトビオトウオを見つけたぜ！\nビリビリ電気攻撃には\n気をつけろよ！",
-  "en": "",
+  "en": "Found it, found it!! I've been after this one forever, an' now I've spotted a Flying Buzzfish in Monimon Cavern! Watch out for its zappin' volt attacks!",
   "box": "EVENTBAR"
  },
  {
   "id": "164D",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "164E",
   "jp": "～レアモンスター情報～\nモニモンどうくつで\nヒートマーマンを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Monimon Cavern:\nHeat Merman spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "164F",
   "jp": "ヒートマーマンを発見！",
-  "en": "",
+  "en": "Heat Merman spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1650",
   "jp": "でた～！！\nモニモンどうくつで　燃えるような\nヒートマーマンを見つけたぜ！\nまわりに　マーマンがいるから\n注意しろ！",
-  "en": "",
+  "en": "It's here!! I've spotted a Heat Merman in Monimon Cavern, lookin' like it's on fire! There's Mermen all around it, so be careful!",
   "box": "EVENTBAR"
  },
  {
   "id": "1651",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1652",
   "jp": "～レアモンスター情報～\nプシュクロン氷穴で\nダイヤサーベルを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Psychron Ice Cave:\nDiamond Saber spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1653",
   "jp": "ダイヤサーベルを発見！",
-  "en": "",
+  "en": "Diamond Saber spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1654",
   "jp": "すげぇの見つけたぜ！！\nプシュクロン氷穴で　クマの親分\nダイヤサーベルを見つけたぜ！\nまわりを　スノーサーベルが守っているから\n注意していけよ！",
-  "en": "",
+  "en": "I've spotted a real whopper!! The Diamond Saber, boss of the bears, in Psychron Ice Cave! It's got Snow Sabers guardin' it, so be careful goin' in!",
   "box": "EVENTBAR"
  },
  {
   "id": "1655",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1656",
   "jp": "～レアモンスター情報～\nプシュクロン氷穴で\nユウレイアゲハを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Psychron Ice Cave:\nGhost Swallowtail spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1657",
   "jp": "ユウレイアゲハを発見！",
-  "en": "",
+  "en": "Ghost Swallowtail spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1658",
   "jp": "ついに発見！！\nプシュクロン氷穴で　ごくさい色の\nユウレイアゲハを見つけたぜ！\nすげぇ　せまいところにいるから\n気をつけろ！",
-  "en": "",
+  "en": "Found at last!! I've spotted a Ghost Swallowtail in Psychron Ice Cave, in every color under the sun! It's holed up somewhere real cramped, so watch out!",
   "box": "EVENTBAR"
  },
  {
   "id": "1659",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "165A",
   "jp": "～レアモンスター情報～\n旧メガニア遺跡で\nマスターガイコツを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn the Old Megania Ruins:\nMaster Skeleton spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "165B",
   "jp": "マスターガイコツを発見！",
-  "en": "",
+  "en": "Master Skeleton spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "165C",
   "jp": "でた～！！\n旧メガニア遺跡で　黄金にかがやく\nマスターガイコツを見つけたぜ！\nきょうれつな　サーベル攻撃に\n気をつけろ！",
-  "en": "",
+  "en": "Whoa, it showed up!! I've spotted a Master Skeleton in the Old Megania Ruins, gleamin' like gold! It's got a fierce saber attack, so watch out!",
   "box": "EVENTBAR"
  },
  {
   "id": "165D",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "165E",
   "jp": "～レアモンスター情報～\n旧メガニア遺跡で\nチャンプガイコツを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn the Old Megania Ruins:\nChamp Skeleton spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "165F",
   "jp": "チャンプガイコツを発見！",
-  "en": "",
+  "en": "Champ Skeleton spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1660",
   "jp": "やったぜ！！\n旧メガニア遺跡で　黒いぼうしをかぶった\nチャンプガイコツを見つけたぜ！\nはなれたところからの攻撃に\n注意しろ！",
-  "en": "",
+  "en": "I did it!! I've spotted a Champ Skeleton in a black hat in the Old Megania Ruins! It attacks from a distance, so be careful!",
   "box": "EVENTBAR"
  },
  {
   "id": "1661",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1662",
   "jp": "～レアモンスター情報～\nヘーシュコンの森で\nキングナガザルを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Hesychon Forest:\nKing Long Monkey spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1663",
   "jp": "キングナガザルを発見！",
-  "en": "",
+  "en": "King Long Monkey spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1664",
   "jp": "マジか！！\nヘーシュコンの森で　サルの王様\nキングナガザルを見つけたぜ！\nまわりにいるゼンブナガザルに\n注意しろ！",
-  "en": "",
+  "en": "No kiddin'!! I've spotted the King Long Monkey, king of the monkeys, in Hesychon Forest! Be careful of the All-Long Monkeys around it!",
   "box": "EVENTBAR"
  },
  {
   "id": "1665",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1666",
   "jp": "～レアモンスター情報～\nヘーシュコンの森で\nアングリーゴリを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Hesychon Forest:\nAngry Gorilla spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1667",
   "jp": "アングリーゴリを発見！",
-  "en": "",
+  "en": "Angry Gorilla spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1668",
   "jp": "うぉ～！！\nヘーシュコンの森で　ゴリラの王様\nアングリーゴリを見つけたぜ！\nまわりをジャングルゴリが守っているから\n気をつけろ！",
-  "en": "",
+  "en": "Whoooa!! I've spotted the Angry Gorilla, king of the gorillas, in Hesychon Forest! It's got Jungle Gorillas guardin' it, so watch out!",
   "box": "EVENTBAR"
  },
  {
   "id": "1669",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "166A",
   "jp": "～レアモンスター情報～\nステノン荒野で\nボルガノアゲハを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn the Stenon Wilds:\nVolcano Swallowtail spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "166B",
   "jp": "ボルガノアゲハを発見！",
-  "en": "",
+  "en": "Volcano Swallowtail spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "166C",
   "jp": "ぬぉぉぉぉ！！\nステノン荒野で　チョウの王様\nボルガノアゲハを見つけたぜ！\nまわりにモンスターが　たくさんいるぜ\n気をつけてな！",
-  "en": "",
+  "en": "Wh-wh-whoooa!! I've spotted the Volcano Swallowtail, king of the butterflies, in the Stenon Wilds! There's a whole lotta monsters around it. Take care, pal!",
   "box": "EVENTBAR"
  },
  {
   "id": "166D",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "166E",
   "jp": "～レアモンスター情報～\nステノン荒野で\nゴクラクバードを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn the Stenon Wilds:\nParadise Bird spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "166F",
   "jp": "ゴクラクバードを発見！",
-  "en": "",
+  "en": "Paradise Bird spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1670",
   "jp": "見つけたぜ！！\nステノン荒野で　赤いトサカの\nゴクラクバードを見つけたぜ！\nまわりに　ロックバードがいるから\n気をつけろ！",
-  "en": "",
+  "en": "Got one!! I've spotted a Paradise Bird with a red crest in the Stenon Wilds! There's Rockbirds around it, so watch out!",
   "box": "EVENTBAR"
  },
  {
   "id": "1671",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1672",
   "jp": "～レアモンスター情報～\nエクメーネで\nガーデンガードを発見！",
-  "en": "",
+  "en": "-Rare Monster News-\nIn Ecumene:\nGarden Guard spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1673",
   "jp": "ガーデンガードを発見！",
-  "en": "",
+  "en": "Garden Guard spotted!",
   "box": "EVENTBAR"
  },
  {
   "id": "1674",
   "jp": "なんだこいつは！！\nエクメーネで　ナゾのモンスター\nガーデンガードを見つけたぜ！\nまわりに　ジホウにんぎょうがいるから\n気をつけろよ！",
-  "en": "",
+  "en": "What the heck IS this thing!? I've spotted a mystery monster in Ecumene, the Garden Guard! There's Chime Dolls around it, so watch yerself!",
   "box": "EVENTBAR"
  },
  {
   "id": "1675",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1676",
   "jp": "～レアモンスター情報～\nレアゴノボアの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Rareagonoboar...",
   "box": "EVENTBAR"
  },
  {
   "id": "1677",
   "jp": "レアゴノボアの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Rareagonoboar...",
   "box": "EVENTBAR"
  },
  {
   "id": "1678",
   "jp": "レアゴノボアの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Rareagonoboar's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "1679",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "167A",
   "jp": "～レアモンスター情報～\nグランドドラゴンの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Grand Dragon...",
   "box": "EVENTBAR"
  },
  {
   "id": "167B",
   "jp": "グランドドラゴンの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Grand Dragon...",
   "box": "EVENTBAR"
  },
  {
   "id": "167C",
   "jp": "グランドドラゴンの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Grand Dragon's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "167D",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "167E",
   "jp": "～レアモンスター情報～\nトビオトウオの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Flying Buzzfish...",
   "box": "EVENTBAR"
  },
  {
   "id": "167F",
   "jp": "トビオトウオの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Flying Buzzfish...",
   "box": "EVENTBAR"
  },
  {
   "id": "1680",
   "jp": "トビオトウオの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Flying Buzzfish's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "1681",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1682",
   "jp": "～レアモンスター情報～\nヒートマーマンの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Heat Merman...",
   "box": "EVENTBAR"
  },
  {
   "id": "1683",
   "jp": "ヒートマーマンの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Heat Merman...",
   "box": "EVENTBAR"
  },
  {
   "id": "1684",
   "jp": "ヒートマーマンの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Heat Merman's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "1685",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1686",
   "jp": "～レアモンスター情報～\nダイヤサーベルの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Diamond Saber...",
   "box": "EVENTBAR"
  },
  {
   "id": "1687",
   "jp": "ダイヤサーベルの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Diamond Saber...",
   "box": "EVENTBAR"
  },
  {
   "id": "1688",
   "jp": "ダイヤサーベルの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Diamond Saber's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "1689",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "168A",
   "jp": "～レアモンスター情報～\nユウレイアゲハの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Ghost Swallowtail...",
   "box": "EVENTBAR"
  },
  {
   "id": "168B",
   "jp": "ユウレイアゲハの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Ghost Swallowtail...",
   "box": "EVENTBAR"
  },
  {
   "id": "168C",
   "jp": "ユウレイアゲハの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Ghost Swallowtail's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "168D",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "168E",
   "jp": "～レアモンスター情報～\nマスターガイコツの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Master Skeleton...",
   "box": "EVENTBAR"
  },
  {
   "id": "168F",
   "jp": "マスターガイコツの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Master Skeleton...",
   "box": "EVENTBAR"
  },
  {
   "id": "1690",
   "jp": "マスターガイコツの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Master Skeleton's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "1691",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1692",
   "jp": "～レアモンスター情報～\nチャンプガイコツの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Champ Skeleton...",
   "box": "EVENTBAR"
  },
  {
   "id": "1693",
   "jp": "チャンプガイコツの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Champ Skeleton...",
   "box": "EVENTBAR"
  },
  {
   "id": "1694",
   "jp": "チャンプガイコツの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Champ Skeleton's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "1695",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1696",
   "jp": "～レアモンスター情報～\nキングナガザルの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the King Long Monkey...",
   "box": "EVENTBAR"
  },
  {
   "id": "1697",
   "jp": "キングナガザルの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the King Long Monkey...",
   "box": "EVENTBAR"
  },
  {
   "id": "1698",
   "jp": "キングナガザルの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The King Long Monkey's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "1699",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "169A",
   "jp": "～レアモンスター情報～\nアングリーゴリの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Angry Gorilla...",
   "box": "EVENTBAR"
  },
  {
   "id": "169B",
   "jp": "アングリーゴリの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Angry Gorilla...",
   "box": "EVENTBAR"
  },
  {
   "id": "169C",
   "jp": "アングリーゴリの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Angry Gorilla's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "169D",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "169E",
   "jp": "～レアモンスター情報～\nボルガノアゲハの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Volcano Swallowtail...",
   "box": "EVENTBAR"
  },
  {
   "id": "169F",
   "jp": "ボルガノアゲハの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Volcano Swallowtail...",
   "box": "EVENTBAR"
  },
  {
   "id": "16A0",
   "jp": "ボルガノアゲハの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Volcano Swallowtail's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "16A1",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "16A2",
   "jp": "～レアモンスター情報～\nゴクラクバードの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Paradise Bird...",
   "box": "EVENTBAR"
  },
  {
   "id": "16A3",
   "jp": "ゴクラクバードの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Paradise Bird...",
   "box": "EVENTBAR"
  },
  {
   "id": "16A4",
   "jp": "ゴクラクバードの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Paradise Bird's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "16A5",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "16A6",
   "jp": "～レアモンスター情報～\nガーデンガードの気配が消えた…",
-  "en": "",
+  "en": "-Rare Monster News-\nNo more sign of the Garden Guard...",
   "box": "EVENTBAR"
  },
  {
   "id": "16A7",
   "jp": "ガーデンガードの気配が消えた…",
-  "en": "",
+  "en": "No more sign of the Garden Guard...",
   "box": "EVENTBAR"
  },
  {
   "id": "16A8",
   "jp": "ガーデンガードの気配が\nすっかり消えちまった…\nまた　調査するんなら\n情報屋まできてくれ！",
-  "en": "",
+  "en": "The Garden Guard's up an' vanished without a trace... If ya want me to search again, come on by the Info Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "16A9",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "16AA",
   "jp": "～レアモンスター情報～\n調査しっぱい…",
-  "en": "",
+  "en": "-Rare Monster News-\nSearch failed...",
   "box": "EVENTBAR"
  },
  {
   "id": "16AB",
   "jp": "調査しっぱい…",
-  "en": "",
+  "en": "Search failed...",
   "box": "EVENTBAR"
  },
  {
   "id": "16AC",
   "jp": "う～ん　ざんねんだが\n今回の調査では　何も発見できなかった…\nまぁ　たまには　こういうこともあるさ！\nこれにこりず　また調査いらいしてくれ！",
-  "en": "",
+  "en": "Hmm, sorry to say it, but I didn't find a thing this time... Ah well, it happens now an' then! Don't let it put ya off, an' ask me for another search!",
   "box": "EVENTBAR"
  },
  {
   "id": "16AD",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "1A36",
   "jp": "～探検記録をたっせいしました！～\n「{FA99}」",
-  "en": "",
+  "en": "-Exploration record achieved!-\n\"{FA99}\"",
   "box": "EVENTBAR"
  },
  {
   "id": "2125",
   "jp": "本国からの定期船が入港しました！\n～港へ行ってみましょう～",
-  "en": "",
+  "en": "A regular ship from back home is in!\n-Let's go to the port-",
   "box": "EVENTBAR"
  },
  {
   "id": "2A94",
   "jp": "～レアモンスター情報～\n調査しゅうりょう",
-  "en": "",
+  "en": "-Rare Monster News-\nSearch finished",
   "box": "EVENTBAR"
  },
  {
   "id": "2A95",
   "jp": "調査しゅうりょう",
-  "en": "",
+  "en": "Search finished",
   "box": "EVENTBAR"
  },
  {
   "id": "2A96",
   "jp": "これで今回の調査は　しゅうりょうだ\nまた　調査いらいしたければ\nいつでも　店に顔をだしてくれ\n待ってるぜ！",
-  "en": "",
+  "en": "That's it for this search. If ya want another one, show yer face at the shop anytime. I'll be waitin'!",
   "box": "EVENTBAR"
  },
  {
   "id": "2A97",
   "jp": "情報屋より",
-  "en": "",
+  "en": "The Info Shop",
   "box": "EVENTBAR"
  },
  {
   "id": "2AF0",
   "jp": "フラダル卿からのきんきゅうれんらく\n～新たなる探検の始まり～",
-  "en": "",
+  "en": "Urgent message from Lord Fladal\n-A new expedition begins-",
   "box": "EVENTBAR"
  },
  {
   "id": "2AF1",
   "jp": "～新たなる探検の始まり～",
-  "en": "",
+  "en": "-A new expedition begins-",
   "box": "EVENTBAR"
  },
  {
   "id": "2AF2",
   "jp": "エクメーネでキミも聞いたとは思うが\nプランタの長老から　アィディオンまで\n来てくれといわれておるんじゃ\nそのことについて　くわしい話をしたいので\nいちど　ワシのところまで来てくれんか？",
-  "en": "",
+  "en": "I believe you heard it yourself in Ecumene, eh? The Elder of the Planta has asked us to come to Aidion. I say, I should like to discuss it in detail, so do come and see me, won't you?",
   "box": "EVENTBAR"
  },
  {
   "id": "2AF3",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "2BB9",
   "jp": "～宝クジ屋～\n宝クジのちゅうせんがはじまるよ！",
-  "en": "",
+  "en": "-Lottery Shop-\nThe lottery draw is about to begin!",
   "box": "EVENTBAR"
  },
  {
   "id": "2C4B",
   "jp": "～チャレンジ屋～\nチャレンジ　スタート！",
-  "en": "",
+  "en": "-Challenge Shop-\nChallenge start!",
   "box": "EVENTBAR"
  },
  {
   "id": "2C4F",
   "jp": "～チャレンジ屋～\nせいげん時間　のこり半分！\nほうしゅう　ランクダウン",
-  "en": "",
+  "en": "-Challenge Shop-\nHalf the time limit left!\nReward rank lowered",
   "box": "EVENTBAR"
  },
  {
   "id": "2C53",
   "jp": "～チャレンジ屋～\nせいげん時間　あとわずか！！\nほうしゅう　さらに　ランクダウン",
-  "en": "",
+  "en": "-Challenge Shop-\nTime is almost up!!\nReward rank lowered again",
   "box": "EVENTBAR"
  },
  {
   "id": "2C57",
   "jp": "～チャレンジ屋～\nせいげん時間が　すぎました\nチャレンジしっぱいです…",
-  "en": "",
+  "en": "-Challenge Shop-\nTime's up.\nChallenge failed...",
   "box": "EVENTBAR"
  },
  {
   "id": "2C5B",
   "jp": "～チャレンジ屋～\nチャレンジクリア！！\nチャレンジ屋で　ほうしゅうがもらえます！",
-  "en": "",
+  "en": "-Challenge Shop-\nChallenge clear!!\nGet your reward at the Challenge Shop!",
   "box": "EVENTBAR"
  },
  {
   "id": "2C74",
   "jp": "～チャレンジ屋～\nモードが切りかわったため　ちょうせん中の\nチャレンジは　キャンセルされました",
-  "en": "",
+  "en": "-Challenge Shop-\nThe mode has changed, so your current challenge was canceled.",
   "box": "EVENTBAR"
  },
  {
   "id": "2C78",
   "jp": "～チャレンジ屋～\nチャレンジが　キャンセルされました",
-  "en": "",
+  "en": "-Challenge Shop-\nThe challenge was canceled.",
   "box": "EVENTBAR"
  },
  {
   "id": "2CC4",
   "jp": "道にまよったらマップを確認しよう！\n～セレクトボタンで　かくだいもできる！～",
-  "en": "",
+  "en": "If you get lost, check the map!\n-SELECT makes it bigger, too!-",
   "box": "EVENTBAR"
  },
  {
   "id": "2CC5",
   "jp": "～セレクトボタンで　かくだいもできる！～",
-  "en": "",
+  "en": "-SELECT makes it bigger, too!-",
   "box": "EVENTBAR"
  },
  {
   "id": "2CC6",
   "jp": "下画面の全体マップは　セレクトボタンで\nかくだいして見ることもできます\nもういちど　セレクトボタンをおすと\n全体マップにもどります",
-  "en": "",
+  "en": "Press SELECT to enlarge the full map on the lower screen. Press SELECT again to go back to the full map.",
   "box": "EVENTBAR"
  },
  {
   "id": "2CC7",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "2D1E",
   "jp": "状態異常には注意しましょう！\n～状態異常になると　どうなっちゃうの？～",
-  "en": "",
+  "en": "Watch out for status ailments!\n-What happens when you get one?-",
   "box": "EVENTBAR"
  },
  {
   "id": "2D1F",
   "jp": "～状態異常になると　どうなっちゃうの？～",
-  "en": "",
+  "en": "-What happens when you get one?-",
   "box": "EVENTBAR"
  },
  {
   "id": "2D20",
   "jp": "ヤケド：なおるまでダメージを受けつづける\nネムリ：なおるまで動けなくなってしまう\nトウケツ：なおるまで動けなくなってしまう\nシビレ：攻撃を受けた時のダメージがふえる\n状態異常には　十分気をつけましょう",
-  "en": "",
+  "en": "Burn: you keep taking damage until healed\nSleep: you can't move until healed\nFreeze: you can't move until healed\nShock: attacks deal more damage to you\nBe very careful of status ailments.",
   "box": "EVENTBAR"
  },
  {
   "id": "2D21",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  },
  {
   "id": "2D2A",
   "jp": "～つうしん所からのおしらせ～\nつうしんするとフレンドがやってくる！",
-  "en": "",
+  "en": "-News from the Wireless Station-\nConnect and your friends will come by!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D2B",
   "jp": "つうしんするとフレンドがやってくる！",
-  "en": "",
+  "en": "Connect and your friends will come by!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D2C",
   "jp": "フレンドと　つうしんすると\nフレンドが船に乗って　港にやってきます！\nフレンドの船の施設も自由に使うことが\nできますので　探検が楽になりますよ",
-  "en": "",
+  "en": "When you connect with a friend, they'll sail into port on their own ship! You're free to use the facilities on their ship too, so exploring gets easier.",
   "box": "EVENTBAR"
  },
  {
   "id": "2D2D",
   "jp": "つうしん係員より",
-  "en": "",
+  "en": "Wireless Clerk",
   "box": "EVENTBAR"
  },
  {
   "id": "2D2E",
   "jp": "～つうしん所からのおしらせ～\nつうしんするとお金がもらえる！",
-  "en": "",
+  "en": "-News from the Wireless Station-\nConnect and earn money!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D2F",
   "jp": "つうしんするとお金がもらえる！",
-  "en": "",
+  "en": "Connect and earn money!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D30",
   "jp": "フレンドと　つうしんすると\nフレンドが　あなたの施設をりようしたり\nあなたを傭兵アクションでよびだした時の\n売りあげの一部を　もらうことができます",
-  "en": "",
+  "en": "When you connect with a friend, you get a share of the takings whenever they use your facilities or call you in with a mercenary action.",
   "box": "EVENTBAR"
  },
  {
   "id": "2D31",
   "jp": "つうしん係員より",
-  "en": "",
+  "en": "Wireless Clerk",
   "box": "EVENTBAR"
  },
  {
   "id": "2D32",
   "jp": "～つうしん所からのおしらせ～\nフレンドにメッセージがおくれる！",
-  "en": "",
+  "en": "-News from the Wireless Station-\nYou can send messages to friends!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D33",
   "jp": "フレンドにメッセージがおくれる！",
-  "en": "",
+  "en": "You can send messages to friends!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D34",
   "jp": "フレンドと　つうしんすると\nあなたが登録したメッセージを\nフレンドにおくることができます！\nメッセージ登録係員に　話しかけて\nお気軽に　おためしください",
-  "en": "",
+  "en": "When you connect with a friend, you can send them a message you've registered! Talk to the Message Clerk and feel free to give it a try.",
   "box": "EVENTBAR"
  },
  {
   "id": "2D35",
   "jp": "つうしん係員より",
-  "en": "",
+  "en": "Wireless Clerk",
   "box": "EVENTBAR"
  },
  {
   "id": "2D36",
   "jp": "～つうしん所からのおしらせ～\nフレンドと探検記録をくらべてみよう！",
-  "en": "",
+  "en": "-News from the Wireless Station-\nCompare exploration records with friends!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D37",
   "jp": "フレンドと探検記録をくらべてみよう！",
-  "en": "",
+  "en": "Compare exploration records with friends!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D38",
   "jp": "フレンドと　つうしんすると\nメニューの「探検記録」で\nフレンドの探検記録も見ることができます！\nどちらが　早く記録をたっせいしたかを\nみくらべると　楽しいものですよ",
-  "en": "",
+  "en": "When you connect with a friend, you can see their exploration record too, under \"Exploration Record\" on the Menu! It's fun to compare who reached each record first.",
   "box": "EVENTBAR"
  },
  {
   "id": "2D39",
   "jp": "つうしん係員より",
-  "en": "",
+  "en": "Wireless Clerk",
   "box": "EVENTBAR"
  },
  {
   "id": "2D3A",
   "jp": "～つうしん所からのおしらせ～\nピンチのときにフレンドをよびだせる！",
-  "en": "",
+  "en": "-News from the Wireless Station-\nCall in your friends in a pinch!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D3B",
   "jp": "ピンチのときにフレンドをよびだせる！",
-  "en": "",
+  "en": "Call in your friends in a pinch!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D3C",
   "jp": "フレンドと　つうしんすると\n港にフレンドが　やってきてくれます\nフレンドは　ダンジョン中にＸボタンで\n傭兵としてよびだせるので\nピンチになったら　フレンドをよびましょう",
-  "en": "",
+  "en": "When you connect with a friend, they'll come to your port. In a dungeon, press the X Button to call them in as a mercenary. If you're in a pinch, call a friend!",
   "box": "EVENTBAR"
  },
  {
   "id": "2D3D",
   "jp": "つうしん係員より",
-  "en": "",
+  "en": "Wireless Clerk",
   "box": "EVENTBAR"
  },
  {
   "id": "2DAA",
   "jp": "まよったときはクエストリストを見よう！\n～会話のないようまで　読みかえせる！～",
-  "en": "",
+  "en": "When you're lost, check the quest list!\n-You can even reread conversations!-",
   "box": "EVENTBAR"
  },
  {
   "id": "2DAB",
   "jp": "～会話のないようまで　読みかえせる！～",
-  "en": "",
+  "en": "-You can even reread conversations!-",
   "box": "EVENTBAR"
  },
  {
   "id": "2DAC",
   "jp": "メニュー画面の中にある「クエスト」では\nクエストの情報を　確認することができます\nクエストのないようをわすれてしまった時や\nひつような素材の数を確認する時に\nとてもべんりなので　ごりようください",
-  "en": "",
+  "en": "Under \"Quests\" on the Menu screen, you can check information on your quests. It's very handy when you forget what a quest was about or want to check how many materials you need, so do make use of it.",
   "box": "EVENTBAR"
  },
  {
   "id": "2DAD",
   "jp": "アメイジア調査団より",
-  "en": "",
+  "en": "Amazia Survey Team",
   "box": "EVENTBAR"
  }
 ]

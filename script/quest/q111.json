@@ -2,77 +2,77 @@
  {
   "id": "19E6",
   "jp": "クエストが追加されました！\n「マルテンの悪夢」",
-  "en": "",
+  "en": "New quest added!\n\"Marten's Nightmare\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19E7",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19E8",
   "jp": "マルテンのご両親によると\nあの子は夜になるたびに　ひどく\nウナされているようなんです\nすみませんが　いちど　本人から\nワケを聞いてみてもらえませんか？",
-  "en": "",
+  "en": "Marten's parents tell me that he moans terribly in his sleep, night after night. I'm sorry to trouble you, but could you ask him what's the matter?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19E9",
   "jp": "アメイジア調査団　パーリエより",
-  "en": "",
+  "en": "From Pearlie, Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19EA",
   "jp": "クエストクリア！\n「マルテンの悪夢」\nほうしゅう：１５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Marten's Nightmare\"\nReward: 150 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA6",
   "jp": "マルテンの悪夢",
-  "en": "",
+  "en": "Marten's Nightmare",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2298",
   "jp": "マルテンになやみを聞く",
-  "en": "",
+  "en": "Ask Marten what is troubling him",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2299",
   "jp": "パーリエ先生にほうこくする",
-  "en": "",
+  "en": "Report to Pearlie-sensei",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "229A",
   "jp": "ルチルに相談する",
-  "en": "",
+  "en": "Ask Rutile for advice",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "229B",
   "jp": "マルテンの悪夢",
-  "en": "",
+  "en": "Marten's Nightmare",
   "box": "SELECT",
   "note": "step 0, choice when talking to パーリエ先生"
  },
  {
   "id": "229C",
   "jp": "マルテンのご両親に聞いたんですが…\nあの子　さいきん夜になるたびに\nひどくウナされているようなんです{page}すみませんが　いちど　本人から\nワケを聞いてみてもらえませんか？",
-  "en": "",
+  "en": "I heard this from Marten's parents... It seems that lately, he moans terribly in his sleep, night after night.{page}I'm sorry to trouble you, but could you ask him what's the matter?",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "229D",
   "jp": "なにかなやみでも？",
-  "en": "",
+  "en": "Something wrong?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこマルテン"
  },
  {
   "id": "229E",
   "jp": "ええとね…　いっても　わらわない？\nまいばん同じ　コワい夢を見るんだ{page}それが…　ベッドのまわりに\nオバケが　せまって来るって夢なんだよ{page}アセだくで　目がさめるんだけど\n起きてからも　しばらく　まわりに\nなにかがいる気がして…{page}…朝まで　ずっと　ねむれないんだ",
-  "en": "",
+  "en": "Um, well... Promise you won't laugh? I have the same scary dream every single night.{page}It's... It's a dream where ghosts come creeping up all around my bed.{page}I wake up all sweaty, and even after I'm awake, for a while it feels like something's still there...{page}...And then I can't sleep at all, not till morning.",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "229F",
   "jp": "オバケの夢だそうです",
-  "en": "",
+  "en": "He dreams of ghosts",
   "box": "SELECT",
   "note": "step 2, choice when talking to パーリエ先生"
  },
  {
   "id": "22A0",
   "jp": "オバケ…　ですか？{page}わたしは　なんというか　こう…\nもう少しゲンジツてきな話かと思ってました{page}でも　そんな夢を見るのは　ストレスや\nふあんが　あるからなんでしょうね{page}こまりましたねえ　オバケの話をされても\nたいしょの　しようがないですし…{page}では　ルチルさんに　なにか\nいい考えはないか聞いてもらえます？",
-  "en": "",
+  "en": "Of... ghosts?{page}My, my. How shall I put this... I was expecting something a little more down-to-earth.{page}Still, I suppose he has dreams like that because he's under stress, or anxious about something.{page}Oh dear, what shall we do? When it comes to ghosts, there isn't any treatment I can give him...{page}Well then, could you ask Rutile-san if she has any good ideas?",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 2"
@@ -110,21 +110,21 @@
  {
   "id": "22A1",
   "jp": "「クモバチの糸」を２コ\nルチルにとどける",
-  "en": "",
+  "en": "Bring Rutile 2 strands of Spider Wasp Silk",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "22A2",
   "jp": "オバケとマルテン",
-  "en": "",
+  "en": "Marten and the ghosts",
   "box": "SELECT",
   "note": "step 3, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "22A3",
   "jp": "へえ…\nマルテンが　オバケの夢をね…{page}だったら　いい方法があるわ\n王国に　古くからつたわる\nおまじないなんだけどね{page}「タカアシクモバチ」を　たおして\n「クモバチの糸」を２コ持ってきてくれる？{page}なるべく早めに持ってきてほしいから\nいい情報を教えてあげるわ{page}{FA80}は\nモンスターの「弱点」については\nもうしっているかしら？{page}その　モンスターの「弱点」をつけば\n素材を　多く落とすようになるから\n一気に探検が楽になるわよ{page}さっき　おねがいしたタカアシクモバチの\n「弱点」は「突属性」だから…{page}装備する武器としては\n「スピアガン」がオススメね{page}この武器についているスキルは\nふたつとも「突属性」の攻撃よ{page}どのスキルが　どの属性の攻撃かは\nそうこの中の武器を見れば　確認できるわよ\n「スキルを見る」ってところね{page}それじゃー「クモバチの糸」を２コ\n早めに　おねがいね？",
-  "en": "",
+  "en": "Huh... So Marten's having dreams about ghosts...{page}In that case, I know just the thing! It's an old charm that's been handed down in the Kingdom for ages.{page}Could you beat some Longleg Spider Wasps and bring me 2 strands of Spider Wasp Silk?{page}I'd like them as soon as you can manage, so let me give you a good tip.{page}{FA80}, do you already know about monsters' weaknesses?{page}If you hit a monster where it's weak, it drops more materials, so exploring gets easier in no time!{page}The Longleg Spider Wasp I just asked you about is weak to Pierce attacks, so...{page}For a weapon, I'd recommend equipping the Spear Gun.{page}Both of the skills on that weapon are Pierce attacks.{page}To check which skill has which attribute, just look at the weapon in your storage. It's under \"View Skills\".{page}Okay, that's 2 strands of Spider Wasp Silk, quick as you can, all right?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 3"
@@ -132,21 +132,21 @@
  {
   "id": "22A4",
   "jp": "パーリエ先生にほうこくする",
-  "en": "",
+  "en": "Report to Pearlie-sensei",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "22A5",
   "jp": "クモバチの糸を入手",
-  "en": "",
+  "en": "Got Spider Wasp Silk",
   "box": "SELECT",
   "note": "step 4, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "22A6",
   "jp": "ありがとう　{FA80}\nあとは　わたしに　まかせといて{page}パーリエ先生に　もうだいじょうぶって\nほうこくしといていいわよ？",
-  "en": "",
+  "en": "Thanks, {FA80}! Just leave the rest to me.{page}You can go tell Pearlie-sensei that everything's fine now, okay?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 4"
@@ -154,14 +154,14 @@
  {
   "id": "22AC",
   "jp": "ウナされてる？",
-  "en": "",
+  "en": "Moaning in his sleep?",
   "box": "SELECT",
   "note": "step 1, choice when talking to パーリエ先生"
  },
  {
   "id": "22AD",
   "jp": "もしかしたら　ここでのくらしが\nストレスになっているのかもしれません{page}だとしたら早めに手を打たないと{page}わたしよりも　{FA80}さんの方が\nマルテンも　話しやすいと思うんです\n…おねがいできますか？",
-  "en": "",
+  "en": "It may be that life here is putting him under stress.{page}If so, we ought to do something about it soon.{page}I think Marten would find it easier to talk to you than to me, {FA80}-san. ...Could I ask you to do that?",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 1"
@@ -169,14 +169,14 @@
  {
   "id": "22AE",
   "jp": "……オバケ？",
-  "en": "",
+  "en": "...Ghosts?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこマルテン"
  },
  {
   "id": "22AF",
   "jp": "そんなモノいないのは　わかってるよ\nコドモっぽい夢だってこともね{page}だから　だれにもいえなくて\nこまってたんだ{page}でも　オバケがいないとしても\nそんな夢を見るのには\nなんか理由があるハズでしょ？{page}ぼく　どうしたらいいのかな…",
-  "en": "",
+  "en": "I know there's no such thing. And I know it's a babyish dream, too.{page}That's why I couldn't tell anybody. I didn't know what to do.{page}But even if ghosts aren't real, there's gotta be some reason I'm having dreams like that, right?{page}Um... what should I do...?",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 2"
@@ -184,21 +184,21 @@
  {
   "id": "22B0",
   "jp": "マルテンの悪夢をカイケツした",
-  "en": "",
+  "en": "Put an end to Marten's nightmare",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "22B1",
   "jp": "ぶじカイケツした",
-  "en": "",
+  "en": "All taken care of",
   "box": "SELECT",
   "note": "step 5, choice when talking to パーリエ先生"
  },
  {
   "id": "22B2",
   "jp": "ありがとうございます\nルチルさんが　いい方法を\n考えてくれたんですね？{page}マクラに名前をぬいつける？\nあら　それは　王国につたわる\n古いおまじないです{page}ルチルさんは　どなたから\n聞いたんでしょうか　うふふふ…♪{page}あの人も　マルテンみたいに\nナイーブだったころがあったんですけど\nそうやってカイケツしたんですね",
-  "en": "",
+  "en": "Thank you so much. So Rutile-san came up with a good idea, did she?{page}Sewing his name into his pillow? My, that's an old charm that's been handed down in the Kingdom.{page}Now, who could Rutile-san have heard it from, I wonder? Hee hee hee...♪{page}She was once as sensitive as Marten is, you know. So that's how she solved it.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 5"
@@ -206,14 +206,14 @@
  {
   "id": "22B5",
   "jp": "なんでルチル…？",
-  "en": "",
+  "en": "Why Rutile...?",
   "box": "SELECT",
   "note": "step 3, choice when talking to パーリエ先生"
  },
  {
   "id": "22B6",
   "jp": "ナイショです♪{page}でも　きっと　どうにかしてくれますよ",
-  "en": "",
+  "en": "That's a secret!♪{page}But I'm sure she'll manage it somehow.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 3"
@@ -221,14 +221,14 @@
  {
   "id": "22B7",
   "jp": "どんなおまじない？",
-  "en": "",
+  "en": "What kind of charm?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "22B8",
   "jp": "マクラに名前をぬいこむと　その糸が\nわるい夢をつかまえてくれるっていう\nいいつたえがあるのよ{page}だから　ねがえりうっても切れたりしない\nできるだけ　じょうぶな糸が\nひつようなんだけど…{page}ちょうどよさそうなのって\n「クモバチの糸」ぐらいしか\n思いつかないのよね{page}前に森でひろったんだけど\nすごいじょうぶなのよ{page}…まぁ　そういうわけで\n「クモバチの糸」を２コ\nよろしくたのむわね！",
-  "en": "",
+  "en": "There's an old saying that if you sew your name into your pillow, the thread will catch your bad dreams for you.{page}So I need thread that's as tough as possible, the kind that won't snap when you toss and turn...{page}And the only thing I can think of that would do the job is Spider Wasp Silk.{page}I picked some up in the forest once, and it's amazingly tough!{page}...So, anyway, that's 2 strands of Spider Wasp Silk. I'm counting on you!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 4"
@@ -236,14 +236,14 @@
  {
   "id": "27BF",
   "jp": "もうだいじょうぶ？",
-  "en": "",
+  "en": "Is he all right now?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "27C0",
   "jp": "もうだいじょうぶよ！\nけいけん者が　いうんだから\nまちがいないわ{page}…じつは　わたしも\nここに来て　すぐのころ\n暗やみが　とってもコワくてね…{page}いろいろ理由つけて　よく\nパーリエ先生の部屋に\nとまりに行ってたのよ{page}そのことが　あったから\nパーリエ先生は　わたしに\nこの話を持ってきたんだと思うわ{page}…まぁ　わたしにも\nかわいい少女時代が\nあったってことよ♪",
-  "en": "",
+  "en": "He's all right now! Take it from someone who's been there. There's no doubt about it.{page}...To tell you the truth, when I first came here, I was scared stiff of the dark, too...{page}I'd come up with all kinds of excuses to go and spend the night in Pearlie-sensei's room.{page}I think that's why Pearlie-sensei brought this to me.{page}...Well, what can I say? Even I was a sweet little girl once!♪",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 5"

@@ -2,35 +2,35 @@
  {
   "id": "004D",
   "jp": "クエストが次のステップに進みました！\n「{FA98}」",
-  "en": "",
+  "en": "The quest has moved on to the next step!\n\"{FA98}\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1145",
   "jp": "スコップの作り方",
-  "en": "",
+  "en": "How to Make a Shovel",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1146",
   "jp": "「骨クズ」を手に入れる",
-  "en": "",
+  "en": "Get Bone Scraps",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1147",
   "jp": "まずひつようなのは？",
-  "en": "",
+  "en": "What do I need first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "1148",
   "jp": "そうですね…{page}{FA80}さんには　はじめに\n「スコップ」を手に入れていただきます{page}採掘道具を持ってないと\nここでは　なにもできませんからね{page}ですが　この島にはスコップを\n売ってる店などはありませんので\n作らなくてはいけないんです{page}さいしょは　「骨クズ」という素材を\n１コ　手に入れてきてください{page}ここから　西がわに行くと\n「レイオンの森」に出られます{page}そこで「ソウゲンネズミ」を　たおせば\nカンタンに　手に入れられるはずですよ{page}ネズミ色のウサギ　という感じの\nかわいらしいモンスターですが…{page}ゆだんすると　ニクをカミチギられることも\nありますので　注意してくださいね？",
-  "en": "",
+  "en": "Let me see...{page}First of all, {FA80}-san, we'll have you get a Shovel.{page}Without a digging tool, there's nothing at all you can do here, you see.{page}However, no shop on this island sells Shovels, so you'll have to make one.{page}To start with, please go and get a material called Bone Scraps. Just one will do.{page}Head west from here, and you'll come out in Leion Forest.{page}Defeat a Meadow Rat there, and you should have no trouble getting some.{page}They're adorable little monsters, rather like mouse-gray rabbits...{page}...but let your guard down and they may bite off a chunk of your flesh, so do be careful, won't you?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -38,14 +38,14 @@
  {
   "id": "1153",
   "jp": "まずひつようなのは？",
-  "en": "",
+  "en": "What do I need first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちびっこマルテン"
  },
  {
   "id": "1154",
   "jp": "そうだね…　まずは　ぼくじゃなく\nコーディエルさんに　話を聞くことかな？",
-  "en": "",
+  "en": "Let's see... I guess the first thing is to go talk to Cordiel-san, not me.",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 0"
@@ -53,14 +53,14 @@
  {
   "id": "1155",
   "jp": "まずひつようなのは？",
-  "en": "",
+  "en": "What do I need first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "1156",
   "jp": "まずは…　そうですね\nいろいろ　そろえなくてはいけません{page}武器と船と採掘道具とアクセサリは\nひつじゅひんですね{page}お金や素材も　ひつようになりますし\nいっしょに戦ってくれる傭兵や\n情報交換する　なかまもほしいです{page}もちろん　いっぺんに全部を\nそろえるのはムリですから　ひとつずつ\nこなしていくしかありませんね{page}はじめのうちは　コーディエルさんが\nちゃんと教えてくれますよ",
-  "en": "",
+  "en": "First of all... let me see. You'll need to gather all sorts of things.{page}Weapons, a ship, digging tools and accessories are essential.{page}You'll also need money and materials, mercenaries to fight at your side, and friends to trade information with.{page}Naturally, you can't get all of that at once, so you'll just have to tackle it one thing at a time.{page}Cordiel-san will teach you everything properly at the start.",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 0"
@@ -68,14 +68,14 @@
  {
   "id": "1157",
   "jp": "まずひつようなのは？",
-  "en": "",
+  "en": "What do I need first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to パーリエ先生"
  },
  {
   "id": "1158",
   "jp": "強い体と　強い心ですね\n次に　強い船と　強い武器{page}そして　ちょっとくらいツラくても\nわらうこと！　これが大事です{page}……とはいうものの\n今は　コーディエルさんに\n相談するのがいいと思いますよ？",
-  "en": "",
+  "en": "A strong body and a strong heart, I should think. After that, a strong ship and strong weapons.{page}And even when things get a little rough, smile! That's the important part.{page}...Having said that, for now it might be best to talk it over with Cordiel-san, don't you think?",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 0"
@@ -83,14 +83,14 @@
  {
   "id": "1159",
   "jp": "まずひつようなのは？",
-  "en": "",
+  "en": "What do I need first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to チェメント村長"
  },
  {
   "id": "115A",
   "jp": "そうだなあ…{page}とりあえず　さいしょは\nコーディエルさんにでも聞いてみろ",
-  "en": "",
+  "en": "Hmm, lemme think...{page}For starters, just go and ask Cordiel-san or somebody.",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 0"
@@ -98,21 +98,21 @@
  {
   "id": "115B",
   "jp": "「皮のきれはし」を手に入れる",
-  "en": "",
+  "en": "Get a Hide Scrap",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "115C",
   "jp": "骨クズ見つけた！",
-  "en": "",
+  "en": "Found Bone Scraps!",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "115D",
   "jp": "どうでしたか？{page}{FA80}さんは\nスゴうでの傭兵だと聞いてますから\nこのくらいのことは楽だったでしょう？{page}それでは　次に「皮のきれはし」を\n同じく１コ　手に入れてきてください{page}「骨クズ」を取ったときのように\n「ソウゲンネズミ」から　入手できますよ",
-  "en": "",
+  "en": "How did it go?{page}I hear you're a highly skilled mercenary, {FA80}-san, so this much must have been easy for you.{page}Next, please go and get a Hide Scrap. Again, just one will do.{page}You can get it from a Meadow Rat, the same way you got the Bone Scraps.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -120,14 +120,14 @@
  {
   "id": "115E",
   "jp": "骨クズはどこ？",
-  "en": "",
+  "en": "Where are Bone Scraps?",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "115F",
   "jp": "骨クズは　小さなモンスターから\nたやすく手に入る　もっとも\nありふれた素材のひとつです{page}ですから　もし　このていどの物が\nすぐに取ってこられないようでしたら…{page}この島では\n生きていけないと思います",
-  "en": "",
+  "en": "Bone Scraps are one of the most common materials there are. Small monsters drop them all the time.{page}So if you can't fetch something as simple as that in short order...{page}I don't believe you'll survive on this island.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -135,21 +135,21 @@
  {
   "id": "1160",
   "jp": "スコップの素材をそろえた",
-  "en": "",
+  "en": "Gathered the materials for a Shovel",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1161",
   "jp": "皮のきれはし入手！",
-  "en": "",
+  "en": "Got a Hide Scrap!",
   "box": "SELECT",
   "note": "step 2, choice when talking to コーディエル"
  },
  {
   "id": "1162",
   "jp": "素材は　ふたつとも手に入ったようですね\n{FA80}さんほどの方でしたら\nさすがにカンタンだったでしょう？{page}「骨クズ」「皮のきれはし」は\nそれぞれ１コずつで　スコップを\n１本作ることができます{page}…それと　もうひとつ　おつたえ\nしていなかったことがありました{page}{FA80}さんに　なにか\nおねがいした場合には　調査団から\nお礼金が出ることになっています{page}今回は　探検のしたく金もふくめて\n３００レンド　おしはらいしますね{page}調査団からの　おねがいにかぎらず\nどこの　だれのために　はたらいても\nお礼金が出ることになっています{page}ですから　だれかに　なにかをたのまれたら\nできるだけ助けてあげてください{page}では　ご自分の船の\n「道具屋」さんへ持って行って\nスコップを作ってきてください{page}そのあと　もうひとつだけ\nおねがいしたいことがありますので…{page}スコップを持って　もういちど\nここに来ていただけますか？",
-  "en": "",
+  "en": "I see you have both materials. For someone of your talents, {FA80}-san, it must have been simple.{page}With one lot of Bone Scraps and one Hide Scrap, you can make one Shovel.{page}...Oh, and there's one more thing I hadn't told you.{page}Whenever we ask you to do something, {FA80}-san, the Survey Team pays you a reward.{page}This time it's 300 rend, which includes some money to outfit you for exploring.{page}It isn't only the Survey Team, either. Whoever you work for, wherever they are, you'll be paid a reward.{page}So if anyone asks you for something, please help them out whenever you can.{page}Now then, take those to the Tool Shop aboard your own ship and have a Shovel made.{page}After that, there's just one more thing I'd like you to do...{page}Could you come back here once you have the Shovel?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 2"
@@ -157,14 +157,14 @@
  {
   "id": "1163",
   "jp": "皮のきれはし…？",
-  "en": "",
+  "en": "A Hide Scrap...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to コーディエル"
  },
  {
   "id": "1164",
   "jp": "もしかして　めんどうだな～とか\n思われてませんか？{page}たしかに地味な作業ですが\nここでくらすには　どうしても\nやらなければいけないことなんです{page}探検や調査をつづけるためには\n船も装備も道具も　強く大きく\n新しくしていかなければいけません{page}そのためには　素材がひつようで\n素材の入手には　採掘がひつようで\n採掘には　スコップがひつようなんです",
-  "en": "",
+  "en": "You wouldn't happen to be thinking \"what a pain,\" would you?{page}It's dull work, I'll grant you, but if you're going to live here, it simply has to be done.{page}To keep exploring and surveying, your ship, your equipment and your tools all have to get stronger, bigger and newer.{page}For that you need materials. To get materials you need to dig. And to dig, you need a Shovel.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 2"
@@ -172,35 +172,35 @@
  {
   "id": "1287",
   "jp": "クエストが追加されました！\n「スコップの作り方」",
-  "en": "",
+  "en": "New quest added!\n\"How to Make a Shovel\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1288",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1289",
   "jp": "まずは　モンスターをたおして\n素材を手に入れましょう\n素材が手に入れば　いろいろなものが\n作れるようになり探検が楽になりますよ！\nがんばってくださいね！",
-  "en": "",
+  "en": "First, defeat some monsters and get some materials! Once you have materials, you can make all kinds of things, and exploring gets easier! Good luck!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "128A",
   "jp": "アメイジア調査団　コーディエルより",
-  "en": "",
+  "en": "Cordiel, Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "129B",
   "jp": "クエストクリア！\n「スコップの作り方」\nほうしゅう：３００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"How to Make a Shovel\"\nReward: 300 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  }

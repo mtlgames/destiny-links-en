@@ -2,67 +2,67 @@
  {
   "id": "062B",
   "jp": "ステータスの確認と\n装備のへんこうができます",
-  "en": "",
+  "en": "Check your status and change your equipment.",
   "box": "MENUMAIN"
  },
  {
   "id": "062C",
   "jp": "手に入れたアイテムを\n見ることができます",
-  "en": "",
+  "en": "Look at the items you've collected.",
   "box": "MENUMAIN"
  },
  {
   "id": "062D",
   "jp": "受けたクエストの\nないようを　確認することができます",
-  "en": "",
+  "en": "Check the details of the quests you've accepted.",
   "box": "MENUMAIN"
  },
  {
   "id": "062E",
   "jp": "たおしたモンスターのとくちょうや\n落とすアイテムを　調べることができます",
-  "en": "",
+  "en": "Look up the traits of monsters you've defeated and the items they drop.",
   "box": "MENUMAIN"
  },
  {
   "id": "062F",
   "jp": "探検中に　たっせいした\nとくべつなもくひょうを\n見ることができます",
-  "en": "",
+  "en": "Look at the special goals you've achieved while exploring.",
   "box": "MENUMAIN"
  },
  {
   "id": "0630",
   "jp": "ダンジョンから　港へもどることができます",
-  "en": "",
+  "en": "Return to port from a dungeon.",
   "box": "MENUMAIN"
  },
  {
   "id": "0631",
   "jp": "べつの島に　いどうすることができます",
-  "en": "",
+  "en": "Travel to another island.",
   "box": "MENUMAIN"
  },
  {
   "id": "0632",
   "jp": "とどいた手紙のうち　さいしんの１２通を\n確認することができます",
-  "en": "",
+  "en": "Check the 12 most recent letters you've received.",
   "box": "MENUMAIN"
  },
  {
   "id": "1635",
   "jp": "港へ　もどりますか？",
-  "en": "",
+  "en": "Return to port?",
   "box": "MENUMAIN"
  },
  {
   "id": "1636",
   "jp": "はい　港へもどります",
-  "en": "",
+  "en": "Yes, return to port",
   "box": "MENUMAIN"
  },
  {
   "id": "1637",
   "jp": "いいえ　もどりません",
-  "en": "",
+  "en": "No, don't return",
   "box": "MENUMAIN"
  }
 ]

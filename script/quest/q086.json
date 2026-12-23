@@ -2,91 +2,91 @@
  {
   "id": "191E",
   "jp": "クエストが追加されました！\n「食われた人　食わされた人」",
-  "en": "",
+  "en": "New quest added!\n\"The Eaten and the Fed\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "191F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1920",
   "jp": "前にもらった手紙の意味が　ようやく\nなんとなく　おぼろげに　わかってきたわ\nもし　その話がホントなら　エフィメラに\nそのむね　つたえてもらえないかしら？\nあんなアホのために　もうしわけないわね…",
-  "en": "",
+  "en": "I'm finally starting to get, sort of, vaguely, what that letter you brought me meant. If the story's true, could you let Effimera know? I'm sorry you have to do this for a moron like him...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1921",
   "jp": "モスマンのファルファラより",
-  "en": "",
+  "en": "From Farfalla of the Mothmen",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1922",
   "jp": "クエストクリア！\n「食われた人　食わされた人」\nほうしゅう：２７００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Eaten and the Fed\"\nReward: 2700 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A8D",
   "jp": "食われた人　食わされた人",
-  "en": "",
+  "en": "The Eaten and the Fed",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1EF9",
   "jp": "エフィメラに話を聞く",
-  "en": "",
+  "en": "Hear what Effimera has to say",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1EFA",
   "jp": "ファルファラに話を聞く",
-  "en": "",
+  "en": "Hear what Farfalla has to say",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1EFB",
   "jp": "プシュクロン島のゼッカに\n手紙をとどける",
-  "en": "",
+  "en": "Deliver the letter to Zecca on Psychron Island",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1EFC",
   "jp": "ステノン島のファルファラに\nほうこくする",
-  "en": "",
+  "en": "Report to Farfalla on Stenon Island",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1EFD",
   "jp": "ファルファラの手紙を\nゼッカにとどけた",
-  "en": "",
+  "en": "Delivered Farfalla's letter to Zecca",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "1EFE",
   "jp": "食われて食わされて",
-  "en": "",
+  "en": "Eaten? Or well-fed?",
   "box": "SELECT",
   "note": "step 0, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1EFF",
   "jp": "あッ　ちょっと待った！{page}この前アンタにもらった　あのバカな手紙で\nひっかかってたことがあったんだけど…{page}「ステラー」ってアレ　プシュクロン島の\nモンスターのことなんじゃないの？{page}なんでそんなのが手紙をよこすのよ！\nわたしの名前をダレに聞いたか教えなさい！{page}……ゼッカに？{page}そんなはずないわ　アニキは海に落ちて\nモンスターに食われて死んだんだから！\nエフィメラに聞いてみなさいよ！{page}……食われてない？\nむしろ　食わせてもらってる？\nかいぶつに？　なんなのそれ！？{page}わかった　大ケガして動けないのね？\nそれで　どうしようもなくて…　そうか\nエサとして太らされてるのよ！　ちがう？{page}…ピンピンしてる？　めっちゃ元気？\nでも太ってるとこだけ合ってるの！？\nなにいってるか　わかんないわよ！",
-  "en": "",
+  "en": "Hey! Hold it right there!{page}That stupid letter you gave me the other day. There was something in it that kept bugging me...{page}That \"Steller\" thing. Isn't that some monster on Psychron Island?{page}Why would a thing like that send me a letter!? Who told it my name!? Spit it out!{page}...Zecca did?{page}That's impossible. My brother fell in the sea and got eaten by a monster, and he's dead! Go and ask Effimera!{page}...He didn't get eaten? If anything, they feed HIM? The monsters do? What is that supposed to mean!?{page}I get it. He's badly hurt and he can't move, right? So he's helpless, and... That's it! They're fattening him up for food! Am I wrong!?{page}...He's the picture of health? He's full of beans? But the fat part's right!? You're not making any sense!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 0"
@@ -94,14 +94,14 @@
  {
   "id": "1F00",
   "jp": "ゼッカは生きてる",
-  "en": "",
+  "en": "Zecca's alive.",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "1F01",
   "jp": "おや　本当かい？\nそれは　まあ　めでたいけど…{page}ファルファラには\nかわいそうなことしたね{page}あの子　かいぶつに　ふくしゅうするって\n死にものぐるいで　体をきたえてたから…{page}わかったよ　コセキのほうは\nこっちでなんとか直しとくよ",
-  "en": "",
+  "en": "Oh my, is that so? Well, that's happy news, I suppose, but...{page}It's a cruel thing for poor Farfalla.{page}That girl was going to take revenge on the monster. She's been training like her life depended on it...{page}All right, sweetie. I'll see to it that the family register gets put right, one way or another.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -109,14 +109,14 @@
  {
   "id": "1F02",
   "jp": "ゼッカはね…",
-  "en": "",
+  "en": "About Zecca...",
   "box": "SELECT",
   "note": "step 1, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1F03",
   "jp": "……いや　さっきのウソ\nなんだか　わかってきちゃったかも…{page}つまり　ゼッカは　モンスターに\n食われたどころか　食わせてもらって\nヌクヌク幸せに　くらしてる……と{page}……あは　…あはは{page}……はあ{page}…あのね　もうしわけないんだけど\nそのことをエフィメラに　つたえてくれる？{page}ゼッカは　死んだことになってるから\nてつづきが　ひつようなのよ{page}ホント…悪いわね　あんなバカのために",
-  "en": "",
+  "en": "...No, forget what I just said. I think I'm starting to get it...{page}So what you're saying is, the monsters didn't eat Zecca. They FEED him. He's living there all snug and happy...{page}...Aha. ...Ahaha.{page}...Haaah.{page}...Listen. I hate to ask, but could you tell Effimera about this for me?{page}Zecca's down as dead, so there's paperwork to be done.{page}Really... I'm sorry. All this for an idiot like him.",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 1"
@@ -124,14 +124,14 @@
  {
   "id": "1F04",
   "jp": "気を落とさないで…",
-  "en": "",
+  "en": "Don't let it get to you",
   "box": "SELECT",
   "note": "step 2, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1F05",
   "jp": "落としてないわよ　ぜんぜん\nねえ…　それより　おねがいがあるの{page}この手紙を　ゼッカに\nとどけてくれない？{page}もちろん　タダとはいわないわ\nもどってきたらお礼はする{page}えっと…　ごめんね　いろいろと",
-  "en": "",
+  "en": "I'm not letting it get to me! Not one bit! Look... Never mind that. There's something I want you to do.{page}Could you deliver this letter to Zecca?{page}I'm not asking you to do it for free, of course. I'll pay you when you get back.{page}Um... Sorry. For everything.",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 2"
@@ -139,14 +139,14 @@
  {
   "id": "1F06",
   "jp": "ファルファラから…",
-  "en": "",
+  "en": "It's from Farfalla...",
   "box": "SELECT",
   "note": "step 3, choice when talking to のほほんゼッカ"
  },
  {
   "id": "1F07",
   "jp": "……なに　この手紙？{page}……{page}……ふがッ！？{page}あわわわわわ……！\nちょ　ちょっと　{FA80}！？\nちょちょちょちょ…　ちょっと待ってッ！{page}なんでアイツ　そんなにおこってんの！？\nだってホラ　ちゃんと手紙書いたし\n持ってってもらったよね？　ね？",
-  "en": "",
+  "en": "...What's this letter?{page}...{page}...Bwuh!?{page}Awawawawa...! H-Hey, {FA80}!? W-W-W-W-Wait a minute!{page}Why's she so mad at me!? I mean, look, I wrote her a proper letter, and you took it to her, right? Right?",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 3"
@@ -154,14 +154,14 @@
  {
   "id": "1F08",
   "jp": "ファルファラって…",
-  "en": "",
+  "en": "The name Farfalla...",
   "box": "SELECT",
   "note": "step 3, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1F09",
   "jp": "ファルファラってのは　自由に空をまう\n小さくてキレイな生き物の名前なのよ{page}その生き物は　あたたかい場所で\n美しい花の間を　とび回りながら\n幸せな一生をすごすんだって{page}……わらわせるわよね",
-  "en": "",
+  "en": "A farfalla is a small, pretty creature that dances through the sky, free as you please. That's where my name comes from.{page}They say it lives somewhere warm, flitting from one beautiful flower to the next, and spends its whole life happy.{page}...What a laugh, huh?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 3"
@@ -169,14 +169,14 @@
  {
   "id": "1F0A",
   "jp": "ゼッカに手紙とどけた",
-  "en": "",
+  "en": "Zecca got the letter",
   "box": "SELECT",
   "note": "step 4, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1F0B",
   "jp": "ありがとうね　{FA80}{page}少ないけど　お使いさせた\nお礼を受け取ってちょうだい{page}ゼッカのやつ　おどろいてた？\nおびえて　ふるえあがってた？{page}そう　……いい気味ね\n持ってってもらった手紙に書いたの{page}「兄を食ったプシュクロンのモンスターを\nたおすため　２年間きたえた武器と技を…」{page}「……アンタに　たたきこむ」って{page}いろいろと　世話をかけたわね\n本当に　かんしゃしてるわ\nどうもありがとう",
-  "en": "",
+  "en": "Thanks, {FA80}.{page}It isn't much, but here's something for running my errand. Take it.{page}Was Zecca surprised? Was he scared? Was he shaking in his boots?{page}Yeah? ...Serves him right. You know what I wrote in that letter you took him?{page}\"The weapons and the moves I trained with for two years, to kill the monster on Psychron that ate my brother...\"{page}\"...I'm going to pound every last one of them into YOU.\"{page}I've put you to a lot of trouble. I'm really grateful. Thank you so much.",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 4"
@@ -184,14 +184,14 @@
  {
   "id": "1F0C",
   "jp": "落ち着け",
-  "en": "",
+  "en": "Calm down.",
   "box": "SELECT",
   "note": "step 4, choice when talking to のほほんゼッカ"
  },
  {
   "id": "1F0D",
   "jp": "……なんで？　ねえ　なんで？{page}ぼぼぼぼぼく…　ここ……\nこここコロされチャうってば！？",
-  "en": "",
+  "en": "...Why? Hey, why?{page}I-I-I-I-I'm... g-g-g... g-g-gonna get KiLLeD!?",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 4"
@@ -199,14 +199,14 @@
  {
   "id": "25EE",
   "jp": "ゼッカとファルファラ",
-  "en": "",
+  "en": "Zecca and Farfalla",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "25EF",
   "jp": "昔は　なかのいい兄妹だったんだけどね\n妹はマジメすぎで　兄はフマジメすぎたんだ{page}あんたはファルファラに声をかけておくれ\nあんまり　気を落としちゃダメだよって…{page}生きてると　わかってからいうのも\nヘンな話なんだけどねえ",
-  "en": "",
+  "en": "They used to be such a close brother and sister, you know. But she was far too serious, and he wasn't nearly serious enough.{page}Go and have a word with Farfalla for me, sweetie. Tell her not to let it get her down...{page}Dearie me, it's a funny thing to say now that we know he's alive, though.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"

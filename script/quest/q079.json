@@ -2,70 +2,70 @@
  {
   "id": "18E6",
   "jp": "クエストが追加されました！\n「もどってはいけない」",
-  "en": "",
+  "en": "New quest added!\n\"Do Not Come Back\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18E7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18E8",
   "jp": "メレからの温情として仕事をやろう\nメインゼルのいるクセロン島まで\nこの手紙を運んでくれ\nそして　その後は…\nもどってこない方が身のためだぞ？",
-  "en": "",
+  "en": "I'll give you a job. Call it a kindness from Meere. Carry this letter to Meinsel on Xeron Island. And after that... you'd be better off not coming back. Understand?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18E9",
   "jp": "図書館長マールシュトロームより",
-  "en": "",
+  "en": "From Head Librarian Mahlstrom",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18EA",
   "jp": "クエストクリア！\n「もどってはいけない」\nほうしゅう：２３１０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Do Not Come Back\"\nReward: 2310 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A86",
   "jp": "もどってはいけない",
-  "en": "",
+  "en": "Do Not Come Back",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1EA7",
   "jp": "メインゼルに手紙をわたす",
-  "en": "",
+  "en": "Hand the letter to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1EA8",
   "jp": "おかしな手紙の理由を調べる",
-  "en": "",
+  "en": "Find out the reason for the strange letter",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1EA9",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 図書館長のマル"
  },
  {
   "id": "1EAA",
   "jp": "…メレから　しつこくいわれたんでな\nおまえに仕事をやろう{page}メインゼルに手紙をわたしてきてくれ{page}カネは　先にはらってやるからな\nとどけた後は　もどってこなくていいぞ{page}…いや　むしろ　もどらない方がいいな\nなにか　よくないことが起こるかもしれん{page}まあ　起こったところで\nおれの　しったことではないがな",
-  "en": "",
+  "en": "...Meere wouldn't stop pestering me, so I'll give you a job.{page}Take this letter to Meinsel.{page}I'll pay you in advance. Once you've delivered it, you needn't come back.{page}...No. In fact, better if you don't. Something unpleasant might happen.{page}Not that it's any concern of mine if it does.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1EAB",
   "jp": "マルからの手紙…",
-  "en": "",
+  "en": "A letter from Mahl...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1EAC",
   "jp": "マールシュトロームから　わしに？\nおかしな事ば　するもんだなや…{page}なになに…？{page}なあ…　おめさん　あの男に\nたばかられたんでないだか？{page}中に入っとったのは　紙キレが\nいちまいだけでな{page}「アブないから　もどってくるな」\nとだけしか書いてないだよ{page}なんのことやら　わからんし\nなにがいいたいのかも読めんだが…{page}……なんか　わるい予感がするだな",
-  "en": "",
+  "en": "From Mahlstrom? To me? Well, ain't that a peculiar thing for him to do...{page}Let's see, now...{page}Say... friend, you sure that fella ain't played a trick on ya?{page}There weren't nothin' in here but one scrap o' paper.{page}\"It's dangerous, so do not come back.\" That's every word that's on it.{page}I can't make head nor tail of it, and I can't figure what he's tryin' to say, but...{page}...I got me a bad feelin' about this, I reckon.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "24E4",
   "jp": "なんで急に？",
-  "en": "",
+  "en": "Why so suddenly?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "24E5",
   "jp": "いいから行け\nメレの気づかいをムダにするな",
-  "en": "",
+  "en": "Just go. Don't let Meere's concern for you go to waste.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "24F0",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 0, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "24F1",
   "jp": "わたしはないけど　マルはあるって{page}マールシュトロームと会ってきなさい\n仕事があるっていってたから{page}よかったわね！",
-  "en": "",
+  "en": "I don't have anything for you, but Mahl says he does.{page}Go and see Mahlstrom. He told me he's got a job for you.{page}Isn't that nice!",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 0"
@@ -118,42 +118,42 @@
  {
   "id": "27D6",
   "jp": "メレと会う",
-  "en": "",
+  "en": "Go and see Meere",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "27D7",
   "jp": "マルに「なんのどくだったか」聞く",
-  "en": "",
+  "en": "Ask Mahl \"What poison was it?\"",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "27D8",
   "jp": "ビンと話す",
-  "en": "",
+  "en": "Talk to Binn",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "27D9",
   "jp": "勝手にさつじんはんにされて\n勝手にツミを取り消された",
-  "en": "",
+  "en": "Got branded a murderer, then got cleared, all without being asked",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "27DA",
   "jp": "とどけてきた",
-  "en": "",
+  "en": "I delivered it.",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "27DB",
   "jp": "…やっぱりもどってきたか\nこのバカが…{page}いや　なんでもない　こちらの話だ\nそれより　メレから　おまえに\nなにか用があるそうだぞ",
-  "en": "",
+  "en": "...So you came back after all. You fool...{page}No, nothing. Talking to myself. More to the point, Meere says she wants you for something.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -161,14 +161,14 @@
  {
   "id": "27DC",
   "jp": "とどけてきた",
-  "en": "",
+  "en": "I delivered it.",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "27DD",
   "jp": "……手紙？　なんの話だ{page}今さら　どういうつもりで\nこんなところにいる？{page}なんの　かちもない　よそ者を\nとらえ　さばき　つぐないをさせる\nその手間も　ヒマも　おしい{page}うせろ！{page}…にどと　もどってくるな",
-  "en": "",
+  "en": "...Letter? What are you talking about?{page}What do you mean by showing your face here now?{page}Catch a worthless outsider, judge you, make you atone... I grudge the trouble. I grudge the time.{page}Get out!{page}...And never come back.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 2"
@@ -176,14 +176,14 @@
  {
   "id": "27DE",
   "jp": "とどけてきた",
-  "en": "",
+  "en": "I delivered it.",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "27DF",
   "jp": "ふん…　「隠してきた」の\nまちがいだろ？{page}ヒトゴロシのしょうこを持って\nにげてたらしいじゃないか{page}見そこなったよ{page}…というほど　はじめから　なにかを\n期待していたわけでもないけどね",
-  "en": "",
+  "en": "Hmph... \"Delivered it\"? Don't you mean \"hid it\"?{page}I heard you were on the run with the evidence of a murder.{page}I thought better of you.{page}...Or I would say that, if I'd ever expected anything from you in the first place.",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 2"
@@ -191,14 +191,14 @@
  {
   "id": "27E0",
   "jp": "わるい予感…？",
-  "en": "",
+  "en": "A bad feeling...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "27E1",
   "jp": "「アブないから　もどってくるな」\nちゅうのは　さいしょ　わしに\nいっとるのかと思っただどもな{page}こんな手紙だば　鳥にくくれば\n勝手に運んでくるだで　わざわざ\nおめさんを　よこすこたねえだ{page}マールシュトロームが　これを\nおめさんに　たのんだのは\n村から追い出すためだったみたいだなや{page}それに　この字はマールシュトロームの\n書いたモンじゃないだよ{page}なあ…　おめさんをにがすために\nこれを書いたヤツがいたんだとしたら\n今度はそいつがアブないんでないだか？{page}まったく…{page}ファフネの村では　いったいぜんたい\n今　なにが起こっとるだ？",
-  "en": "",
+  "en": "\"It's dangerous, so do not come back.\" I figured at first he was sayin' that to me, y'see.{page}But a letter like this, ya just tie it to a bird and it flies here on its own. There ain't no call to go sendin' you, friend.{page}Looks to me like Mahlstrom gave ya the job so's to get ya out o' the village.{page}And another thing. This here ain't Mahlstrom's handwritin'.{page}Say, friend... If somebody wrote this to help ya get away, ain't that somebody the one who's in danger now?{page}Good grief...{page}What in the wide world is goin' on in Fafne Village?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -206,14 +206,14 @@
  {
   "id": "27EB",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 3, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "27EC",
   "jp": "あッ　来たわね　さつじんはん！\nやるならもっとうまくやりなさいよ！{page}……なんの話…　って　ノンキねえ\nあなたは　ひとごろしらしいわよ？{page}ホエゼーって　ファフネ人を\nどくで　ころしたってことになってるの{page}で…　これからどうする？\nにげる？　戦う？　大人しくつかまる？{page}にげるのが　いちばん楽ね\nでも　もし戦うならマルにいってみてよ{page}……「なんのどくで死んだ？」ってね",
-  "en": "",
+  "en": "Ah! There you are, murderer! If you're going to do it, do a better job of it!{page}...\"What are you talking about?\" Aren't you the carefree one! Word is you killed somebody, you know?{page}The story goes that you poisoned a Fafne called Hohesee.{page}So... what now? Run away? Fight? Get caught like a good little outsider?{page}Running away's the easiest. But if you're going to fight, try saying this to Mahl.{page}...\"What poison was it?\"",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 3"
@@ -221,14 +221,14 @@
  {
   "id": "27ED",
   "jp": "用って？",
-  "en": "",
+  "en": "You wanted me?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 図書館長のマル"
  },
  {
   "id": "27EE",
   "jp": "……いいから　さっさと行け",
-  "en": "",
+  "en": "...Never mind that. Just get going.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 3"
@@ -236,14 +236,14 @@
  {
   "id": "27EF",
   "jp": "なんのどくで死んだ？",
-  "en": "",
+  "en": "What poison was it?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 図書館長のマル"
  },
  {
   "id": "27F0",
   "jp": "……！？{page}…な　なんの話だ\n死んだ男の話はもう終わった\nおまえには　かんけいない{page}長老がおまえをよんでいるぞ\nさっさと行け",
-  "en": "",
+  "en": "...!?{page}...Wh-What are you talking about? The matter of the dead man is closed. It has nothing to do with you.{page}The Elder is calling for you. Get going.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 4"
@@ -251,14 +251,14 @@
  {
   "id": "27F1",
   "jp": "ホエゼー？",
-  "en": "",
+  "en": "Hohesee?",
   "box": "SELECT",
   "note": "step 4, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "27F2",
   "jp": "見たことも聞いたこともない人ね{page}それに　人がすぐ死ぬような\nどくも　この島にはないわ{page}どういうことかは　わかんないけど…\nねえ　でも　なんで　にげなかったの？{page}なにも　してないから…　って\nそんなことは　みんなわかってるわよ{page}しってたって　しょうこがないの\nよそ者には　この島で　ムジツを\nショウメイする方法なんてなにもないのよ{page}なんで　もどってきたの？\nもしかして　わたしがいるから？{page}……だとしたら　そうとうのバカね\nあなたを　にがしたのは　わたしなのに{page}長老が　なにか　おかしなことを\nたくらんでるみたいだったから\nマルにいって　手紙をとどけさせたの{page}ここまで　いわなきゃわかんない？\nこの島で「よそ者」はね{page}どんな手を使ってでも\n取りのぞかなければいけない異物なの",
-  "en": "",
+  "en": "I've never seen him or even heard of him.{page}Besides, there's no poison on this island that kills a person right away.{page}I don't know what's behind it, but... Hey, why didn't you run away?{page}\"Because I didn't do anything\"...? Oh, everybody knows THAT.{page}Knowing it doesn't help when there's no proof. An outsider has no way at all to prove they're innocent on this island.{page}Why did you come back? Don't tell me it's because I'm here?{page}...If it is, you're a first-class idiot. I'm the one who let you get away.{page}The Elder looked like he was plotting something funny, so I told Mahl to have you deliver a letter.{page}Do I have to spell it all out for you? On this island, an outsider...{page}...is a foreign object that has to be removed, no matter what it takes.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 4"
@@ -266,14 +266,14 @@
  {
   "id": "27F3",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 5, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "27F4",
   "jp": "ホエゼーの死は　調べた　けっか\nじさつ　ということでカタがついた{page}これまでのことは　もう\nおまえとは　なんのかんけいもない{page}……なんの話かわからん？\nいや　それならそれでいい{page}もう　なにも答える気はないし\n教えるつもりもないぞ",
-  "en": "",
+  "en": "We looked into Hohesee's death and settled it as suicide. The matter is closed.{page}Whatever happened before now, none of it has anything to do with you any more.{page}...You don't know what I'm talking about? Fine. Then leave it at that.{page}I won't answer any more questions. And I won't tell you anything, either.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 5"
@@ -281,14 +281,14 @@
  {
   "id": "27F5",
   "jp": "死んだ男の話？",
-  "en": "",
+  "en": "About the dead man?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 図書館長のマル"
  },
  {
   "id": "27F6",
   "jp": "村外のファフネ人が　ここで「自分で」\nどくを飲んで死んだ　それだけのことだ{page}…まったく　メインゼルのバカが\nよけいな物を掘りかえしたせいで\nめんどうなことばかり起こる",
-  "en": "",
+  "en": "A Fafne from outside the village took poison here and died. \"By his own hand.\" That's all there is to it.{page}...Honestly. That idiot Meinsel digs up things better left alone, and it's one nuisance after another.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 5"
@@ -296,14 +296,14 @@
  {
   "id": "2D3E",
   "jp": "ええと…",
-  "en": "",
+  "en": "Umm...",
   "box": "SELECT",
   "note": "step 0, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "2D3F",
   "jp": "早く出て行けば？{page}よそ者と話すファフネ人など\nクセロン島の穴掘り中年くらいだよ",
-  "en": "",
+  "en": "Why don't you hurry up and leave?{page}The only Fafne who talks to outsiders is that middle-aged hole-digger over on Xeron Island.",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 0"
@@ -311,14 +311,14 @@
  {
   "id": "2D40",
   "jp": "…なんでフキゲン？",
-  "en": "",
+  "en": "...Why so grumpy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "2D41",
   "jp": "なんでか　うまくいかないのよね{page}ファフネ人に　よそ者を\n受け入れさせることくらい　わたしなら\nサッと　やりとげられると思ったんだけど{page}こうなったら　アレね{page}クセロン砂漠の　穴掘りおじさんに\nいい手がないか　聞いてきてちょうだい{page}きらわれるのに　なれてるから\nなんか思いつくかもしれないわ",
-  "en": "",
+  "en": "Things just aren't working out, and I don't know why.{page}I thought getting the Fafne to accept an outsider would be easy. For me, anyway. I'd have it done in no time...{page}Well, there's only one thing for it.{page}Go to the Xeron Desert and ask that old hole-digger if he's got any good ideas.{page}He's used to being hated, so he might come up with something.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 0"
@@ -326,14 +326,14 @@
  {
   "id": "2D42",
   "jp": "ええと…",
-  "en": "",
+  "en": "Umm...",
   "box": "SELECT",
   "note": "step 0, choice when talking to ひねくれのコラ"
  },
  {
   "id": "2D43",
   "jp": "早く出て行ってください{page}クセロンから来たなら\nクセロンに帰るべきです",
-  "en": "",
+  "en": "Please leave at once.{page}If you came from Xeron, then Xeron is where you should go home to.",
   "speaker": "ひねくれのコラ",
   "box": "TALK",
   "note": "step 0"
@@ -341,14 +341,14 @@
  {
   "id": "2D44",
   "jp": "ええと…",
-  "en": "",
+  "en": "Umm...",
   "box": "SELECT",
   "note": "step 0, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "2D45",
   "jp": "さっさと　クセロン砂漠にもどれ\nそしてメインゼルにつたえろ{page}ファフネの村に　よけいなものを\nほうりこむのはやめろとな",
-  "en": "",
+  "en": "Go back to the Xeron Desert. Now. And give Meinsel a message.{page}Tell him to stop tossing things we don't need into Fafne Village.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 0"

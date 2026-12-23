@@ -2,77 +2,77 @@
  {
   "id": "17D6",
   "jp": "クエストが追加されました！\n「えいえんのしあわせ　なの」",
-  "en": "",
+  "en": "New quest added!\n\"It's Eternal Happiness, It Is\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17D7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17D8",
   "jp": "ぼくのペルモンの幸せのために\n「雪の毛皮」という素材を\n取ってきてもらえないかな？\nあ…　いやその…　今が幸せじゃ\nないって意味じゃないんだけどね",
-  "en": "",
+  "en": "For my Permon's happiness, could you go and get me a material called Snow Fur? Oh... n-no, um... I don't mean that she isn't happy now or anything...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17D9",
   "jp": "モーム…なのかな？　のアルン",
-  "en": "",
+  "en": "From Alun the Mome... I guess?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17DA",
   "jp": "クエストクリア！\n「えいえんのしあわせ　なの」\nほうしゅう：１４６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"It's Eternal Happiness, It Is\"\nReward: 1460 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A64",
   "jp": "えいえんのしあわせ　なの",
-  "en": "",
+  "en": "It's Eternal Happiness, It Is",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1BAF",
   "jp": "「雪の毛皮」を５コ\nアルンにとどける",
-  "en": "",
+  "en": "Bring 5 Snow Fur to Alun",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1BB0",
   "jp": "「女王の翼」を\nアルンにとどける",
-  "en": "",
+  "en": "Bring the Queen's Wing to Alun",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1BB1",
   "jp": "アルンとペルモンの\nシアワセに手をかした",
-  "en": "",
+  "en": "Lent a hand in Alun and Permon's happiness",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1BB2",
   "jp": "えいえんのしあわせ",
-  "en": "",
+  "en": "Eternal happiness",
   "box": "SELECT",
   "note": "step 0, choice when talking to まいごのアルン"
  },
  {
   "id": "1BB3",
   "jp": "ぼ　ぼく…　ぼくね\nペルモンを幸せにしたいんだ！{page}…いや　その…　っていうか　…あの\nそれは　まだ　先のことだけど…{page}と　とにかく！\n{FA80}に　おねがいがあるんだ！{page}となりのプシュクロン島にいるモンスター\n「スノーサーベル」から取れる素材…{page}「雪の毛皮」っていう素材を　５コ\n取ってきてもらえないかな？{page}ぼくらの幸せには　どうしても\nそれが　ひつようなんだよ！",
-  "en": "",
+  "en": "I-I... Listen, I... I want to make Permon happy!{page}...No, um... I mean... er... That's still a way off, but...{page}A-anyway! There's something I need you to do, {FA80}!{page}There's a monster called the Snow Saber on Psychron Island, next to ours. You can get a material from it...{page}It's called Snow Fur. Could you go and get me 5 pieces?{page}We absolutely have to have it for our happiness!",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1BB6",
   "jp": "雪の毛皮入手！",
-  "en": "",
+  "en": "Got the Snow Fur!",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
  {
   "id": "1BB7",
   "jp": "ありがとう　{FA80}！\nホントにありがとう！{page}悪いんだけど…　あと\nもうひとつだけ　おねがいしていい？{page}この島にいる　あの　おそろしい\n「ジョオウコウモリ」から取れる素材…{page}「女王の翼」が　ほしいんだ\nそのふたつがあれば　できるんだよ{page}ふたりの気持ちが　えいえんに\n通じ合うという　まぼろしの服…{page}「トワのシアワセ」が…！",
-  "en": "",
+  "en": "Thank you, {FA80}! Really, thank you!{page}I feel bad about this, but... could I ask you for just one more thing?{page}That terrifying Queen Bat on this island... There's a material you can get from it...{page}It's called the Queen's Wing. With those two together, I can make it.{page}The legendary garment that lets two people's hearts be as one forever...{page}\"Eternal Happiness\"...!",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1BB8",
   "jp": "…毛皮が幸せ？",
-  "en": "",
+  "en": "...Fur is happiness?",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
  {
   "id": "1BB9",
   "jp": "毛皮が幸せなんじゃなくて\n幸せをつかむ　さいしょの\nきっかけが　毛皮なんだよ{page}ぼくは　このままじゃダメなんだ\nカチクのことも　畑のことも\n料理のことも　なんにもわかんない{page}だから　この村でくらすためには\nだれより上手に服を作るしかないんだ{page}そうやって　みんなに\n認めてもらって　そして…{page}ペルモンを　幸せにするんだ♪",
-  "en": "",
+  "en": "The fur isn't happiness itself. It's the first step toward getting hold of happiness.{page}I can't go on like this. I don't know the first thing about livestock, or the fields, or cooking...{page}So if I'm going to live in this village, I'll just have to make clothes better than anyone else.{page}That way everybody will accept me, and then...{page}I'm going to make Permon happy♪",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1BBA",
   "jp": "ぼくらのしあわせ…？",
-  "en": "",
+  "en": "\"Our happiness\"...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1BBB",
   "jp": "ぼくら…　って\nアルンと　だれのことなの？{page}なんだか　さいきん　アルン\nひとりよがりで　うわのそらで\nはなしも　あんまり　きいてないの{page}ペルモンが　ほしいのは\nケガワの　ふくじゃなくて…{page}アルンが　ちゃんと\nこっち　みてくれることなの",
-  "en": "",
+  "en": "\"Our\"...? Alun's and who else's, is it?{page}Alun has been all wrapped up in himself lately. His mind is far away, and he doesn't listen much, he doesn't.{page}What Permon wants isn't clothes made of fur...{page}She wants Alun to look at her properly, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1BC2",
   "jp": "女王の翼入手…",
-  "en": "",
+  "en": "Got the Queen's Wing...",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
  {
   "id": "1BC3",
   "jp": "あ　ありがとう{FA80}！！{page}ねえねえ　それより　聞いた！？{page}そっか　聞いてるわけないよね\n{FA80}　いなかったし{page}じつは　あの後　ぼく　ペルモンに\nなにが幸せか　たずねてみたのね？{page}そしたら　ぼくといっしょにいて\nお話しするのが　いちばん幸せだって…{page}うふふ…　ぼくも　幸せだなあ…{page}あのコのためなら　コートだろうと\nテントだろうと　なんでも作っちゃうぞ～！",
-  "en": "",
+  "en": "Th-thank you, {FA80}!!{page}Hey, hey, never mind that, did you hear!?{page}Oh, right, of course you didn't. You weren't here, {FA80}.{page}Well, after you left, I went and asked Permon what makes her happy, you know?{page}And she said being with me and talking together makes her happiest of all...{page}Heh heh heh... I'm so happy, too...{page}For her, I'll make anything! A coat, a tent, you name it!",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "1BC4",
   "jp": "…トワノシアワセ？",
-  "en": "",
+  "en": "...Eternal Happiness?",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
  {
   "id": "1BC5",
   "jp": "アメイジア文明が作った　もうひとつの\nきせき　といわれているヌノだよ{page}きっとペルモンなら　よくにあうな{page}モームの服は　すごくじょうぶで\n動きやすいんだけど　ヤボッたいんだ{page}ペルモンが着る服は　軽くてあったかくて\nかわいくて　センサイな感じにしよう{page}ねえ　{FA80}も\nその方がいいと思うよね？{page}うふふふ…♪",
-  "en": "",
+  "en": "It's a cloth made by the Amazian civilization. People call it their other miracle.{page}I bet it'll look lovely on Permon.{page}Mome clothes are really sturdy and easy to move in, but they're kind of frumpy.{page}I'll make Permon's clothes light and warm and cute, with a delicate sort of feel.{page}Hey, {FA80}, you think that'd be better too, don't you?{page}Heh heh heh heh...♪",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "1BC6",
   "jp": "アルンをどうにかして",
-  "en": "",
+  "en": "Can you fix Alun?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "1BC7",
   "jp": "どうにかしてって　いわれても…\nペルモンが　どうにかしてほしいの{page}あのね…　いまのアルン\nなんだかキモチわるいの{page}ず～っと　ひとりでニヤニヤして\nたまにウフフとか　わらったりしてるの{page}だから　ヌノとかケガワはおいといて\nおはなし　しようって　いったのに\nぜんぜん　きいてくれないの{page}きっと　なにかに\nあやつられてるのに\nちがいないの！",
-  "en": "",
+  "en": "Fix him, you say...? Permon is the one who wants him fixed, she is.{page}Um... Alun is kind of creepy right now, he is.{page}He grins all by himself, all day long. And sometimes he goes \"heh heh heh\", he does.{page}So Permon told him to put away the cloth and the fur and talk with her. But he won't listen at all, he won't.{page}Something must be controlling him. It has to be, it does!",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"

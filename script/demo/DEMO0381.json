@@ -2,35 +2,35 @@
  {
   "id": "26C0",
   "jp": "ねえねえ…\nゼッカも　およぎにいこうよ！",
-  "en": "",
+  "en": "Hey, hey... Zecca, come swimming with us too!",
   "speaker": "おとぼけフルル",
   "box": "DEMO0381"
  },
  {
   "id": "26C1",
   "jp": "いや…　ムリ！{page}こんなサムいとこで　海に入ったら\nぼく　こごえて死んじゃうよ",
-  "en": "",
+  "en": "Uh... no way!{page}If I went in the sea in a cold place like this, I'd freeze to death.",
   "speaker": "のほほんゼッカ",
   "box": "DEMO0381"
  },
  {
   "id": "26C2",
   "jp": "サムくないよ？　たのしいよ？\nこごえないよ？　だいじょうぶだよ？",
-  "en": "",
+  "en": "It's not cold, you know? It's fun, you know? You won't freeze, okay? You'll be fine, okay?",
   "speaker": "おとぼけフルル",
   "box": "DEMO0381"
  },
  {
   "id": "26C3",
   "jp": "ぜんぜん　だいじょうぶじゃないって！{page}……あれ？",
-  "en": "",
+  "en": "I would NOT be fine!{page}...Huh?",
   "speaker": "のほほんゼッカ",
   "box": "DEMO0381"
  },
  {
   "id": "26C4",
   "jp": "あ～ッ　にんげんだ～！\nゼッカと　おんなじだね♪",
-  "en": "",
+  "en": "Aaah! It's a human! Same as you, Zecca!♪",
   "speaker": "おとぼけフルル",
   "box": "DEMO0381"
  }

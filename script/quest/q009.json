@@ -2,63 +2,63 @@
  {
   "id": "154E",
   "jp": "ナゾの小動物をすくえ！",
-  "en": "",
+  "en": "Rescue the Mystery Critter!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "16DE",
   "jp": "クエストが追加されました！\n「ナゾの小動物をすくえ！」",
-  "en": "",
+  "en": "New quest added!\n\"Rescue the Mystery Critter!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16DF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16E0",
   "jp": "ドラゴノボアのムレにおそわれている\nかわいそうな小動物を助けたいの！\n傭兵の人たちがきゅうしゅつする間\nいじめっこのドラゴノボアをやっつけて\nドラゴノタスクをヘシおってきて！",
-  "en": "",
+  "en": "I want to save a poor little critter from a herd of Dragonoboars! While the mercenaries rescue it, beat up those Dragonoboar bullies and snap off their Dragono Tusks for me!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16E1",
   "jp": "動物大すき♪　ルチルより",
-  "en": "",
+  "en": "From Rutile, who loves animals!♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16E2",
   "jp": "クエストクリア！\n「ナゾの小動物をすくえ！」\nほうしゅう：３００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Rescue the Mystery Critter!\"\nReward: 300 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A3A",
   "jp": "「ドラゴノタスク」を３コ\nルチルにわたす",
-  "en": "",
+  "en": "Give Rutile 3 Dragono Tusks",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1A3D",
   "jp": "ナゾの小動物",
-  "en": "",
+  "en": "The mystery critter",
   "box": "SELECT",
   "note": "step 0, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1A3E",
   "jp": "たいへんッ！{page}森のいちばん深いところで\n小さな動物が　ドラゴノボアの\nムレに　おそわれてたの！{page}ほっといたら　食べられちゃうわ！{page}傭兵の人たちが　助けに向かったけど\nおねがい　{FA80}も\nてつだってあげて！",
-  "en": "",
+  "en": "It's terrible!{page}In the very deepest part of the forest, a little animal was being attacked by a herd of Dragonoboars!{page}If we leave it there, it'll get eaten!{page}The mercenaries have gone to help it, but please, {FA80}, you go and lend a hand, too!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1BD9",
   "jp": "チェメントに話を聞く",
-  "en": "",
+  "en": "Hear what Chemento has to say",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1BDA",
   "jp": "ドラゴノタスク入手！",
-  "en": "",
+  "en": "Got the Dragono Tusks!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1BDB",
   "jp": "あッ　「ドラゴノタスク」！\nどうもありがとう　ドラゴノボアを\nたおしてきてくれたのね！{page}そのドラゴノタスクは　あなたが\n持っててもらって　かまわないわ{page}でもね　その…\nわたし　カンチガイしてたみたい{page}チェメント村長に聞いたんだけど\n「ドラゴノボアに　おそわれてた小動物」\nって　あれね…{page}…え～と　そこから先のことは\n村長に聞いてもらえる？",
-  "en": "",
+  "en": "Oh! Dragono Tusks! Thank you so much! You went and beat those Dragonoboars for me!{page}You can hang on to those Dragono Tusks. I don't mind a bit.{page}But, well, the thing is... I think I had the wrong idea.{page}I heard this from Mayor Chemento, but you know that \"small animal being attacked by the Dragonoboars\"? Well, it's...{page}...Ummm, could you ask the Mayor about the rest?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1BDC",
   "jp": "小さな動物って？",
-  "en": "",
+  "en": "What small animal?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1BDD",
   "jp": "なんなのかは　わからないわ\nそんなことより　急いで！{page}傭兵の人たちが　そのコを助ける間\nあなたには　できるだけ\nドラゴノボアを　引きつけてほしいの！{page}もちろん　思いっきり\nやっつけちゃってかまわないわ\nやっつけたっていう　しょうこに…{page}そうね　「ドラゴノタスク」を　３コ\n持ってきてくれたら　お礼はするわよ！",
-  "en": "",
+  "en": "I don't know what it is! Never mind that, just hurry!{page}While the mercenaries rescue the little one, I want you to keep as many Dragonoboars busy as you can!{page}And of course, feel free to give them a proper walloping!{page}As proof that you beat them... let's see... bring me 3 Dragono Tusks, and I'll make it worth your while!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "1BDE",
   "jp": "ルチルに小動物をわたす",
-  "en": "",
+  "en": "Hand the small animal over to Rutile",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1BDF",
   "jp": "小動物ってナニ？",
-  "en": "",
+  "en": "What's this animal?",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "1BE0",
   "jp": "…ああ　ごくろうさん\nドラゴノボアをたおしてくれたんだってな\nありがとう　助かったよ{page}おかげで　傭兵のひとりが\n「ドラゴノボアに　おそわれてた動物」\nとやらを助けてくることは　できたんだが…{page}…でも　こいつ\n「ドラゴノボアのこども」だよ{page}ルチルのヤツ　かれらがなかまと\nジャレてるのを見ただけなんじゃないか？{page}いずれにせよ　ドラゴノボアは\n人間のニオイがついた　こどもは\nもう育てないって話だからな{page}ほら…　この「ドラゴノボアのこども」を\nルチルのところに持ってってな…{page}ちゃんと　せきにん取って\nめんどう見ろって　いっといてくれ",
-  "en": "",
+  "en": "...Ah, good work. I hear you beat those Dragonoboars. Thanks, you really bailed us out.{page}So one of the mercenaries managed to rescue that \"animal being attacked by the Dragonoboars\", or whatever it was...{page}...But listen. This thing's a baby Dragonoboar.{page}I bet all Rutile saw was it romping around with its own herd, don't you think?{page}Either way, they say Dragonoboars won't raise a young one anymore once it's got the smell of humans on it.{page}So here... Take this baby Dragonoboar over to Rutile...{page}And tell her from me to take responsibility and look after it properly, got it?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1BE1",
   "jp": "小動物って…？",
-  "en": "",
+  "en": "About that animal...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1BE2",
   "jp": "どっかで見たような気はしてたのよね…\n今さら　いってもしょうがないけど{page}…とにかく　村長に聞いてくれる？",
-  "en": "",
+  "en": "I did have a feeling I'd seen it somewhere before... Not that it helps to say so now.{page}...Anyway, go ask the Mayor, would you?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 2"
@@ -140,21 +140,21 @@
  {
   "id": "1EF2",
   "jp": "ナゾの小動物を助け出した",
-  "en": "",
+  "en": "Rescued the mysterious small animal",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1EF3",
   "jp": "子モンスターおとどけ",
-  "en": "",
+  "en": "Baby monster delivery",
   "box": "SELECT",
   "note": "step 3, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1EF4",
   "jp": "…村長から　聞いた？{page}そうそう　そのコって\nドラゴノボアのこどもらしいの{page}もちろん　わたしが引き取るわ\n人間のニオイがついたら　もう\nムレにはもどれないっていうしね{page}…ひどいヘマをやらかしちゃったわ{page}だ…　だいじょーぶ　だいじょうぶ\nこの子は　ちゃんと　わたしが\nキチンと育ててリッパに大きく……{page}……大きく　なったら\nど…　どうしよう……{page}あ…　あは　あははは…\nだいじょうぶ　ダイジョーブ！\nまかせといて！",
-  "en": "",
+  "en": "...Did you hear it from the Mayor?{page}Yep, that's right. Seems the little one's a baby Dragonoboar.{page}I'll take it in, of course. They say it can't go back to its herd once it smells of humans, after all.{page}...Boy, did I ever mess up.{page}N-No problem, no problem! I'll raise this little one properly, all by myself, until it's a fine, big...{page}...Once it's... big... Wh-What am I going to do...?{page}Ah... Aha, ahahaha... No problem, NO problem! Just leave it to me!",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "1EF7",
   "jp": "ドラゴノボアの子…？",
-  "en": "",
+  "en": "Baby Dragonoboar...?",
   "box": "SELECT",
   "note": "step 3, choice when talking to チェメント村長"
  },
  {
   "id": "1EF8",
   "jp": "ルチルのヤツ　アメイジアの生き物は\nほとんど調べたっていってたけど\nかんじんなところで　ヌケてるんだから…",
-  "en": "",
+  "en": "That Rutile. She says she's studied almost every living thing in Amazia, and then she goes and drops the ball right when it counts...",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 3"

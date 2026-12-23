@@ -2,84 +2,84 @@
  {
   "id": "17F6",
   "jp": "クエストが追加されました！\n「カギをさがして！」",
-  "en": "",
+  "en": "New quest added!\n\"Find the Key!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17F7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17F8",
   "jp": "おばあちゃんから　もらった\n大事な「カギ」をなくしちゃったの\nどこで落としたのかも　おぼえてないの\nおねがい…　どこかで見つけたら\nわたしに教えて…",
-  "en": "",
+  "en": "I've lost my precious \"key\", the one my grandma gave me. I can't even remember where I dropped it. Please... if you find it somewhere, let me know...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17F9",
   "jp": "ステラー族のクーより",
-  "en": "",
+  "en": "From Coo of the Steller",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17FA",
   "jp": "クエストクリア！\n「カギをさがして！」\nほうしゅう：１２８０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Find the Key!\"\nReward: 1280 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A68",
   "jp": "カギをさがして！",
-  "en": "",
+  "en": "Find the Key!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1C60",
   "jp": "クーのカギを探す",
-  "en": "",
+  "en": "Look for Coo's key",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1C61",
   "jp": "デファンにカギを見せる",
-  "en": "",
+  "en": "Show the key to Defan",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1C62",
   "jp": "クーにカギをわたす",
-  "en": "",
+  "en": "Give the key to Coo",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1C63",
   "jp": "ステラーの大事なカギを探し出した",
-  "en": "",
+  "en": "Tracked down the Steller's precious key",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1C64",
   "jp": "カギをさがして",
-  "en": "",
+  "en": "Find the key",
   "box": "SELECT",
   "note": "step 0, choice when talking to 小りこうなクー"
  },
  {
   "id": "1C65",
   "jp": "ねえ　ちょっと聞きたいんだけど{page}どこかで　「カギ」っていう\n小さなテツの首かざり…　見なかった？{page}どこかで落としちゃって\n探したんだけど見つからないの{page}あのカギ…　おばあちゃんからもらった\nすごくすごく大事なものなのよ{page}もし　見つけたら教えてくれない？\nね？　おねがい…",
-  "en": "",
+  "en": "Hey, can I ask you something?{page}Have you seen a little iron pendant anywhere...? It's called a \"key\".{page}I dropped it somewhere. I've looked and looked, but I can't find it.{page}That key... my grandma gave it to me. It's really, really precious.{page}If you find it, will you tell me? You will, won't you? Please...",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 0"
@@ -87,14 +87,14 @@
  {
   "id": "1C66",
   "jp": "クーのカギしらない？",
-  "en": "",
+  "en": "Seen Coo's key?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "1C67",
   "jp": "カギって…　ああ　これ？\nやっぱり　あのコのだったんだね{page}ちょっとまえ　ここへ\nあそびに　きてたんだけど…{page}かえったあと　ミナトでみっけたんだ{page}だいじなものだったら　こまるんで\nいちおう　とっといたんだけど…{page}よかった…　じゃあコレ\nあのコに　かえしといてくれる？",
-  "en": "",
+  "en": "A key...? Oh! This one, this one? So it really, really was hers!{page}She came here to play a little while ago, you see...{page}And after she went home, I found it at the port.{page}I thought, what if it's precious? That'd be bad, really bad! So I kept it safe, just in case...{page}Oh, good, good...! Then can you give this back to her?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -102,14 +102,14 @@
  {
   "id": "1C68",
   "jp": "すごいカギなの？",
-  "en": "",
+  "en": "Is it a special key?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 小りこうなクー"
  },
  {
   "id": "1C69",
   "jp": "どこにでもある　いくつも同じものがある\n安っぽくて　ちっちゃい　ただのカギよ{page}おまけに　もう　それで　なにかを\n開けられるワケじゃないんだけど…{page}でも　だからこそ　ステラーには\nそれが　なくちゃいけないの",
-  "en": "",
+  "en": "It's just a tiny, cheap little key. You can find them anywhere, and there are lots more exactly like it.{page}And it's not as if you could still open anything with it...{page}But that's exactly why we Steller can't be without it.",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 1"
@@ -117,14 +117,14 @@
  {
   "id": "1C6A",
   "jp": "クーのカギしらない？",
-  "en": "",
+  "en": "Seen Coo's key?",
   "box": "SELECT",
   "note": "step 1, choice when talking to やんちゃなルカン"
  },
  {
   "id": "1C6B",
   "jp": "しってるわきゃねーだろ！{page}いや…　ホントはちょっとだけ\nしってるんだけどな{page}あいつモニモン島で\nだれかと会ってたみたいだぜ？{page}カギがないって\nさわぎ出したのは　そのすぐ後だ{page}ええと…　ホラ　モーム人の\nたしか…　チェルモンとかってコドモだよ",
-  "en": "",
+  "en": "How the heck should I know!?{page}Well... okay, the truth is, I do know a teeny bit.{page}Looks like she was meeting somebody over on Monimon Island, see?{page}And it was right after that she started yelling that her key was gone.{page}Umm... y'know, that Mome... What was it... That kid, Chermon or something!",
   "speaker": "やんちゃなルカン",
   "box": "TALK",
   "note": "step 1"
@@ -132,14 +132,14 @@
  {
   "id": "1C6C",
   "jp": "これがクーのカギ？",
-  "en": "",
+  "en": "Is this Coo's key?",
   "box": "SELECT",
   "note": "step 2, choice when talking to きどり屋デファン"
  },
  {
   "id": "1C6D",
   "jp": "おッ　それだ　{FA80}！\nそれがクーの探してるカギだぞ！{page}それはな　昔　ある生き物に\nつけられてた　クビわのカギなんだよ{page}ある日　その生き物のひとりが\nカギを見つけてさ{page}そして　もうひとりが　そいつで\n自分たちの　クサリとクビわを\n外せることに気づいたんだ{page}それから　手当たりしだいに\nカギをあけて　みんなで\n外へ　にげ出したんだよ{page}クサリとクビわも　海にすてたから\nそれはもう　ただのカザリだよ\nでも　大事なカザリなんだ{page}…なんで　しってるのかって？{page}カギを見つけたのが　ぼくのそせん\nカギを開けたのが　クーのそせん{page}そのとき　にげた\nみんなも　ふくめて…{page}…つまり　それが　さいしょの\nステラー族ってことだ",
-  "en": "",
+  "en": "Oh! That's it, {FA80}! That's the very key Coo is looking for!{page}You see, long ago, there was a certain creature that was made to wear a collar. This is the key to that collar.{page}One day, one of those creatures found the key...{page}And another one realized they could use it to take off their own chains and collars.{page}So they unlocked every collar they could get their hands on, and all of them ran away, out into the open.{page}They threw the chains and collars into the sea, so now the key is nothing but an ornament. But it's a precious one.{page}...How do I know all this, you ask?{page}The one who found the key was my ancestor. The one who unlocked the collars was Coo's.{page}And together with all the others who escaped that day...{page}...Well, they were the very first Steller.",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 2"
@@ -147,14 +147,14 @@
  {
   "id": "1C74",
   "jp": "クーのカギ発見！",
-  "en": "",
+  "en": "I found your key!",
   "box": "SELECT",
   "note": "step 3, choice when talking to 小りこうなクー"
  },
  {
   "id": "1C75",
   "jp": "……デファン　なんていってた？{page}当たりだって！？　ホントに？\n{FA80}　すごーい！！{page}デファンが正しいっていったんなら\nそれは　まちがいなく「ステラーのカギ」よ{page}よかった…{page}ありがとう　{FA80}\nもう　ぜったい　なくしたりしないわ",
-  "en": "",
+  "en": "...What did Defan say?{page}It's the right one!? Really? {FA80}, you're amaaazing!!{page}If Defan says it's right, then there's no mistake. It's the \"Key of the Steller\".{page}Oh, thank goodness...{page}Thank you, {FA80}. I'll never, ever lose it again.",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "27A2",
   "jp": "クーのカギしらない？",
-  "en": "",
+  "en": "Seen Coo's key?",
   "box": "SELECT",
   "note": "step 1, choice when talking to きどり屋デファン"
  },
  {
   "id": "27A3",
   "jp": "どこでなくしたのかは　しらんけどな{page}それらしいものを見つけたら\nぼくに　見せてくれないか？{page}ぼくなら　それがクーのカギかどうか\nすぐに　わかるからな{page}たのむぞ　あれはステラーにとって\nモノスゴい　かちがあるものなんだ{page}でも　ステラーじゃなければ\nミジンコほどの　ねうちもない{page}なんでって…　見つけてくれたら\nそんなの　いくらでも教えるさ",
-  "en": "",
+  "en": "Where she lost it, I haven't the faintest idea.{page}But if you find anything that looks like it, would you show it to me?{page}I can tell right away whether it's Coo's key or not, you see.{page}I'm counting on you. To us Steller, that key is worth a staggering amount.{page}But to anyone who isn't a Steller, it isn't worth so much as a water flea.{page}Why, you ask...? Find it for me, and I'll tell you all you want to know.",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 1"
@@ -177,14 +177,14 @@
  {
   "id": "27A4",
   "jp": "クーのカギしらない？",
-  "en": "",
+  "en": "Seen Coo's key?",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "27A5",
   "jp": "どこにいったのかは　しらないが\nあれが大事な物なのは　わかっているぞ{page}かけがえのない宝だ\n…ただし　ステラーにとってだけな{page}とりあえず　ひろったら\nデファンに見せてくれ{page}おれには本物かどうか　わからんが\nあいつなら　見分けがつくのだ{page}あいつの　じいさんの　じいさんの\nじいさんの　じいさんの…\nさらに　じいさん　だったかな{page}なんかそんな遠い遠い昔のじいさんがな\n「カギを見つけたヤツ」と\nよばれていたのだ",
-  "en": "",
+  "en": "I do not know where it went. But I do know that it is a precious thing!{page}It is a treasure like no other! ...Well, only to us Steller, that is.{page}For now, if you pick it up, show it to Defan.{page}I couldn't tell you if it's the real one, but that fellow can!{page}It was his grandpa's grandpa's grandpa's grandpa's... and then one more grandpa, was it?{page}Anyway, some grandpa from way, way back when. And he was known as \"the one who found the key\"!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -192,14 +192,14 @@
  {
   "id": "27A6",
   "jp": "これがクーのカギ？",
-  "en": "",
+  "en": "Is this Coo's key?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 小りこうなクー"
  },
  {
   "id": "27A7",
   "jp": "……ありがとう　持ってきてくれて{page}でも　それは　同じカタチの物が\nいくつもあってね{page}自分のカギかどうか\nわたしにはわからないの{page}デファンに見せて　それが\n正しいカギかどうか調べてもらえない？",
-  "en": "",
+  "en": "...Thank you for bringing it to me.{page}But you know, there are lots of them that look just the same.{page}I can't tell if this one's mine or not.{page}Could you show it to Defan, and have him check if it's the right key?",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 2"

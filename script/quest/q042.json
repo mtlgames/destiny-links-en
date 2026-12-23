@@ -2,70 +2,70 @@
  {
   "id": "17BE",
   "jp": "クエストが追加されました！\n「マーマンをたおせなの」",
-  "en": "",
+  "en": "New quest added!\n\"Go Beat the Mermen, Please Do\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17BF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17C0",
   "jp": "マーマンたいじをたのめないか？\n「マーマンズアイ」を　３コほど\nとってきてくれたら…　といっても\nそれはこちらにくれなくてもいいんだが\nとにかく　おれいは　させてもらうぞ",
-  "en": "",
+  "en": "Can I ask you to hunt some Mermen? Bring me 3 or so Merman's Eyes, and... Well, you needn't actually give them to me. In any case, you'll have your reward. Mark my words.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17C1",
   "jp": "モームのエルウェルモンだ",
-  "en": "",
+  "en": "It is I, Elwelmon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17C2",
   "jp": "クエストクリア！\n「マーマンをたおせなの」\nほうしゅう：４７０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Go Beat the Mermen, Please Do\"\nReward: 470 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A61",
   "jp": "マーマンをたおせなの",
-  "en": "",
+  "en": "Go Beat the Mermen, Please Do",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B76",
   "jp": "「マーマンズアイ」を３コ\nエルウェルモンに見せる",
-  "en": "",
+  "en": "Show 3 Merman's Eyes to Elwelmon",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B77",
   "jp": "モームのために\nマーマンをたおした",
-  "en": "",
+  "en": "Defeated the Mermen for the Momes",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B7A",
   "jp": "マーマンをたおせ！",
-  "en": "",
+  "en": "Go beat the Mermen!",
   "box": "SELECT",
   "note": "step 0, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B7B",
   "jp": "なあ…　レイオンではモンスターを\nくうって　きいたけど　ホントか？{page}キタのシマにいる　ステラーってやつらも\nサカナやカニが　だいスキらしいんだよ{page}モームは　モンスターなんて\nくわないし　みるのもイヤなんだ\nあいつら　おそいかかってくるしな{page}それでな？　{FA80}には\nハツジョーのちかくにいる「マーマン」って\nモンスターを　やっつけてほしいんだよ{page}やっつけたマーマンを　くおうと\nなにしようと　スキにしていいけどな{page}「マーマンズアイ」を　３コ\nもってきてくれたら　おれいは\nするので　ぜひともたのむ！",
-  "en": "",
+  "en": "Tell me... I hear that on Leion, you eat monsters. Is that true?{page}There's a lot called the Steller on the island to the north, and they're fond of fish and crab too, or so I hear.{page}We Momes don't eat monsters. We can't even stand the sight of them. They do attack us, after all.{page}So here's the thing, {FA80}. I want you to finish off the monsters near the Klokwurk. \"Mermen\", they're called.{page}Once you've beaten them, eat them or do whatever you like with them.{page}Bring me 3 Merman's Eyes and you'll have your reward. I'm counting on you!",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1B7C",
   "jp": "マーマンをたおした！",
-  "en": "",
+  "en": "I beat the Mermen!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B7D",
   "jp": "ありがとう{FA80}！\nホントに　たすかったよ！\nこれでしばらく　あんしん…　かな？{page}そのメダマは　くれなくていいから\nゼヒ　もっていってくれたまえ{page}たのんどいて　しつれいだけどな\nそれにしても　なんか…\nめっちゃ　ナマぐさいな？",
-  "en": "",
+  "en": "Thank you, {FA80}! You've really saved us! Now we can rest easy for a while... I think?{page}You needn't give me those eyeballs. By all means, do keep them.{page}It's rude of me to say so when I'm the one who asked, but... don't they absolutely reek of fish?",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1B7E",
   "jp": "マーマン見た？",
-  "en": "",
+  "en": "Seen the Mermen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
  {
   "id": "1B7F",
   "jp": "うん…　あれはいつも\nこのすぐ前で　待ちかまえてるからね\nやっつけてくれると助かるよ{page}モームは戦うのに向いてないんで\nモンスターからは　にげるだけなんだ{page}情けないことに\nぼくもなんだけど…",
-  "en": "",
+  "en": "Yeah... They're always lying in wait just in front of here. It'd be a big help if you beat them.{page}Momes aren't cut out for fighting, so all they can do is run away from monsters.{page}And I'm ashamed to say... that goes for me, too.",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1B80",
   "jp": "マーマン見た？",
-  "en": "",
+  "en": "Seen the Mermen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B81",
   "jp": "いっつも　このちかくにいるの\nやっつけてくれるの？{page}ありがたいけど…\nけっこう　あぶないから\nきをつけたほうが　いいの",
-  "en": "",
+  "en": "They're always near here, they are. Will you beat them for us?{page}Permon is grateful, but... it's pretty dangerous, so you should be careful, you should.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -118,14 +118,14 @@
  {
   "id": "217B",
   "jp": "なんでマーマン？",
-  "en": "",
+  "en": "Why the Mermen?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "217C",
   "jp": "いまのキセツ　マーマンは\nいつもより　カッパツになるんだ\nつまり　キョーボーにな{page}でるのが　ハツジョーのちかくなんで\nペルモンたちも　あぶない{page}いっぺん　キチンとたいじしておけば\nしばらくは　でてこないハズだから\nここで　やっつけときたいのだ{page}たのめるか？",
-  "en": "",
+  "en": "At this time of year, the Mermen get livelier than usual. By which I mean vicious.{page}They turn up near the Klokwurk, so Permon and Alun are in danger too.{page}Give them one proper thrashing and they shouldn't show themselves for a while. So I want it done now.{page}Can I leave it to you?",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -133,14 +133,14 @@
  {
   "id": "222A",
   "jp": "マーマンたおした！",
-  "en": "",
+  "en": "I beat the Mermen!",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
  {
   "id": "222B",
   "jp": "すごいな～！\nもう　やっつけたの？{page}ヌルヌルして　たおしにくいから\nけっこうタイヘンな相手なのに…{page}じゃあ　たのんできた人に\nほうこくしてくれる？\nきっと　よろこんでくれるよ！",
-  "en": "",
+  "en": "Wow, that's amazing! You beat them already?{page}They're so slimy, it's hard to land a hit on them. They're pretty tough to fight...{page}Well, could you go and report to the one who asked you? I'm sure he'll be really happy!",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 1"
@@ -148,14 +148,14 @@
  {
   "id": "222C",
   "jp": "マーマンたおした！",
-  "en": "",
+  "en": "I beat the Mermen!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "222D",
   "jp": "{FA80}　すごいの！\nあっというまに　マーマン…{page}…あら？　なにもってるの？{page}マーマンの…\nめ…　め　めだまッ！？{page}……き　キモチわるいの…",
-  "en": "",
+  "en": "{FA80}, you're amazing, you are! You beat the Mermen in no time, and...{page}...Huh? What are you holding?{page}The Merman's... ey... ey-ey-EYEBALLS!?{page}...That's icky, it is...",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"

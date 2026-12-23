@@ -2,55 +2,55 @@
  {
   "id": "22DB",
   "jp": "セーブしますか？",
-  "en": "",
+  "en": "Would you like to save?",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22DC",
   "jp": "はい　セーブします",
-  "en": "",
+  "en": "Yes, save",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22DD",
   "jp": "いいえ　セーブしません",
-  "en": "",
+  "en": "No, don't save",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22DE",
   "jp": "～セーブ中～\nでんげんを切らずに\nそのまま　お待ちください",
-  "en": "",
+  "en": "-Saving-\nPlease wait and don't turn off the power.",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22DF",
   "jp": "セーブしました",
-  "en": "",
+  "en": "Saved.",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22E0",
   "jp": "ばっちりセーブしたぜ！\nまた　いつでもこいよ！",
-  "en": "",
+  "en": "All saved, pal, nice an' tight! Come back anytime!",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22E1",
   "jp": "…セーブしないのか？\nおれは　いつでも港にいるから\nそのうちセーブしにきてくれよ！",
-  "en": "",
+  "en": "...Ain't ya savin'? I'm always here at the port, so come on by an' save sometime, pal!",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22E2",
   "jp": "セーブしました\nそれでは　つうしん方法を\nえらんでください",
-  "en": "",
+  "en": "Saved. Now, please choose how to connect.",
   "box": "BACKUPSAVE"
  },
  {
   "id": "22E3",
   "jp": "つうしん前には　あなたの大切なデータを\nセーブしておくひつようがあります\nまた　あらためて　おこしください",
-  "en": "",
+  "en": "Your important data must be saved before you connect. Please come back another time.",
   "box": "BACKUPSAVE"
  }
 ]

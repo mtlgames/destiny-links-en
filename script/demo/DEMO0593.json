@@ -2,77 +2,77 @@
  {
   "id": "270B",
   "jp": "それで…　メレは？",
-  "en": "",
+  "en": "Well...? What of Meere?",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0593"
  },
  {
   "id": "2731",
   "jp": "大発条の前から動きません\nだれか　むかえに行かせますか？",
-  "en": "",
+  "en": "She won't budge from the Great Clockwork. Shall I send someone to fetch her?",
   "speaker": "図書館長のマル",
   "box": "DEMO0593"
  },
  {
   "id": "2732",
   "jp": "ほうっておけ\nよけい　かたくなになるだけだ{page}まったく…　やっかいな年ごろだな",
-  "en": "",
+  "en": "Leave her be. It will only make her more stubborn.{page}Honestly... What a difficult age.",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0593"
  },
  {
   "id": "2733",
   "jp": "自分が　「よそ者の子」だと\n思っているんですから…{page}ここにはいたくないでしょう",
-  "en": "",
+  "en": "She believes she's \"an outsider's child\", after all...{page}She can hardly want to be here.",
   "speaker": "図書館長のマル",
   "box": "DEMO0593"
  },
  {
   "id": "2734",
   "jp": "ヤツの親が　よそ者だったのは事実だ",
-  "en": "",
+  "en": "The girl's parents were outsiders. That is a fact.",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0593"
  },
  {
   "id": "2735",
   "jp": "村外の者とはいえ\nファフネ人なのも事実です",
-  "en": "",
+  "en": "They came from outside the village, but they were Fafne. That is also a fact.",
   "speaker": "図書館長のマル",
   "box": "DEMO0593"
  },
  {
   "id": "2736",
   "jp": "しかし　どうやらヤツの親は\nエクメーネに…",
-  "en": "",
+  "en": "However, it seems her parents are... in Ecumene...",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0593"
  },
  {
   "id": "2737",
   "jp": "…長老　タイヘンです！\n港から　今　よそ者が！",
-  "en": "",
+  "en": "...Elder, it's terrible! An outsider! At the port, just now!",
   "speaker": "ひねくれのコラ",
   "box": "DEMO0593"
  },
  {
   "id": "2738",
   "jp": "…またか\nこんどは　どこのファフネ人だ",
-  "en": "",
+  "en": "...Again? And where is this Fafne from?",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0593"
  },
  {
   "id": "2739",
   "jp": "いえ　ファフネ人ではなく…{page}それどころか　おかしな服を着て\nおかしな船と武器を持っていて…{page}アメイジアの人間ですらないようです",
-  "en": "",
+  "en": "No, sir, it isn't a Fafne...{page}Far from it. They're wearing peculiar clothes, and they have a peculiar ship and peculiar weapons...{page}They don't even appear to be from Amazia.",
   "speaker": "ひねくれのコラ",
   "box": "DEMO0593"
  },
  {
   "id": "273A",
   "jp": "なに！？",
-  "en": "",
+  "en": "What!?",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0593"
  }

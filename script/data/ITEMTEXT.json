@@ -2,56 +2,56 @@
  {
   "id": "0747",
   "jp": "手に入りやすい植物のエキスから\n作られた薬\n体力を１５％回復する",
-  "en": "",
+  "en": "Medicine made from the extract of a common plant. Restores 15% of your health.",
   "box": "ITEMTEXT",
   "note": "about ちりょう薬１５"
  },
  {
   "id": "074A",
   "jp": "めずらしい植物のエキスから\n作られた薬\n体力を２５％回復する",
-  "en": "",
+  "en": "Medicine made from the extract of an uncommon plant. Restores 25% of your health.",
   "box": "ITEMTEXT",
   "note": "about ちりょう薬２５"
  },
  {
   "id": "074C",
   "jp": "きちょうな植物のエキスから\n作られた薬\n体力を５０％回復する",
-  "en": "",
+  "en": "Medicine made from the extract of a precious plant. Restores 50% of your health.",
   "box": "ITEMTEXT",
   "note": "about ちりょう薬５０"
  },
  {
   "id": "0750",
   "jp": "えいようたっぷりのドリンク\nスキルのリチャージ時間が\nリセットされる",
-  "en": "",
+  "en": "A drink packed with nutrients. Resets the recharge time of your skills.",
   "box": "ITEMTEXT",
   "note": "about そくしんざい"
  },
  {
   "id": "0752",
   "jp": "植物と組織を調合して　作られた薬\nヤケドとシビレを　ちりょうする",
-  "en": "",
+  "en": "Medicine blended from plants and tissue. Cures Burn and Shock.",
   "box": "ITEMTEXT",
   "note": "about ワクチン"
  },
  {
   "id": "0754",
   "jp": "素材を採掘するのに使う道具",
-  "en": "",
+  "en": "A tool for digging up materials.",
   "box": "ITEMTEXT",
   "note": "about スコップ"
  },
  {
   "id": "0756",
   "jp": "素材を採掘するのに使う道具\nいちどに　多くの素材を掘り出せる",
-  "en": "",
+  "en": "A tool for digging up materials. Digs up a lot of materials at once.",
   "box": "ITEMTEXT",
   "note": "about 強化スコップ"
  },
  {
   "id": "0758",
   "jp": "素材を採掘するのに使う道具\nいちどに　かなり多くの素材を\n掘り出せる",
-  "en": "",
+  "en": "A tool for digging up materials. Digs up a whole lot of materials at once.",
   "box": "ITEMTEXT",
   "note": "about ちょうスコップ"
  }

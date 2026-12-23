@@ -2,77 +2,77 @@
  {
   "id": "270A",
   "jp": "……たおしたか？\nそうか　よくやってくれた{page}あの花におそわれた　村の者も\nなんとか　持ちこたえたぞ{page}どくもぬけて　ネツも引いた\nもうだいじょうぶだ{page}みんな　おまえに　助けられたようだ\nまったく　一時は\nどうなることかと思ったがな",
-  "en": "",
+  "en": "...You beat it? I see. Well done.{page}The villagers that flower attacked have managed to pull through.{page}The poison has left them, and their fevers are down. They'll be all right now.{page}It seems you saved every one of them. Hmph. For a while there, I didn't know what would become of us.",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0594"
  },
  {
   "id": "273B",
   "jp": "後で　おまえにわたしたいものがある{page}ステノン島までの海図だ\nみんなの　かんしゃの気持ちだと思ってくれ{page}大発条を調べに来たんだろう？\nだったら　ここにいても仕方がない{page}動く大発条は　そのステノンのさらに北\nエクメーネにしかないんだからな{page}今のところ　外部の人間でエクメーネに\n入れるのは　モスマンの商人だけだ{page}だから　モスマンの住む\nステノン島へ行き　情報を集めてみろ{page}食料や生活しざいを　運び入れているから\nやつらなら中に入る方法も　しっている{page}おまえなら　うまくやれるさ",
-  "en": "",
+  "en": "I have something to give you later.{page}A sea chart to Stenon Island. Take it as a token of everyone's gratitude.{page}You came to investigate the Great Clockwork, didn't you? Then there's no point in staying here.{page}The only Great Clockwork that runs is in Ecumene, even further north than Stenon.{page}At present, the only people from outside who can enter Ecumene are the Mothman traders.{page}So go to Stenon Island, where the Mothmen live, and gather information.{page}They carry in food and daily necessities, so they'll know of a way to get inside, too.{page}You'll manage. I'm sure of it.",
   "speaker": "図書館長のマル",
   "box": "DEMO0594"
  },
  {
   "id": "273C",
   "jp": "おまえには　本当に世話になった\nそして　わるいことをしたな{page}よそ者をきらい　大発条をきらい\n自分たちのレキシをきらい　そのくせ\nそれにとらわれて身動きもできずに…{page}けっきょくは　その　きらっていたものに\nたよるしかなくなってしまった{page}…さいしょから　わかっていたんだがな\nきらいなのではなく\nおそれているだけだということも{page}まったく…　どうしようもないな\nまた　メインゼルに　わらわれてしまう",
-  "en": "",
+  "en": "We are truly in your debt. And... we did you wrong.{page}We hated outsiders. We hated the Great Clockwork. We hated our own history, and yet it held us so fast we couldn't move...{page}And in the end, we had no choice but to rely on the very things we hated.{page}...I knew it from the start, mind you. That we didn't hate them. We were only afraid of them.{page}Honestly... We're hopeless. Meinsel will be laughing at me again.",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0594"
  },
  {
   "id": "273E",
   "jp": "その話ですが…　すみません\n勝手なことをしました{page}アインザメインゼルさんに　あの花が\nおそってくるワケを聞いたんです",
-  "en": "",
+  "en": "About that... Sorry. I went and did something without asking.{page}I asked Einsa Meinsel-san why those flowers come and attack us.",
   "speaker": "ふてくされのシュタプ",
   "box": "DEMO0594"
  },
  {
   "id": "273F",
   "jp": "……なに？{page}あいつには　それが\nわかるとでもいうのか？",
-  "en": "",
+  "en": "...What?{page}Are you telling me HE knows the reason?",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0594"
  },
  {
   "id": "2740",
   "jp": "ええ　わかっていたようですね\nついさっき　手紙がきたんですが{page}ギガントフラワーが　ファフネの\n村だけを　おそう理由は…{page}……キセツ風なんです",
-  "en": "",
+  "en": "Yeah. Looks like he did. A letter came from him just now...{page}The reason the Gigant Flowers only ever attack the Fafne village is...{page}...the seasonal wind.",
   "speaker": "ふてくされのシュタプ",
   "box": "DEMO0594"
  },
  {
   "id": "2741",
   "jp": "……なに？",
-  "en": "",
+  "en": "...What?",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0594"
  },
  {
   "id": "2742",
   "jp": "あの花は　砂漠に住むヤモリの\nフンからメを出すそうなんですが…{page}それは　すごくカタいあのタネの殻を\n消化できる生き物が他にいないからです{page}そしてメが出て　ワタ毛をつけるころ\n南東からのキセツ風に乗って…{page}もよりで　水分の多い場所…　つまり\nここまで　とんでくるんだそうです",
-  "en": "",
+  "en": "He says those flowers sprout from the droppings of the geckos that live in the desert...{page}That's because no other creature can digest the shells of those seeds. They're incredibly hard.{page}Then they sprout, and around the time they grow their fluff, they catch the seasonal wind from the southeast...{page}and get blown to the nearest place with plenty of water... In other words, all the way here.",
   "speaker": "ふてくされのシュタプ",
   "box": "DEMO0594"
  },
  {
   "id": "2743",
   "jp": "……それだけか？{page}メガニアの死者とか　ファフネのツミとか\nヘーシュコンの　のろいとかでもなく？",
-  "en": "",
+  "en": "...That's all?{page}Not the dead of Megania, or the sins of the Fafne, or the curse of Hesychon?",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0594"
  },
  {
   "id": "2744",
   "jp": "「村のヤツらは　いろんな物が\n見えなくなっとるみたいだなや」{page}…メインゼルさんからの　でんごんです",
-  "en": "",
+  "en": "\"Looks to me like them folks in the village have gone blind to a whole heap o' things.\"{page}...That's the message from Meinsel-san.",
   "speaker": "ふてくされのシュタプ",
   "box": "DEMO0594"
  },
  {
   "id": "2745",
   "jp": "……ああ\nまったく　その通りだな",
-  "en": "",
+  "en": "...Yes. He's absolutely right.",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0594"
  }

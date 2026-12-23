@@ -2,1369 +2,1369 @@
  {
   "id": "0B7C",
   "jp": "なまえ",
-  "en": "",
+  "en": "Name",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B7D",
   "jp": "せつめい",
-  "en": "",
+  "en": "Description",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B7E",
   "jp": "なまえ",
-  "en": "",
+  "en": "Name",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B7F",
   "jp": "せつめい",
-  "en": "",
+  "en": "Description",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B80",
   "jp": "れんぞく斬りⅠ",
-  "en": "",
+  "en": "Rapid Slash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B81",
   "jp": "斬属性の３回れんぞく攻撃\nモンスターを　素早く斬りつける\nリチャージは速いが　いりょくがひくい",
-  "en": "",
+  "en": "A 3-hit Slash combo. Cuts at monsters swiftly. Fast recharge, but low power.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B82",
   "jp": "れんぞく斬りⅡ",
-  "en": "",
+  "en": "Rapid Slash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B83",
   "jp": "斬属性の４回れんぞく攻撃\nモンスターを　素早く斬りつける\n４発目の攻撃を出せるようになる",
-  "en": "",
+  "en": "A 4-hit Slash combo. Cuts at monsters swiftly. You can now land a fourth hit.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B8E",
   "jp": "れんぞく斬りⅢ",
-  "en": "",
+  "en": "Rapid Slash III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B8F",
   "jp": "斬属性の４回れんぞく攻撃\nモンスターを　素早く斬りつける\n高い　いりょくの斬撃を出せる",
-  "en": "",
+  "en": "A 4-hit Slash combo. Cuts at monsters swiftly with high-power slashes.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B90",
   "jp": "れんぞく氷斬りⅠ",
-  "en": "",
+  "en": "Rapid Ice Slash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B91",
   "jp": "冷却属性の３回れんぞく攻撃\nモンスターを　素早く冷気で斬りつける\nトウケツ発生りつ：★",
-  "en": "",
+  "en": "A 3-hit Cold combo. Cuts at monsters swiftly with cold air.\nFreeze chance: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B92",
   "jp": "れんぞく氷斬りⅡ",
-  "en": "",
+  "en": "Rapid Ice Slash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B93",
   "jp": "冷却属性の４回れんぞく攻撃\nモンスターを　いてつく冷気で斬りつける\nトウケツ発生りつ：★★",
-  "en": "",
+  "en": "A 4-hit Cold combo. Cuts at monsters with freezing air.\nFreeze chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B94",
   "jp": "突進斬りⅠ",
-  "en": "",
+  "en": "Charge Slash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B95",
   "jp": "斬属性の攻撃\n前方に突進し　モンスターをつらぬく\n遠くのモンスターにも　攻撃が当たる",
-  "en": "",
+  "en": "A Slash attack. Charges forward and runs monsters through. Hits distant monsters too.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B96",
   "jp": "突進斬りⅡ",
-  "en": "",
+  "en": "Charge Slash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B97",
   "jp": "斬属性の攻撃\n強力な突進で　モンスターをつらぬく\nいりょくは高いが　リチャージがおそい",
-  "en": "",
+  "en": "A Slash attack. Runs monsters through with a powerful charge. High power, but slow recharge.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B98",
   "jp": "突進氷斬りⅠ",
-  "en": "",
+  "en": "Charge Ice Slash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B99",
   "jp": "冷却属性の攻撃\n冷気をおびた突進で　モンスターをつらぬく\nトウケツ発生りつ：★★",
-  "en": "",
+  "en": "A Cold attack. Runs monsters through with a chilling charge.\nFreeze chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B9A",
   "jp": "突進氷斬りⅡ",
-  "en": "",
+  "en": "Charge Ice Slash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B9B",
   "jp": "冷却属性の攻撃\n強力な冷気の突進で　モンスターをつらぬく\nトウケツ発生りつ：★★★★",
-  "en": "",
+  "en": "A Cold attack. Runs monsters through with a powerful, icy charge.\nFreeze chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B9E",
   "jp": "とび斬りⅠ",
-  "en": "",
+  "en": "Leap Slash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0B9F",
   "jp": "斬属性の攻撃\nジャンプでいきおいをつけ\nモンスターに　ヤイバをふり下ろす",
-  "en": "",
+  "en": "A Slash attack. Gains momentum with a jump, then brings the blade down on monsters.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA0",
   "jp": "とび斬りⅡ",
-  "en": "",
+  "en": "Leap Slash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA1",
   "jp": "斬属性の攻撃\nジャンプ後に　ヤイバを全力でふり下ろす\nいりょくは高いが　リチャージがおそい",
-  "en": "",
+  "en": "A Slash attack. Jumps, then brings the blade down full force. High power, but slow recharge.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA2",
   "jp": "とび氷斬りⅠ",
-  "en": "",
+  "en": "Leap Ice Slash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA3",
   "jp": "冷却属性の攻撃\nジャンプ後に　冷たいヤイバをふり下ろす\nトウケツ発生りつ：★★★",
-  "en": "",
+  "en": "A Cold attack. Jumps, then brings down a cold blade.\nFreeze chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA4",
   "jp": "とび氷斬りⅡ",
-  "en": "",
+  "en": "Leap Ice Slash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA5",
   "jp": "冷却属性の攻撃\nジャンプ後に　いてつくヤイバをふり下ろす\nトウケツ発生りつ：★★★★★",
-  "en": "",
+  "en": "A Cold attack. Jumps, then brings down a freezing blade.\nFreeze chance: ★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA6",
   "jp": "攻めのかまえ",
-  "en": "",
+  "en": "Attack Stance",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA7",
   "jp": "攻めにとっかした　かまえをとり\n一定時間　攻撃力を高めるスキル\n性能：★★",
-  "en": "",
+  "en": "Takes an all-out offensive stance to raise attack for a while.\nEffect: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA8",
   "jp": "けんぶのかまえ",
-  "en": "",
+  "en": "Sword Dance Stance",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BA9",
   "jp": "剣を使う　おどりのかまえをとり\n一定時間　攻撃力を高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Takes a sword-dancing stance to raise attack for a while.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BAA",
   "jp": "守りのかまえ",
-  "en": "",
+  "en": "Defense Stance",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BAB",
   "jp": "守りにとっかした　かまえをとり\n一定時間　防御力を高めるスキル\n性能：★",
-  "en": "",
+  "en": "Takes an all-out defensive stance to raise defense for a while.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BAC",
   "jp": "ごしんのかまえ",
-  "en": "",
+  "en": "Self-Defense Stance",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BAD",
   "jp": "自身を守るための　高度なかまえをとり\n一定時間　防御力を高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Takes an advanced self-protection stance to raise defense for a while.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BAE",
   "jp": "たつじんのかまえ",
-  "en": "",
+  "en": "Master Stance",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BAF",
   "jp": "たつじんだけが使えるという　かまえをとり\n一定時間　攻撃力を高めるスキル\n性能：★★★★",
-  "en": "",
+  "en": "Takes a stance said to be for masters only to raise attack for a while.\nEffect: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB0",
   "jp": "せいしん集中",
-  "en": "",
+  "en": "Mental Focus",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB1",
   "jp": "せいしんを集中し　とぎすますことで\nクリティカル発生りつを　高めるスキル\n性能：★",
-  "en": "",
+  "en": "Focuses and sharpens the mind to raise the critical hit rate.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB2",
   "jp": "シンプルケア",
-  "en": "",
+  "en": "Simple Care",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB3",
   "jp": "カンタンな手当をすることで\nＨＰを回復するスキル\n性能：★",
-  "en": "",
+  "en": "Restores HP with some simple treatment.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB4",
   "jp": "気合",
-  "en": "",
+  "en": "Fighting Spirit",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB5",
   "jp": "全身に気合をみなぎらせ\n一定時間　あらゆるダメージを\nむこうにするスキル",
-  "en": "",
+  "en": "Fills the whole body with fighting spirit to nullify all damage for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB6",
   "jp": "バッシュⅠ",
-  "en": "",
+  "en": "Bash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB7",
   "jp": "打属性の２回れんぞく攻撃\nモンスターを　れんぞくで　打ちつける\nいりょくは高いが　リチャージがおそい",
-  "en": "",
+  "en": "A 2-hit Strike combo. Pounds monsters again and again. High power, but slow recharge.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB8",
   "jp": "バッシュⅡ",
-  "en": "",
+  "en": "Bash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BB9",
   "jp": "打属性の２回れんぞく攻撃\nモンスターを　強く打ちつける\n一撃のいりょくが　高くなっている",
-  "en": "",
+  "en": "A 2-hit Strike combo. Pounds monsters hard. Each blow has more power.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BBA",
   "jp": "バッシュⅢ",
-  "en": "",
+  "en": "Bash III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BBB",
   "jp": "打属性の２回れんぞく攻撃\nモンスターを　全力で打ちつける\nひじょうに高い　いりょくの攻撃",
-  "en": "",
+  "en": "A 2-hit Strike combo. Pounds monsters with full force. An attack of very high power.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BBC",
   "jp": "エレキバッシュⅠ",
-  "en": "",
+  "en": "Electro Bash I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BBD",
   "jp": "電気属性の２回れんぞく攻撃\n電気で　モンスターをなぐりつける\nシビレ発生りつ：★",
-  "en": "",
+  "en": "A 2-hit Volt combo. Clobbers monsters with electricity.\nShock chance: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BBE",
   "jp": "エレキバッシュⅡ",
-  "en": "",
+  "en": "Electro Bash II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BBF",
   "jp": "電気属性の２回れんぞく攻撃\n強力な電気で　モンスターをなぐりつける\nシビレ発生りつ：★★",
-  "en": "",
+  "en": "A 2-hit Volt combo. Clobbers monsters with powerful electricity.\nShock chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC0",
   "jp": "スイングⅠ",
-  "en": "",
+  "en": "Swing I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC1",
   "jp": "打属性の攻撃\n回転力で　モンスターをなぐりとばす\nいりょくは高いが　リチャージがおそい",
-  "en": "",
+  "en": "A Strike attack. Spins and sends monsters flying. High power, but slow recharge.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC2",
   "jp": "スイングⅡ",
-  "en": "",
+  "en": "Swing II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC3",
   "jp": "打属性の攻撃\n回転力で　モンスターをなぐりとばす\n打撃のいりょくが　高くなっている",
-  "en": "",
+  "en": "A Strike attack. Spins and sends monsters flying. The blow has more power.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC4",
   "jp": "スイングⅢ",
-  "en": "",
+  "en": "Swing III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC5",
   "jp": "打属性の攻撃\n強力な回転力で　モンスターをなぐりとばす\nすさまじい　いりょくをほこる攻撃",
-  "en": "",
+  "en": "A Strike attack. A powerful spin sends monsters flying. Boasts tremendous power.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC6",
   "jp": "エレキスイングⅠ",
-  "en": "",
+  "en": "Electro Swing I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC7",
   "jp": "電気属性の攻撃\n電気をおびた回転で　モンスターをなぐる\nシビレ発生りつ：★★",
-  "en": "",
+  "en": "A Volt attack. Hits monsters with an electrified spin.\nShock chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC8",
   "jp": "エレキスイングⅡ",
-  "en": "",
+  "en": "Electro Swing II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BC9",
   "jp": "電気属性の攻撃\n強い電気をおびた回転でモンスターをなぐる\nシビレ発生りつ：★★★",
-  "en": "",
+  "en": "A Volt attack. Hits monsters with a strongly electrified spin.\nShock chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BCA",
   "jp": "ブローⅠ",
-  "en": "",
+  "en": "Blow I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BCB",
   "jp": "打属性の攻撃\n武器をふり下ろし　モンスターを打つ\nいりょくは高いが　リチャージがおそい",
-  "en": "",
+  "en": "A Strike attack. Swings the weapon down on monsters. High power, but slow recharge.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BCC",
   "jp": "ブローⅡ",
-  "en": "",
+  "en": "Blow II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BCD",
   "jp": "打属性の攻撃\n武器をふり下ろし　モンスターを強く打つ\n打撃のいりょくが　高くなっている",
-  "en": "",
+  "en": "A Strike attack. Swings the weapon down hard on monsters. The blow has more power.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BCE",
   "jp": "ブローⅢ",
-  "en": "",
+  "en": "Blow III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BCF",
   "jp": "打属性の攻撃\n全力で武器をふり下ろし　モンスターを打つ\nさいきょうレベルのいりょくをほこる攻撃",
-  "en": "",
+  "en": "A Strike attack. Swings the weapon down on monsters full force. Boasts top-class power.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD0",
   "jp": "エレキブローⅠ",
-  "en": "",
+  "en": "Electro Blow I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD1",
   "jp": "電気属性の攻撃\n電撃をふり下ろし　モンスターを打つ\nシビレ発生りつ：★★★",
-  "en": "",
+  "en": "A Volt attack. Brings an electric shock down on monsters.\nShock chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD2",
   "jp": "エレキブローⅡ",
-  "en": "",
+  "en": "Electro Blow II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD3",
   "jp": "電気属性の攻撃\n強力な電撃をふり下ろし　モンスターを打つ\nシビレ発生りつ：★★★★",
-  "en": "",
+  "en": "A Volt attack. Brings a powerful electric shock down on monsters.\nShock chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD4",
   "jp": "木づちのこころえ",
-  "en": "",
+  "en": "Way of the Mallet",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD5",
   "jp": "木づちのこころえをみがくことで\n一定時間　攻撃力を高めるスキル\n性能：★★",
-  "en": "",
+  "en": "Hones the way of the wooden mallet to raise attack for a while.\nEffect: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD6",
   "jp": "金づちのこころえ",
-  "en": "",
+  "en": "Way of the Hammer",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD7",
   "jp": "金づちのこころえをみがくことで\n一定時間　攻撃力を高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Hones the way of the iron hammer to raise attack for a while.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD8",
   "jp": "大づちのこころえ",
-  "en": "",
+  "en": "Way of the Sledge",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BD9",
   "jp": "大づちのこころえをみがくことで\n一定時間　攻撃力を高めるスキル\n性能：★★★★",
-  "en": "",
+  "en": "Hones the way of the sledgehammer to raise attack for a while.\nEffect: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BDA",
   "jp": "タフネス",
-  "en": "",
+  "en": "Toughness",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BDB",
   "jp": "自身を鉄のようにがんじょうにすることで\n一定時間　防御力を高めるスキル\n性能：★★★★",
-  "en": "",
+  "en": "Makes the body as tough as iron to raise defense for a while.\nEffect: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BDC",
   "jp": "ハンマーキング",
-  "en": "",
+  "en": "Hammer King",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BDD",
   "jp": "ハンマーをたくみにあつかうことにより\nクリティカル発生りつを　高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Skillful handling of the hammer raises the critical hit rate.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BDE",
   "jp": "マキシムガード",
-  "en": "",
+  "en": "Maximum Guard",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BDF",
   "jp": "カンペキな防御のしせいをとることで\n一定時間　あらゆるダメージを\nむこうにするスキル",
-  "en": "",
+  "en": "Takes a perfect defensive stance to nullify all damage for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE0",
   "jp": "ショットⅠ",
-  "en": "",
+  "en": "Shot I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE1",
   "jp": "突属性の遠きょり攻撃\n銃からたまを　１発撃ち出し\n遠くにいる　モンスターを攻撃できる",
-  "en": "",
+  "en": "A ranged Pierce attack. Fires one bullet from the gun and hits monsters far away.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE2",
   "jp": "ショットⅡ",
-  "en": "",
+  "en": "Shot II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE3",
   "jp": "突属性の遠きょり攻撃\n銃から高い　いりょくのたまをはっしゃする\nショットⅠよりも　たまが速く遠くまでとぶ",
-  "en": "",
+  "en": "A ranged Pierce attack. Fires a high-power bullet that flies faster and farther than Shot I.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE4",
   "jp": "ショットⅢ",
-  "en": "",
+  "en": "Shot III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE5",
   "jp": "突属性の遠きょり攻撃\n銃から強力なたまを撃ち出す\nさいちょうのしゃていを持つ攻撃のひとつ",
-  "en": "",
+  "en": "A ranged Pierce attack. Fires a powerful bullet. One of the longest-range attacks there is.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE6",
   "jp": "ヒートショットⅠ",
-  "en": "",
+  "en": "Heat Shot I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE7",
   "jp": "燃焼属性の遠きょり攻撃\n銃から燃焼した　たまを撃ち出す\nヤケド発生りつ：★★",
-  "en": "",
+  "en": "A ranged Fire attack. Fires a burning bullet from the gun.\nBurn chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE8",
   "jp": "ヒートショットⅡ",
-  "en": "",
+  "en": "Heat Shot II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BE9",
   "jp": "燃焼属性の遠きょり攻撃\n銃から強く燃焼した　たまを撃ち出す\nヤケド発生りつ：★★★",
-  "en": "",
+  "en": "A ranged Fire attack. Fires a fiercely burning bullet from the gun.\nBurn chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BEA",
   "jp": "ワイドショットⅠ",
-  "en": "",
+  "en": "Wide Shot I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BEB",
   "jp": "突属性の遠きょり攻撃\n同時に　３発のたまを撃ち出す",
-  "en": "",
+  "en": "A ranged Pierce attack. Fires three bullets at once.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BEC",
   "jp": "ワイドショットⅡ",
-  "en": "",
+  "en": "Wide Shot II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BED",
   "jp": "突属性の遠きょり攻撃\n同時に　強力な３発のたまを撃ち出す\nいりょくは高いが　リチャージがおそい",
-  "en": "",
+  "en": "A ranged Pierce attack. Fires three powerful bullets at once. High power, but slow recharge.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BEE",
   "jp": "フレイムワイド",
-  "en": "",
+  "en": "Flame Wide",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BEF",
   "jp": "燃焼属性の遠きょり攻撃\n同時に　燃焼した３発のたまを撃ち出す\nヤケド発生りつ：★★",
-  "en": "",
+  "en": "A ranged Fire attack. Fires three burning bullets at once.\nBurn chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF0",
   "jp": "ファイアボムⅠ",
-  "en": "",
+  "en": "Fire Bomb I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF1",
   "jp": "燃焼属性の かんつう攻撃\nほのおのたまで　着だん点を焼きはらう\nヤケド発生りつ：★★★★",
-  "en": "",
+  "en": "A penetrating Fire attack. A flaming shell scorches the spot where it lands.\nBurn chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF2",
   "jp": "ファイアボムⅡ",
-  "en": "",
+  "en": "Fire Bomb II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF3",
   "jp": "燃焼属性の かんつう攻撃\nほのおのたまで　広はんいを焼きはらう\nヤケド発生りつ：★★★★★",
-  "en": "",
+  "en": "A penetrating Fire attack. A flaming shell scorches a wide area.\nBurn chance: ★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF4",
   "jp": "ガード",
-  "en": "",
+  "en": "Guard",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF5",
   "jp": "ガードのしせいをとることで\n一定時間　防御力を高めるスキル\n性能：★",
-  "en": "",
+  "en": "Takes a guard stance to raise defense for a while.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF6",
   "jp": "ディフェンス",
-  "en": "",
+  "en": "Defense",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF7",
   "jp": "すきの少ない防御しせいをとることで\n一定時間　防御力を高めるスキル\n性能：★★",
-  "en": "",
+  "en": "Takes a defensive stance with few openings to raise defense for a while.\nEffect: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF8",
   "jp": "プロテクション",
-  "en": "",
+  "en": "Protection",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BF9",
   "jp": "すきの一切ない防御しせいをとることで\n一定時間　防御力を高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Takes a defensive stance with no openings at all to raise defense for a while.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BFA",
   "jp": "ショットアップ",
-  "en": "",
+  "en": "Shot Up",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BFB",
   "jp": "銃のショット力を高める　強力な火薬を使い\n一定時間　攻撃力を高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Uses strong gunpowder that boosts a gun's shots to raise attack for a while.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BFC",
   "jp": "スナイパーズアイ",
-  "en": "",
+  "en": "Sniper's Eye",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BFD",
   "jp": "いしきを集中し　急所をねらうことで\nクリティカル発生りつを　高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Focuses the mind and aims for weak spots to raise the critical hit rate.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BFE",
   "jp": "サバイブケア",
-  "en": "",
+  "en": "Survival Care",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0BFF",
   "jp": "かこくなじょうきょうで生きのこるため\n自身に手当を行い　ＨＰを回復するスキル\n性能：★",
-  "en": "",
+  "en": "Treats your own wounds to survive in harsh conditions. Restores HP.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C00",
   "jp": "見切り",
-  "en": "",
+  "en": "Foresight",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C01",
   "jp": "攻撃を見切り　かみひとえでよけることで\n一定時間　あらゆるダメージを\nむこうにするスキル",
-  "en": "",
+  "en": "Reads attacks with keen foresight and dodges by a hair, nullifying all damage for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C02",
   "jp": "燃焼ビン投げⅠ",
-  "en": "",
+  "en": "Fire Flask Throw I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C03",
   "jp": "燃焼属性の遠きょり攻撃\n燃焼薬品を投げ　小さな火を発生させる\nヤケド発生りつ：★★",
-  "en": "",
+  "en": "A ranged Fire attack. Throws a fire chemical that starts a small fire.\nBurn chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C04",
   "jp": "燃焼ビン投げⅡ",
-  "en": "",
+  "en": "Fire Flask Throw II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C05",
   "jp": "燃焼属性の遠きょり攻撃\n燃焼薬品を投げ　火を発生させる\nヤケド発生りつ：★★★",
-  "en": "",
+  "en": "A ranged Fire attack. Throws a fire chemical that starts a fire.\nBurn chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C06",
   "jp": "燃焼ビン投げⅢ",
-  "en": "",
+  "en": "Fire Flask Throw III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C07",
   "jp": "燃焼属性の遠きょり攻撃\n燃焼薬品を投げ　大きな火を発生させる\nヤケド発生りつ：★★★★",
-  "en": "",
+  "en": "A ranged Fire attack. Throws a fire chemical that starts a big fire.\nBurn chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C08",
   "jp": "冷却ビン投げⅠ",
-  "en": "",
+  "en": "Cold Flask Throw I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C09",
   "jp": "冷却属性の遠きょり攻撃\n冷却薬品を投げ　小さな氷を発生させる\nトウケツ発生りつ：★★",
-  "en": "",
+  "en": "A ranged Cold attack. Throws a cold chemical that creates a little ice.\nFreeze chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C0A",
   "jp": "冷却ビン投げⅡ",
-  "en": "",
+  "en": "Cold Flask Throw II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C0B",
   "jp": "冷却属性の遠きょり攻撃\n冷却薬品を投げ　氷を発生させる\nトウケツ発生りつ：★★★",
-  "en": "",
+  "en": "A ranged Cold attack. Throws a cold chemical that creates ice.\nFreeze chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C0C",
   "jp": "冷却ビン投げⅢ",
-  "en": "",
+  "en": "Cold Flask Throw III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C0D",
   "jp": "冷却属性の遠きょり攻撃\n冷却薬品を投げ　大きな氷を発生させる\nトウケツ発生りつ：★★★★",
-  "en": "",
+  "en": "A ranged Cold attack. Throws a cold chemical that creates a lot of ice.\nFreeze chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C0E",
   "jp": "電気ビン投げⅠ",
-  "en": "",
+  "en": "Volt Flask Throw I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C0F",
   "jp": "電気属性の遠きょり攻撃\n電気薬品を投げ　弱い電気を発生させる\nシビレ発生りつ：★★",
-  "en": "",
+  "en": "A ranged Volt attack. Throws a volt chemical that creates weak electricity.\nShock chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C10",
   "jp": "電気ビン投げⅡ",
-  "en": "",
+  "en": "Volt Flask Throw II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C11",
   "jp": "電気属性の遠きょり攻撃\n電気薬品を投げ　電気を発生させる\nシビレ発生りつ：★★★",
-  "en": "",
+  "en": "A ranged Volt attack. Throws a volt chemical that creates electricity.\nShock chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C12",
   "jp": "電気ビン投げⅢ",
-  "en": "",
+  "en": "Volt Flask Throw III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C13",
   "jp": "電気属性の遠きょり攻撃\n電気薬品を投げ　強力な電気を発生させる\nシビレ発生りつ：★★★★",
-  "en": "",
+  "en": "A ranged Volt attack. Throws a volt chemical that creates strong electricity.\nShock chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C14",
   "jp": "燃焼薬品さんぷⅠ",
-  "en": "",
+  "en": "Fire Chemical Spray I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C15",
   "jp": "燃焼属性のはんい攻撃\n自身のまわりを　薬品で焼きはらう\nヤケド発生りつ：★★★★",
-  "en": "",
+  "en": "An area Fire attack. Scorches everything around you with chemicals.\nBurn chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C16",
   "jp": "燃焼薬品さんぷⅡ",
-  "en": "",
+  "en": "Fire Chemical Spray II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C17",
   "jp": "燃焼属性のはんい攻撃\n自身のまわりを　強力な薬品で焼きはらう\nヤケド発生りつ：★★★★★★",
-  "en": "",
+  "en": "An area Fire attack. Scorches everything around you with strong chemicals.\nBurn chance: ★★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C18",
   "jp": "冷却薬品さんぷⅠ",
-  "en": "",
+  "en": "Cold Chemical Spray I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C19",
   "jp": "冷却属性のはんい攻撃\n自身のまわりを　薬品でこおらせる\nトウケツ発生りつ：★★★★",
-  "en": "",
+  "en": "An area Cold attack. Freezes everything around you with chemicals.\nFreeze chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C1A",
   "jp": "冷却薬品さんぷⅡ",
-  "en": "",
+  "en": "Cold Chemical Spray II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C1B",
   "jp": "冷却属性のはんい攻撃\n自身のまわりを　強力な薬品でこおらせる\nトウケツ発生りつ：★★★★★★",
-  "en": "",
+  "en": "An area Cold attack. Freezes everything around you with strong chemicals.\nFreeze chance: ★★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C1C",
   "jp": "電気薬品さんぷⅠ",
-  "en": "",
+  "en": "Volt Chemical Spray I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C1D",
   "jp": "電気属性のはんい攻撃\n自身のまわりに　薬品で電撃を出す\nシビレ発生りつ：★★★★",
-  "en": "",
+  "en": "An area Volt attack. Uses chemicals to release electric shocks around you.\nShock chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C1E",
   "jp": "電気薬品さんぷⅡ",
-  "en": "",
+  "en": "Volt Chemical Spray II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C1F",
   "jp": "電気属性のはんい攻撃\n自身のまわりに　薬品で強力な電撃を出す\nシビレ発生りつ：★★★★★★",
-  "en": "",
+  "en": "An area Volt attack. Uses chemicals to release strong shocks around you.\nShock chance: ★★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C20",
   "jp": "化学薬品のちしき",
-  "en": "",
+  "en": "Chemical Knowledge",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C21",
   "jp": "化学薬品を　てきかくに使用することで\n一定時間　攻撃力を高めるスキル\n性能：★★★★",
-  "en": "",
+  "en": "Uses chemicals with precision to raise attack for a while.\nEffect: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C22",
   "jp": "ヤケド予防",
-  "en": "",
+  "en": "Burn Prevention",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C23",
   "jp": "ヤケドに対する　予防を行うことで\n一定時間　ヤケドにならなくなるスキル",
-  "en": "",
+  "en": "Takes preventive measures against Burn. Makes you immune to it for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C24",
   "jp": "トウケツ予防",
-  "en": "",
+  "en": "Freeze Prevention",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C25",
   "jp": "トウケツに対する　予防を行うことで\n一定時間　トウケツにならなくなるスキル",
-  "en": "",
+  "en": "Takes preventive measures against Freeze. Makes you immune to it for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C26",
   "jp": "シビレ予防",
-  "en": "",
+  "en": "Shock Prevention",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C27",
   "jp": "シビレに対する　予防を行うことで\n一定時間　シビレにならなくなるスキル",
-  "en": "",
+  "en": "Takes preventive measures against Shock. Makes you immune to it for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C28",
   "jp": "ネムリ予防",
-  "en": "",
+  "en": "Sleep Prevention",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C29",
   "jp": "ネムリに対する　予防を行うことで\n一定時間　ネムリにならなくなるスキル",
-  "en": "",
+  "en": "Takes preventive measures against Sleep. Makes you immune to it for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C2A",
   "jp": "バクハツの新薬",
-  "en": "",
+  "en": "New Explosive Drug",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C2B",
   "jp": "新たに開発された薬品を用いることで\nクリティカル発生りつを　高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Uses a newly developed drug to raise the critical hit rate.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C2C",
   "jp": "ハリ投げⅠ",
-  "en": "",
+  "en": "Needle Throw I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C2D",
   "jp": "突属性の遠きょり攻撃\nモンスターに　ハリを投げつける\nリチャージが　とても速い",
-  "en": "",
+  "en": "A ranged Pierce attack. Throws a needle at monsters. Very fast recharge.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C2E",
   "jp": "ハリ投げⅡ",
-  "en": "",
+  "en": "Needle Throw II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C2F",
   "jp": "突属性の遠きょり攻撃\nモンスターに　ハリを２回投げつける\nハリ投げⅠよりも　ハリが速く遠くまでとぶ",
-  "en": "",
+  "en": "A ranged Pierce attack. Throws needles twice. They fly faster and farther than Needle Throw I.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C30",
   "jp": "ハリ投げⅢ",
-  "en": "",
+  "en": "Needle Throw III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C31",
   "jp": "突属性の遠きょり攻撃\nモンスターに　ハリを３回投げつける\nさいちょうのしゃていを持つ攻撃のひとつ",
-  "en": "",
+  "en": "A ranged Pierce attack. Throws needles three times. One of the longest-range attacks there is.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C32",
   "jp": "氷バリ投げⅠ",
-  "en": "",
+  "en": "Ice Needle Throw I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C33",
   "jp": "冷却属性の遠きょり攻撃\nモンスターに　氷のハリを投げつける\nトウケツ発生りつ：★",
-  "en": "",
+  "en": "A ranged Cold attack. Throws an ice needle at monsters.\nFreeze chance: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C34",
   "jp": "氷バリ投げⅡ",
-  "en": "",
+  "en": "Ice Needle Throw II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C35",
   "jp": "冷却属性の遠きょり攻撃\nモンスターに　氷のハリを２回投げつける\nトウケツ発生りつ：★★",
-  "en": "",
+  "en": "A ranged Cold attack. Throws ice needles at monsters twice.\nFreeze chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C36",
   "jp": "電気バリ投げⅠ",
-  "en": "",
+  "en": "Volt Needle Throw I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C37",
   "jp": "電気属性の遠きょり攻撃\nモンスターに　電気のハリを投げつける\nシビレ発生りつ：★",
-  "en": "",
+  "en": "A ranged Volt attack. Throws an electric needle at monsters.\nShock chance: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C38",
   "jp": "電気バリ投げⅡ",
-  "en": "",
+  "en": "Volt Needle Throw II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C39",
   "jp": "電気属性の遠きょり攻撃\nモンスターに　電気のハリを２回投げつける\nシビレ発生りつ：★★",
-  "en": "",
+  "en": "A ranged Volt attack. Throws electric needles at monsters twice.\nShock chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C3A",
   "jp": "一万ボルト",
-  "en": "",
+  "en": "10,000 Volts",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C3B",
   "jp": "電気属性のはんい攻撃\n自身のまわりに　一万ボルトの電撃を出す\nシビレ発生りつ：★★★",
-  "en": "",
+  "en": "An area Volt attack. Releases a shock of 10,000 volts around you.\nShock chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C3C",
   "jp": "十万ボルト",
-  "en": "",
+  "en": "100,000 Volts",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C3D",
   "jp": "電気属性のはんい攻撃\n自身のまわりに　十万ボルトの電撃を出す\nシビレ発生りつ：★★★★",
-  "en": "",
+  "en": "An area Volt attack. Releases a shock of 100,000 volts around you.\nShock chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C3E",
   "jp": "百万ボルト",
-  "en": "",
+  "en": "1,000,000 Volts",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C3F",
   "jp": "電気属性のはんい攻撃\n自身のまわりに　百万ボルトの電撃を出す\nシビレ発生りつ：★★★★★",
-  "en": "",
+  "en": "An area Volt attack. Releases a shock of 1,000,000 volts around you.\nShock chance: ★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C40",
   "jp": "力のツボ",
-  "en": "",
+  "en": "Pressure Point: Power",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C41",
   "jp": "力を高めるツボを突くことで\n一定時間　攻撃力を高めるスキル\n性能：★",
-  "en": "",
+  "en": "Presses a pressure point that builds strength to raise attack for a while.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C42",
   "jp": "しぜんちゆ",
-  "en": "",
+  "en": "Natural Healing",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C43",
   "jp": "しぜんちゆ力を高めることで\nＨＰを回復するスキル\n性能：★",
-  "en": "",
+  "en": "Restores HP by boosting the body's natural healing.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C44",
   "jp": "おうきゅうしょち",
-  "en": "",
+  "en": "First Aid",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C45",
   "jp": "おうきゅうしょちを行うことで\nＨＰを回復するスキル\n性能：★★",
-  "en": "",
+  "en": "Restores HP with emergency first aid.\nEffect: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C46",
   "jp": "集中ちりょう",
-  "en": "",
+  "en": "Intensive Care",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C47",
   "jp": "集中ちりょうを行うことで\nＨＰを回復するスキル\n性能：★★★",
-  "en": "",
+  "en": "Restores HP with intensive care.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C48",
   "jp": "リカバー",
-  "en": "",
+  "en": "Recover",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C49",
   "jp": "さいせんたんの　医学の力で\n状態異常を　回復するスキル",
-  "en": "",
+  "en": "Cures status ailments with the power of cutting-edge medicine.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C4A",
   "jp": "予防せっしゅ",
-  "en": "",
+  "en": "Vaccination",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C4B",
   "jp": "しっかりと　予防せっしゅを行い\n状態異常に備えるスキル\n一定時間　状態異常に　かからなくなる",
-  "en": "",
+  "en": "A thorough vaccination against status ailments. Keeps you immune to them for a while.",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C4C",
   "jp": "ペインフレーズⅠ",
-  "en": "",
+  "en": "Pain Phrase I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C4D",
   "jp": "突属性の　かんつう攻撃\nいたみをあたえる音を出す\nネムリ発生りつ：★",
-  "en": "",
+  "en": "A penetrating Pierce attack. Plays a sound that causes pain.\nSleep chance: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C4E",
   "jp": "ペインフレーズⅡ",
-  "en": "",
+  "en": "Pain Phrase II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C4F",
   "jp": "突属性の　かんつう攻撃\n強い　いたみをあたえる音を出す\nネムリ発生りつ：★★",
-  "en": "",
+  "en": "A penetrating Pierce attack. Plays a sound that causes strong pain.\nSleep chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C50",
   "jp": "ペインフレーズⅢ",
-  "en": "",
+  "en": "Pain Phrase III",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C51",
   "jp": "突属性の　かんつう攻撃\nすさまじい　いたみをあたえる音を出す\nネムリ発生りつ：★★★",
-  "en": "",
+  "en": "A penetrating Pierce attack. Plays a sound that causes terrible pain.\nSleep chance: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C52",
   "jp": "ヒートフレーズⅠ",
-  "en": "",
+  "en": "Heat Phrase I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C53",
   "jp": "燃焼属性の　かんつう攻撃\n体が　あつくなるような音を出す\nヤケド発生りつ：★",
-  "en": "",
+  "en": "A penetrating Fire attack. Plays a sound that makes the body feel hot.\nBurn chance: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C54",
   "jp": "ヒートフレーズⅡ",
-  "en": "",
+  "en": "Heat Phrase II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C55",
   "jp": "燃焼属性の　かんつう攻撃\n体が　燃え上がるような音を出す\nヤケド発生りつ：★★",
-  "en": "",
+  "en": "A penetrating Fire attack. Plays a sound that sets the body ablaze.\nBurn chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C56",
   "jp": "エレキフレーズⅠ",
-  "en": "",
+  "en": "Electro Phrase I",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C57",
   "jp": "電気属性の　かんつう攻撃\n体が　シビレるような音を出す\nシビレ発生りつ：★",
-  "en": "",
+  "en": "A penetrating Volt attack. Plays a sound that makes the body go numb.\nShock chance: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C58",
   "jp": "エレキフレーズⅡ",
-  "en": "",
+  "en": "Electro Phrase II",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C59",
   "jp": "電気属性の　かんつう攻撃\n体に　電流が走るような音を出す\nシビレ発生りつ：★★",
-  "en": "",
+  "en": "A penetrating Volt attack. Plays a sound that sends a current through the body.\nShock chance: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C5A",
   "jp": "スリープソング",
-  "en": "",
+  "en": "Sleep Song",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C5B",
   "jp": "突属性の　はんい攻撃\n自身のまわりに　ウトウトしそうな音を出す\nネムリ発生りつ：★★★★",
-  "en": "",
+  "en": "An area Pierce attack. Plays a sound around you that makes foes nod off.\nSleep chance: ★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C5C",
   "jp": "ネムリの子守歌",
-  "en": "",
+  "en": "Slumber Lullaby",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C5D",
   "jp": "突属性の　はんい攻撃\n自身のまわりに　ネムリをさそう音を出す\nネムリ発生りつ：★★★★★",
-  "en": "",
+  "en": "An area Pierce attack. Plays a sound around you that brings sleep.\nSleep chance: ★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C5E",
   "jp": "羊の数え歌",
-  "en": "",
+  "en": "Sheep-Counting Song",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C5F",
   "jp": "突属性の　はんい攻撃\n自身のまわりに深いネムリをさそう音を出す\nネムリ発生りつ：★★★★★★",
-  "en": "",
+  "en": "An area Pierce attack. Plays a sound around you that brings deep sleep.\nSleep chance: ★★★★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C60",
   "jp": "メゾフォルテ",
-  "en": "",
+  "en": "Mezzo Forte",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C61",
   "jp": "やや強い音を　かなで\n一定時間　攻撃力を高めるスキル\n性能：★",
-  "en": "",
+  "en": "Plays a moderately loud sound to raise attack for a while.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C62",
   "jp": "フォルテ",
-  "en": "",
+  "en": "Forte",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C63",
   "jp": "力強く　大きな音をかなで\n一定時間　攻撃力を高めるスキル\n性能：★★",
-  "en": "",
+  "en": "Plays a loud, powerful sound to raise attack for a while.\nEffect: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C64",
   "jp": "フォルティシモ",
-  "en": "",
+  "en": "Fortissimo",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C65",
   "jp": "きわめて強い音をかなで\n一定時間　攻撃力を高めるスキル\n性能：★★★",
-  "en": "",
+  "en": "Plays an extremely loud sound to raise attack for a while.\nEffect: ★★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C66",
   "jp": "スタッカート",
-  "en": "",
+  "en": "Staccato",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C67",
   "jp": "歯切れのよい　はずむような音をかなで\nクリティカル発生りつを　高めるスキル\n性能：★★",
-  "en": "",
+  "en": "Plays a crisp, bouncy sound to raise the critical hit rate.\nEffect: ★★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C68",
   "jp": "いやしの歌",
-  "en": "",
+  "en": "Healing Song",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C69",
   "jp": "気持ちを　いやすメロディーをかなで\nＨＰを回復するスキル\n性能：★",
-  "en": "",
+  "en": "Restores HP with a melody that soothes the heart.\nEffect: ★",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C6A",
   "jp": "リカバーソング",
-  "en": "",
+  "en": "Recovery Song",
   "box": "ACTIVESKILL"
  },
  {
   "id": "0C6B",
   "jp": "歌の持つ　みちなる力で\n状態異常を　回復するスキル",
-  "en": "",
+  "en": "Cures status ailments with the unknown power of song.",
   "box": "ACTIVESKILL"
  }
 ]

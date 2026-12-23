@@ -2,77 +2,77 @@
  {
   "id": "18A6",
   "jp": "クエストが追加されました！\n「ともだちさがして（プランタ）」",
-  "en": "",
+  "en": "New quest added!\n\"Looking for a Friend (Planta)\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18A7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18A8",
   "jp": "すまないが　西の外れにある小島\n「アィディオン」で　「コーリニ」\nというプランタの子に話を聞いてほしい\n……ぼくが　だれなのかを",
-  "en": "",
+  "en": "I'm sorry to ask, but on Aidion, a small island at the western edge, there is a Planta child named Korni. I want you to ask him something. ...Ask him who I am.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18A9",
   "jp": "自分の名前を思い出せない遊牧民より",
-  "en": "",
+  "en": "From a nomad who can't recall his own name",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18AA",
   "jp": "クエストクリア！\n「ともだちさがして（プランタ）」\nほうしゅう：２２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Looking for a Friend (Planta)\"\nReward: 2200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A7E",
   "jp": "ともだちさがして（プランタ）",
-  "en": "",
+  "en": "Looking for a Friend (Planta)",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E21",
   "jp": "プランタの村でコーリニ探し",
-  "en": "",
+  "en": "Look for Korni in the Planta Village",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E22",
   "jp": "ナゾの遊牧民にほうこくする",
-  "en": "",
+  "en": "Report to the Mystery Nomad",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E23",
   "jp": "ナゾの遊牧民が\nだれなのかを調べた",
-  "en": "",
+  "en": "Found out who the Mystery Nomad is",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E24",
   "jp": "ともだちさがして",
-  "en": "",
+  "en": "Looking for a Friend",
   "box": "SELECT",
   "note": "step 0, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "1E25",
   "jp": "もういちど　たのみたいことがある{page}今度こそ　なにか　大事なことを\n思い出してきたような気がするんだ{page}アメイジアの　西のはずれに\nアィディオンという小島がある{page}そこにプランタの子がいるはずだ\n名前は…　たしか「コーリニ」{page}プランタは相当に長生きをすると聞くし\nほとんどケガも病気もしないハズだ\nアィディオンから出て行ったりもしない{page}ぼくは　いったい　だれなのか\nなぜ　石のことばかり考えてしまうのか{page}かれに　それを聞いてもらえないだろうか",
-  "en": "",
+  "en": "There is something I'd like to ask of you once more.{page}This time, I feel I am truly starting to remember something important.{page}At the western edge of Amazia, there is a small island called Aidion.{page}There should be a Planta child there. His name is... Korni, I believe.{page}I hear the Planta live to a great age, and they should hardly ever be hurt or fall ill. Nor do they ever leave Aidion.{page}Who in the world am I? Why do I think of nothing but stones?{page}Would you ask him that for me?",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1E26",
   "jp": "クセロンの遊牧民",
-  "en": "",
+  "en": "The nomad of Xeron",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "1E27",
   "jp": "…クセロンに　遊牧民はいない{page}砂漠になってからは　もちろん\n首都だったころから　ずっといないんだよ{page}「遊牧民」という　あだ名の\nおそろしく頭のいいモーム人ならいたが…{page}それも　もう２５００年も前の話だ{page}そのころ　首都メガニアの大発条を\n少しだけ機能向上させるという計画があった{page}少しだけ手を加え　少しだけ高回転で\n少しだけ高出力にする{page}ほんの　少しだけだ\nなにも　もんだいはない{page}…そのハズだった{page}なにが　まちがっていたのか　わからないが\nなんにせよ　それは　うまくいかなかった{page}わたしがこの島に来て　すぐ\nメガニアは…　そしてアメイジアは\nバラバラになってしまった{page}ミマイエルモンに　つたえてくれないか\nもう　人も石も探さなくてもいいんだ{page}もう　なにもかも　とっくの昔に\nすべて　終わってしまったんだと",
-  "en": "",
+  "en": "...There are no nomads on Xeron.{page}Not since it became a desert, of course, but not when it was the capital, either. There never have been.{page}There was, however, a frighteningly clever Mome whose nickname was \"the Nomad\"...{page}And even that was 2500 years ago.{page}In those days, there was a plan to improve the Great Clockwork in Megania, the capital, by just a little.{page}Adjust it just a little, so it would turn just a little faster and put out just a little more power.{page}Only the tiniest little bit. No trouble at all.{page}...Or so it should have been.{page}I do not know what the mistake was, but in any event, it did not go well.{page}Soon after I came to this island, Megania... and then all Amazia... broke into pieces.{page}Would you give Mimaielmon a message for me? He need not search for people or stones any longer.{page}Tell him that everything, all of it, was over and done with a long, long time ago.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1E28",
   "jp": "クセロンの遊牧民…",
-  "en": "",
+  "en": "The nomad of Xeron...",
   "box": "SELECT",
   "note": "step 2, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "1E29",
   "jp": "……ぼくが　ミマイエルモン？{page}ああ…　そうか　なるほど\n……そういうことだったのか{page}ようやく　わかったよ{page}ミマイエルモンと聞いて おびえたのは\nそれが世界に死をブチまけた男の名だからだ{page}オッフェネスメーアの名前に　ひるんだのは\nそれが　ただひとりの親友だったからだ{page}まきこまずにすんだのは　コーリニだけ\n他はみんな　ぼくの手で　消してしまった{page}都も消えて　人も消えて　鳥も花も緑も\n幸せそうな声も消えたのは　ぼくらが…{page}……ぼくが　すべて　なにもかも\nこわしてしまったからなんだ{page}ここで立ちつづけることが\nぼくへのバツなのかな{page}ありがとう{FA80}\nいろいろと　お世話になったね",
-  "en": "",
+  "en": "...I am... Mimaielmon?{page}Ah... I see. Yes, of course. ...So that is how it was.{page}At last, I understand.{page}I was frightened when I heard the name Mimaielmon because it is the name of the man who rained death upon the world.{page}I flinched at the name Offenesmeer because he was the only close friend I ever had.{page}Korni alone I managed to keep out of it. Everyone else, I wiped away with my own hands.{page}The capital is gone, and the people, and the birds and flowers and green leaves, and all the happy voices, because we...{page}...Because I broke it. All of it. Every last thing.{page}Perhaps to go on standing here is my punishment.{page}Thank you, {FA80}. You have been so very kind to me.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "2491",
   "jp": "アィディオン？",
-  "en": "",
+  "en": "Aidion?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ナゾの遊牧民"
  },
  {
   "id": "2492",
   "jp": "そう　アィディオン島だ{page}たしか　船に乗せられるコーリニを\nヘーシュコニアの港で　見送った{page}そして　その後\nぼくらは　大事なことをするために\nどこかに向かった{page}……しかし　どこかって　どこだ？\n大事なことって　なんだ？\nみんなって…{page}そして　ぼくって　だれなんだ？",
-  "en": "",
+  "en": "Yes, Aidion Island.{page}I believe I saw Korni off at the harbor in Hesychonia, as they put him aboard a ship.{page}And after that, we set out for somewhere, to do something important.{page}...But where is \"somewhere\"? What is \"something important\"? And who is \"everyone\"...?{page}And... who am I?",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 1"

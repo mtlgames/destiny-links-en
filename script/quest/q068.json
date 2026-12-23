@@ -2,77 +2,77 @@
  {
   "id": "188E",
   "jp": "クエストが追加されました！\n「大発条のカケラ」",
-  "en": "",
+  "en": "New quest added!\n\"Pieces of the Great Clockwork\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "188F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1890",
   "jp": "この手紙には　今までわしが\n調査・研究してきたことを\nみんな書いてあるんだども…\nこれを「ファフネの小ボウズ」に\nわたしてきてもらえんだか？",
-  "en": "",
+  "en": "This here letter's got everything I've studied and researched up to now written down in it... Could ya go and hand it to \"the Fafne squirt\" for me?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1891",
   "jp": "アインザ・穴掘り・メインゼルより",
-  "en": "",
+  "en": "From Einsa \"Digger\" Meinsel",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1892",
   "jp": "クエストクリア！\n「大発条のカケラ」\nほうしゅう：２２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Pieces of the Great Clockwork\"\nReward: 2200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A7B",
   "jp": "大発条のカケラ",
-  "en": "",
+  "en": "Pieces of the Great Clockwork",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1DEF",
   "jp": "「ファフネの小ボウズ」に\n手紙をとどける",
-  "en": "",
+  "en": "Deliver the letter to \"the Fafne squirt\"",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1DF0",
   "jp": "メインゼルにほうこくする",
-  "en": "",
+  "en": "Report to Meinsel",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1DF1",
   "jp": "「ファフネの小ボウズ」に\nメインゼルの研究データをとどけた",
-  "en": "",
+  "en": "Delivered Meinsel's research data to \"the Fafne squirt\"",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1DF2",
   "jp": "大発条のカケラ",
-  "en": "",
+  "en": "Great Clockwork pieces",
   "box": "SELECT",
   "note": "step 0, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1DF3",
   "jp": "おめさんに取ってきてもらった\n石を　調べられるだけ調べてみただよ{page}ぞうふく石っちゅうのがどういうモンか\nもう少しで見えそうなトコに来てるだが…{page}この先は　ここにいたんでは\nげんかいがあると思うだよ{page}スマンだども　これを　ファフネの\n小ボウズに　とどけてくれんだか？",
-  "en": "",
+  "en": "I've studied them stones ya fetched me, much as a body can study 'em.{page}I'm this close to seein' just what sort o' thing an Amplifier Stone is...{page}But I reckon I've gone about as far as I can go, sittin' out here.{page}Sorry to trouble ya, friend, but could ya take this to the Fafne squirt?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1DF7",
   "jp": "ファフネの小ボウズに",
-  "en": "",
+  "en": "For the Fafne squirt",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "1DF8",
   "jp": "武装したガイコツ　大発条　ぞうふく石…{page}ファフネ人が　わすれたいと思うことばかり\n勝手に掘りかえしておいて　後は調べろだ？{page}まったく　あの老いボレは…{page}……まあいい\nたしかに受け取ったと　ヤツにつたえろ{page}それと…　ひとつ　おぼえておけよ{page}こんど　おれを小ボウズとよんだら\n切りキザんで　サルのエサにするぞ",
-  "en": "",
+  "en": "Armed skeletons. The Great Clockwork. Amplifier Stones...{page}He digs up every last thing the Fafne would like to forget, without asking anyone, and then tells ME to look into the rest?{page}Honestly, that senile old fool...{page}...Fine. Tell him I have received it.{page}And... remember one thing.{page}The next time you call me a squirt, I'll chop you up fine and feed you to the monkeys.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1DF9",
   "jp": "この手紙は？",
-  "en": "",
+  "en": "What's this letter?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1DFA",
   "jp": "わしの調べたデータが書いてあるだよ{page}デザートジュエルにのこった砂ツブは\nここ数年でのバクハツをしめしてることとか{page}ガンズコアは　ぞうふく石のニセモノ\nとしか　よべんシロモノだったこととか…{page}あとは　このデータをマールシュトロームが\nどう見るか　…ってトコだなや",
-  "en": "",
+  "en": "It's got all the data from my studies written in it.{page}Like how the grains o' sand left in them Desert Jewels point to an explosion just in these last few years...{page}And how them Gun Cores turned out to be somethin' ya can only call fake Amplifier Stones...{page}Now it all comes down to what Mahlstrom makes o' this data, I reckon.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1DFB",
   "jp": "大発条のカケラ",
-  "en": "",
+  "en": "Great Clockwork pieces",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1DFC",
   "jp": "おお　スマンかっただな\nわしじゃ　どうもならんかったでな{page}ホントに　おめさんには\nかんしゃしてるだよ{page}さて　もうひとがんばり\n…ってとこだなや",
-  "en": "",
+  "en": "Ohh, much obliged to ya! There wasn't a thing more I could've done with it myself.{page}I'm truly grateful to ya, friend.{page}Well, now... Time for one more good push, I reckon.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "247F",
   "jp": "ファフネの小ボウズに",
-  "en": "",
+  "en": "For the Fafne squirt",
   "box": "SELECT",
   "note": "step 1, choice when talking to ひねくれのコラ"
  },
  {
   "id": "2480",
   "jp": "たしかに　ぼくはファフネ人で\n小ボウズかもしれませんが{page}その手紙を受け取るべきなのは\nどう考えても　マルでしょう？{page}メインゼルさんの弟子だった\nあのエラそうな図書館長ですよ",
-  "en": "",
+  "en": "It is true that I am Fafne, and I may well be a squirt.{page}But the person who ought to receive that letter is Mahl, whichever way you look at it. Don't you think?{page}You know, that self-important head librarian who used to be Meinsel-san's pupil.",
   "speaker": "ひねくれのコラ",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "2BF6",
   "jp": "ファフネの小ボウズに",
-  "en": "",
+  "en": "For the Fafne squirt",
   "box": "SELECT",
   "note": "step 1, choice when talking to ひねくれのコラ"
  },
  {
   "id": "2BF7",
   "jp": "ウキー！\n小ボウズじゃないキッ！{page}そんな手紙なんて\nいらないキッ！",
-  "en": "",
+  "en": "Ook! I'm no squirt, eek!{page}I don't want any silly letter, eek!",
   "speaker": "ひねくれのコラ",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "2D6A",
   "jp": "ファフネの小ボウズに",
-  "en": "",
+  "en": "For the Fafne squirt",
   "box": "SELECT",
   "note": "step 1, choice when talking to ひねくれのコラ"
  },
  {
   "id": "2D6B",
   "jp": "ファフネの小ボウズに手紙を？{page}ざんねんですが\nぼくあてじゃないと思いますよ{page}おそらく\nメインゼルさんの弟子だった\nマルへの手紙でしょう",
-  "en": "",
+  "en": "A letter for the Fafne squirt?{page}I'm sorry to disappoint you, but I don't believe it is addressed to me.{page}It is most likely meant for Mahl, who used to be Meinsel-san's pupil.",
   "speaker": "ひねくれのコラ",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "2D6C",
   "jp": "ファフネの小ボウズに",
-  "en": "",
+  "en": "For the Fafne squirt",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふてくされのシュタプ"
  },
  {
   "id": "2D6D",
   "jp": "……今の状態で　そんなこと\n聞いて回ったら　この村から\n生きて帰れないよ{page}そのくらい　見てわかんないのかな？",
-  "en": "",
+  "en": "...Go around asking that kind of thing with the way things are now, and you won't get out of this village alive.{page}Can't you tell that much just by looking?",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK",
   "note": "step 1"

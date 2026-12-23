@@ -2,7 +2,7 @@
  {
   "id": "171E",
   "jp": "クエストが追加されました！\n「氷を取ってこよう！」",
-  "en": "",
+  "en": "New quest added!\n\"Go and Fetch Some Ice!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -16,49 +16,49 @@
  {
   "id": "1720",
   "jp": "氷がほしいの　今すぐほしいの\nなにがなんでも　ほしいのよ\n理由を聞いてるヒマがあったら\nサッサと行って　持ってきて！",
-  "en": "",
+  "en": "I want ice. I want it right now. I want it no matter what! If you've got time to ask me why, you've got time to hurry up, go, and bring me some!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1721",
   "jp": "シェフ！　のミメットより",
-  "en": "",
+  "en": "From Mimet, the CHEF!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1722",
   "jp": "クエストクリア！\n「氷を取ってこよう！」\nほうしゅう：９００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Go and Fetch Some Ice!\"\nReward: 900 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A4C",
   "jp": "氷を取ってこよう！",
-  "en": "",
+  "en": "Go and Fetch Some Ice!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D71",
   "jp": "氷を手に入れる",
-  "en": "",
+  "en": "Get some ice",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D72",
   "jp": "氷を探して",
-  "en": "",
+  "en": "Go and find ice",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1D73",
   "jp": "{FA80}！\n今すぐ氷がほしいの\n急ぎで悪いけど　おねがいね！{page}なんで…　って　ああもう！\nそんな話は後でいいから　ホラ早く！",
-  "en": "",
+  "en": "{FA80}! I want ice, right this minute! Sorry for the rush, but please!{page}Why...? Oh, for crying out loud! We can talk about that later, so come on, move it!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1D74",
   "jp": "ミメットに氷をわたす",
-  "en": "",
+  "en": "Give the ice to Mimet",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1DC6",
   "jp": "氷ください",
-  "en": "",
+  "en": "Some ice, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to リーダーのイポ"
  },
  {
   "id": "1DC7",
   "jp": "……コオリ？\nそんなもの　すきなだけ\n持って行けばいいではないか{page}エンリョするな　どんどん持ってけ\nどうせプシュクロンなんて　ほとんど\n氷で　できてるようなモンだしな{page}リーダーとして　エンゼツするのに\nデカい台を　作ろうと思っていたのだが…{page}そのとき用意した「シカクい氷」を\nひとつ　わけてやろうではないか{page}もっとほしいなら　いくつでもやるぞ？",
-  "en": "",
+  "en": "...Ice? Why not just take as much of that as you like?{page}Don't hold back, help yourself! Psychron's pretty much made of ice anyway.{page}As leader, I was planning to build a huge platform to give my speeches on...{page}I hereby grant you one block of the Square Ice I got ready for it!{page}And if you want more, I shall give you as many as you like!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1DC8",
   "jp": "氷ください",
-  "en": "",
+  "en": "Some ice, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "1DC9",
   "jp": "こおり？{page}ここは　そんなにサムく\nならないから　みたことないけど…{page}もっとキタにあるシマにいけば\nきっと　いっぱいあるよ",
-  "en": "",
+  "en": "Ice?{page}It never, ever gets that cold here, so I've never seen any...{page}But if you go to the islands way up north, I bet there's lots and lots!",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1DCA",
   "jp": "氷ください",
-  "en": "",
+  "en": "Some ice, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to 小りこうなクー"
  },
  {
   "id": "1DCB",
   "jp": "コオリがほしいの？{page}そこらじゅうが氷みたいなものだから\nぜんぜん　かまわないけど…{page}でも氷なんて　どうやって\n持って帰ればいいのかしら？{page}イポなら　なんとかしてくれるかも\nちょっと聞いてみてくれる？",
-  "en": "",
+  "en": "You want ice?{page}Practically everything around here is ice, so be my guest...{page}But how on earth do you plan to carry ice home?{page}Ipo might come up with something. Go and ask him, would you?",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 1"
@@ -118,14 +118,14 @@
  {
   "id": "1DCC",
   "jp": "氷ください",
-  "en": "",
+  "en": "Some ice, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to きどり屋デファン"
  },
  {
   "id": "1DCD",
   "jp": "ぜんぜん　かまわんけど\nどうやって持って帰るんだ？{page}海に　うかんでるのを　そのまま\n船で　引っぱってくとか　どうだ？{page}……ダメか{page}じゃあ　わからんな\nイポにきけ　イポに",
-  "en": "",
+  "en": "I don't mind in the least, but how will you carry it home?{page}How about towing a piece that's floating in the sea, just as it is, behind your ship?{page}...No good, huh?{page}Then it's beyond even me. Ask Ipo. Yes, Ipo.",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 1"
@@ -133,14 +133,14 @@
  {
   "id": "1DD0",
   "jp": "氷はどこに？",
-  "en": "",
+  "en": "Where is there ice?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1DD1",
   "jp": "どこにあるかって…\nう～ん…　そうね……{page}なんでも　北にある\nサム～い島に行けば　氷くらい\nそこらにゴロゴロしてるらしいわ{page}わかんなかったら　そこの島にいる\n先住民から買ってきて！{page}おねがい　時間がないの\n急いでね！",
-  "en": "",
+  "en": "Where? Well... Hmmm... Let's see...{page}From what I hear, if you go to some freeeezing island up north, there's ice lying around all over the place.{page}If you can't figure it out, buy some from the natives on that island!{page}Please, there's no time. Hurry!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -148,21 +148,21 @@
  {
   "id": "1DD2",
   "jp": "ミメットに氷をとどけた",
-  "en": "",
+  "en": "Delivered the ice to Mimet",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1DD3",
   "jp": "氷を持ってきた！",
-  "en": "",
+  "en": "I've brought the ice!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1DD4",
   "jp": "待ってたわよ！{page}助かった…　アンタがいないと\nどうしようもないトコだったの\nこれで　あの子もひと安心ね{page}え？　だれのことかって？\nああ…　ええと……\nま　それは　そのうちわかるわ{page}とにかく　ありがと！",
-  "en": "",
+  "en": "I've been waiting for you!{page}What a relief... I'd have been totally stuck without you. Now that kid's going to be all right.{page}Huh? Who am I talking about? Oh... um, well... You'll find out sooner or later.{page}Anyway, thanks!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"

@@ -2,28 +2,28 @@
  {
   "id": "1282",
   "jp": "おッ？　ちょっと待ちな{page}おまえ　{FA80}だろ？{page}おれの名前は　テフロ\n人よんで　アフロ・ラ・テフロだ！{page}いや…　テフロ・ラ・アフロだっけな？{page}まあ　そんなこた　どうでもいいや\n大事なのはおれの役目でな{page}それは　おまえの生きザマを\nセーブすることよ！{page}船の登録やら　受けてるクエスト\n採掘　調査　探検の進み具合\n手に入れた装備や友情まで{page}おまえの　つみあげてきたものが\nいきなり消えたりしないように\nキチンとセーブするのが　このおれよ！{page}消えたら消えたでいいや　とか思ってても\nじっさい消えると　けっこうキツいぞ？{page}おまえも　このアメイジアで\nなきくずれたくなければ　ときどきでも\nこのアフロのことを　思い出すんだな！",
-  "en": "",
+  "en": "Whoa there! Hold up a sec.{page}You're {FA80}, ain't ya?{page}The name's Tephro, but folks call me Afro la Tephro!{page}Wait... Or was it Tephro la Afro?{page}Ah, who cares about that. What matters is my job, see?{page}And that job is savin' the way you live yer life!{page}Yer ship's registration, the quests you've taken, how far you've got with yer diggin', surveyin' and explorin'...{page}right down to the equipment and the friendships you've picked up on the way.{page}I'm the guy who saves it all, nice and proper, so everything you've built up don't go and vanish on ya!{page}Maybe yer thinkin', \"If it's gone, it's gone.\" But when it really happens, it hits ya pretty hard, y'know?{page}So if you don't wanna end up bawlin' yer eyes out here in Amazia, spare a thought for this Afro now and then!",
   "speaker": "アフロのテフロ",
   "box": "DEMO0990"
  },
  {
   "id": "1374",
   "jp": "おっ…　ホラ見てみろよ！\n{FA80}の船の\n用意ができたみたいだぜ！",
-  "en": "",
+  "en": "Oh... Hey, take a look at that! Seems yer ship's all ready for ya, {FA80}!",
   "speaker": "アフロのテフロ",
   "box": "DEMO0990"
  },
  {
   "id": "1375",
   "jp": "なかなか　いい船じゃねえか♪{page}そこのサンバシを進めば\n船内に入れるからな\n施設は　早めに確認しとけよ！",
-  "en": "",
+  "en": "Now that's a pretty fine ship, ain't it?♪{page}Head down that pier and you can get aboard. And don't leave it too long before ya check out the facilities!",
   "speaker": "アフロのテフロ",
   "box": "DEMO0990"
  },
  {
   "id": "1376",
   "jp": "ああ…　そうそう\nこの道を上がったとこにあるのが\nレイオン島の「開拓キャンプ地」だ{page}みんな　おまえが来るのを\nず～っと待ってたんだぜ\n行って　アイサツくらいしてやれよ！",
-  "en": "",
+  "en": "Oh yeah... one more thing. Up this road here is Leion Island's \"Pioneer Camp\".{page}Everybody there's been waitin' ages and ages for ya to come. Least you can do is go say hi!",
   "speaker": "アフロのテフロ",
   "box": "DEMO0990"
  }

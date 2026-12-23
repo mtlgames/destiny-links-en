@@ -2,70 +2,70 @@
  {
   "id": "19BE",
   "jp": "クエストが追加されました！\n「きえた人かわった人」",
-  "en": "",
+  "en": "New quest added!\n\"Those Who Left, Those Who Changed\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19BF",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19C0",
   "jp": "エクメーネの発条研究施設にいる\n「ストボー」というプランタに\nでんごんをおねがいしたいんです\n…「さいごの花がカレた」と\nそういえば　わかりますから",
-  "en": "",
+  "en": "Would you kindly take a message to a Planta named Stobo at the clockwork research facility in Ecumene? \"The last flower has withered.\" Say that, and he will understand.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19C1",
   "jp": "プランタのビッチェニーですの♪",
-  "en": "",
+  "en": "Yours truly, Vicheny of the Planta♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19C2",
   "jp": "クエストクリア！\n「きえた人かわった人」\nほうしゅう：６８００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Those Who Left, Those Who Changed\"\nReward: 6800 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA1",
   "jp": "きえた人かわった人",
-  "en": "",
+  "en": "Those Who Left, Those Who Changed",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2534",
   "jp": "エクメーネのストボーに\nでんごんをとどける",
-  "en": "",
+  "en": "Deliver the message to Stobo in Ecumene",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2535",
   "jp": "プランタのビッチェニーに\nほうこくする",
-  "en": "",
+  "en": "Report to Vicheny of the Planta",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2536",
   "jp": "きえた人かわった人",
-  "en": "",
+  "en": "Those Who Left...",
   "box": "SELECT",
   "note": "step 0, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2537",
   "jp": "あなたに　おねがいしたいことが\nあるんですが　よろしいですか？{page}エクメーネの　いちばん深い場所に\n「ラボ」とよばれる　発条研究施設が\nあるのは　ごぞんじですか？{page}そこに「ストボー」という\nプランタの　だんせいがいるんですが\nかれにつたえてほしいんです{page}「さいごの花がカレた」と{page}そういえばわかります\nおねがいできますか？",
-  "en": "",
+  "en": "There is something I would like to ask of you, if you wouldn't mind?{page}Did you know that in the very deepest part of Ecumene, there is a clockwork research facility they call \"the lab\"?{page}There is a Planta gentleman there by the name of Stobo, and I would like you to tell him this.{page}\"The last flower has withered.\"{page}Say that, and he will understand. Would you do that for me?",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "2538",
   "jp": "さいごの花がカレた",
-  "en": "",
+  "en": "The last flower...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ストボー研究員"
  },
  {
   "id": "2539",
   "jp": "……そうか\nついにカレちまったか{page}いずれ　こんな日がくると\n思っていたけど　思ったより\n早かったな…{page}{FA80}…　だったか\nありがとよ！{page}でんごん　たしかに受け取ったと\nあいつに　つたえてくれ{page}それと…{page}あきらめるのは　まだ早いぜって\nつたえておいてくれよ{page}たのむぜ！",
-  "en": "",
+  "en": "...I see. So it finally withered, huh...{page}I figured this day would come sooner or later, but it came sooner than I thought...{page}{FA80}... was it? Thanks!{page}Tell her I got the message, loud and clear.{page}Oh, and...{page}Tell her it's too early to give up yet.{page}I'm counting on you!",
   "speaker": "ストボー研究員",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "253A",
   "jp": "さいごの花？",
-  "en": "",
+  "en": "The last flower?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "253B",
   "jp": "わたしたちプランタにとって\nとっても大切なもの…{page}文字通り　さいごの花なんです",
-  "en": "",
+  "en": "It is something very, very precious to us Planta...{page}It is, quite literally, the last flower.",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 1"
@@ -103,21 +103,21 @@
  {
   "id": "277E",
   "jp": "ビッチェニーは\nあきらめないことにした",
-  "en": "",
+  "en": "Vicheny decided not to give up",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "277F",
   "jp": "つたえてきた",
-  "en": "",
+  "en": "I told him",
   "box": "SELECT",
   "note": "step 2, choice when talking to しとやかビッチェニー"
  },
  {
   "id": "2780",
   "jp": "ありがとうございます\nヘンなこと　おねがいして\nすみませんでした{page}「さいごの花」が　なにか…？{page}プランタのタネをつけるという花\n「インブリディア」ですね{page}かつては　アメイジア大陸の\nどこにでもさいている　どうでもいい\n地味な花だったんですけれども…{page}それは　わたしたちが　シソンをのこす\nかのうせい…　つまり　ミライを\nしょうちょうする花だったんです{page}けっきょく　この島の\nインブリディアは　すべて\nハツガしないまま　くちてしまいました…{page}……えっ？{page}あきらめるのは　まだ早いぜ？{page}かれが　そんなことを\nいっていたのですか？{page}……ストボーらしいわ{page}かれが　あきらめていないなら\nわたしも　あきらめずに\n待ってみようかしら…{page}どこかで　インブリディアが　さきみだれ\nわたしたちの　かわいいシソンたちが\nこの地で　生きていけるときがくるのを…",
-  "en": "",
+  "en": "Thank you ever so much. I'm sorry to have asked such an odd thing of you.{page}What is \"the last flower\", you ask...?{page}It is the Imbridia, the flower said to bear the seeds of the Planta.{page}Once it bloomed all over the continent of Amazia, a plain little flower that nobody gave a second thought...{page}But to us, it was a symbol of the chance to leave descendants... In other words, of our future.{page}In the end, every Imbridia on this island rotted away without ever sprouting...{page}...Pardon?{page}It's too early to give up yet?{page}Did he really say that?{page}...That is just like Stobo.{page}If he hasn't given up, then perhaps I shall wait too, without giving up...{page}...for the day when the Imbridia bloom in profusion somewhere, and our dear little descendants can live upon this land...",
   "speaker": "しとやかビッチェニー",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "2781",
   "jp": "なにがカレたの？",
-  "en": "",
+  "en": "What withered?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ストボー研究員"
  },
  {
   "id": "2782",
   "jp": "インブリディアっていってな\nおれたちプランタが　シソンを\nのこすために　ひつような花なんだ{page}じつは　まだはっきりと\nわかっていないんだが…{page}どうも　インブリディアって\nなんでもいいらしいんだよ{page}…なにが　なんでもいいかって？{page}つまりな　おれたちプランタは\nどんな植物からでも\n生まれるかのうせいがあって…{page}もんだいは　その植物が育つ\n土や空気や水って\nことらしいんだ{page}今のところ　どういう土や水や空気が\nいいのか　さっぱりわからないけどな{page}…そんなわけで\nあきらめるのは　まだ早いって\nいったんだ{page}もしかしたら　もう　どっかの島で\nべつのインブリディアが\n育っていて…{page}プランタが　ひっそり生まれて\nいるかもしれないしな？",
-  "en": "",
+  "en": "It's called the Imbridia. It's a flower we Planta need if we want to leave any descendants.{page}Thing is, we still don't know for certain, but...{page}Seems just about anything will do for an Imbridia.{page}...What do I mean, anything will do?{page}See, we Planta might be able to be born from any kind of plant at all...{page}What matters, it seems, is the soil and air and water that the plant grows in.{page}Not that we have the foggiest what kind of soil or water or air does the trick yet.{page}...So that's why I said it's too early to give up.{page}For all we know, there's already another Imbridia growing on some other island...{page}...and a Planta's been born there, nice and quiet, without anybody noticing. Right?",
   "speaker": "ストボー研究員",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2AB3",
   "jp": "ストボーって…",
-  "en": "",
+  "en": "About Stobo...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2AB4",
   "jp": "ああ　ストボーというのは\nエクメーネにいる　プランタだ{page}「エクメーネだけに大発条を」\nというのが　ストボーの考えでな{page}エクメーネこそが　この地でただひとつ\n「えらばれた者だけが生きられる場所」\n…なのだそうだ{page}ストボーは　かわってしまった{page}もしかしたら　それには\nビッチェニーとのことがあったから\nかもしれんな{page}かれらは　プランタのタネをつける\nという植物　「インブリディア」を\nふたりで育てていたのだが…{page}なにがあったのか　ストボーは急に\n島を出て　エクメーネに入った{page}ビッチェニーは　ここにのこったが\nストボーについて話すことはなくなった{page}……そうか\nインブリディアが　カレたか{page}かれら　わかいプランタには　今\n次の世代を生む方法がなくなったのだ",
-  "en": "",
+  "en": "Ah, Stobo. He is one of the Planta, over in Ecumene.{page}\"A Great Clockwork for Ecumene, and Ecumene alone.\" That is Stobo's idea.{page}Ecumene, he says, is the one and only place in this land \"where only the chosen can live\".{page}Stobo has changed.{page}Perhaps it had something to do with what happened between him and Vicheny.{page}The two of them were raising an Imbridia together, the plant said to bear the seeds of the Planta...{page}What happened, I don't know. But all of a sudden, Stobo left the island and went into Ecumene.{page}Vicheny stayed behind, but she no longer speaks of him.{page}...I see. So the Imbridia has withered.{page}Then those young Planta no longer have any way to bring forth the next generation.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "2C9E",
   "jp": "なにがカレたの？",
-  "en": "",
+  "en": "What withered?",
   "box": "SELECT",
   "note": "step 2, choice when talking to アミエーラ研究員"
  },
  {
   "id": "2C9F",
   "jp": "さいごの花が　カレた？{page}それは　もしかして　ストボーさんが\nビッチェニーさんと育てていた\nインブリディアのことでしょうか？{page}そのことなら　ストボーさんに\nちょくせつ　聞いてみてください{page}インブリディアについては\nここにきて　長い間\n調べていたみたいですから",
-  "en": "",
+  "en": "The last flower has withered?{page}Could that be the Imbridia that Stobo-san was raising together with Vicheny-san?{page}If so, please ask Stobo-san about it yourself.{page}He seems to have been studying the Imbridia for a long time, ever since he came here.",
   "speaker": "アミエーラ研究員",
   "box": "TALK",
   "note": "step 2"
@@ -170,14 +170,14 @@
  {
   "id": "2D9C",
   "jp": "ストボーって…",
-  "en": "",
+  "en": "About Stobo...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 大木長老コーリニ"
  },
  {
   "id": "2D9D",
   "jp": "キミも　すでにしっていると思うが\nエクメーネのラボにいるプランタだ{page}今も　アメイジアがしずまぬよう\n大発条の動きを\nかんししてくれているはずだ{page}…わたしは　かれの苦しみ\nなやみを　りかいせず\nかれを　悪くいってしまった{page}長いこと生きつづけ\n長老などといわれているが\nわたしも　まだまだだな…",
-  "en": "",
+  "en": "I expect you know him already. He is the Planta in the lab at Ecumene.{page}Even now, he should be watching over the workings of the Great Clockworks, so that Amazia doesn't sink.{page}...I never understood his pain, or his troubles. I only spoke ill of him.{page}I have gone on living all this time, and they call me Elder and what have you, but I still have a great deal to learn...",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"

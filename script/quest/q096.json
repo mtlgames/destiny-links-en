@@ -2,77 +2,77 @@
  {
   "id": "196E",
   "jp": "クエストが追加されました！\n「ふるえる島」",
-  "en": "",
+  "en": "New quest added!\n\"The Trembling Island\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "196F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1970",
   "jp": "なあ　あんた　さいきん地面が\nよくゆれると思わないかね？\nなんだかイヤな予感がするんだよ\nなにが起きてるのか\n調べてきてもらえないかね？",
-  "en": "",
+  "en": "Tell me, sweetie, don't you think the ground's been shaking an awful lot lately? It gives me a nasty feeling. Won't you go and find out what's happening?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1971",
   "jp": "真っ正直な商人のエフィメラだよ",
-  "en": "",
+  "en": "Effimera, the perfectly honest trader",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1972",
   "jp": "クエストクリア！\n「ふるえる島」\nほうしゅう：４７３０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Trembling Island\"\nReward: 4730 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A97",
   "jp": "ふるえる島",
-  "en": "",
+  "en": "The Trembling Island",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F98",
   "jp": "地面がゆれる理由を調べる",
-  "en": "",
+  "en": "Find out why the ground is shaking",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F99",
   "jp": "エフィメラにほうこくする",
-  "en": "",
+  "en": "Report to Effimera",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F9A",
   "jp": "地面がゆれる理由を調べた",
-  "en": "",
+  "en": "Found out why the ground is shaking",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F9B",
   "jp": "ふるえる島",
-  "en": "",
+  "en": "The Trembling Island",
   "box": "SELECT",
   "note": "step 0, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "1F9C",
   "jp": "なあ　あんた　さいきん地面が\nよくゆれると思わないかね？{page}なんだかイヤな予感がするんだよ{page}なにが起きてるのか\n調べてきてもらえないかね？",
-  "en": "",
+  "en": "Tell me, sweetie, don't you think the ground's been shaking an awful lot lately?{page}It gives me a nasty feeling.{page}Won't you go and find out what's happening?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F9D",
   "jp": "ゆれる理由は？",
-  "en": "",
+  "en": "Why is it shaking?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F9E",
   "jp": "……ふん　バカども{page}これは島そのものの　ゆれじゃない\nついに　げんかいを　こえたということだ{page}オリがこわれたんだ…　ヤツが来るぞ\nサイアクの さつりくマシーンが{page}ステノンに　はりつくゴミを　すべて\nなにもかもコナゴナに　ふんさいする{page}エクメーネの　そうじ屋がな",
-  "en": "",
+  "en": "...Hmph. Fools.{page}It's not the island itself that's shaking. It means things have finally gone past the limit.{page}The cage is broken... IT is coming. The worst killing machine there is.{page}It'll grind every last scrap of trash clinging to Stenon into dust.{page}Ecumene's cleaner will.",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F9F",
   "jp": "そうじ屋らしい",
-  "en": "",
+  "en": "It's a cleaner",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "1FA0",
   "jp": "……そうじ屋？　なんだいそりゃ？{page}なんだかよくわかんないけど\nエクメーネのバケモノかなんかだろ？{page}じゃあ　ステノンがしずむようなことが\n起こってるわけじゃないんだね？{page}……わかんない？{page}わかんないじゃこまるよ　あんた\nそこはハッキリしてくれないとさ{page}でもまあ　いいよ　後で\nリベリューにでも調べてもらおうかね",
-  "en": "",
+  "en": "...A cleaner? What in the world is that?{page}I can't say I follow, but it's some monster from Ecumene or the like, isn't it?{page}So it's not as if anything's going on that'll make Stenon sink, then?{page}...You don't know?{page}Now, now, sweetie, \"don't know\" won't do. That's the bit you need to be clear about.{page}Oh well, never mind. I'll just have Libellu look into it later.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "1FA1",
   "jp": "そうじ屋？",
-  "en": "",
+  "en": "A cleaner?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1FA2",
   "jp": "そうだ　ゴミはすべてふきとばす{page}止められるもんなら\n止めて見せろ　虫ケラども",
-  "en": "",
+  "en": "That's right. It'll blow all the trash away.{page}Stop it if you can, you bugs.",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "25DD",
   "jp": "ゆれる理由は？",
-  "en": "",
+  "en": "Why is it shaking?",
   "box": "SELECT",
   "note": "step 1, choice when talking to つわものリベリュー"
  },
  {
   "id": "25DE",
   "jp": "……確かに気になるな\nちょっと調べてみるか{page}その間に　エクメーネの黒服から\n話を聞いてみてくれんかな{page}あいつ　なにかをしっているようだ",
-  "en": "",
+  "en": "...That does bother me, I admit. Perhaps I'll look into it a little.{page}In the meantime, would you go and hear what that blacksuit from Ecumene has to say?{page}He seems to know something.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "25DF",
   "jp": "ゆれる理由は？",
-  "en": "",
+  "en": "Why is it shaking?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 店番ラニョ"
  },
  {
   "id": "25E0",
   "jp": "なんべんか　ゆれたけどな\n理由なんて　わかるわけねえだろうが{page}この島にいちゃ　アブねぇって\nことだけは　わかるんだけどな{page}だからって　行くとこなんてねえんだよ",
-  "en": "",
+  "en": "Sure, it's shook a few times. How the heck should I know why?{page}All I know is, it ain't safe stayin' on this island.{page}Not that I got anywhere else to go.",
   "speaker": "店番ラニョ",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "25E1",
   "jp": "ゆれる理由は？",
-  "en": "",
+  "en": "Why is it shaking?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "25E2",
   "jp": "村にいるより　こっちの方が　ゆれる\n回数も強さも　ずっとヒドいんだよな{page}ってことは…　島がゆれてんじゃないだろ？\nこの近くで　なんか　あばれてんだよ！",
-  "en": "",
+  "en": "It shakes more here than in the village. More often AND a whole lot harder, y'know.{page}Which means... it ain't the island that's shakin', right? Somethin's goin' on a rampage right near here!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 1"

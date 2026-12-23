@@ -2,28 +2,28 @@
  {
   "id": "1149",
   "jp": "素材を掘り当てろ",
-  "en": "",
+  "en": "Dig Up Some Materials",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1165",
   "jp": "「石くれ」を手に入れる",
-  "en": "",
+  "en": "Get a Stone Lump",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1166",
   "jp": "スコップ作った！",
-  "en": "",
+  "en": "I made a Shovel!",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "1167",
   "jp": "いいスコップができましたね\nでは　それを使って「石くれ」を\n取ってきてもらえますか？{page}うまく取ってこられたら\nそこから先は　なにをしようと\n{FA80}さんの自由です{page}では　がんばってくださいね！",
-  "en": "",
+  "en": "That's a fine Shovel you have there. Now, could you use it to fetch me a Stone Lump?{page}Once you've managed that, {FA80}-san, you're free to do whatever you like.{page}Off you go, then. Good luck!",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -31,21 +31,21 @@
  {
   "id": "1168",
   "jp": "採掘のやり方をおぼえた",
-  "en": "",
+  "en": "Learned how to dig",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1169",
   "jp": "石くれ取ってきたよ",
-  "en": "",
+  "en": "Got a Stone Lump",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "116A",
   "jp": "うまくいったようですね\nさすが　{FA80}さんです{page}採掘で手に入った素材は\n採掘でしか手に入らないものが\n多いですので…{page}いつもスコップは\n持ち歩くことを　オススメしますよ{page}あと　こちらを持っていってください\n「おれたキバ」です{page}今まで　集めてきていただいた\n「皮のきれはし」と「骨クズ」と\nいっしょに武器屋にもっていけば…{page}武器の中でもあつかいやすい\n片手武器の「ショートソード」が\n作れます{page}ショートソードというのは\nカンタンに　作れるにもかかわらず…{page}とても軽くて　だれにでも\nあつかいやすい武器なんです！{page}まだ　使ったことがないのなら\nぜひいちどは　{FA80}さんにも\n片手武器を使ってみてほしいです！{page}あの　れんぞく斬りが\n決まったときのキモチよさは\nなんとも言えませんよ！！{page}…あっ{page}……しつれいしました\n片手武器のことになると　少し\nわれをわすれるんです　気をつけます…{page}とにかく　いろんな武器を\n装備してみて　自分にあった\n武器を見つけてくださいね",
-  "en": "",
+  "en": "It seems that went well. Nicely done, {FA80}-san.{page}Many of the materials you dig up can't be found any other way...{page}So I recommend carrying a Shovel with you at all times.{page}Oh, and please take this. It's a Broken Fang.{page}Take it to the Weapon Shop together with the Hide Scrap and Bone Scraps you've been collecting...{page}And they can make you a Short Sword, a one-handed weapon that's among the easiest of all to handle.{page}Now, the Short Sword may be simple to make, and yet...{page}It's wonderfully light, and anyone at all can wield it!{page}If you've never used one, {FA80}-san, you really must try a one-handed weapon at least once!{page}The feeling when you land that flurry of slashes... Oh, there are simply no words for it!!{page}...Ah.{page}...Do excuse me. I forget myself a little when it comes to one-handed weapons. I'll be more careful...{page}In any case, try equipping all sorts of weapons and find the one that suits you.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -53,14 +53,14 @@
  {
   "id": "1171",
   "jp": "石くれ～？",
-  "en": "",
+  "en": "A Stone Lump?",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "1172",
   "jp": "たとえ　「石くれ」ひとつだろうと\n素材をあまくみてはいけませんよ{page}たかが石くれだと　軽く考えたばかりに\nフラダル卿は　ヒドい目に\nあったんですから{page}あの人は　石くれを持っていなくて\n「石のゆびわ」が作れず\nネズミに　ボロボロにされたんです{page}そうならないためにも\nまずは石くれから　集めてみてください",
-  "en": "",
+  "en": "It may be only a Stone Lump, but you mustn't underestimate materials.{page}Lord Fladal thought \"it's just a lump of stone,\" and he paid dearly for it.{page}He had no Stone Lump, so he couldn't make a Stone Ring, and the rats tore him to ribbons.{page}To keep that from happening to you, please start by collecting a Stone Lump.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -68,49 +68,49 @@
  {
   "id": "128B",
   "jp": "クエストが追加されました！\n「素材を掘り当てろ」",
-  "en": "",
+  "en": "New quest added!\n\"Dig Up Some Materials\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "128C",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "128D",
   "jp": "できあがったスコップを使って\n「石くれ」を　採掘してください\nこれが　さいごの　かんもんです！",
-  "en": "",
+  "en": "Now use your brand-new Shovel to dig up a Stone Lump. This is your final test!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "128E",
   "jp": "アメイジア調査団　コーディエルより",
-  "en": "",
+  "en": "Cordiel, Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "129F",
   "jp": "クエストクリア！\n「素材を掘り当てろ」\nほうしゅう：おれたキバ＋１５０",
-  "en": "",
+  "en": "Quest clear!\n\"Dig Up Some Materials\"\nReward: Broken Fang + 150 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "2129",
   "jp": "スコップ？",
-  "en": "",
+  "en": "A Shovel?",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "212A",
   "jp": "スコップの作り方は　もう\nおぼえていただけましたか？{page}「骨クズ」「皮のきれはし」を\nそれぞれ１コずつ　船内の\n道具屋さんに持っていくだけです{page}では　スコップを作ってから　もういちど\nわたしに話しかけていただけますか？",
-  "en": "",
+  "en": "Have you learned how to make a Shovel yet?{page}Just take one lot of Bone Scraps and one Hide Scrap to the Tool Shop aboard your ship. That's all there is to it.{page}Could you make the Shovel and then speak to me again?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"

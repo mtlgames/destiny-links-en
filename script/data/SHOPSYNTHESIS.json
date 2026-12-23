@@ -2,259 +2,259 @@
  {
   "id": "0064",
   "jp": "行動を　えらんでください",
-  "en": "",
+  "en": "Choose what to do.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0065",
   "jp": "作りたい武器を　えらんでください",
-  "en": "",
+  "en": "Choose the weapon you want to make.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0066",
   "jp": "作りたいアクセサリを　えらんでください",
-  "en": "",
+  "en": "Choose the accessory you want to make.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0067",
   "jp": "作りたい道具を　えらんでください",
-  "en": "",
+  "en": "Choose the tool you want to make.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0068",
   "jp": "合成する素材を　えらんでください",
-  "en": "",
+  "en": "Choose the material to synthesize.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0069",
   "jp": "これいじょう　持てません",
-  "en": "",
+  "en": "You can't carry any more.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "006A",
   "jp": "素材が　たりません",
-  "en": "",
+  "en": "You don't have enough materials.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "006B",
   "jp": "お金が　たりません",
-  "en": "",
+  "en": "You don't have enough money.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "006C",
   "jp": "この武器を　作りますか？",
-  "en": "",
+  "en": "Make this weapon?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "006D",
   "jp": "このアクセサリを　作りますか？",
-  "en": "",
+  "en": "Make this accessory?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "006E",
   "jp": "この武器を　作りました",
-  "en": "",
+  "en": "You've made this weapon.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "006F",
   "jp": "このアクセサリを　作りました",
-  "en": "",
+  "en": "You've made this accessory.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0070",
   "jp": "この武器を　装備しますか？",
-  "en": "",
+  "en": "Equip this weapon?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0071",
   "jp": "このアクセサリを　装備しますか？",
-  "en": "",
+  "en": "Equip this accessory?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0072",
   "jp": "この武器を　装備しました",
-  "en": "",
+  "en": "You've equipped this weapon.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0073",
   "jp": "装備する場所を　えらんでください",
-  "en": "",
+  "en": "Choose where to equip it.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0074",
   "jp": "このアクセサリを　装備しました",
-  "en": "",
+  "en": "You've equipped this accessory.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0075",
   "jp": "この道具を　いくつ作りますか？",
-  "en": "",
+  "en": "Make how many of this tool?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0076",
   "jp": "この素材を　いくつ作りますか？",
-  "en": "",
+  "en": "Make how many of this material?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0077",
   "jp": "この道具を　作りました",
-  "en": "",
+  "en": "You've made this tool.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "065F",
   "jp": "この素材を　合成しました",
-  "en": "",
+  "en": "You've synthesized this material.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1357",
   "jp": "売りたい武器を　えらんでください",
-  "en": "",
+  "en": "Choose a weapon to sell.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1358",
   "jp": "売りたいアクセサリを　えらんでください",
-  "en": "",
+  "en": "Choose an accessory to sell.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1359",
   "jp": "売りたい道具を　えらんでください",
-  "en": "",
+  "en": "Choose a tool to sell.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "135A",
   "jp": "この武器を　いくつ売りますか？",
-  "en": "",
+  "en": "Sell how many of this weapon?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "135B",
   "jp": "このアクセサリを　いくつ売りますか？",
-  "en": "",
+  "en": "Sell how many of this accessory?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "135C",
   "jp": "この道具を　いくつ売りますか？",
-  "en": "",
+  "en": "Sell how many of this tool?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "135E",
   "jp": "装備中の武器は　売れません",
-  "en": "",
+  "en": "You can't sell a weapon you have equipped.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "135F",
   "jp": "装備中のアクセサリは　売れません",
-  "en": "",
+  "en": "You can't sell an accessory you have equipped.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1360",
   "jp": "この武器を　売りました",
-  "en": "",
+  "en": "You've sold this weapon.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1361",
   "jp": "このアクセサリを　売りました",
-  "en": "",
+  "en": "You've sold this accessory.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1362",
   "jp": "この道具を　売りました",
-  "en": "",
+  "en": "You've sold this tool.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1363",
   "jp": "はい　作ります",
-  "en": "",
+  "en": "Yes, make it.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1368",
   "jp": "いいえ　作りません",
-  "en": "",
+  "en": "No, don't make it.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "136B",
   "jp": "はい　装備します",
-  "en": "",
+  "en": "Yes, equip it.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "136C",
   "jp": "いいえ　装備しません",
-  "en": "",
+  "en": "No, don't equip it.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "136D",
   "jp": "素材を組み合わせることで\nさまざまな武器を　作ることができます",
-  "en": "",
+  "en": "Combine materials to make all kinds of weapons.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "136E",
   "jp": "素材を組み合わせることで\nさまざまなアクセサリを\n作ることができます",
-  "en": "",
+  "en": "Combine materials to make all kinds of accessories.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "136F",
   "jp": "素材を組み合わせることで\nさまざまな道具を　作ることができます",
-  "en": "",
+  "en": "Combine materials to make all kinds of tools.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1370",
   "jp": "いくつかの素材を組み合わせることで\nべつの素材を　作り出すことができます",
-  "en": "",
+  "en": "Combine several materials to create a different material.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1371",
   "jp": "そうこにある武器を\n売ることができます",
-  "en": "",
+  "en": "Sell weapons from your storage.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1372",
   "jp": "そうこにあるアクセサリを\n売ることができます",
-  "en": "",
+  "en": "Sell accessories from your storage.",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1373",
   "jp": "そうこにある道具を\n売ることができます",
-  "en": "",
+  "en": "Sell tools from your storage.",
   "box": "SHOPSYNTHESIS"
  }
 ]

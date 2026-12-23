@@ -2,77 +2,77 @@
  {
   "id": "18CE",
   "jp": "クエストが追加されました！\n「ライブラリーに入れるもの２」",
-  "en": "",
+  "en": "New quest added!\n\"Something for the Library 2\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18CF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18D0",
   "jp": "もういちどレイオン島で　なにか\n他に本がないかを調べてもらいたい\nいい物であるかどうか　などという話は\n持ってきてもらってからハンダンするので\nとりあえずなんでもいい…　探してくれ！",
-  "en": "",
+  "en": "I want you to check Leion Island once more for any other books. Whether they're good or not, I'll judge once you've brought them, so for now anything will do... Just find me something!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18D1",
   "jp": "図書館長マールシュトロームより",
-  "en": "",
+  "en": "From Head Librarian Mahlstrom",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18D2",
   "jp": "クエストクリア！\n「ライブラリーに入れるもの２」\nほうしゅう：２２７０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Something for the Library 2\"\nReward: 2270 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A83",
   "jp": "ライブラリーに入れるもの２",
-  "en": "",
+  "en": "Something for the Library 2",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E84",
   "jp": "レイオン島でまた本を探す",
-  "en": "",
+  "en": "Look for another book on Leion Island",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E85",
   "jp": "レシピ本をマルにとどける",
-  "en": "",
+  "en": "Deliver the recipe book to Mahl",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E86",
   "jp": "本の虫にまた本をとどけた",
-  "en": "",
+  "en": "Delivered another book to the bookworm",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E87",
   "jp": "さらに本がほしい",
-  "en": "",
+  "en": "More books wanted",
   "box": "SELECT",
   "note": "step 0, choice when talking to 図書館長のマル"
  },
  {
   "id": "1E88",
   "jp": "おい　{FA80}　仕事をやるぞ{page}え？　なあに　エンリョすんな\nなんせメレがキャンキャンうるさくてな…{page}いや　そんなことはどうでもいい{page}あの「植物ずかん」のような本は\nもっと他にないのか？{page}レイオン島で　ちゃんと探せば\nもうひとつくらいあるだろう？{page}あの　ふしぎな絵に　おかしな文字…{page}それに　なにより　あの\nワケのわからん　研究素材のえらび方…{page}あれは書物というよりゲイジュツだ\nまさにタマシイの　さけびだよ{page}たのむ！　もういっぺん\nなにか探してきてくれ{page}おれを　まんぞくさせてくれるなら\n前よりも　高く買い取るぞ！",
-  "en": "",
+  "en": "Hey, {FA80}. I've got a job for you.{page}Hm? Oh, come now, don't be shy. Meere's been yapping at me nonstop, you see...{page}No, never mind that.{page}Aren't there any more books like that Plant Guide?{page}If you search Leion Island properly, there must be at least one more, right?{page}Those curious drawings, that peculiar writing...{page}And above all, that utterly baffling choice of research material...{page}That's no mere book, it's ART! It is the very cry of a soul!{page}I beg you! Go and find me something, just once more!{page}If it satisfies me, I'll pay even more than last time!",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1E89",
   "jp": "本がほしいんだけど",
-  "en": "",
+  "en": "I'm looking for a book",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1E8A",
   "jp": "本…？　本なんて読んだって\nオナカは　みたされないじゃないの{page}わたしの　「とくせいレシピ本」で\nよければ　持って行っていいわよ{page}どうせ　レシピ見ないしね♪",
-  "en": "",
+  "en": "A book...? Reading books isn't going to fill your stomach, now is it?{page}If my Secret Recipes book will do, go ahead and take it.{page}I never look at the recipes anyway!♪",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1E8B",
   "jp": "また本を持ってきた！",
-  "en": "",
+  "en": "Brought another book!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "1E8C",
   "jp": "……レシピ？　なんだそれは？\nふむ…　食事の素材と作り方か{page}しかし　なぜそんなものを書きとめる？\n料理をおいしく作るため…？{page}……ん～？{page}ところで「料理」とはなんだ？\n「おいしい」とは　どういうことだ？{page}ちっとも意味がわからん\nぜんぜん　まったく　わからん{page}わからんが…　面白い！\nこれはもうメチャクチャに面白い！{page}ぜひとも　もらっておこうじゃないか{page}じつにいいぞ　これは\nいや　まったくもって素晴らしい！",
-  "en": "",
+  "en": "...Recipes? What are those? Hm... The materials for a meal, and how to make it?{page}But why write such a thing down? To make the cooking tasty...?{page}...Hmmm?{page}By the way, what is \"cooking\"? And what does \"tasty\" mean?{page}It makes no sense. None. None whatsoever.{page}No sense at all, and yet... it's fascinating! It's absolutely, insanely fascinating!{page}I'll be taking this, make no mistake.{page}Oh, this is good. No, really, it's utterly magnificent!",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "24F8",
   "jp": "本……？",
-  "en": "",
+  "en": "A book...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "24F9",
   "jp": "読むものが　なんにもないと{page}「もう文字なら　なんでもいいからくれ」\nという気分になるときがあるな{page}……ないか？",
-  "en": "",
+  "en": "When there's nothing at all to read...{page}...sometimes you get to the point of, \"Just give me writing, any writing at all!\"{page}...Don't you?",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "24FA",
   "jp": "本がほしいんだけど",
-  "en": "",
+  "en": "I'm looking for a book",
   "box": "SELECT",
   "note": "step 1, choice when talking to 素材研究家のリネア"
  },
  {
   "id": "24FB",
   "jp": "すみません　この前のだけで\n他には持ってませんが…{page}そうですか　「植物ずかん」は\nよろこんでもらえたんですね　よかった…{page}……げ　ゲイジュツ？{page}学者になれる？　アメイジアで！？\nそんな…　おおげさですよ！　もう！",
-  "en": "",
+  "en": "I'm sorry. The one I gave you before was the only one I have...{page}Oh, so they were pleased with the Plant Guide? I'm so glad...{page}...A-art?{page}I could become a scholar? In Amazia!? Oh, no... You're exaggerating! Honestly!",
   "speaker": "素材研究家のリネア",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "24FC",
   "jp": "本がほしいんだけど",
-  "en": "",
+  "en": "I'm looking for a book",
   "box": "SELECT",
   "note": "step 1, choice when talking to パーリエ先生"
  },
  {
   "id": "24FD",
   "jp": "本かどうかは　わかりませんが　紙なら\nミメットさんが　いっぱい持ってましたよ{page}かたっぱしから　タキツケにしてたんで\n早くした方がいいかもしれません",
-  "en": "",
+  "en": "I'm not sure you could call them books, but if it's paper you want, Mimet-san had lots of it.{page}She was using it all for kindling, one sheet after another, so you may want to hurry.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 1"

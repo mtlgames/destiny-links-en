@@ -2,70 +2,70 @@
  {
   "id": "1A06",
   "jp": "クエストが追加されました！\n「いじわるファルファラ」",
-  "en": "",
+  "en": "New quest added!\n\"Mean Miss Farfalla\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A07",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A08",
   "jp": "あなたに「モスマンドクロ」１コ\n取ってきてもらいたいんだけど\nたのまれてくれる？\nまあ　ことわられても　けっきょく\nやってもらうことになるんだけどね♪",
-  "en": "",
+  "en": "I want you to go and get me one Mothman Skull. Will you do that for me? Well, even if you say no, you'll end up doing it anyway.♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A09",
   "jp": "モスマンのファルファラより",
-  "en": "",
+  "en": "From Farfalla of the Mothmen",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A0A",
   "jp": "クエストクリア！\n「いじわるファルファラ」\nほうしゅう：５４００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Mean Miss Farfalla\"\nReward: 5400 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AAA",
   "jp": "いじわるファルファラ",
-  "en": "",
+  "en": "Mean Miss Farfalla",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "24AA",
   "jp": "「モスマンドクロ」を１コ\nファルファラにわたす",
-  "en": "",
+  "en": "Give Farfalla 1 Mothman Skull",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "24AB",
   "jp": "「砂ネズミの毛」を２コ\nファルファラにわたす",
-  "en": "",
+  "en": "Give Farfalla 2 Sand Rat Hairs",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "24AC",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 0, choice when talking to いかりのファルファラ"
  },
  {
   "id": "24AD",
   "jp": "だいじょうぶなワケないじゃない\nなにか　自分の中でグツグツしたモノが\n今にもハジけそうな気分よ{page}…というワケで「モスマンドクロ」を\n１コ　取ってきてもらえない？{page}え？　意味わかんない？{page}そんなの　わたしだってわかんないわよ！\nどうでもいいから　すぐに取ってきて！",
-  "en": "",
+  "en": "Of course I'm not okay! There's something bubbling away inside me, and it feels like it's going to blow any second!{page}...And THAT is why I need you to go and get me one Mothman Skull.{page}Huh? That makes no sense?{page}Well, it makes no sense to me either! Who cares!? Just go and get it, right now!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 0"
@@ -73,42 +73,42 @@
  {
   "id": "25FE",
   "jp": "「ワニレオンのキバ」を２コ\nファルファラにわたす",
-  "en": "",
+  "en": "Give Farfalla 2 Gatorleon Fangs",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2900",
   "jp": "「モスマンの古糸」を１コ\nファルファラにわたす",
-  "en": "",
+  "en": "Give Farfalla 1 Old Mothman Thread",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2901",
   "jp": "「ドクロのくびわ」を作って\nファルファラにわたす",
-  "en": "",
+  "en": "Have a Skull Collar made and give it to Farfalla",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2902",
   "jp": "ファルファラはちょっと\nヘンだということがわかった",
-  "en": "",
+  "en": "Found out that Farfalla is a little bit weird",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2919",
   "jp": "…どうかした？",
-  "en": "",
+  "en": "...Is something wrong?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 店番ラニョ"
  },
  {
   "id": "291A",
   "jp": "どうかしてんのは　おれじゃねえよ{page}あの　青いアタマのファルファラが\nものすごい　思いつめたカオで\nおまえのこと探してたんだけど…{page}もしかして　なんかやったのか？{page}にげるか　あやまるか\nした方が　いいんじゃねえのか？",
-  "en": "",
+  "en": "Somethin's up, all right, but not with me!{page}That Farfalla with the blue head was lookin' for ya, and she had one heck of a grim look on her face...{page}Don't tell me ya did somethin' to her?{page}If I were you, I'd either run for it or say sorry, and quick!",
   "speaker": "店番ラニョ",
   "box": "TALK",
   "note": "step 0"
@@ -116,14 +116,14 @@
  {
   "id": "291B",
   "jp": "…どうかした？",
-  "en": "",
+  "en": "...Is something wrong?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 商売人カバレタ"
  },
  {
   "id": "291C",
   "jp": "ファルファラが　{FA80}のこと\nコワ～いカオで探してたんだけどさ{page}できれば　にげた方がいいと思うよ？\nあのコ　いっけんカワイイっぽいけど…{page}武器を持ったら　片手でモンスターを\nまっぷたつにするくらいのウデだからね？{page}さすがに　まっぷたつにされたら\nちょっとやそっとじゃ　くっつかないよ？",
-  "en": "",
+  "en": "Farfalla was looking for you, {FA80}, and her face was downright scary.{page}I'd make a run for it, if I were you. She may look cute enough at first glance...{page}...but put a weapon in her hand and she's good enough to slice a monster clean in two. One-handed, mind you.{page}And once you've been sliced clean in two, honestly, it takes a fair bit of work to stick you back together, you know?",
   "speaker": "商売人カバレタ",
   "box": "TALK",
   "note": "step 0"
@@ -131,14 +131,14 @@
  {
   "id": "291D",
   "jp": "モスマンドクロ入手…",
-  "en": "",
+  "en": "Got Mothman Skull...",
   "box": "SELECT",
   "note": "step 1, choice when talking to いかりのファルファラ"
  },
  {
   "id": "291E",
   "jp": "よくやったわ　{FA80}！{page}さすがに　わたしの見こんだ\nヤツだけのことはあるわね{page}……って　なんかビミョーに\nイヤな顔してるのが気になるけど…{page}そのドクロは　キモチわるいから\nとりあえず　あなたが持ってて{page}次は「砂ネズミの毛」を２コよ\nサッと行って　サッと取ってきなさい！",
-  "en": "",
+  "en": "Well done, {FA80}!{page}I knew I hadn't picked you for nothing!{page}...Although I can't help noticing that vaguely disgusted look on your face...{page}That skull gives me the creeps, so you hold on to it for now.{page}Next, I want two Sand Rat Hairs. Get out there, get them and get back here, on the double!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 1"
@@ -146,14 +146,14 @@
  {
   "id": "291F",
   "jp": "…イヤだ",
-  "en": "",
+  "en": "...I don't want to.",
   "box": "SELECT",
   "note": "step 1, choice when talking to いかりのファルファラ"
  },
  {
   "id": "2920",
   "jp": "…まあ　そうでしょうね\nわたしも　こんなこというのは\nイヤだけど　しょうがないわ{page}ここはビシッと　いってあげる{page}グダグダいってないで\n「モスマンドクロ」を　１コ\nサッサと　取ってきなさい！",
-  "en": "",
+  "en": "...No, I don't suppose you do. And I don't want to have to say this either, but you leave me no choice.{page}I'm going to give it to you straight.{page}Quit your whining, get moving, and bring me one Mothman Skull!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 1"
@@ -161,14 +161,14 @@
  {
   "id": "2921",
   "jp": "砂ネズミの毛入手…",
-  "en": "",
+  "en": "Got Sand Rat Hair...",
   "box": "SELECT",
   "note": "step 2, choice when talking to いかりのファルファラ"
  },
  {
   "id": "2922",
   "jp": "よーしよし　いいコね♪\nわたしの目にマチガイはなかったわ\nそれは　そのまま持ってなさい{page}さて…　次は\n「ワニレオンのキバ」を２コよ\nカンタンなモンでしょ？",
-  "en": "",
+  "en": "Gooood, good. Aren't you a clever thing!♪ I knew I had an eye for talent. You just hang on to those.{page}Now then... Next up is two Gatorleon Fangs. Easy as pie, right?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 2"
@@ -176,14 +176,14 @@
  {
   "id": "2923",
   "jp": "…イヤだ",
-  "en": "",
+  "en": "...I don't want to.",
   "box": "SELECT",
   "note": "step 2, choice when talking to いかりのファルファラ"
  },
  {
   "id": "2924",
   "jp": "あなたの意見は聞いてないの{page}今すぐ行って「砂ネズミの毛」を\n２コ　取ってくるか…{page}わたしが　あなたの毛をむしりとるか\nふたつにひとつよ{page}……さあ　えらびなさい！",
-  "en": "",
+  "en": "I didn't ask for your opinion.{page}Either you go right now and get me two Sand Rat Hairs...{page}...or I rip out YOUR hair by the handful. It's one or the other.{page}...Well? Take your pick!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 2"
@@ -191,14 +191,14 @@
  {
   "id": "2925",
   "jp": "ワニレオンのキバ入手",
-  "en": "",
+  "en": "Got Gatorleon Fangs",
   "box": "SELECT",
   "note": "step 3, choice when talking to いかりのファルファラ"
  },
  {
   "id": "2926",
   "jp": "さすがね　{FA80}\nキッチリ　こなしてくれるじゃないの{page}あなたみたいのが　５人もいれば\nモスマンは　エクメーネをうばえるのに…{page}ま…　そんなこと\nいってもしょうがないわね{page}そのキバ　ベタベタしてるから\nしばらく　あなたが持ってて{page}次は「モスマンの古糸」を１コよ\nこれはカンタンすぎでしょ？{page}今のあなたなら　目をつむってても\nできるんじゃないかしら？{page}……ね？",
-  "en": "",
+  "en": "That's {FA80} for you! You really do get the job done, don't you?{page}If we had just five of you, we Mothmen could take Ecumene for ourselves...{page}Oh, well... There's no use talking about that, is there?{page}Those fangs are all sticky, so you hold on to them for a while.{page}Next, I want one Old Mothman Thread. That's almost TOO easy, isn't it?{page}The way you're going, you could probably do it with your eyes shut, couldn't you?{page}...Hmm?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 3"
@@ -206,14 +206,14 @@
  {
   "id": "2927",
   "jp": "…イヤだ",
-  "en": "",
+  "en": "...I don't want to.",
   "box": "SELECT",
   "note": "step 3, choice when talking to いかりのファルファラ"
  },
  {
   "id": "2928",
   "jp": "イヤだっていって　物事が\nぶじにすんだことがあったかしら？{page}少なくとも　わたしたちモスマンの\n生きてる世間では　なかったわね{page}「ワニレオンのキバ」を　２コよ\nさあ　行きなさい{page}なんなら　わたしがここで\nキバをむいてもいいんだけど…？",
-  "en": "",
+  "en": "Tell me, has saying \"I don't want to\" ever once made things turn out fine?{page}It never has in the world we Mothmen live in, I can tell you that much.{page}Two Gatorleon Fangs. Now get going.{page}Or would you rather I bared MY fangs, right here and now...?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 3"
@@ -221,14 +221,14 @@
  {
   "id": "2929",
   "jp": "モスマンの古糸入手",
-  "en": "",
+  "en": "Got Old Mothman Thread",
   "box": "SELECT",
   "note": "step 4, choice when talking to いかりのファルファラ"
  },
  {
   "id": "292A",
   "jp": "よくやってくれたわ　{FA80}\nあなたが　たよりになることは\nあらためて　よくわかった{page}これまでの素材は　みんな\nまとめて　あなたが持って　そのまま…{page}アクセサリ屋さんで「ドクロのくびわ」を\n作ってきてもらえるかしら？{page}キラキラして　とってもキレイな\n首かざりなのよ～♪",
-  "en": "",
+  "en": "You did a great job, {FA80}. Now I know all over again just how much I can count on you.{page}So take all the materials you've got so far, hang on to the whole lot, and then...{page}...could you go to the Accessory Shop and have them made into a Skull Collar for me?{page}It's this sparkly and oh-so-pretty necklace, you know!♪",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 4"
@@ -236,14 +236,14 @@
  {
   "id": "292B",
   "jp": "…イヤだ",
-  "en": "",
+  "en": "...I don't want to.",
   "box": "SELECT",
   "note": "step 4, choice when talking to いかりのファルファラ"
  },
  {
   "id": "292C",
   "jp": "そりゃそうよね～{page}今まで　取ってきたものにくらべれば\nバカにされてるようなカンタンさだもんね？{page}でもまあ　行ってきてよ\nこれで　さいごだから{page}……ね？",
-  "en": "",
+  "en": "Well, no, of course you don't.{page}Next to everything you've fetched so far, this one's so easy it's practically an insult, isn't it?{page}But come on, go and do it anyway. This is the last one.{page}...Okay?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 4"
@@ -251,14 +251,14 @@
  {
   "id": "292D",
   "jp": "ドクロのくびわ入手",
-  "en": "",
+  "en": "Got the Skull Collar",
   "box": "SELECT",
   "note": "step 5, choice when talking to いかりのファルファラ"
  },
  {
   "id": "292E",
   "jp": "あら…　その首かざり\nホントにキレイじゃない{page}これは思ってたより\nず～っと　にあうかもね～♪{page}……あなたに{page}見た目のハナシは　ともかくとして\nここから先　あなたはかなり\nツラい戦いをすることになると思うの{page}わたしが力になれればいいんだけど\nいっしょに行くわけにもいかないから{page}せめて　このくらいの\nおせっかいは　させてよ{page}今まで　どうもありがとうね\n{FA80}{page}それを　わたしだと思って…{page}……って　ねえ　いま　いっしゅん\nスッゴい　フクザツな表情しなかった！？{page}ホント　シバきたおすわよ　もうッ！",
-  "en": "",
+  "en": "Oh my... That necklace really is pretty, isn't it?{page}You know, I think it's going to look waaay better than I expected...♪{page}...on you.{page}Now, never mind how it looks. From here on, I think you've got some really tough fights ahead of you.{page}I wish I could help you out, but it's not like I can come along.{page}So at least let me stick my nose in this much.{page}Thank you for everything you've done, {FA80}.{page}When you look at that, think of me, and...{page}...Hey! Did you just get a REALLY funny look on your face for a second there!?{page}I swear, I'm going to beat you black and blue! Honestly!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 5"
@@ -266,14 +266,14 @@
  {
   "id": "292F",
   "jp": "…イヤだ",
-  "en": "",
+  "en": "...I don't want to.",
   "box": "SELECT",
   "note": "step 5, choice when talking to いかりのファルファラ"
  },
  {
   "id": "2930",
   "jp": "……いうと思った♪{page}でも　ここまで来てイヤがったトコで\nなにがどうなるワケでもないでしょ？{page}ここは私のカオを立てて\n行ってきてよ{page}…ね？",
-  "en": "",
+  "en": "...I knew you'd say that.♪{page}But you've come this far. Digging your heels in now isn't going to get you anywhere, is it?{page}So do it for my sake. Go on.{page}...Okay?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 5"

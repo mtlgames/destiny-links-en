@@ -2,14 +2,14 @@
  {
   "id": "2A51",
   "jp": "パスもなしに入る気か　虫ケラ？\nだったら　おまえに　えらばせてやろう\n今すぐモンスターのエサにされるか…{page}…じっくり時間をかけて\nモンスターそのものにされるかだ",
-  "en": "",
+  "en": "Trying to get in without a pass, bug? Then I'll let you choose. Do you want to be fed to the monsters right now...{page}...or have us take our sweet time and turn you into one?",
   "speaker": "黒服レケントゥム",
   "box": "DEMOAREA8STOP"
  },
  {
   "id": "2A52",
   "jp": "パスを出して　名前と番号をいえ　虫ケラ！\n用がないなら　今すぐ消えろ！",
-  "en": "",
+  "en": "Show your pass and state your name and number, bug! If you've got no business here, get lost, now!",
   "speaker": "黒服トリートゥム",
   "box": "DEMOAREA8STOP"
  }

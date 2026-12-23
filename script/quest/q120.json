@@ -2,112 +2,112 @@
  {
   "id": "1A2E",
   "jp": "クエストが追加されました！\n「キフミープリーズ」",
-  "en": "",
+  "en": "New quest added!\n\"Gift Me, Please\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A2F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A30",
   "jp": "キミのキフのおかげで\n調査団も　だいぶラクになったが\nまだ　安心とはいえん\nさらなるキフを　期待しておるぞ！",
-  "en": "",
+  "en": "Thanks to your donation, things are a good deal easier for the Survey Team. But I say, we're not out of the woods yet! I look forward to further donations from you!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A31",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A32",
   "jp": "クエストクリア！\n「キフミープリーズ」\nほうしゅう：プラチナメダル＋９００",
-  "en": "",
+  "en": "Quest clear!\n\"Gift Me, Please\"\nReward: Platinum Medal + 900 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AAF",
   "jp": "キフミープリーズ",
-  "en": "",
+  "en": "Gift Me, Please",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "263E",
   "jp": "エルバにメダルをもらう",
-  "en": "",
+  "en": "Get a medal from Elba",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "263F",
   "jp": "５千レンドのキフをする？",
-  "en": "",
+  "en": "Donate 5000 rend?",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2640",
   "jp": "エルバにメダルをもらう",
-  "en": "",
+  "en": "Get a medal from Elba",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2641",
   "jp": "１万レンドのキフをする？",
-  "en": "",
+  "en": "Donate 10,000 rend?",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2642",
   "jp": "エルバにメダルをもらう",
-  "en": "",
+  "en": "Get a medal from Elba",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2643",
   "jp": "５万レンドのキフをする？",
-  "en": "",
+  "en": "Donate 50,000 rend?",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2644",
   "jp": "エルバにメダルをもらう",
-  "en": "",
+  "en": "Get a medal from Elba",
   "box": "QUESTSTEP",
   "note": "step 7 goal"
  },
  {
   "id": "2645",
   "jp": "調査団にキフをしたけっか\nなぜかフラダル卿がしめあげられた",
-  "en": "",
+  "en": "Donated to the Survey Team, and Lord Fladal somehow got grilled",
   "box": "QUESTSTEP",
   "note": "step 8 goal"
  },
  {
   "id": "2646",
   "jp": "調査団ってお金ある？",
-  "en": "",
+  "en": "Survey Team broke?",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "2647",
   "jp": "むむっ…！{page}なぜ　とつぜん\nそのようなことを聞くのじゃ？{page}確かに　わがアメイジア調査団は\n今　ものスゴい赤字だが…{page}…もしかして\nキフしてくれるつもりかね？{page}いやいや！\nただでさえ　くろうかけている\nキミにそんなことは　させられない{page}…と　いいたいところだが{page}じつは　１０００レンドほど\nキフしてもらえると\nとても　助かるんじゃ{page}もし　キフしてくれた場合には\n調査団から　ステキなメダルを\nプレゼントしよう！{page}もちろん　キミの所持金に\nよゆうがあったらの話だ\nムリは　しなくてよい{page}…ちなみに　ひとつ聞くが\nなぜ　調査団に\n金がないと思ったのかね？{page}…ん？{page}なぜ　そんなに力強く\nわしの顔を　見るんじゃ？",
-  "en": "",
+  "en": "Hrmm...!{page}Why do you ask such a thing, all of a sudden?{page}It's true that my Amazia Survey Team is most frightfully in the red just now, but...{page}...could it be that you mean to make us a donation?{page}No, no, no! You go through quite enough for us as it is. I couldn't possibly let you do such a thing!{page}...is what I'd like to say, but...{page}...to tell the truth, a donation of, oh, 1000 rend or so would be a tremendous help.{page}And should you make one, the Survey Team will present you with a lovely medal!{page}Only if you have money to spare, of course. You mustn't overstretch yourself.{page}...Incidentally, let me ask you one thing. What made you think the Survey Team had no money?{page}...Hm?{page}I say, why are you staring so very hard at my face?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -115,14 +115,14 @@
  {
   "id": "2648",
   "jp": "千レンドきふします",
-  "en": "",
+  "en": "Donate 1000 rend",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "2649",
   "jp": "な　なんと？\nわが調査団に\nキフしてくれるというのか！{page}しかも　１０００レンドも！！{page}ありがとう　{FA80}！\nこれで　調査団の赤字が\nかいしょうされるかもしれん！{page}キミのような素晴らしいスタッフを持って\nわしは幸せじゃ！{page}人のために　キフするなど\nなかなかできることではないからの{page}少なくとも　わしはやらん{page}…それでは　たしかに\n１０００レンド\n受け取らせてもらうぞ！{page}かわりにといってはなんだが\nキフしてくれたキミに\n調査団から　プレゼントをあげよう！{page}下におる　エルバくんから　ステキな\nメダルを受け取ってくれたまえ♪",
-  "en": "",
+  "en": "Wh-What's that? You'll make a donation to my Survey Team!?{page}And a whole 1000 rend, at that!!{page}Thank you, {FA80}! This may very well get the Survey Team out of the red!{page}What a lucky man I am, to have someone as splendid as you on my staff!{page}It isn't just anyone who would donate money for the sake of others, you know.{page}I certainly wouldn't.{page}...Well then, I hereby accept your 1000 rend!{page}And by way of thanks for your donation, the Survey Team has a present for you!{page}Elba-kun is just downstairs. Go and collect your lovely medal, eh?♪",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -130,14 +130,14 @@
  {
   "id": "264A",
   "jp": "メダルください",
-  "en": "",
+  "en": "My medal, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to エルバ"
  },
  {
   "id": "264B",
   "jp": "ありがとうございます\n{FA80}さん{page}われわれスタッフは　くわしい話を\n聞いてなかったんですが…{page}フラダル卿は　なんだかすごく\nウキウキしておられましたよ？{page}では　この「ブロンズメダル」をどうぞ♪",
-  "en": "",
+  "en": "Thank you very much, {FA80}-san.{page}None of us on the staff were told any of the details, but...{page}...Lord Fladal seemed to be in terribly high spirits about something, you know?{page}Well then, here's your Bronze Medal!♪",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 1"
@@ -145,14 +145,14 @@
  {
   "id": "264C",
   "jp": "…まだ赤字？",
-  "en": "",
+  "en": "...Still broke?",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "264D",
   "jp": "いやいや　キフ金も少しずつ\nたまってきては　おるのだがな{page}わが調査団の赤字は　それを上回る\nいきおいで　グングンのびておる{page}キミらの　さらなるガンバリと\n気持ちばかりの　キフをたのみたい！{page}ついては　ひとクチ\n５０００レンドでどうだろうか？",
-  "en": "",
+  "en": "Now, now, the donations are piling up, little by little...{page}...but the Survey Team's debts are shooting up faster still, by my beard!{page}What we need from you all is more hard work, and a donation, just a small token of your goodwill!{page}So, then... What would you say to a pledge of 5000 rend?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -160,14 +160,14 @@
  {
   "id": "264E",
   "jp": "５千レンドきふします",
-  "en": "",
+  "en": "Donate 5000 rend",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "264F",
   "jp": "おお　キミこそわが調査団のホコリ\nわが心の友じゃ！{page}キミには　わしから新たに\nステキなメダルを出そうではないか{page}さっそく　エルバくんから\n受け取ってくれたまえ！",
-  "en": "",
+  "en": "Ohh, you are the pride of my Survey Team! My bosom friend!{page}I shall see to it that you get another lovely medal, a brand-new one!{page}Off you go to Elba-kun, and collect it right away!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -175,14 +175,14 @@
  {
   "id": "2650",
   "jp": "メダルください",
-  "en": "",
+  "en": "My medal, please",
   "box": "SELECT",
   "note": "step 3, choice when talking to エルバ"
  },
  {
   "id": "2651",
   "jp": "ありがとうございます\n{FA80}さん！{page}いただいたキフは　調査団のために\n大事に使わせていただきます{page}…とはいえ　まだフラダル卿から\n会計ほうこくは　出てないんですけど…{page}とりあえず　この\n「シルバーメダル」をどうぞ！",
-  "en": "",
+  "en": "Thank you very much, {FA80}-san!{page}Your donation will be put to very good use for the Survey Team.{page}...That said, we still haven't had any financial report from Lord Fladal...{page}Anyway, here's your Silver Medal!",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 3"
@@ -190,14 +190,14 @@
  {
   "id": "2652",
   "jp": "……まだ赤字？",
-  "en": "",
+  "en": "...Still broke?",
   "box": "SELECT",
   "note": "step 4, choice when talking to フラダル卿"
  },
  {
   "id": "2653",
   "jp": "物のネダンも上がってきておって\nこれがまた　なにかと入り用でな{page}人やら食品やら　いろんな材料やら\nここで手に入らん分は　わざわざ\n本国から集めんとイカンしな{page}けっこう　タイヘンなんじゃ{page}ついては　ひとクチ\n１００００レンドでどうだろうか？",
-  "en": "",
+  "en": "Prices have been going up, you see, and what with one thing and another, there's always something to pay for.{page}People, food, all sorts of materials... Whatever we can't get here, we have to go to the trouble of gathering from back home.{page}It's really quite hard going, I tell you.{page}So, then... What would you say to a pledge of 10,000 rend?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 4"
@@ -205,14 +205,14 @@
  {
   "id": "2654",
   "jp": "１万レンドきふします",
-  "en": "",
+  "en": "Donate 10,000 rend",
   "box": "SELECT",
   "note": "step 4, choice when talking to フラダル卿"
  },
  {
   "id": "2655",
   "jp": "いやいや　じつに素晴らしい\n見上げた心がけじゃ{page}キミのおかげで　わがアメイジア調査団の\n赤字は　確実にかいしょうされていくだろう{page}では　エルバくんから　さらにステキな\nメダルを受け取ってくれたまえ",
-  "en": "",
+  "en": "My, my, how perfectly splendid! Your generosity is an example to us all, I say!{page}Thanks to you, my Amazia Survey Team is surely on its way out of the red.{page}Now, do go and collect an even lovelier medal from Elba-kun.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 4"
@@ -220,14 +220,14 @@
  {
   "id": "2656",
   "jp": "メダルください",
-  "en": "",
+  "en": "My medal, please",
   "box": "SELECT",
   "note": "step 5, choice when talking to エルバ"
  },
  {
   "id": "2657",
   "jp": "いつもすみません　{FA80}さん\n本当に助かります！{page}…とはいえ　なんだか金庫に　お金が\n入っていないようなんですよね…{page}いえ　なんでもないですッ！\nこの「ゴールドメダル」をどうぞ！",
-  "en": "",
+  "en": "I'm sorry we keep asking so much of you, {FA80}-san. You're a real lifesaver!{page}...That said, for some reason there doesn't seem to be any money in the safe...{page}No, never mind! It's nothing! Here's your Gold Medal!",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 5"
@@ -235,14 +235,14 @@
  {
   "id": "2658",
   "jp": "………まだ赤字？",
-  "en": "",
+  "en": "...Still broke?",
   "box": "SELECT",
   "note": "step 6, choice when talking to フラダル卿"
  },
  {
   "id": "2659",
   "jp": "そのビミョーな表情の理由はわかるぞ{page}自分のキフが　本当に役に立っているのか\nというところではないかな？{page}むろん　それはもう　ものスゴく\n役立てさせてもらっておる！{page}もうすぐ開拓キャンプに　キミの\nブロンズぞうが　立つっちゅうくらいじゃ{page}……なに　そんなもん　いらん？\nまあ　フツウは　そうだろうな{page}というワケで　こんどは　ひとクチ\n５００００レンドでどうだろうか？",
-  "en": "",
+  "en": "I know the reason for that vaguely disgusted look of yours.{page}You're wondering if your donations are truly doing any good. That's about the size of it, eh?{page}But of course they are! They're being put to simply TREMENDOUS use!{page}Why, any day now, there'll be a bronze statue of you standing in the pioneer camp!{page}...What? You don't want one? Well, no, I suppose most people wouldn't.{page}And so, this time... What would you say to a pledge of 50,000 rend?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 6"
@@ -250,14 +250,14 @@
  {
   "id": "265A",
   "jp": "５万レンドきふします",
-  "en": "",
+  "en": "Donate 50,000 rend",
   "box": "SELECT",
   "note": "step 6, choice when talking to フラダル卿"
  },
  {
   "id": "265B",
   "jp": "おお…　しんじられん！{page}なんと広くあたたかい心の持ち主であろう\nキミは全調査団員とレイオン島民の神じゃ{page}まさか　ここまで協力してもらえるとは\n思ってもおらんかったぞ{page}これはメダルに加えて　クンショウと\nカンシャじょうでも　出すべきじゃな{page}まあ　さしあたって　エルバくんから\nメダルだけでも　受け取ってくれたまえ",
-  "en": "",
+  "en": "Ohh... I can't believe it!{page}What a great, warm heart you have! To the whole Survey Team and all the people of Leion Island, you are a god!{page}I never dreamed you would do so very much for us!{page}By rights, I ought to give you a decoration and a letter of thanks on top of the medal.{page}Well, for the time being, do at least go and collect the medal from Elba-kun.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 6"
@@ -265,14 +265,14 @@
  {
   "id": "265D",
   "jp": "メダルください",
-  "en": "",
+  "en": "My medal, please",
   "box": "SELECT",
   "note": "step 7, choice when talking to エルバ"
  },
  {
   "id": "265E",
   "jp": "いつもいつも　キフばかり\nしていただいて　もうしわけありません{page}しかも　聞いた話では　金ガクが\nどんどん大きくなっているとか…{page}すみませんが　キフは今回で\nさいごということにさせてください{page}こちらで調べたところ　いくつか\nあやしいお金の流れが見つかったので\nいまから　フラダル卿をつるし上げます{page}キフ金がどこに入ったのかは\nまだ見えていないんですけれども…{page}お金が出て行く方は　わたしのところで\nキッチリと　おさえていますからね{page}フラダル卿は　どうやら少しばかり\nゴカイされてるみたいなんです{page}ひとつは　調査団のお金が\n自分の自由に使えると思っていること\nそして　もうひとつは…{page}わたしが　本当におこったとき\nどうなるかっていうことをです{page}ご安心ください　{FA80}さんや\nみなさんに　いただいたキフ金は\nわたしが　せきにん持って取りもどします{page}フラダル卿の持ち物を　すべて\n売りはらってでも　全ガクをキッチリと\n調査団の予算に入れさせますから！",
-  "en": "",
+  "en": "I'm so sorry that you're always, always the one making donations.{page}And from what I hear, the amounts have been getting bigger and bigger...{page}I'm sorry, but please let this donation be the last.{page}We looked into it on our end and found several suspicious movements of money, so I am now going to go and rake Lord Fladal over the coals.{page}We can't see yet where the donations ended up...{page}...but the money going out has to pass through me, and I have every last bit of that on record.{page}Lord Fladal seems to be under one or two little misunderstandings, you see.{page}The first is that the Survey Team's money is his to spend as he likes. And the second...{page}...is what happens when I get REALLY angry.{page}Please don't worry. I'll take personal responsibility for getting back all the money that you, {FA80}-san, and everyone else donated.{page}Even if I have to sell off every single thing Lord Fladal owns, I WILL see the full amount put back in the Survey Team's budget, down to the last rend!",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 7"

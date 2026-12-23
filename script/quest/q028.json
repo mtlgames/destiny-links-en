@@ -2,84 +2,84 @@
  {
   "id": "174E",
   "jp": "クエストが追加されました！\n「ナゾのお宝地図！？」",
-  "en": "",
+  "en": "New quest added!\n\"The Mystery Treasure Map!?\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "174F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1750",
   "jp": "モニモン島で発見された地図が\n宝の場所をしめしているのでは\nないかといわれておる\nゼヒとも　くわしいことを\n調べてほしいんじゃ！",
-  "en": "",
+  "en": "It is being said that a map discovered on Monimon Island may show the location of a treasure. I simply MUST have you look into the particulars!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1751",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1752",
   "jp": "クエストクリア！\n「ナゾのお宝地図！？」\nほうしゅう：１０５０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Mystery Treasure Map!?\"\nReward: 1050 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A53",
   "jp": "ナゾのお宝地図！？",
-  "en": "",
+  "en": "The Mystery Treasure Map!?",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "200A",
   "jp": "開拓キャンプ地で\n宝の地図を読める人を探す",
-  "en": "",
+  "en": "Find someone at the Pioneer Camp who can read the treasure map",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2039",
   "jp": "モニモン島で\n宝の地図を読める人を探す",
-  "en": "",
+  "en": "Find someone on Monimon Island who can read the treasure map",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "203A",
   "jp": "プシュクロン島で\n宝の地図を読める人を探す",
-  "en": "",
+  "en": "Find someone on Psychron Island who can read the treasure map",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "203B",
   "jp": "フラダル卿にほうこくする",
-  "en": "",
+  "en": "Report to Lord Fladal",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "203C",
   "jp": "ナゾのお宝地図",
-  "en": "",
+  "en": "Mystery treasure map",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "203D",
   "jp": "じつは　先だって\n調査隊が　モニモン島で\nこの地図を手に入れたんだが…{page}宝の地図ではないか\nという意見があってな\n年代も古いし　ありえん話でもない{page}そこで…だ\nキミに　これが本物かどうかを\n調べてもらいたいんじゃ{page}その調査隊の者たちも　自分たちで\n探したいんだろうが　かれらは今\n動けなくなっておるのでな{page}開拓キャンプ地で　だれか\nこの地図を読める人がおらんのか\nまずは　そこから調べてくれ",
-  "en": "",
+  "en": "As it happens, a survey party came by this map on Monimon Island the other day...{page}There are those who believe it may be a treasure map. It's old enough, so it isn't out of the question.{page}And so... I'd like you to find out whether it's the genuine article.{page}No doubt that survey party would love to do the hunting themselves, but they are in no state to move at present, you see.{page}Is there anybody at the Pioneer Camp who can read this map? Do start by looking into that.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -87,14 +87,14 @@
  {
   "id": "203E",
   "jp": "この地図読める？",
-  "en": "",
+  "en": "Can you read this map?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "203F",
   "jp": "ほう？　宝の地図か\nこういうの　楽しいんだよな～{page}たぶん　この山が　あそこで\nこっちが　あそこだろうけど…\nこの　もうひとつの島は　どこだ？{page}いや…　たぶん北のあたりを\nしめしてる地図だとは思うんだが{page}書いてある意味がわからないと\nなんとも　いいようがないな{page}まず　この字が読める人間を\n探したらいいんじゃないか？",
-  "en": "",
+  "en": "Oho? A treasure map, huh? Man, I love this kinda thing!{page}I'd say this mountain's that one there, and this here's that other place... But where's this other island supposed to be?{page}Well... I'm pretty sure it's a map of somewhere up north, but...{page}Without knowin' what the writin' means, there's not much I can tell ya.{page}How about you start by findin' somebody who can read these letters?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -102,14 +102,14 @@
  {
   "id": "2040",
   "jp": "この地図読める？",
-  "en": "",
+  "en": "Can you read this map?",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
  {
   "id": "2041",
   "jp": "う～ん…　このあたりの地形に\nにてるような気はするんだけどね{page}でも　モーム人は　お宝を\nうめたりしないと思うんだよ\nかれら　隠しごととか　キライだし…{page}そうだな…　南の方にいる人たちは\nいろいろと　ちしきがあるみたいだから\n地図を作ったりするかもしれないな…{page}……そうだ！{page}おとなりの　プシュクロン島に\n南の島から来た人がいるらしいんだよ{page}その人なら　なにかしってるかも！",
-  "en": "",
+  "en": "Hmm... It does look a bit like the land around here, I guess...{page}But I don't think the Momes would bury treasure. They hate keeping secrets and things like that...{page}Let me see... The people down south seem to know all sorts of things, so maybe they'd make maps...{page}...Oh, that's it!{page}I hear there's someone from a southern island over on Psychron Island, right next door.{page}Maybe that person knows something!",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 2"
@@ -117,14 +117,14 @@
  {
   "id": "2042",
   "jp": "この地図読める？",
-  "en": "",
+  "en": "Can you read this map?",
   "box": "SELECT",
   "note": "step 3, choice when talking to のほほんゼッカ"
  },
  {
   "id": "2043",
   "jp": "う～ん…　ちょっと待って\nこの文字はファフネのものだね{page}南のハシにある　ヘーシュコンって島で\n森の中に住んでる　ぶあいそうなヤツらだよ{page}え～と　それはそうと　この字は…\n「北部の東西ルート」って書いてあるね{page}つまり　レイオン島とモニモン島と\nプシュクロン島をつなぐ　船の通り道だ{page}古そうだけど　ファフネの地図なら\nちゃんと使えると思うよ　ただ……{page}キミらが　ここにいるってことは\nその通り道は　もう　しってるんだよね…？",
-  "en": "",
+  "en": "Hmmm... Hang on a sec. This is Fafne writing.{page}They're a grumpy bunch who live in the forest on Hesychon, an island way down at the southern end.{page}Now, let's see... What it says here is... \"Northern East-West Route.\"{page}So it's the sea lane that links Leion Island, Monimon Island and Psychron Island.{page}It looks old, but if it's a Fafne map, I'd say you can trust it. Only...{page}If you folks are here, doesn't that mean you already know that route...?",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 3"
@@ -132,14 +132,14 @@
  {
   "id": "2044",
   "jp": "南の島から来た人？",
-  "en": "",
+  "en": "A southern islander?",
   "box": "SELECT",
   "note": "step 3, choice when talking to まいごのアルン"
  },
  {
   "id": "2045",
   "jp": "うん…　たしか\nその人の名前は…{page}…ゼッカ　とかいったかな？",
-  "en": "",
+  "en": "Yeah... I think the name was...{page}...Zecca, or something like that?",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 3"
@@ -147,21 +147,21 @@
  {
   "id": "2046",
   "jp": "宝の地図を読みといた",
-  "en": "",
+  "en": "Deciphered the treasure map",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2047",
   "jp": "お宝地図が読めた！",
-  "en": "",
+  "en": "Treasure map decoded!",
   "box": "SELECT",
   "note": "step 4, choice when talking to フラダル卿"
  },
  {
   "id": "2048",
   "jp": "おお　でかしたぞ！{page}……なに？　ここからモニモン島と\nプシュクロン島へのルート？{page}…おしいッ！{page}そのルートは　もう手に入れたしな\nちょっとばかり　おそかったようじゃ{page}いや　その…　しかし\nとりあえず…　ごくろうだった！",
-  "en": "",
+  "en": "Oho, well done indeed!{page}...What's that? It's a route from here to Monimon Island and Psychron Island?{page}...Oh, SO close!{page}We already have that route, you see. You're just a trifle late, I'm afraid.{page}No, er... That is to say... At any rate... good work!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 4"
@@ -169,14 +169,14 @@
  {
   "id": "2049",
   "jp": "動けない調査隊？",
-  "en": "",
+  "en": "Laid-up survey party?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "204A",
   "jp": "モニモン島で　お宝の地図らしき物を\n手に入れたのはいいんだが…{page}キミも　しっての通り\nそこでモンスターに　かなり\n手ひどく　いためつけられてな{page}かわいそうだが　かれらは　しばらく\n調査どころか　歩くのがせいいっぱいじゃ",
-  "en": "",
+  "en": "It's all very well that they got hold of what looks like a treasure map on Monimon Island, but...{page}As you well know, a monster there gave them a truly dreadful drubbing.{page}Poor souls. For the time being, they can barely manage to walk, let alone survey anything.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -184,14 +184,14 @@
  {
   "id": "204B",
   "jp": "心当たりは？",
-  "en": "",
+  "en": "Know anybody?",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "204C",
   "jp": "この文字が読める人間か？\nいや　おれには心当たりがないな{page}でも　モーム人には読めるかもしれんし\n読めなくても　ドコの文字かくらいは\nわかるんじゃないかな？",
-  "en": "",
+  "en": "Somebody who can read these letters? Nah, nobody I can think of.{page}But hey, maybe the Momes can read 'em. And even if they can't, they could at least tell ya where the letters come from, right?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"
@@ -199,14 +199,14 @@
  {
   "id": "20DF",
   "jp": "宝の地図じゃないの？",
-  "en": "",
+  "en": "Not a treasure map?",
   "box": "SELECT",
   "note": "step 4, choice when talking to のほほんゼッカ"
  },
  {
   "id": "20E0",
   "jp": "このあたりの海は荒いから\n安全な通り道を　しらない人からすると\nこの海図も　宝なのかもしれないけど…{page}今のキミらには　あんまり\n意味のないものかもね",
-  "en": "",
+  "en": "The seas around here are rough. So to somebody who doesn't know a safe way through, I guess this sea chart could be a treasure, too...{page}But for you folks, now, it's probably not much use.",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 4"

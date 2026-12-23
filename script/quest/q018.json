@@ -2,63 +2,63 @@
  {
   "id": "170E",
   "jp": "クエストが追加されました！\n「ゆくえふめいの男」",
-  "en": "",
+  "en": "New quest added!\n\"The Man Who Went Missing\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "170F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1710",
   "jp": "なかよくなりかけたところで\nいなくなっちゃった\n男の人の名前を調べてほしいんだ\nこのままだと　思い出すたびに\nモヤモヤした気持ちになるから…",
-  "en": "",
+  "en": "I want you to find out the name of a man who went away just when we were starting to be friends. If I never know, I'll get this funny, foggy feeling every time I remember him...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1711",
   "jp": "早く大人になりたいマルテンより",
-  "en": "",
+  "en": "From Marten, who wants to grow up soon",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1712",
   "jp": "クエストクリア！\n「ゆくえふめいの男」\nほうしゅう：スコップ＋２２０",
-  "en": "",
+  "en": "Quest clear!\n\"The Man Who Went Missing\"\nReward: Shovel + 220 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A48",
   "jp": "ゆくえふめいの男",
-  "en": "",
+  "en": "The Man Who Went Missing",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D47",
   "jp": "消えた人について調べる",
-  "en": "",
+  "en": "Find out about the man who disappeared",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D48",
   "jp": "帰らなかった男",
-  "en": "",
+  "en": "He never came back",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちびっこマルテン"
  },
  {
   "id": "1D49",
   "jp": "ぼくが　この島に来たばかりのころ\n開拓キャンプには　服や　ぼうしを作る\nわかい　しょくにんさんがいたんだよ{page}ものしずかな男の人でね\nいつも　ひとり　作業場にいて\n服や　なにかを作ってた{page}このぼうし　その人に\n作ってもらったんだ\nいい人だったんだけどなあ…{page}でも　なかよくなってきた　ある日\nその人　フラッとどこかに出かけたまま\nにどと帰ってこなかったんだ{page}名前は…　わからないな\n名乗らなかったし　聞かなかったから\n…でも　聞いとけば　よかった{page}ねえ　{FA80}\nあの人の名前を\n調べてもらえないかな…？",
-  "en": "",
+  "en": "When I'd only just come to this island, there was a young craftsman at the pioneer camp who made clothes and hats.{page}He was a quiet man. He was always in the workshop, all by himself, making clothes and stuff.{page}He's the one who made me this hat. He was really nice, you know...{page}But then one day, when we were getting to be friends, he just wandered off somewhere, and he never, ever came back.{page}His name...? Um, I don't know. He never told me, and I never asked. ...But I wish I had.{page}Hey, {FA80}, could you maybe find out what his name was...?",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1D4A",
   "jp": "マルテンにほうこくする",
-  "en": "",
+  "en": "Report to Marten",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D4B",
   "jp": "消えた男って…だれ？",
-  "en": "",
+  "en": "Who disappeared?",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "1D4C",
   "jp": "マルテンくんが\nなかよくなった人…　ですよね？\nでは　アルンさんじゃないでしょうか{page}たしか　ひとりで島の外に出たまま\n帰らなかったと聞いています{page}…もしかして　{FA80}さん\n探しに行かれるんですか？{page}もちろん　まだ　おなくなりになったと\n決まったわけではないですが…\nでも　ずっと前のことなんですよ？{page}わたしたちも　そのころに\n何度か探しに行きましたが\nなにひとつ見つけられませんでした",
-  "en": "",
+  "en": "Someone Marten-kun was getting to be friends with, you say? Then I should think it's Alun-san.{page}If I remember rightly, he left the island on his own and never returned. That's what I was told.{page}...{FA80}-san, you're not thinking of going to look for him, are you?{page}Of course, we don't know for certain that he's passed away... But it was a very long time ago, you know.{page}We went out to search for him several times back then ourselves, but we didn't find a single thing.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -88,21 +88,21 @@
  {
   "id": "1D4D",
   "jp": "消えた男の名前を調べた",
-  "en": "",
+  "en": "Found out the missing man's name",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1D4E",
   "jp": "消えた男の名前は…",
-  "en": "",
+  "en": "Missing man's name...",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこマルテン"
  },
  {
   "id": "1D4F",
   "jp": "……アルン？{page}アルンていうんだ　あの人\nいい名前だよね{page}ありがと　{FA80}\nずっとモヤモヤしてたから\nなんだか　ちょっとホッとしたよ{page}お礼に　この「スコップ」をあげる！{page}チェメントさんが「村を作るぞ！」って\nはりきっていた時に　もらったんだけど…{page}…ぜんぜん\n使うことなさそうだからさ",
-  "en": "",
+  "en": "...Alun?{page}So he's called Alun. That's a nice name, isn't it?{page}Thanks, {FA80}. It's been bugging me all this time, so now I feel kinda better, I guess.{page}To say thank you, I'll give you this Shovel!{page}I got it back when Chemento-san was all fired up, going \"We're gonna build a village!\", but...{page}...um, it doesn't look like I'm ever gonna need it.",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "1D50",
   "jp": "帰ってこなかった…？",
-  "en": "",
+  "en": "He never came back...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこマルテン"
  },
  {
   "id": "1D51",
   "jp": "理由は　わかんないよ{page}いなくなった人は他にも何人かいて\nなかには　本当におそろしい話も\nあるみたいなんだ{page}コーディエルさんなら　ほとんどのことは\nしってると思うけど　ぼくが聞いても\nくわしくは教えてくれないんだよ{page}……たぶん　こどもだからだね",
-  "en": "",
+  "en": "I don't know why he didn't.{page}There are some other people who went away, too, and I guess some of the stories are really, really scary.{page}I think Cordiel-san knows about nearly all of it, but when I ask her, she won't tell me much.{page}...It's probably 'cause I'm a kid.",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1D52",
   "jp": "アルン…？",
-  "en": "",
+  "en": "Alun...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to コーディエル"
  },
  {
   "id": "1D53",
   "jp": "そうです　それはアルンさんですね{page}名前を聞きたがっているのが\nマルテンくんだとしたら　くわしい話は\nしない方がいいかもしれませんね{page}アルンさんが　いなくなってから\nあの子は　しばらく　だれとも話さず\nわらうこともなくなったんです{page}さいきんになって　ようやく\nちょっとずつ明るい顔を見せるように\nなってきたところなんですよ{page}モンスターに　おそわれたにしても\n海に落ちたにしても　小さい子に\n聞かせたい話じゃありません{page}マルテンくんに　教えるのは\n名前だけにしてもらえませんか？",
-  "en": "",
+  "en": "Yes, that would be Alun-san.{page}If it's Marten-kun who wants to know the name, it may be better not to go into the details.{page}After Alun-san disappeared, that child didn't speak to anyone for quite some time, and he stopped smiling, too.{page}It's only lately that he has finally begun to look a little more cheerful, bit by bit.{page}Whether a monster attacked him or he fell into the sea, it isn't a story I'd want a small child to hear.{page}So when you talk to Marten-kun, could you tell him the name and nothing more?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2122",
   "jp": "消えた男って…だれ？",
-  "en": "",
+  "en": "Who disappeared?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "2123",
   "jp": "……ふむ{page}いなくなった者は\nたしかに何人かおるが\nそれぞれ　事情もさまざまじゃ{page}くわしい話は　コーディエルくんに\n聞いてもらえるかな",
-  "en": "",
+  "en": "...Hmm.{page}It's true, I'm afraid, that a number of people have gone missing, and the circumstances were different for each of them.{page}For the details, you'd best have a word with Cordiel-kun, eh?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"

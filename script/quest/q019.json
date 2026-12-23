@@ -2,63 +2,63 @@
  {
   "id": "1716",
   "jp": "クエストが追加されました！\n「まぼろしのドラゴン」",
-  "en": "",
+  "en": "New quest added!\n\"The Phantom Dragon\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1717",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1718",
   "jp": "開拓キャンプ近くの草原で\nドラゴンが出たらしいのよ\n正直　しんじてはいないんだけど\nものすごく気になるんで\nちょっと調べてもらえないかしら？",
-  "en": "",
+  "en": "They say a dragon showed up in the grassland near the pioneer camp! Honestly, I don't believe it, but I'm dying to know. Could you look into it for me?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1719",
   "jp": "動物大すき♪　ルチルより",
-  "en": "",
+  "en": "From Rutile, who loves animals!♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "171A",
   "jp": "クエストクリア！\n「まぼろしのドラゴン」\nほうしゅう：ちりょう薬１５＋２２０",
-  "en": "",
+  "en": "Quest clear!\n\"The Phantom Dragon\"\nReward: Medicine 15 + 220 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A49",
   "jp": "まぼろしのドラゴン",
-  "en": "",
+  "en": "The Phantom Dragon",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1D55",
   "jp": "ドラゴンを見た人に聞く",
-  "en": "",
+  "en": "Ask someone who saw the dragon",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1D56",
   "jp": "まぼろしのドラゴン",
-  "en": "",
+  "en": "The phantom dragon",
   "box": "SELECT",
   "note": "step 0, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1D57",
   "jp": "あのね　ちょっと気になる…\nというか　しんじられない話を聞いたの\nここの草っぱらにね　あの…{page}…ドラゴンがいたんだって！\nね？　しんじられないでしょ？{page}こんなとこに　いるわけないじゃない\nエサも水も　隠れ場所もないのに{page}おまけに　見たっていってる人も\nイマイチしんようできないし…{page}まさかとは思うんだけど\nちょっとだけ調べてみてもらえない？",
-  "en": "",
+  "en": "Listen, I heard something kind of interesting... or more like something I can't believe. Out in the grass here, there was, um...{page}...there was a dragon! That's what they say!{page}See? You can't believe it either, can you?{page}There's no way one would be in a place like this. There's no food, no water, nowhere to hide!{page}And on top of that, the person who says they saw it isn't exactly reliable...{page}I really don't think it's true, but could you look into it for me, just a teeny bit?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1D58",
   "jp": "ドラゴンを見た他の人にも聞く",
-  "en": "",
+  "en": "Ask someone else who saw the dragon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D59",
   "jp": "ドラゴンを見たの？",
-  "en": "",
+  "en": "You saw a dragon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "1D5A",
   "jp": "そう　ドラゴンだよ　ドラゴン\nホントに見たんだって{page}ガーッつって　ブワーッてな\nあのアレがこう　ドーンと\nスゴいことになっててな{page}……いや　ホントだって！",
-  "en": "",
+  "en": "That's right, a dragon! A dragon, I'm tellin' ya! I really saw it!{page}It went GRAAAH, and then FWOOOSH, and then that whatsit of its went, like, KABOOM, and it was just unbelievable, see...{page}...No, listen, it's true!",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -88,21 +88,21 @@
  {
   "id": "1D5B",
   "jp": "「情報屋」について調べる",
-  "en": "",
+  "en": "Find out about the Info Shop",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1D5C",
   "jp": "ドラゴンを見たの？",
-  "en": "",
+  "en": "You saw a dragon?",
   "box": "SELECT",
   "note": "step 2, choice when talking to パーリエ先生"
  },
  {
   "id": "1D5D",
   "jp": "そうなんですッ！\n見ちゃったんです　ドラゴン♪{page}この開拓キャンプから\nすぐ近くの場所だったんですけど{page}キバもシッポもハナも長くて\nあれは　まるで…{page}…まるで　ドラゴンみたいでした！{page}自分でも　しんじられないんです\n本当に　あんなものが\nじつざい　するんでしょうか？{page}でも　もしあれが　わたしの\n見まちがいじゃなかったとしたら…{page}「情報屋」さんに　見つけてきて\nもらえるかもしれませんね♪",
-  "en": "",
+  "en": "Yes, that's right! I saw it! I saw a dragon!♪{page}It was very close by, just outside this pioneer camp...{page}It had long fangs, and a long tail, and a long nose, and it looked just like... like...{page}...just like a dragon!{page}I can hardly believe it myself. Can something like that really, truly exist?{page}But if my eyes weren't playing tricks on me...{page}...then perhaps the people from the Info Shop could find it for you!♪",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 2"
@@ -110,21 +110,21 @@
  {
   "id": "1D5E",
   "jp": "ルチルにほうこくする",
-  "en": "",
+  "en": "Report to Rutile",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1D5F",
   "jp": "情報屋って？",
-  "en": "",
+  "en": "What's the Info Shop?",
   "box": "SELECT",
   "note": "step 3, choice when talking to エルバ"
  },
  {
   "id": "1D60",
   "jp": "カンタンにいうと　モンスターを\n見つけてきてくれる人です{page}なかなか　すがたを見せない\nきちょうなモンスターでも\n探し出してくれるはずですよ{page}ただ…　今は情報屋さんが乗れるような\n大きな船は作ることができません{page}この島の森や　材木おき場が\nモンスターから　ひどいヒガイを受けて\n造船所に木材がなくなっているんです{page}その話は　いずれ\n相談させていただきますが…{page}すみません　もう少し時間をください",
-  "en": "",
+  "en": "Put simply, they're people who go and find monsters for you.{page}Even if it's a rare monster that hardly ever shows itself, they should be able to track it down.{page}Only... right now we can't build a ship big enough to take the Info Shop people aboard.{page}Monsters have done terrible damage to this island's forest and the lumber yard, so the shipyard has run out of wood.{page}I'll be wanting to talk with you about that sooner or later, but...{page}I'm sorry. Please give us a little more time.",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 3"
@@ -132,14 +132,14 @@
  {
   "id": "1D61",
   "jp": "情報屋って？ ",
-  "en": "",
+  "en": "What's the Info Shop?",
   "box": "SELECT",
   "note": "step 3, choice when talking to パーリエ先生"
  },
  {
   "id": "1D62",
   "jp": "情報屋さんというのは　お金を\nもらって　めずらしいモンスターを\n探してくるという　お仕事の人たちです{page}わたしも　調査隊にいたころ\nおねがいしたことがありますが\nおどろくほど早く探してくれました{page}もし　{FA80}さんが\n本気でドラゴンを探したいのであれば\nかれらに　たのむべきでしょうね{page}情報屋さんについて　くわしいことは\nエルバさんに聞いてみてください",
-  "en": "",
+  "en": "The Info Shop people look for unusual monsters for a living.{page}I asked them to find one for me once, when I was in a survey party, and they were amazingly quick about it.{page}If you seriously want to look for the dragon, {FA80}-san, they're the ones you should ask.{page}For more about the Info Shop, do have a word with Elba-san.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 3"
@@ -147,21 +147,21 @@
  {
   "id": "1D65",
   "jp": "ドラゴンのウワサについて調べた",
-  "en": "",
+  "en": "Looked into the rumors of a dragon",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "1D66",
   "jp": "ドラゴン発見方法入手",
-  "en": "",
+  "en": "How to find a dragon",
   "box": "SELECT",
   "note": "step 4, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1D67",
   "jp": "……なるほど　モンスター探しの\nプロに探し出してもらうってことね{page}それは　すご～く\nいい方法かもしれないわ{page}ただ…　わたし　もう少しだけ\n自分の力で探してみたいの{page}ありがとう　{FA80}{page}ホントに　こまったときには\n情報屋さんを　たよってみるわ{page}はい　これはお礼よ\n「ちりょう薬１５」\nケガしたら使ってね♪",
-  "en": "",
+  "en": "...I see! So we'd have monster-hunting pros track it down for us.{page}You know, that might be a reeeally good way to do it.{page}Only... I'd like to try looking on my own for just a little longer.{page}Thank you, {FA80}.{page}When I'm really and truly stuck, I'll turn to the Info Shop people.{page}Here, this is to say thanks. It's a Medicine 15. Use it if you get hurt, okay?♪",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 4"
@@ -169,14 +169,14 @@
  {
   "id": "1D6B",
   "jp": "ホントにドラゴン？",
-  "en": "",
+  "en": "Was it really a dragon?",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "1D6C",
   "jp": "ホントにドラゴンだったって！{page}それに　おれだけじゃなく\nパーリエ先生も見たっていってたしな\nそれなら　しんじるだろ？{page}……っていう　いいかたも\nどうかと思うけどな　村長として",
-  "en": "",
+  "en": "I'm tellin' ya, it really was a dragon!{page}And it's not just me. Pearlie-sensei said she saw it too, you know. So now you believe it, right?{page}...Mind you, for a mayor, having to put it that way is kinda sad, if you ask me.",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"
@@ -184,14 +184,14 @@
  {
   "id": "1D6F",
   "jp": "ドラゴンを見た人…？",
-  "en": "",
+  "en": "Who saw the dragon...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1D70",
   "jp": "……チェメント村長よ{page}それが　あの人じゃなければ\nもしかしたら　しんじたかもね{page}だって　村長って\nものスゴい　ホラふきなんだもの{page}傭兵だったころに　７万ひきの\nモンスターをやっつけたとか\n王国まで泳いで帰ったとか…{page}だから　まだ　しんじられないのよ",
-  "en": "",
+  "en": "...Mayor Chemento.{page}If it were anyone but him, I might have believed it.{page}I mean, the Mayor tells the most outrageous tall tales!{page}Like how he beat 70,000 monsters back when he was a mercenary, or how he swam all the way home to the Kingdom...{page}So that's why I still can't believe it.",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -199,14 +199,14 @@
  {
   "id": "213C",
   "jp": "ドラゴン…",
-  "en": "",
+  "en": "The dragon...",
   "box": "SELECT",
   "note": "step 4, choice when talking to エルバ"
  },
  {
   "id": "213D",
   "jp": "ルチルさんの探し物…ですか{page}情報屋さんがいたら　きっと\n役に立ってくれたんでしょうけど…{page}…あら？{page}でも　ドラゴンですよね？\nどこかで聞いたことはあります\nええと…{page}あッ！　思い出しました{page}ここに来てすぐのころ　開拓局が\n情報屋さんに　モンスターの調査を\nおねがいしたんですけど…{page}そのとき「ハッキリ確認できないもの」\nとして　ドラゴンらしきモンスターが\nほうこくされていました{page}ちょっと　あいまいな話で\nすみません{page}ルチルさんには　発見方法が\nあるってことだけでも　おつたえください\nくわしいことは　後ほど…{page}{FA80}さんの船に　情報屋さんを\n乗せられるようになってからですね",
-  "en": "",
+  "en": "What Rutile-san is looking for...?{page}If we had the Info Shop people here, I'm sure they would have been a great help...{page}...Oh?{page}A dragon, though, right? I have heard about one somewhere. Let me see...{page}Ah! Now I remember.{page}Soon after we came here, the Pioneer Bureau asked the Info Shop to survey the monsters...{page}And in their report, listed under \"Could not be clearly confirmed\", there was a monster that seemed to be a dragon.{page}I'm sorry that's such a vague story.{page}Please just let Rutile-san know that there is a way to find it. As for the details, we'll get to those later...{page}...once the Info Shop people can ride on your ship, {FA80}-san.",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 4"

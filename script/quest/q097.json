@@ -2,77 +2,77 @@
  {
   "id": "1976",
   "jp": "クエストが追加されました！\n「ゴミタメのそうじ屋」",
-  "en": "",
+  "en": "New quest added!\n\"Cleaner of the Rubbish Heap\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1977",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1978",
   "jp": "あたしと取り引きをしようじゃないか\nあんたはこの島の　テラーアサシン\nとかいうモンスターをやっつける\nその代わり　あたしは　あんたが\nエクメーネに入れる方法を教えるからね",
-  "en": "",
+  "en": "Let's you and me make a deal, sweetie. You take care of a monster on this island, a Terror Assassin or some such. In return, I'll tell you a way to get into Ecumene.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1979",
   "jp": "真っ正直な商人のエフィメラだよ",
-  "en": "",
+  "en": "Effimera, the perfectly honest trader",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "197A",
   "jp": "クエストクリア！\n「ゴミタメのそうじ屋」\nほうしゅう：２２０００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Cleaner of the Rubbish Heap\"\nReward: 22,000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A98",
   "jp": "ゴミタメのそうじ屋",
-  "en": "",
+  "en": "Cleaner of the Rubbish Heap",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FA3",
   "jp": "キオチョラから話を聞く",
-  "en": "",
+  "en": "Talk to Chiocciola",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1FA4",
   "jp": "「ステノンのそうじ屋」をたおして\nエフィメラにほうこくする",
-  "en": "",
+  "en": "Beat \"Stenon's cleaner\" and report to Effimera",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1FA5",
   "jp": "ステノン島のモンスターをたおした",
-  "en": "",
+  "en": "Defeated the monster on Stenon Island",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1FA7",
   "jp": "さいごの取り引き",
-  "en": "",
+  "en": "One last deal",
   "box": "SELECT",
   "note": "step 0, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "1FA8",
   "jp": "あたしと取り引きをしようじゃないか{page}あんたはこの島の　そうじ屋だかいう\nモンスターをやっつける{page}その代わり　あたしは　あんたが\nエクメーネに入れる方法を教える{page}…どうだい？{page}ムリにとはいわないよ\nやるかどうかは　あんたが決めな{page}やってくれるんなら　大発条のところで\nキオチョラに話を聞いとくれ{page}あいつが　れいのモンスターを\n見かけたらしいんでね",
-  "en": "",
+  "en": "Let's you and me make a deal, sweetie.{page}You take care of a monster on this island, that cleaner or whatever they call it.{page}In return, I'll tell you a way to get into Ecumene.{page}...How about it?{page}I won't force you, now. Whether you do it or not is up to you.{page}If you will, go and talk to Chiocciola over by the Great Clockwork.{page}It seems he caught sight of this monster of ours.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1FA9",
   "jp": "ステノンのそうじ屋",
-  "en": "",
+  "en": "Stenon's cleaner",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1FAA",
   "jp": "…もしかして　たおしに行くのか？{page}この先の　ドンづまりにいるけどな\nあいつ　えらくコウフンしてるみたいだぞ？{page}やめといた方が　いいんじゃねえかな\nヘタに近づくと　ふみツブされちまうって",
-  "en": "",
+  "en": "...Don't tell me you're gonna go fight it?{page}It's in the dead end up ahead, but it looks awful worked up, y'know?{page}I'd leave it alone if I were you. Get too close and it'll stomp ya flat!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1FAB",
   "jp": "ステノンのそうじ屋",
-  "en": "",
+  "en": "Stenon's cleaner",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのマジョリノ"
  },
  {
   "id": "1FAC",
   "jp": "ありゃムリだぜ？\nぜったいムリだって！{page}チラッと見たけど\nとうてい人間が相手できるような\nシロモンじゃなかったぜ！？{page}……ったく　モスマンで　そうじする\nヤツなんて見たこともねえのに\nはじめて見ンのがコレかよ{page}わらえるよなァ！？\nいぇっふ～ッ♪",
-  "en": "",
+  "en": "No way, pal! No way, no how!{page}I just got a peek at it, but that ain't the kind of thing any human being can take on!{page}...Sheesh. I ain't never even seen a Mothman who cleans, and the first cleaner I lay eyes on is THAT!{page}Ain't that a laugh!? Yee-hoo!♪",
   "speaker": "ネジ回しのマジョリノ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1FAD",
   "jp": "ステノンのそうじ屋",
-  "en": "",
+  "en": "Stenon's cleaner",
   "box": "SELECT",
   "note": "step 1, choice when talking to スネたコチネラ"
  },
  {
   "id": "1FAE",
   "jp": "そうじ屋だか　なんだか\nしらないけど…{page}あいつ自身が　ここにすてられた\n…つまり　ゴミってことよね？{page}ステノンのそうじ屋が　ゴミだとすると\nそうじされるのは　なんになるワケ？{page}ねえ…　あんまり考えたくないんだけど\nそれが　ようするにモスマンなのかしら",
-  "en": "",
+  "en": "A cleaner, or whatever it is. Not that I'd know...{page}But that thing got thrown away here itself. ...So that makes it trash, right?{page}So, what? If Stenon's cleaner is trash, then what is it that's getting cleaned up?{page}Hey... I don't really want to think about it, but does that basically mean us Mothmen?",
   "speaker": "スネたコチネラ",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1FAF",
   "jp": "ステノンのそうじ屋",
-  "en": "",
+  "en": "Stenon's cleaner",
   "box": "SELECT",
   "note": "step 1, choice when talking to どろんこフォルミカ"
  },
  {
   "id": "1FB0",
   "jp": "ステノンのそうじ屋…　って\nそれが　あのデカいモンスター？{page}さっきリベリューが　やっつけるって\nいってたけど　どうなったのかな？{page}たおしたんなら　こっちにも\nなんか　いってくと思うんだけどね…？",
-  "en": "",
+  "en": "Stenon's cleaner... You mean that huge monster?{page}Libellu was just saying he'd go beat it. I wonder what happened.{page}If he'd beaten it, I think he'd have come and told us, too...",
   "speaker": "どろんこフォルミカ",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "1FB1",
   "jp": "ステノンのそうじ屋",
-  "en": "",
+  "en": "Stenon's cleaner",
   "box": "SELECT",
   "note": "step 1, choice when talking to つわものリベリュー"
  },
  {
   "id": "1FB2",
   "jp": "わはははは……　もう見てきたぞ！\nというか　ひと足先に負けてきた！{page}そりゃあもう　手も足も出ないまま\nスゴスゴと　にげ帰って来たわ{page}……ありゃあ　ムリだ\n人間の戦える相手じゃないわい",
-  "en": "",
+  "en": "Wa-ha-ha-ha! I've already been to see it! Or rather, I got there a step ahead of you and lost!{page}Couldn't lay a finger on it. I came slinking home with my tail between my legs.{page}...No, it can't be done. That's not a foe any human being can fight.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "1FB3",
   "jp": "ステノンのそうじ屋",
-  "en": "",
+  "en": "Stenon's cleaner",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1FB4",
   "jp": "……もう行けよ　よそ者{page}モスマンなんて　どうなろうと\nおまえの　しったことじゃねえだろ？{page}どこにでも　行っちまえよ！",
-  "en": "",
+  "en": "...Just go, outsider.{page}Whatever happens to the Mothmen, it's got nothing to do with you, right?{page}Get lost! Go wherever you want!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "1FB5",
   "jp": "バケモノたおした！",
-  "en": "",
+  "en": "I beat the monster!",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "1FB6",
   "jp": "まさか　やっつけてくれるとは\n思ってもみなかったけどねえ{page}人は見かけによらないもんだね\nいや　まったく…{page}あたしは本当にビックリしたよ{page}…さて　そんなことは\nまあ　どうでもいいんだよ{page}終わったことは終わったことさ\nあんたが次にするべきなのは…{page}「プランタの島」探しって\nことになるわけだ{page}気ィぬくんじゃないよ！\nこっからがカンジンなんだからね！",
-  "en": "",
+  "en": "Dearie me, I never dreamed you'd actually go and beat it.{page}You really can't judge people by their looks. No, indeed...{page}You gave me quite a surprise, you did.{page}...Now then. None of that really matters.{page}What's done is done. The next thing for you to do, sweetie...{page}...is to go looking for the \"island of the Planta\".{page}And don't you go slacking off! This is where it really counts!",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -185,14 +185,14 @@
  {
   "id": "25F0",
   "jp": "ステノンのそうじ屋",
-  "en": "",
+  "en": "Stenon's cleaner",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "25F1",
   "jp": "おかしな死に方するんじゃないよ\n後しまつが　めんどうだからさ{page}ぶじに帰ってきな　そして\nあんたはエクメーネに行くんだ{page}わかったね？",
-  "en": "",
+  "en": "Now don't you go dying in some peculiar way, sweetie. Cleaning up after you would be such a bother.{page}Come back in one piece. And then you're going to Ecumene.{page}Understood?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -200,14 +200,14 @@
  {
   "id": "261F",
   "jp": "エクメーネに入れる？",
-  "en": "",
+  "en": "A way into Ecumene?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "2620",
   "jp": "あんまり期待されてもこまるんだけどね\nまあ　確実といっていい方法だよ{page}ただ…　それを実行するのには\nそれなりの　力と時間と運が\n入り用なんだけどね",
-  "en": "",
+  "en": "Now, don't get your hopes up too high, but I'd call it a pretty sure way.{page}Only... to pull it off, you'll be needing a fair bit of strength, and time, and luck.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"

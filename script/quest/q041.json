@@ -2,70 +2,70 @@
  {
   "id": "17B6",
   "jp": "クエストが追加されました！\n「つやつやエキスなの」",
-  "en": "",
+  "en": "New quest added!\n\"It's Silky Smooth Extract, It Is\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17B7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17B8",
   "jp": "モームの　じょせいを　だいひょうして\nおねがいです　「タートルエキス」を\n３コ　もってきていただけないでしょうか\nたかがビヨウ　されどビヨウ　おハダの\nうるおいは　ココロのうるおいなんです…",
-  "en": "",
+  "en": "I'm asking on behalf of all Mome women. Could you please bring us 3 bottles of Turtle Extract? It's only beauty, but then again, it's BEAUTY. When your skin is refreshed, so is your heart...",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17B9",
   "jp": "モームのカレルモンです",
-  "en": "",
+  "en": "This is Karelmon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17BA",
   "jp": "クエストクリア！\n「つやつやエキスなの」\nほうしゅう：５４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"It's Silky Smooth Extract, It Is\"\nReward: 540 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A60",
   "jp": "つやつやエキスなの",
-  "en": "",
+  "en": "It's Silky Smooth Extract, It Is",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B6A",
   "jp": "「タートルエキス」を３コ\nカレルモンにわたす",
-  "en": "",
+  "en": "Give 3 Turtle Extract to Karelmon",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B6B",
   "jp": "カレルモンに\n「タートルエキス」をわたした",
-  "en": "",
+  "en": "Gave the Turtle Extract to Karelmon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B6C",
   "jp": "つやつやエキス",
-  "en": "",
+  "en": "Silky smooth extract",
   "box": "SELECT",
   "note": "step 0, choice when talking to しっかりカレルモン"
  },
  {
   "id": "1B6D",
   "jp": "ねえ　{FA80}！{page}モームのじょせいを　だいひょうして\nあなたに　おねがいがあるの{page}「かざんガメ」から　「タートルエキス」を\n３コ　とってきてくれない？{page}もちろん　ちゃんと　おれいはするわ{page}なんでって…　「タートルエキス」は\nものすごーく　おハダに　いいの{page}もう…　ぬるだけでツヤツヤなのよ！\nじょせいなら　だれでもほしいけど…{page}ほとんど　てに　はいらない\nたいへんな　きちょうひんなの{page}ね？　おねがいできる？",
-  "en": "",
+  "en": "Oh, {FA80}!{page}There's something I'd like you to do for us. I'm asking on behalf of all Mome women.{page}Could you get 3 bottles of Turtle Extract from the Volcano Turtles?{page}You'll get a proper thank-you for it, of course.{page}Why, you ask...? Because Turtle Extract is incredibly good for your skin!{page}I mean it... You just dab it on, and you're silky smooth! Any woman would want some, but...{page}It's terribly precious, and you can hardly ever get hold of it.{page}So? Can we count on you?",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1B6E",
   "jp": "つやつやエキス入手！",
-  "en": "",
+  "en": "Got the extract!",
   "box": "SELECT",
   "note": "step 1, choice when talking to しっかりカレルモン"
  },
  {
   "id": "1B6F",
   "jp": "ありがとう　{FA80}！{page}これだけあれば　モームのじょせい\nぜんいんが　ツヤツヤになれるかも！{page}……なんで　いま　いっしゅん\nえがおが　かたまったの？{page}まあ　いいわ　どうもありがとう",
-  "en": "",
+  "en": "Thank you, {FA80}!{page}With this much, every last Mome woman could be silky smooth!{page}...Why did your smile go stiff for a second just now?{page}Oh, never mind. Thank you so much.",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1B70",
   "jp": "つやつやエキス入手！",
-  "en": "",
+  "en": "Got the extract!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "1B71",
   "jp": "まってたわよ　「タートルエキス」！\nやっぱり　おハダは　だいじよね？{page}モームにも　なかには　みためを\nきにしちゃダメっていうひともいるの{page}だいじなのは　ナカミだー！\nとかいうんだけど…{page}でも　そういうヒトって　たいてい\nナカもソトも　みぐるしいのよね{page}うちがわと　そとがわは　ふつう\nつながってるもんなんだけど{page}……わからないのかしら？",
-  "en": "",
+  "en": "I've been waiting for that Turtle Extract! You've got to look after your skin, don't you?{page}Even among the Momes, there are some who say you mustn't care about looks.{page}\"It's what's INSIDE that counts!\" and all that...{page}But you know, people like that are usually an eyesore inside AND out.{page}The inside and the outside are normally connected, after all.{page}...Can't they figure that out?",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1B72",
   "jp": "つやつやエキス入手！",
-  "en": "",
+  "en": "Got the extract!",
   "box": "SELECT",
   "note": "step 1, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "1B73",
   "jp": "あら　「タートルエキス」ですか～？\nおハダに　すごく　いいんですよね～？{page}こういう　サムいところだと\nすぐカサカサに　なっちゃいますし～{page}さっそく　ためしてみたいとおもいますので\nカレルモンに　とどけてくださいな～",
-  "en": "",
+  "en": "Oh myyy, is that Turtle Extract? It's ever so good for the skin, isn't it?{page}One's skin gets dry and rough so quickly in a cold place like this, you know...{page}I'd love to try it right away, so do pleeease take it to Karelmon.",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 1"
@@ -118,14 +118,14 @@
  {
   "id": "1B74",
   "jp": "つやつやエキス入手！",
-  "en": "",
+  "en": "Got the extract!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B75",
   "jp": "……「タートルエキス」　とってきたのか\nわるかったな　ヘンなことさせて{page}モームのおんなは　それがだいすきでな\nおれにはよくわからんのだが{page}そいつでホントに　ハダがキレイに\nなるのかってハナシは　ともかくとして…{page}それ…　カメの　しる　だろ？\nよくそんなもの　カオとかにぬれるよな",
-  "en": "",
+  "en": "...So you went and got Turtle Extract. Sorry to have you do such an odd job.{page}Mome women are mad about the stuff. It's beyond me.{page}Never mind whether it really makes your skin any prettier...{page}That's... turtle juice, isn't it? How anyone can smear that on their face, I'll never know.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -133,14 +133,14 @@
  {
   "id": "2179",
   "jp": "なんで３コ？",
-  "en": "",
+  "en": "Why 3 of them?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しっかりカレルモン"
  },
  {
   "id": "217A",
   "jp": "なんでって…\nここにいる　わたしたち３にんのぶんよ{page}…ペルモンちゃんのぶん？{page}かのじょは　まだわかいから　なにも\nぬらなくたって　ツヤツヤピチピチでしょ？{page}そういうビミョーなところを\nわざわざ　きかないで！",
-  "en": "",
+  "en": "Why, you ask...? One each for the three of us here.{page}...What about Permon-chan's?{page}She's still young. She's silky and springy without putting anything on, isn't she?{page}Don't go out of your way to ask about touchy things like that!",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 1"

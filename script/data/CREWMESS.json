@@ -2,588 +2,588 @@
  {
   "id": "256F",
   "jp": "片手武器屋の親方の下で　しゅぎょう中の人\n船に乗せると　片手武器が\n少し安くなる",
-  "en": "",
+  "en": "In training under the One-Hand Master. Bring them aboard and one-handed weapons get a little cheaper.",
   "box": "CREWMESS",
   "note": "about 片手武器屋の弟子"
  },
  {
   "id": "2570",
   "jp": "まだまだ新米だけど\nいい仕事するぜ！",
-  "en": "",
+  "en": "Still just a rookie, but I do darn good work, I tell ya!",
   "speaker": "片手武器屋の弟子",
   "box": "CREWMESS"
  },
  {
   "id": "2571",
   "jp": "片手武器なら　なんでも作れるすごい人\n船に乗せると　片手武器が\nかなり安くなる",
-  "en": "",
+  "en": "An amazing craftsman who can make any one-handed weapon. Bring them aboard and those get a lot cheaper.",
   "box": "CREWMESS",
   "note": "about 片手武器屋の親方"
  },
  {
   "id": "2572",
   "jp": "片手武器作らせたら　天下一さ\nオレを　なかまにしてみないか？",
-  "en": "",
+  "en": "Nobody makes a better one-handed weapon than me! How about takin' me on?",
   "speaker": "片手武器屋の親方",
   "box": "CREWMESS"
  },
  {
   "id": "2573",
   "jp": "かじやのママの下で　しゅぎょう中のむすめ\n船に乗せると　両手武器が\n少し安くなる",
-  "en": "",
+  "en": "A girl in training under the Blacksmith's Mama. With her aboard, two-handed weapons get a little cheaper.",
   "box": "CREWMESS",
   "note": "about かじやのむすめ"
  },
  {
   "id": "2574",
   "jp": "今　両手武器の作り方を\n勉強しているアル！",
-  "en": "",
+  "en": "Right now I'm learning how to make two-handed weapons, clang!",
   "speaker": "かじやのむすめ",
   "box": "CREWMESS"
  },
  {
   "id": "257B",
   "jp": "両手武器なら「まかせて！」のママ\n船に乗せると　両手武器が\nかなり安くなる",
-  "en": "",
+  "en": "A mama who says \"Leave it to me!\" when it comes to two-handed weapons. With her aboard, they get a lot cheaper.",
   "box": "CREWMESS",
   "note": "about かじやのママ"
  },
  {
   "id": "257C",
   "jp": "両手武器　らぶ！\n両手武器作りなら　まかせなさい",
-  "en": "",
+  "en": "Two-handed weapons, I LOVE 'em! If you want one made, you leave it to me!",
   "speaker": "かじやのママ",
   "box": "CREWMESS"
  },
  {
   "id": "257D",
   "jp": "銃器マイスターの下で　はたらく人\n船に乗せると　銃器が\n少し安くなる",
-  "en": "",
+  "en": "Works under the Gun Meister. With this one aboard, guns get a little cheaper.",
   "box": "CREWMESS",
   "note": "about 銃器しょくにん"
  },
  {
   "id": "257E",
   "jp": "銃器を作るなら\n少しは　てつだえるよ！",
-  "en": "",
+  "en": "If you're making guns, I can help out a little!",
   "speaker": "銃器しょくにん",
   "box": "CREWMESS"
  },
  {
   "id": "257F",
   "jp": "銃器作りのプロフェッショナル\n船に乗せると　銃器が\nかなり安くなる",
-  "en": "",
+  "en": "A professional gun maker. With this one aboard, guns get a lot cheaper.",
   "box": "CREWMESS",
   "note": "about 銃器マイスター"
  },
  {
   "id": "2580",
   "jp": "銃器なら　しぬほど作ったぜ\nおれの力　つかってみないか？",
-  "en": "",
+  "en": "Guns? I've made more of 'em than I can count. How about puttin' my skills to use?",
   "speaker": "銃器マイスター",
   "box": "CREWMESS"
  },
  {
   "id": "2581",
   "jp": "化学ハカセの下で　勉強中の人\n船に乗せると　化学書が\n少し安くなる",
-  "en": "",
+  "en": "Studying under Professor Chemistry. With this one aboard, chemistry books get a little cheaper.",
   "box": "CREWMESS",
   "note": "about 化学研究員"
  },
  {
   "id": "2582",
   "jp": "化学書を勉強中です\nえへっ",
-  "en": "",
+  "en": "I'm studying chemistry books! Tee-hee!",
   "speaker": "化学研究員",
   "box": "CREWMESS"
  },
  {
   "id": "2583",
   "jp": "化学書のことなら　なんでもわかる人\n船に乗せると　化学書が\nかなり安くなる",
-  "en": "",
+  "en": "Knows all there is to know about chemistry books. With this one aboard, they get a lot cheaper.",
   "box": "CREWMESS",
   "note": "about 化学ハカセ"
  },
  {
   "id": "2584",
   "jp": "化学書のことなら\nなんでも聞いてください",
-  "en": "",
+  "en": "If it's about chemistry books, ask me anything you like.",
   "speaker": "化学ハカセ",
   "box": "CREWMESS"
  },
  {
   "id": "2585",
   "jp": "お医者さんの下で　勉強している人\n船に乗せると　医学書が\n少し安くなる",
-  "en": "",
+  "en": "Studying under the doctor. With this one aboard, medical books get a little cheaper.",
   "box": "CREWMESS",
   "note": "about 医学生"
  },
  {
   "id": "2586",
   "jp": "医学書…すきです\nなにか　てつだいましょうか？",
-  "en": "",
+  "en": "Medical books... I love them. Shall I help you with something?",
   "speaker": "医学生",
   "box": "CREWMESS"
  },
  {
   "id": "2587",
   "jp": "医学書のことなら　カンペキにわかる人\n船に乗せると　医学書が\nかなり安くなる",
-  "en": "",
+  "en": "Understands medical books perfectly. With this one aboard, they get a lot cheaper.",
   "box": "CREWMESS",
   "note": "about お医者さん"
  },
  {
   "id": "2588",
   "jp": "医学書なら　なんでもわかるぞ\nたよりにしたまえ！",
-  "en": "",
+  "en": "There's no medical book I don't understand. You may rely on me!",
   "speaker": "お医者さん",
   "box": "CREWMESS"
  },
  {
   "id": "2589",
   "jp": "楽器作りの名人の下で　しゅぎょう中の人\n船に乗せると　楽器が\n少し安くなる",
-  "en": "",
+  "en": "In training under the Instrument Master. With this one aboard, instruments get a little cheaper.",
   "box": "CREWMESS",
   "note": "about 楽器しょくにん"
  },
  {
   "id": "258A",
   "jp": "アタシ　楽器作りがすきなんです\nおてつだいさせてください",
-  "en": "",
+  "en": "I just love making instruments! Please, let me help you.",
   "speaker": "楽器しょくにん",
   "box": "CREWMESS"
  },
  {
   "id": "258B",
   "jp": "気品のある　楽器作りのプロフェッショナル\n船に乗せると　楽器が\nかなり安くなる",
-  "en": "",
+  "en": "An elegant professional among instrument makers. With this one aboard, instruments get a lot cheaper.",
   "box": "CREWMESS",
   "note": "about 楽器作りの名人"
  },
  {
   "id": "258C",
   "jp": "アナタ　楽器は　おすきかしら？\nわたくしが　協力してもいいわよ",
-  "en": "",
+  "en": "Tell me, are you fond of instruments? I might be willing to lend you my talents.",
   "speaker": "楽器作りの名人",
   "box": "CREWMESS"
  },
  {
   "id": "258D",
   "jp": "船大工のカシラの下で　はたらく人\n船に乗せると　船のかいぞう料金が\n少し安くなる",
-  "en": "",
+  "en": "Works under the Head Shipwright. With this one aboard, remodeling your ship gets a little cheaper.",
   "box": "CREWMESS",
   "note": "about 船大工"
  },
  {
   "id": "258E",
   "jp": "船なら　ずいぶん作ったぜ\nいつでも　てつだうぜ！",
-  "en": "",
+  "en": "I've built a fair few ships, I have. Ready to lend ya a hand anytime!",
   "speaker": "船大工",
   "box": "CREWMESS"
  },
  {
   "id": "258F",
   "jp": "船を作りつづけて　４０年のおじいさん\n船に乗せると　船のかいぞう料金が\nかなり安くなる",
-  "en": "",
+  "en": "An old man who has been building ships for 40 years. With him aboard, remodeling your ship gets a lot cheaper.",
   "box": "CREWMESS",
   "note": "about 船大工のカシラ"
  },
  {
   "id": "2590",
   "jp": "船のことなら　何でもいいなさい\nお役に立ちましょう",
-  "en": "",
+  "en": "If it concerneth ships, thou need'st but ask. I shall be of service to thee.",
   "speaker": "船大工のカシラ",
   "box": "CREWMESS"
  },
  {
   "id": "2591",
   "jp": "口だっしゃなスカウトマン\n船に乗せると　傭兵をよび出す時の\n料金が　少し安くなる",
-  "en": "",
+  "en": "A smooth-talking Scout. With this one aboard, calling in a mercenary gets a little cheaper.",
   "box": "CREWMESS",
   "note": "about スカウトマン"
  },
  {
   "id": "2592",
   "jp": "ゆうしゅうな傭兵を\n格安で　しょうかいしますよ～",
-  "en": "",
+  "en": "Top-class mercenaries at rock-bottom prices! Let me introduce you!",
   "speaker": "スカウトマン",
   "box": "CREWMESS"
  },
  {
   "id": "2593",
   "jp": "スカウトマンのあこがれスカウトマスター\n船に乗せると　傭兵をよび出す時の\n料金が　かなり安くなる",
-  "en": "",
+  "en": "The Scout Master, idol of every Scout. With this one aboard, calling in a mercenary gets a lot cheaper.",
   "box": "CREWMESS",
   "note": "about スカウトマスター"
  },
  {
   "id": "2594",
   "jp": "傭兵のことなら\nおれにまかせな！",
-  "en": "",
+  "en": "When it comes to mercenaries, leave it to me!",
   "speaker": "スカウトマスター",
   "box": "CREWMESS"
  },
  {
   "id": "2595",
   "jp": "きゅうじょ隊の隊員\n船に乗せると　探検中にたおれた時の\nきゅうじょ料金が　少し安くなる",
-  "en": "",
+  "en": "A member of the rescue party. With this one aboard, the rescue fee when you fall while exploring gets a little cheaper.",
   "box": "CREWMESS",
   "note": "about きゅうじょ隊員"
  },
  {
   "id": "2596",
   "jp": "たおれたら\nすぐに　かけつけます！",
-  "en": "",
+  "en": "If you fall, I'll come running right away!",
   "speaker": "きゅうじょ隊員",
   "box": "CREWMESS"
  },
  {
   "id": "2597",
   "jp": "きゅうじょ隊の隊長\n船に乗せると　探検中にたおれた時の\nきゅうじょ料金が　かなり安くなる",
-  "en": "",
+  "en": "The captain of the rescue party. With this one aboard, the rescue fee when you fall while exploring gets a lot cheaper.",
   "box": "CREWMESS",
   "note": "about きゅうじょ隊隊長"
  },
  {
   "id": "2598",
   "jp": "探検には　キケンがつきものデス\nたおれた時は　お助けしますデス",
-  "en": "",
+  "en": "Exploring is DEATH-initely dangerous. Should you fall, I will DEATH-initely save you.",
   "speaker": "きゅうじょ隊隊長",
   "box": "CREWMESS"
  },
  {
   "id": "2599",
   "jp": "大ふごうのむすめ\n船に乗せると　武器・アクセサリ・道具の\n買い取り料金が　全品少し高くなる",
-  "en": "",
+  "en": "A Tycoon's Daughter. With her aboard, all weapons, accessories and tools sell for a little more.",
   "box": "CREWMESS",
   "note": "about 大ふごうのむすめ"
  },
  {
   "id": "259A",
   "jp": "武器・アクセサリ・道具を\n集めているの！",
-  "en": "",
+  "en": "My, my! I collect weapons, accessories and tools, you know!",
   "speaker": "大ふごうのむすめ",
   "box": "CREWMESS"
  },
  {
   "id": "259B",
   "jp": "お金持ちの大ふごう\n船に乗せると　武器・アクセサリ・道具の\n買い取り料金が　全品かなり高くなる",
-  "en": "",
+  "en": "A tycoon with money to spare. With him aboard, all weapons, accessories and tools sell for a lot more.",
   "box": "CREWMESS",
   "note": "about 大ふごうパパ"
  },
  {
   "id": "259C",
   "jp": "武器・アクセサリ・道具を\n高くかいとるぞ！",
-  "en": "",
+  "en": "Weapons, accessories, tools! I'll be buyin' the lot at a handsome price!",
   "speaker": "大ふごうパパ",
   "box": "CREWMESS"
  },
  {
   "id": "259D",
   "jp": "まだまだ新米の情報屋\n船に乗せると　情報屋の発見かくりつが\n少し上がる",
-  "en": "",
+  "en": "A reporter still very new to the info trade. With this one aboard, the Info Shop's odds of a find go up a little.",
   "box": "CREWMESS",
   "note": "about 新米記者"
  },
  {
   "id": "259E",
   "jp": "まだまだ新米だけど\n情報集めは　とくいです！",
-  "en": "",
+  "en": "I'm still very green, but I'm good at gathering info!",
   "speaker": "新米記者",
   "box": "CREWMESS"
  },
  {
   "id": "259F",
   "jp": "情報集めのプロフェッショナル\n船に乗せると　情報屋の発見かくりつが\nかなり上がる",
-  "en": "",
+  "en": "A professional at gathering info. With this one aboard, the Info Shop's odds of a find go up a lot.",
   "box": "CREWMESS",
   "note": "about ベテラン記者"
  },
  {
   "id": "25A0",
   "jp": "情報集めなら\nなんでもまかせてちょーだい",
-  "en": "",
+  "en": "If it's info you're after, just leave everything to me, okaaay?",
   "speaker": "ベテラン記者",
   "box": "CREWMESS"
  },
  {
   "id": "25A1",
   "jp": "もとかいぞくの　したっぱ\n船に乗せると　アクセサリが\n少し安くなる",
-  "en": "",
+  "en": "A former pirate, bottom of the ladder. With this one aboard, accessories get a little cheaper.",
   "box": "CREWMESS",
   "note": "about したっぱかいぞく"
  },
  {
   "id": "25A2",
   "jp": "アクセサリなら\n少しは　じしんあるぜ！",
-  "en": "",
+  "en": "Accessories? I know a thing or two about those!",
   "speaker": "したっぱかいぞく",
   "box": "CREWMESS"
  },
  {
   "id": "25A3",
   "jp": "もとかいぞくの　親分\n船に乗せると　アクセサリが\nかなり安くなる",
-  "en": "",
+  "en": "A former pirate boss. With this one aboard, accessories get a lot cheaper.",
   "box": "CREWMESS",
   "note": "about かいぞく親分"
  },
  {
   "id": "25A4",
   "jp": "アクセサリなら\n死ぬほどみてきたぜ！",
-  "en": "",
+  "en": "Accessories? I've seen a whole boatload of 'em!",
   "speaker": "かいぞく親分",
   "box": "CREWMESS"
  },
  {
   "id": "25A5",
   "jp": "本国からきた　ほきゅう隊の隊員\n素材がなくても　１コ４０レンドで\n「スコップ」を　売ってくれる",
-  "en": "",
+  "en": "A member of the supply party from back home. Sells you a \"Shovel\" for 40 rend each, no materials needed.",
   "box": "CREWMESS",
   "note": "about ほきゅう隊員"
  },
  {
   "id": "25A6",
   "jp": "本国から　スコップを\n持ってまいりました！",
-  "en": "",
+  "en": "I have brought Shovels from back home!",
   "speaker": "ほきゅう隊員",
   "box": "CREWMESS"
  },
  {
   "id": "25A7",
   "jp": "本国からきた　ほきゅう隊の隊長\n素材がなくても　１コ４５レンドで\n「ちりょう薬１５」を　売ってくれる",
-  "en": "",
+  "en": "The captain of the supply party from back home. Sells you \"Medicine 15\" for 45 rend each, no materials needed.",
   "box": "CREWMESS",
   "note": "about ほきゅう隊隊長"
  },
  {
   "id": "25A8",
   "jp": "ちりょう薬がほしい？\nわけてあげてもいいけどね",
-  "en": "",
+  "en": "You want medicine? I suppose I could spare you some.",
   "speaker": "ほきゅう隊隊長",
   "box": "CREWMESS"
  },
  {
   "id": "25A9",
   "jp": "鉱石を集める　コレクター\n船に乗せると　「どうのはへん」を\n１コ５０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A collector who gathers ores. With this one aboard, you can sell \"Copper Shards\" for 50 rend each.",
   "box": "CREWMESS",
   "note": "about 鉱石コレクター"
  },
  {
   "id": "25AA",
   "jp": "あんた　どうのはへん\n持ってないかい？",
-  "en": "",
+  "en": "Say, you wouldn't have a Copper Shard on you, would you?",
   "speaker": "鉱石コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25AB",
   "jp": "鉱石せんもんの　商人\n船に乗せると　「鉄のはへん」を\n１コ９０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A merchant who deals only in ores. With this one aboard, you can sell \"Iron Shards\" for 90 rend each.",
   "box": "CREWMESS",
   "note": "about 鉱石商人"
  },
  {
   "id": "25AC",
   "jp": "鉄のはへんって石を探してるんだ\n持ってるなら　買わせてくれ",
-  "en": "",
+  "en": "I'm looking for a stone called an Iron Shard. If you've got one, let me buy it.",
   "speaker": "鉱石商人",
   "box": "CREWMESS"
  },
  {
   "id": "25AD",
   "jp": "土が大すきな　おじいさん\n船に乗せると　「ケイブクレイ」を\n１コ１２０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "An old man who loves soil. With him aboard, you can sell \"Cave Clay\" for 120 rend each.",
   "box": "CREWMESS",
   "note": "about 土コレクター"
  },
  {
   "id": "25AE",
   "jp": "ケイブクレイって土を\n見たことないかな？",
-  "en": "",
+  "en": "Ya ever come across a soil called Cave Clay, I wonder?",
   "speaker": "土コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25AF",
   "jp": "世界の土を探しもとめる　商人\n船に乗せると　「ゆたかな土」を\n１コ３００レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A merchant who hunts for the soils of the world. With this one aboard, you can sell \"Fertile Earth\" for 300 rend each.",
   "box": "CREWMESS",
   "note": "about 土商人"
  },
  {
   "id": "25B0",
   "jp": "ゆたかな土　持ってね～か？\nどこ探しても　見つかんね～んだ",
-  "en": "",
+  "en": "Ain'tcha got any Fertile Earth? I've looked all over, an' there's none to be found.",
   "speaker": "土商人",
   "box": "CREWMESS"
  },
  {
   "id": "25B1",
   "jp": "木を研究している　わか者\n船に乗せると　「フロストツリー」を\n１コ１６０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A young person who studies trees. With this one aboard, you can sell \"Frost Trees\" for 160 rend each.",
   "box": "CREWMESS",
   "note": "about 木コレクター"
  },
  {
   "id": "25B2",
   "jp": "フロストツリーって\nしってるかい？",
-  "en": "",
+  "en": "Have you ever heard of the Frost Tree?",
   "speaker": "木コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25B3",
   "jp": "気前のいい　木素材の商人\n船に乗せると　「カレモドキ」を\n１コ３３０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A generous merchant of wood materials. With this one aboard, you can sell \"Playing-Dead Trees\" for 330 rend each.",
   "box": "CREWMESS",
   "note": "about 木商人"
  },
  {
   "id": "25B4",
   "jp": "カレモドキなら\nいっくらでも　こうたル！",
-  "en": "",
+  "en": "Playing-Dead Tree? However many you have, I BUY!",
   "speaker": "木商人",
   "box": "CREWMESS"
  },
  {
   "id": "25B5",
   "jp": "植物大すきな　れいぎ正しい女の人\n船に乗せると　「カンミグサ」を\n１コ４０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A polite woman who loves plants. With her aboard, you can sell \"Sweetgrass\" for 40 rend each.",
   "box": "CREWMESS",
   "note": "about 植物コレクター"
  },
  {
   "id": "25B6",
   "jp": "カンミグサという植物\nお持ちでは　ないでしょうか？",
-  "en": "",
+  "en": "Pardon me, but might you have a plant called Sweetgrass?",
   "speaker": "植物コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25B7",
   "jp": "植物せんもんの　カワイイ商人\n船に乗せると　「サザンフラワー」を\n１コ２００レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A cute merchant who deals only in plants. With this one aboard, you can sell \"Southern Flowers\" for 200 rend each.",
   "box": "CREWMESS",
   "note": "about 植物商人"
  },
  {
   "id": "25B8",
   "jp": "サザンフラワー下さい！\nじゃなかった…売って下さい",
-  "en": "",
+  "en": "Give me Southern Flowers! Oh, no, wait... SELL me Southern Flowers!",
   "speaker": "植物商人",
   "box": "CREWMESS"
  },
  {
   "id": "25B9",
   "jp": "骨マニアの男\n船に乗せると　「ユキカニバサミ」を\n１コ１４０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A man who's mad about bones. With him aboard, you can sell \"Snow Crab Claws\" for 140 rend each.",
   "box": "CREWMESS",
   "note": "about 骨コレクター"
  },
  {
   "id": "25BA",
   "jp": "金に糸目はつけない！\nユキカニバサミを売ってくれ",
-  "en": "",
+  "en": "Money is no object! Sell me your Snow Crab Claws!",
   "speaker": "骨コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25BB",
   "jp": "どくじに骨を研究する　商人\n船に乗せると　「ワニレオンのキバ」を\n１コ２５０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A merchant doing private research on bones. With this one aboard, you can sell \"Gatorleon Fangs\" for 250 rend each.",
   "box": "CREWMESS",
   "note": "about 骨商人"
  },
  {
   "id": "25BC",
   "jp": "ワニレオンのキバあるかね？\nゆずってくれると　助かるのだが",
-  "en": "",
+  "en": "Have you a Gatorleon Fang? It would be a great help if you'd part with it.",
   "speaker": "骨商人",
   "box": "CREWMESS"
  },
  {
   "id": "25BD",
   "jp": "しゅみで皮を集める　わか者\n船に乗せると　「バーニングスキン」を\n１コ２００レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A young person who collects hides as a hobby. With this one aboard, you can sell \"Burning Skins\" for 200 rend each.",
   "box": "CREWMESS",
   "note": "about 表皮コレクター"
  },
  {
   "id": "25BE",
   "jp": "バーニングスキンある？\nいっぱい　買いたいな～",
-  "en": "",
+  "en": "Got any Burning Skins? I wanna buy loooads of 'em!",
   "speaker": "表皮コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25BF",
   "jp": "世界の皮を集めて旅する　おばちゃん商人\n船に乗せると　「ゴリラレザー」を\n１コ４００レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A merchant lady who travels the world collecting hides. With her aboard, you can sell \"Gorilla Leather\" for 400 rend each.",
   "box": "CREWMESS",
   "note": "about 表皮商人"
  },
  {
   "id": "25C0",
   "jp": "ゴリラレザー！\nあるの？　あるのね！",
-  "en": "",
+  "en": "Gorilla Leather! You have some? You do, don't you!",
   "speaker": "表皮商人",
   "box": "CREWMESS"
  },
  {
   "id": "25C1",
   "jp": "体毛でなにか作ろうとしている　わか者\n船に乗せると　「バーンドヘアー」を\n１コ１８０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A young person trying to make something out of fur. With this one aboard, you can sell \"Burned Hair\" for 180 rend each.",
   "box": "CREWMESS",
   "note": "about 体毛コレクター"
  },
  {
   "id": "25C2",
   "jp": "バーンドヘアー\n持ってないかい？",
-  "en": "",
+  "en": "You wouldn't have any Burned Hair, would you?",
   "speaker": "体毛コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25C3",
   "jp": "でんせつの体毛素材を探す　商人\n船に乗せると　「雪の毛皮」を\n１コ２７０レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A merchant in search of a legendary fur. With this one aboard, you can sell \"Snow Fur\" for 270 rend each.",
   "box": "CREWMESS",
   "note": "about 体毛商人"
  },
  {
   "id": "25C4",
   "jp": "あぁ　雪の毛皮…\nいっぱい　買わせて　ほしいわ",
-  "en": "",
+  "en": "Aaah, Snow Fur... How I wish you'd let me buy heaps of it!",
   "speaker": "体毛商人",
   "box": "CREWMESS"
  },
  {
   "id": "25C5",
   "jp": "３度のめしより組織素材がすきな　メイド\n船に乗せると　「トビコオリミート」を\n１コ１００レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A maid who'd skip all three meals for tissue materials. With her aboard, you can sell \"Flying Icefish Meat\" for 100 rend each.",
   "box": "CREWMESS",
   "note": "about 組織コレクター"
  },
  {
   "id": "25C6",
   "jp": "トビコオリミートって\nどんな料理に使えるのでしょう？",
-  "en": "",
+  "en": "What sort of dish could one make with Flying Icefish Meat, I wonder?",
   "speaker": "組織コレクター",
   "box": "CREWMESS"
  },
  {
   "id": "25C7",
   "jp": "組織素材を世界の料理人に売る　商人\n船に乗せると　「イワアンキモ」を\n１コ６００レンドで　買い取ってくれる",
-  "en": "",
+  "en": "A merchant who sells tissue materials to the world's cooks. With this one aboard, you can sell \"Rock Angler Liver\" for 600 rend each.",
   "box": "CREWMESS",
   "note": "about 組織商人"
  },
  {
   "id": "25C8",
   "jp": "イワアンキモがあれば\n理想の料理が　できるんだ",
-  "en": "",
+  "en": "If I only had some Rock Angler Liver, I could make my ideal dish!",
   "speaker": "組織商人",
   "box": "CREWMESS"
  }

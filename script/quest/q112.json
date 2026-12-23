@@ -2,63 +2,63 @@
  {
   "id": "19EE",
   "jp": "クエストが追加されました！\n「となりの島へ」",
-  "en": "",
+  "en": "New quest added!\n\"To the Next Island\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19EF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19F0",
   "jp": "となりのシマに　いきたいとのことだが\nたよりになるのは　しょうきにもどらん\nトリエルモンと　さいきん　やってこない\nステラーぞくだけなんだよな\nここは　アルンにでも　きいてみるか？",
-  "en": "",
+  "en": "So you want to go to the next island. But all we have to count on is Trielmon, who won't come to his senses, and the Steller, who haven't come by lately. Hmm. Shall we try asking Alun?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19F1",
   "jp": "モームのエルウェルモンだ",
-  "en": "",
+  "en": "It is I, Elwelmon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19F2",
   "jp": "クエストクリア！\n「となりの島へ」\nほうしゅう：５４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"To the Next Island\"\nReward: 540 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA7",
   "jp": "となりの島へ",
-  "en": "",
+  "en": "To the Next Island",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "23EF",
   "jp": "アルンに話を聞く",
-  "en": "",
+  "en": "Talk to Alun",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "23F0",
   "jp": "となりの島へ行きたい",
-  "en": "",
+  "en": "Off to the next island",
   "box": "SELECT",
   "note": "step 0, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "23F1",
   "jp": "このへんのうみは　イワが　おおいから\nテキトーに　コギだしたらチンボツするぞ？{page}うみの　どこをとおればいいのかは\nステラーぞくに　きけばわかるが…{page}でも　あいつら　さいきん\nぜんぜん　コウエキにこないんだよな{page}こちらから　たずねるといっても\nステラーの　くらしてるのが　その\nわたれない「となりのシマ」だしな…{page}よわったな…　アルンにでも　きくか？",
-  "en": "",
+  "en": "The sea around here is full of rocks. Row out any old way and you'll sink, mark my words.{page}The Steller could tell you which way to go...{page}But they haven't come to trade at all lately.{page}We could go and see them, but the place where the Steller live IS the next island, the one you can't get to...{page}What a fix... Maybe we should ask Alun?",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 0"
@@ -66,14 +66,14 @@
  {
   "id": "23F2",
   "jp": "となりの島へ行きたい",
-  "en": "",
+  "en": "Off to the next island",
   "box": "SELECT",
   "note": "step 0, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "23F3",
   "jp": "プシュクロンに？{page}あっちの　うみは　このへんより\nもっとあれてて　あぶないらしいけど…{page}ぼくは　このシマのそとのことは\nあんまり　くわしくないんだ{page}となりのシマのことなら\nエルウェルモンに　きいてみたら？",
-  "en": "",
+  "en": "To Psychron?{page}I hear the sea over there is rougher than it is here, you see, and more dangerous...{page}I don't really know much about what's outside this island.{page}For the next island, I suppose Elwelmon would be the one to ask.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 0"
@@ -81,21 +81,21 @@
  {
   "id": "23F4",
   "jp": "チェルモンに話を聞く",
-  "en": "",
+  "en": "Talk to Chermon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "23F7",
   "jp": "となりの島へ行きたい",
-  "en": "",
+  "en": "Off to the next island",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
  {
   "id": "23F8",
   "jp": "わるいけど　それは　ぼくに\nいわれても　こたえられないよ{page}船なんて動かしたことないし\n海図の読み方も　しらないんだから{page}海や船のことなら　トリエルモンが\nものすご～く　くわしかったんだけどね…{page}じゃあチェルモンに　聞いてみたら？{page}あの子はトリエルモンの親友だったし\nなんか　しってるかもしれないよ？",
-  "en": "",
+  "en": "Sorry, but I can't really help you with that...{page}I've never sailed a ship, and I don't even know how to read a sea chart.{page}When it came to the sea and ships, Trielmon knew an awful, awful lot...{page}Why don't you try asking Chermon, then?{page}He was Trielmon's best friend, so he might know something...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "23F9",
   "jp": "なぜアルン…？",
-  "en": "",
+  "en": "Why Alun...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "23FA",
   "jp": "いや　アルンなら　なにか\nしってるかもって　おもっただけだよ{page}あいつ　ものしりだしさ",
-  "en": "",
+  "en": "Oh, I just thought that Alun might know something.{page}He knows a lot of things, that one.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -118,21 +118,21 @@
  {
   "id": "23FB",
   "jp": "となり島に行くにはトリエルモンか\nステラー族が　ひつようとわかった",
-  "en": "",
+  "en": "Learned that reaching the next island takes Trielmon or the Steller",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "23FC",
   "jp": "となりの島へ行きたい",
-  "en": "",
+  "en": "Off to the next island",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "23FD",
   "jp": "フネをのりまわすのが　とっても\nじょうずだったトリエルモンとか{page}となりのシマにすんでて　よくこちらに\nあそびにくる　ステラーぞくとか{page}そのどっちかに　きければスグだけど\nどっちも　いまはムリそうだね{page}ぼくも　フネはうごかせるけど\nいったことあるのは　レイオンだけだよ{page}もうすこし　まっててもらえれば\nステラーが　くるかもしれないよ？{page}それか　トリエルモンの\nめが　さめるかもね{page}…そうなったらいいなあ…",
-  "en": "",
+  "en": "There's Trielmon. He was really, really good at sailing ships!{page}And there's the Steller. They live on the next island, and they come here to play a lot!{page}If you could ask one of them, you'd know right away. But you can't ask any of them now, can you?{page}I can sail a ship too, but I've only ever been to Leion. Only to Leion!{page}If you wait a little longer, maybe the Steller will come. Maybe they will!{page}Or maybe Trielmon will wake up...{page}...I hope he does. I really hope he does...",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "23FE",
   "jp": "なぜチェルモン？",
-  "en": "",
+  "en": "Why Chermon?",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
  {
   "id": "23FF",
   "jp": "ここから　おとなりの\nレイオン島までは　行けたんでしょ？{page}だったら　反対がわのとなり島にだって\n行けるかもしれないよ？",
-  "en": "",
+  "en": "Well, he made it from here to Leion Island, right next door, didn't he?{page}Then maybe he could make it to the island on the other side, too...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 2"

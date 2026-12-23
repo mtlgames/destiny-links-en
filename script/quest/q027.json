@@ -2,63 +2,63 @@
  {
   "id": "1746",
   "jp": "クエストが追加されました！\n「調査隊を　すくいだせ！」",
-  "en": "",
+  "en": "New quest added!\n\"Save the Survey Party!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1747",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1748",
   "jp": "モニモン島に入った調査隊が\nゆくえふめいになったらしい\nコーディエルくんから情報を聞いて\nすぐに向かってくれたまえ\nたのむぞ…　ぶじにつれもどしてくれ！",
-  "en": "",
+  "en": "A survey party that went to Monimon Island seems to have gone missing. Get the details from Cordiel-kun and head there at once, if you please. I'm counting on you... Bring them back safe and sound!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1749",
   "jp": "アメイジア調査団長　フラダルより",
-  "en": "",
+  "en": "Fladal, Head of the Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "174A",
   "jp": "クエストクリア！\n「調査隊を　すくいだせ！」\nほうしゅう：３８０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Save the Survey Party!\"\nReward: 380 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A51",
   "jp": "調査隊を　すくいだせ！",
-  "en": "",
+  "en": "Save the Survey Party!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FC1",
   "jp": "コーディエルに情報を聞く",
-  "en": "",
+  "en": "Get the details from Cordiel",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1FC2",
   "jp": "ゆくえふめいの調査隊",
-  "en": "",
+  "en": "Missing survey party",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1FC3",
   "jp": "コーディエルくんのところに\nれんらくが入ったようなんだが…{page}いささか　まずいことになった{page}うちの調査隊が\nモニモン島を調査しに行ったのだが…{page}午前中から　どうくつに入って\n暗くなる前には　もどる予定だったのに\n夜が明けても　れんらくがない{page}…つまり\nゆくえふめいになってしまったんじゃ{page}じたいは　いっこくをあらそう！\nキミに　かれらを助けに行ってもらいたい！{page}くわしいことは　コーディエルくんが\nしっておるから　行く前に\n話を聞いてくれたまえ",
-  "en": "",
+  "en": "It seems word has reached Cordiel-kun, but...{page}I'm afraid we have a spot of trouble.{page}One of our survey parties set out to survey Monimon Island...{page}They went into the cave in the morning and were due back before dark. Yet dawn has come and gone, and still no word.{page}...In short, they've gone missing!{page}There's not a moment to lose! I want you to go and rescue them!{page}Cordiel-kun knows the particulars, so do hear what she has to say before you go.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -66,35 +66,35 @@
  {
   "id": "20E3",
   "jp": "モームの村に行き\n調査隊について話を聞く",
-  "en": "",
+  "en": "Go to Mome Village and ask about the survey party",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "20E4",
   "jp": "大発条へ向かう",
-  "en": "",
+  "en": "Head for the Great Clockwork",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "20E5",
   "jp": "モームの村にもどり\nシュメールモンに話を聞く",
-  "en": "",
+  "en": "Go back to Mome Village and talk to Shumermon",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "20E8",
   "jp": "ゆくえふめいの調査隊",
-  "en": "",
+  "en": "Missing survey party",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "20E9",
   "jp": "フラダルおじさんが　むずかしい顔で\n{FA80}を　探してたよ\nなにかあったのかな…？{page}早く　行ってみてくれる？",
-  "en": "",
+  "en": "Uncle Fladal was looking for you, {FA80}. He had this really grim look on his face. Did something happen...?{page}Hurry up and go see him, would you?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -102,14 +102,14 @@
  {
   "id": "20EA",
   "jp": "ゆくえふめいって？",
-  "en": "",
+  "en": "Gone missing?",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "20EB",
   "jp": "モームの人たちは　調査隊が\n「カニのところへ行ったので\nおそわれたんじゃないか」といっています{page}そのカニというのが　かなり\nやっかいな相手らしいんです{page}モームのひとりが　行こうとするのを\n止めたそうなんですけど　調査隊が\n調べたい場所は　その先だったので…{page}とりあえず　モームの村で\n話を聞いてみてください",
-  "en": "",
+  "en": "The Momes are saying the survey party \"went to where the Crab is, so they may have been attacked.\"{page}And this Crab, it seems, is quite a troublesome opponent.{page}I'm told one of the Momes tried to stop them from going, but the place the survey party wanted to study was beyond it, so...{page}For now, please go to Mome Village and hear what they have to say.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -117,14 +117,14 @@
  {
   "id": "20EC",
   "jp": "ゆくえふめいって？",
-  "en": "",
+  "en": "Gone missing?",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "20ED",
   "jp": "まだ　なにもわからんのだ\nわかっとるのは　かれらがまだ\nもどってこないというだけじゃ{page}コーディエルくんも　わしも\n持ち場をはなれるわけにいかんのでな{page}わるいが　調査隊を探しには\nひとりで向かってもらうことになる\n…いつも　スマンな",
-  "en": "",
+  "en": "We still don't know a thing! All we know is that they haven't come back yet!{page}Neither Cordiel-kun nor I can leave our posts, you see.{page}I'm sorry, but you'll have to go and look for the survey party on your own. ...I am forever imposing on you. Forgive me.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -132,14 +132,14 @@
  {
   "id": "20EE",
   "jp": "調査隊はどこ？",
-  "en": "",
+  "en": "The survey party?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "20EF",
   "jp": "……チョーサタイ？\nいまも　ハツジョーのあたりに\nいるとはおもうんだけど…{page}ペルモンたちが　なんどか\nみかけたのに　たすけようとしたら\nすぐ　みえなくなっちゃったって{page}たぶん　どうくつのなかを\nにげまわってるんだよ{page}はやく　いってあげて！",
-  "en": "",
+  "en": "...Survay Party? I think they're still somewhere near the Klokwurk, but...{page}Permon and the others saw them a few times. But when they tried to help, they were gone again right away, you see.{page}I suppose they're running all over the cave, trying to get away.{page}Hurry and go to them!",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -147,14 +147,14 @@
  {
   "id": "20F0",
   "jp": "……カニ？",
-  "en": "",
+  "en": "...A crab?",
   "box": "SELECT",
   "note": "step 2, choice when talking to コーディエル"
  },
  {
   "id": "20F1",
   "jp": "ええ　そう聞いています\nおそろしいモンスターだそうです{page}モームの人たちは　やさしいですけど\nあの島のモンスターまで\nやさしいわけじゃないんですよね{page}わたしたちも　ときどき\nカンちがいしそうになるんです{page}{FA80}さん\nくれぐれも　気をつけてくださいね",
-  "en": "",
+  "en": "Yes, so I've been told. It's a fearsome monster, apparently.{page}The Momes are gentle people, but that doesn't mean the monsters on their island are gentle, too.{page}We sometimes come close to forgetting that ourselves.{page}{FA80}-san, please do be very, very careful, won't you?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 2"
@@ -162,14 +162,14 @@
  {
   "id": "20F2",
   "jp": "調査隊はどこ？",
-  "en": "",
+  "en": "The survey party?",
   "box": "SELECT",
   "note": "step 3, choice when talking to まいごのアルン"
  },
  {
   "id": "20F3",
   "jp": "ああ　{FA80}{page}いれちがいになっちゃったみたいだね\n今　調査隊の人たちを\nモームの村までつれて行ったとこだよ{page}…すごいケガだったから\nペルモンが　すっかりおびえちゃった",
-  "en": "",
+  "en": "Oh, {FA80}...{page}Looks like we just missed each other. I've only now taken the survey party to Mome Village.{page}...They were hurt so badly, Permon got really scared...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 3"
@@ -177,14 +177,14 @@
  {
   "id": "20F4",
   "jp": "調査隊はどこ？",
-  "en": "",
+  "en": "The survey party?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 内気なペルモン"
  },
  {
   "id": "20F5",
   "jp": "……すごい　ケガなの{page}…さっき　アルンが…{page}アルンが……",
-  "en": "",
+  "en": "...They're hurt bad, they are.{page}...Just now, Alun...{page}Alun, he...",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 3"
@@ -192,14 +192,14 @@
  {
   "id": "20F9",
   "jp": "ハツジョーのところ？",
-  "en": "",
+  "en": "At the Klokwurk?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "20FA",
   "jp": "そうだよ{page}チョーサタイは　ハツジョーの\nもっと　おくのほうを\nしらべにいったんだって{page}むこうには　なんにもないのに…{page}ハツジョーのところなら\nモンスターがでても　すぐわかるし\nかくれるところも　あるんだけど{page}カニから　にげようとして\nどんどん　どうくつの　ふかいトコに\nいっちゃったら　かえれなくなるよ！？{page}とにかく　いそがないと！",
-  "en": "",
+  "en": "That's right.{page}The Survay Party went to look deeper in, far past the Klokwurk, they said.{page}There's nothing back there, though...{page}Near the Klokwurk, you can tell right away when a monster comes, and there are places to hide, you see.{page}But if they run from the Crab, and go deeper and deeper into the cave, they won't be able to get home!{page}Anyway, you have to hurry!",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 3"
@@ -207,21 +207,21 @@
  {
   "id": "20FB",
   "jp": "フラダルにほうこくする",
-  "en": "",
+  "en": "Report to Fladal",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "20FC",
   "jp": "調査隊はどこ？",
-  "en": "",
+  "en": "The survey party?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "20FD",
   "jp": "{FA80}が　でかけてすぐ\nアルンが　ケガしたチョーサタイのヒトを\nかついできたんだ{page}いま　ウチで　ねてるから\nだいじょうぶだよ\nまだハナシは　できないけどね{page}あのヒトたち　あるけるようになったら\nぼくらがレイオンまで　おくってくよ{page}それと…　チョーサタイのヒト…\nこのホンみたいなのを　フラダルって\nヒトに　わたしてほしいって{page}……あのね？{page}レイオンの　みんなに　あんまり\nムチャしないように　いってくれる？",
-  "en": "",
+  "en": "Right after you left, {FA80}, Alun came back carrying the hurt people from the Survay Party.{page}They're sleeping at my house now, so they're all right. They can't talk yet, though.{page}When they can walk again, we'll take them back to Leion.{page}And also... The Survay Party people want you to give this book sort of thing to somebody called Fladal.{page}...You know what?{page}Could you tell everyone on Leion not to do such dangerous things?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 4"
@@ -229,14 +229,14 @@
  {
   "id": "20FE",
   "jp": "すごいケガって？",
-  "en": "",
+  "en": "Hurt how badly?",
   "box": "SELECT",
   "note": "step 4, choice when talking to まいごのアルン"
  },
  {
   "id": "20FF",
   "jp": "カニにおそわれて　切りキズと\nすりキズだらけだったんだ{page}今は　シュメールモンが\nみてくれてるから　もう　だいじょうぶ\n死んじゃうようなことはないよ{page}ただ…　しばらくは\n村から動かせないんじゃないかな{page}…ねえ　{FA80}{page}カニがいるから　あぶないって\nモームのみんな　なんども止めたんだよ？{page}調査は大事かもしれないけど\nもう少し気をつけてね{page}なんかあったら　ここの人たちだって\nすごく悲しむんだからね",
-  "en": "",
+  "en": "The Crab attacked them. They were covered in cuts and scrapes...{page}Shumermon's looking after them now, so they're all right. They're not going to die or anything.{page}Only... I don't think they can be moved from the village for a while.{page}...Hey, {FA80}...{page}The Momes tried to stop them, you know. Over and over. They told them it was dangerous, because of the Crab.{page}I know surveys are important, but... please be a little more careful.{page}If anything happened to you all, the people here would be really sad, too...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 4"
@@ -244,21 +244,21 @@
  {
   "id": "2100",
   "jp": "ゆくえふめいの調査隊を\n探し出し（てもらっ）た",
-  "en": "",
+  "en": "Found the missing survey party (or had them found for us)",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2101",
   "jp": "調査隊を発見した",
-  "en": "",
+  "en": "Survey party found",
   "box": "SELECT",
   "note": "step 5, choice when talking to フラダル卿"
  },
  {
   "id": "2102",
   "jp": "見つかったか！{page}なんじゃこれは？\nおお　調査隊のレポートか{page}……そうか　とりあえず\nみな生きてはおるんじゃな！？{page}よくやってくれた　{FA80}\n一時はどうなることかと思ったわい…{page}…しかし　モームの村には\nすっかり　めいわくをかけたようじゃ{page}そのうち　礼をいいに行かねばな",
-  "en": "",
+  "en": "You've found them!{page}What's this, now? Oh, the survey party's report, is it?{page}...I see. So they're all alive, at any rate, eh!?{page}Well done indeed, {FA80}! For a while there, I feared the worst...{page}...Still, it seems we've put Mome Village to no end of trouble.{page}I must go and thank them one of these days.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 5"
@@ -266,14 +266,14 @@
  {
   "id": "211A",
   "jp": "ホン？",
-  "en": "",
+  "en": "A book?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "211B",
   "jp": "わかんないけど…　しらべたことが\nかいてあるモノみたいだね{page}ケガして　キズだらけなのに\nじぶんのカラダより\nそのホンのことばっか　きにしてたよ{page}ねえ　レイオンのみんなに\nしんぱいないって　つたえてくれる？{page}しばらく　かえれないけど　ちゃんと\nめんどうみるから　だいじょうぶだよ",
-  "en": "",
+  "en": "I don't really know... It looks like a thing where they wrote down what they found out, I suppose.{page}They were hurt all over, but they worried about that book more than about themselves, you see.{page}Could you tell everyone on Leion not to worry?{page}They can't go home for a while, but we'll take good care of them, so they'll be all right.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 5"

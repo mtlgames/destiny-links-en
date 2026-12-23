@@ -2,77 +2,77 @@
  {
   "id": "194E",
   "jp": "クエストが追加されました！\n「虫ケラの王」",
-  "en": "",
+  "en": "New quest added!\n\"King of the Bugs\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "194F",
   "jp": "よそ者の虫ケラめ",
-  "en": "",
+  "en": "To the outsider bug",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1950",
   "jp": "その「重たい小ぶくろ」を\n「犬の家」の者にわたしてこい\nとどければ　カネはくれてやるから\nサッサと行け虫ケラ！",
-  "en": "",
+  "en": "Take that Heavy Pouch to the one from the House of the Dog. Deliver it and I'll toss you some money. So get moving, bug!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1951",
   "jp": "ウェトゥム",
-  "en": "",
+  "en": "Vetum",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1952",
   "jp": "クエストクリア！\n「虫ケラの王」\nほうしゅう：５２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"King of the Bugs\"\nReward: 5200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A93",
   "jp": "虫ケラの王",
-  "en": "",
+  "en": "King of the Bugs",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F5A",
   "jp": "「犬の家の者」に\n小ぶくろをわたす",
-  "en": "",
+  "en": "Give the pouch to \"the one from the House of the Dog\"",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F5B",
   "jp": "ウェトゥムにほうこくする",
-  "en": "",
+  "en": "Report to Vetum",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F5C",
   "jp": "ファレナに「サファイア」と\nでんごんをとどける",
-  "en": "",
+  "en": "Take the Sapphire and a message to Falena",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F5D",
   "jp": "モスマンへとどけもの",
-  "en": "",
+  "en": "Mothman delivery",
   "box": "SELECT",
   "note": "step 0, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F5E",
   "jp": "これを「犬の家」の者にわたせ\nとどければ　カネをくれてやる{page}…が　もしチョロまかした場合は\nそのまま生かしてはおかん{page}わかったな　虫ケラ？",
-  "en": "",
+  "en": "Give this to the one from the House of the Dog. Deliver it and I'll toss you some money.{page}...But if you pocket any of it, you won't live to spend it.{page}Got that, bug?",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F5F",
   "jp": "おとどけものです…",
-  "en": "",
+  "en": "A delivery for you...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ファレナ"
  },
  {
   "id": "1F60",
   "jp": "……なによ　これ\nなんなの　このお金…？{page}クリサリデをさらっておいて\nこれで　わすれろとでもいうつもり！？{page}ふざけないで！{page}モスマンだからって　どこまで\nバカにしたら気がすむわけ！？{page}あいつらの　いいなりになるんだったら\nあなたも　あいつらと同じよ！",
-  "en": "",
+  "en": "...What is this? What's all this money for...?{page}They kidnap Crisalide, and now they think THIS will make me forget it!?{page}Don't you dare!{page}Just because we're Mothmen... How much more do they have to mock us before they're satisfied!?{page}If you do whatever they tell you, then you're no better than they are!",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F61",
   "jp": "犬の家の者って…？",
-  "en": "",
+  "en": "House of the Dog...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F62",
   "jp": "行け　虫ケラ！{page}受け取ったからには　キッチリ\nさいごまで　やってもらうぞ！",
-  "en": "",
+  "en": "Move, bug!{page}You took the job, so you'll see it through to the very end!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1F63",
   "jp": "とどけてきた",
-  "en": "",
+  "en": "I delivered it.",
   "box": "SELECT",
   "note": "step 2, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F64",
   "jp": "……ふん　よそ者の虫ケラでも\nノラ犬ていどの役には立つようだな{page}カネはくれてやるから\nこの「サファイア」も　とどけておけ{page}そして　「犬の家」の者に\nでんごんがあるそうだ{page}いいか　今すぐ　おぼえろよ…",
-  "en": "",
+  "en": "...Hmph. So even an outsider bug can be about as useful as a stray dog.{page}You'll get your money. Now deliver this Sapphire, too.{page}And there's a message for the one from the House of the Dog.{page}Listen up. Memorize it, right now...",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1F65",
   "jp": "いいなり…？",
-  "en": "",
+  "en": "Whatever they say...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ファレナ"
  },
  {
   "id": "1F66",
   "jp": "そうよ　犬といっしょじゃない{page}……見そこなったわ",
-  "en": "",
+  "en": "That's right. You're no different from a dog.{page}...I thought better of you.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "28C2",
   "jp": "…なにしてんの？",
-  "en": "",
+  "en": "...What're you doing?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "28C3",
   "jp": "これを「犬の家」の者にわたせ\nとどければ　カネを…{page}オイ　なにをボーっとしている虫ケラ！\n「犬の家」だ「犬の家」！{page}さては虫ケラのモスマンですらない\nよそ者の　ゴミ虫か？{page}うせろ！　ふみツブすぞ！",
-  "en": "",
+  "en": "Give this to the one from the House of the Dog. Deliver it and I'll toss you...{page}Hey! What are you gawking at, bug!? The House of the Dog! The House of the Dog, I said!{page}Wait. You're not even one of those Mothman bugs, are you? Just some worthless outsider bug?{page}Get lost! Or I'll squash you!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 0"
@@ -155,14 +155,14 @@
  {
   "id": "28C6",
   "jp": "犬の家の者って…？",
-  "en": "",
+  "en": "House of the Dog...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to いかりのファルファラ"
  },
  {
   "id": "28C7",
   "jp": "……なにそれ？{page}なんでアンタがとどけなきゃいけないの？\nあの黒服に自分でやらせればいいじゃない{page}犬がどうのって　それファレナに\n持ってけってことでしょ？{page}中身はぜったい\nマトモなモンじゃないわよ{page}それに　もし\nファレナの身になんかあったら…{page}アンタも「モスマンの敵」って\nことになるけど？",
-  "en": "",
+  "en": "...What is THAT?{page}Why do YOU have to deliver it? Let that blacksuit do it himself!{page}And all that stuff about a dog, that means you're supposed to take it to Falena, right?{page}Whatever's in there, it is absolutely NOT anything decent!{page}And if anything happens to Falena because of it...{page}...that makes you an \"enemy of the Mothmen\" too, you know?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 1"
@@ -170,35 +170,35 @@
  {
   "id": "28F2",
   "jp": "エクメーネでクリサリデに会う",
-  "en": "",
+  "en": "Meet Crisalide in Ecumene",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "28F3",
   "jp": "ファレナにほうこくする",
-  "en": "",
+  "en": "Report to Falena",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "28F4",
   "jp": "クリサリデは　王様の仕事で\nいそがしいみたいとつたえた",
-  "en": "",
+  "en": "Told her that Crisalide seems to be busy with his work as king",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "28F5",
   "jp": "王様やってたよ",
-  "en": "",
+  "en": "He was being king",
   "box": "SELECT",
   "note": "step 5, choice when talking to ファレナ"
  },
  {
   "id": "28F6",
   "jp": "王様やってる？\n…王様ってなんのこと？{page}みんなのへやのそうじ？{page}はぁ…\nなんだかよくわからないけど\nあいかわらず　元気みたいね！{page}…よかった\nあの子が　ブジってわかっただけでも\nホッとしたわ{page}ありがとうね　{FA80}{page}とりあえず　その王様とやらが\n帰ってくるのを　おとなしく待ってるわ{page}そのかわり　帰ってきたら\nゲンコツくらわしてやるけどね！",
-  "en": "",
+  "en": "He's being king? ...What do you mean, king?{page}Cleaning everybody's rooms?{page}*Sigh*... I don't really follow, but he sounds as lively as ever!{page}...Thank goodness. Just knowing he's safe is such a relief.{page}Thank you, {FA80}.{page}I suppose I'll sit here quietly and wait for this king of yours to come home.{page}But when he does, he's getting a good knock on the head from me!",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 5"
@@ -206,14 +206,14 @@
  {
   "id": "28F7",
   "jp": "村にもどりたい？",
-  "en": "",
+  "en": "Want to go home?",
   "box": "SELECT",
   "note": "step 4, choice when talking to なきむしクリサリデ"
  },
  {
   "id": "28F8",
   "jp": "そっか　{FA80}が\nあの手紙をわたしてくれたんだ\n…ありがとう{page}うちはビンボーだし　ぼくがいないほうが\n姉ちゃんもラクできるかと思って\n手紙だしたんだけど　ぎゃくこうかだったね{page}姉ちゃん　すごい気が強かったでしょ？\nぼくなんて　毎日ゲンコツくらったから\n頭が　コブだらけだよ{page}よく思い出すんだ　姉ちゃんのこと…\n帰りたいなって　なんども思ったけど…{page}…だけど　もうしばらく\nここに　のこることにしたんだ{page}大発条が　動き出して\nアメイジアがしずむのは　とめられたけど\nもうちょっと　かんししておかないとね{page}…って　みんながいってたんだ{page}だから　ぼくもつきあうことにしたんだ\nなんたって王様だからね？{page}だから　姉ちゃんには\n「もうしばらく　王様やってるから」って\nつたえてくれないかな？{page}みんなとちがって　機械とか\nいじれないけど　ぼくみたいなヤツでも\nここで　なにかできると思うんだ{page}…えっ？\n王様ができることは　なにかって？{page}そうだね\n…まずは　みんなのへやのそうじかな？{page}ここんところ　いそがしかったから\nすっごい　きたないんだ！",
-  "en": "",
+  "en": "Oh, so you're the one who delivered my letter, {FA80}. ...Thank you.{page}We're poor, so I thought things might be easier for Sis without me. That's why I sent it, but I guess it backfired, huh?{page}Sis is really fierce, isn't she? She knocked me on the head every single day. I'm all covered in bumps!{page}I think about her a lot... I've wanted to go home so many times, but...{page}...but I've decided to stay here a little while longer.{page}The Great Clockwork started up, so Amazia isn't going to sink anymore, but it needs to be watched for a bit longer.{page}...That's what everybody was saying, anyway.{page}So I decided to stick around, too. I AM the king, after all, right?{page}So could you tell Sis, \"I'm going to be king for a little while longer\"?{page}I can't work on machines and stuff like everybody else, but I think there's something even somebody like me can do here.{page}...Huh? What is it a king can do?{page}Let's see... First, I guess I'll clean everybody's rooms!{page}They've been so busy lately, it's a HUGE mess in there!",
   "speaker": "なきむしクリサリデ",
   "box": "TALK",
   "note": "step 4"
@@ -221,14 +221,14 @@
  {
   "id": "28F9",
   "jp": "クリサリデのでんごん",
-  "en": "",
+  "en": "Crisalide's message",
   "box": "SELECT",
   "note": "step 3, choice when talking to ファレナ"
  },
  {
   "id": "28FA",
   "jp": "「今までありがと」 ……！？{page}な…　なにいってるの…？{page}そんな　もう帰ってこない\nみたいな　いい方しないでよ！{page}それに　この「サファイア」\n…これ　クリサリデの\nたったひとつの宝物だったのに…{page}……{page}ねえ　{FA80}\nさいごの　たのみを　聞いてくれる？{page}エクメーネで　クリサリデに\nちょくせつ会って　聞いてほしいの\nモスマンの村に　もどりたいかって{page}答えを聞いたら　わたしは\nそれでなっとくするから{page}ね？　おねがい！",
-  "en": "",
+  "en": "\"Thanks for everything\"...!?{page}Wh-What is he saying...?{page}Don't say it like that! Like you're never coming home again!{page}And this Sapphire... This was Crisalide's one and only treasure...{page}...{page}Listen, {FA80}. Will you do one last thing for me?{page}I want you to meet Crisalide in Ecumene, face to face, and ask him if he wants to come back to Mothman Village.{page}Once I hear his answer, I'll accept it, whatever it is.{page}So, please? I'm begging you!",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 3"
@@ -236,14 +236,14 @@
  {
   "id": "28FB",
   "jp": "王様って？",
-  "en": "",
+  "en": "What do you mean, king?",
   "box": "SELECT",
   "note": "step 5, choice when talking to なきむしクリサリデ"
  },
  {
   "id": "28FC",
   "jp": "よくわからないんだけど\n昔　アメイジアには王室があって\nその生きのこりが　ぼくなんだってさ{page}…きてる服は　あいかわらず\nボロっちいけどね♪",
-  "en": "",
+  "en": "I don't really get it, but they say Amazia had a royal family a long time ago, and I'm the last one left.{page}...My clothes are still all raggedy, though!♪",
   "speaker": "なきむしクリサリデ",
   "box": "TALK",
   "note": "step 5"
@@ -251,14 +251,14 @@
  {
   "id": "2974",
   "jp": "クリサリデに聞く…？",
-  "en": "",
+  "en": "Ask Crisalide...?",
   "box": "SELECT",
   "note": "step 4, choice when talking to ファレナ"
  },
  {
   "id": "2975",
   "jp": "そう　手紙とか　でんごんじゃなく\nちょくせつ会って　聞いてほしいの{page}モスマンの村に　もどりたいかって{page}もし　もどりたいなら　わたし\nなにをしても　あの子を　とりもどすわ\nでも　エクメーネの方がいいなら…{page}本気で　そう　いってるんなら…\nそのときは　あの子につたえてほしいの{page}ステノンのことは　もう\nみんな　わすれていいって",
-  "en": "",
+  "en": "Yes. No letters, no messages. I want you to meet him face to face and ask him.{page}Ask him if he wants to come back to Mothman Village.{page}If he does, I'll get him back, no matter what it takes. But if he'd rather be in Ecumene...{page}If he really, truly means that...{page}...then there's something I want you to tell him.{page}Tell him he can forget all about Stenon now.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 4"
@@ -266,14 +266,14 @@
  {
   "id": "2A1C",
   "jp": "でんごん？",
-  "en": "",
+  "en": "A message?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "2A1D",
   "jp": "「今までありがと」{page}……それだけだ　意味は　しらん\nサッサと「犬の家」の者に　つたえろ{page}行け　虫ケラ！",
-  "en": "",
+  "en": "\"Thanks for everything.\"{page}...That's all. What it means, I don't know. Now hurry up and tell the one from the House of the Dog.{page}Move, bug!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 3"

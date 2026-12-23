@@ -2,63 +2,63 @@
  {
   "id": "1619",
   "jp": "ミルクを探せ！",
-  "en": "",
+  "en": "Find Some Milk!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "16E6",
   "jp": "クエストが追加されました！\n「ミルクを探せ！」",
-  "en": "",
+  "en": "New quest added!\n\"Find Some Milk!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16E7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16E8",
   "jp": "かわいそうなドラゴノボアの子に\nドラゴノミルクを５コ　取ってきて！\n…かわいそうな子にしちゃったのは\nわたしなんだけど…\nそこは気にしないで　よろしくね？",
-  "en": "",
+  "en": "Go and get 5 bottles of Dragono Milk for a poor little baby Dragonoboar! ...I mean, I'm the one who made it a poor little thing, but don't let that bother you. Thanks a bunch!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16E9",
   "jp": "動物大すき♪　ルチルより",
-  "en": "",
+  "en": "From Rutile, who loves animals!♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16EA",
   "jp": "クエストクリア！\n「ミルクを探せ！」\nほうしゅう：３４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Find Some Milk!\"\nReward: 340 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1BF2",
   "jp": "「ドラゴノミルク」を５コ\nルチルにわたす",
-  "en": "",
+  "en": "Give Rutile 5 bottles of Dragono Milk",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1BF3",
   "jp": "はらぺこモンスター",
-  "en": "",
+  "en": "A hungry monster",
   "box": "SELECT",
   "note": "step 0, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1BF4",
   "jp": "ねえ　{FA80}\nドラゴノボアの親から　ミルクを\n取ってきてもらえないかな？{page}あの　シマシマのコ\n歯は生えてきてるんだけど\nまだ　かたいエサはムリなの{page}リネアに　たのんで\n植物素材のミルクを\n作ってもらったりしたんだけど…{page}…さすがに　ちょっとムリがあるのよ\nけっこうオナカこわしてるし\nなんか元気もないのよね{page}そのくせ　ミルクびんで５本は飲むし\nオナカがへると　スゴくあばれるの\nこまったもんだわ{page}ドラゴノボアのミルクを５本分…\nできれば　早めにおねがいね？",
-  "en": "",
+  "en": "Hey, {FA80}, could you go and get some milk from a grown-up Dragonoboar for me?{page}That stripy little one has teeth coming in, but it can't manage hard food yet.{page}I've tried things like asking Linnea to make me some milk out of plants, but...{page}...that really is pushing it a bit. It gets an upset tummy a lot, and it's kind of listless, too.{page}And even so, it drinks 5 whole bottles of milk, and when it's hungry, it goes on a wild rampage! What a handful!{page}So, 5 bottles' worth of Dragonoboar milk... As soon as you can, okay?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "1BF5",
   "jp": "ルチルに「ドラゴノミルク」を\nとどけた",
-  "en": "",
+  "en": "Delivered the Dragono Milk to Rutile",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1BF6",
   "jp": "ミルクを手に入れた！",
-  "en": "",
+  "en": "Got the milk!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1BF7",
   "jp": "ありがとー！\nきっとあのコも　元気になって\nスクスク大きく…{page}なる…　のかな？\nそれも　こまるわね\nあは　あははは…",
-  "en": "",
+  "en": "Thank yooou! Now I'm sure the little one will perk right up and grow nice and...{page}...big... I guess? Hmm, that's a problem too, isn't it? Aha, ahahaha...",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1BF8",
   "jp": "ドラゴノミルク…？",
-  "en": "",
+  "en": "Dragono Milk...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 動物ずきのルチル"
  },
  {
   "id": "1BF9",
   "jp": "わたしも　他のミルクを\n探してはみたんだけど　このへん\nネズミくらいしかいないのよ…{page}あのネズミって　ニクは\nすばらしく　おいしいんだけど\nミルクは　ひどい味なのよね{page}……ネズミ色だし{page}あのコも　飲みたがらないのは\nわかるような気がするわ{page}ゼイタクいって　わるいんだけど\nやっぱり　ドラゴノボアの\nミルクがほしいの{page}あのオナカすかせっぷりを見ると\nミルクびんで　５本分くらいは\nほしいところだわ{page}おねがいね？",
-  "en": "",
+  "en": "I did try looking for some other kind of milk, but there's hardly anything around here except rats...{page}Now, those rats have wonderfully tasty meat, but their milk tastes awful.{page}...And it's rat-gray.{page}I can kind of see why the little one doesn't want to drink it, either.{page}I know it's a lot to ask, but I really do want milk from a Dragonoboar.{page}Going by how starved that little one is, I could do with about 5 bottles' worth.{page}You'll do it, won't you?",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"

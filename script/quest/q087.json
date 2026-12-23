@@ -2,77 +2,77 @@
  {
   "id": "1926",
   "jp": "クエストが追加されました！\n「かみつくファレナ」",
-  "en": "",
+  "en": "New quest added!\n\"Falena Bites\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1927",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1928",
   "jp": "あなたに　たのみたいことは　まったく\nちっとも　なんにも　ミジンもないわ\nだから　今すぐこの島から消えてほしいの\nどこにも　だれにも　なんにもふれずに\nなにも見ず　聞かず　しゃべらずにね？",
-  "en": "",
+  "en": "There is nothing I want from you. Not one thing. Not a speck. So I want you gone from this island right now. Don't touch anything or anyone on the way. Don't look, don't listen, don't talk. All right?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1929",
   "jp": "モスマンのファレナより",
-  "en": "",
+  "en": "From Falena of the Mothmen",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "192A",
   "jp": "クエストクリア！\n「かみつくファレナ」\nほうしゅう：２７００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Falena Bites\"\nReward: 2700 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A8E",
   "jp": "かみつくファレナ",
-  "en": "",
+  "en": "Falena Bites",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F0E",
   "jp": "なにが起きたのか調べる",
-  "en": "",
+  "en": "Find out what happened",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F0F",
   "jp": "ファレナと話す",
-  "en": "",
+  "en": "Talk to Falena",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F10",
   "jp": "モスマン少女と\nかかわりあいになった",
-  "en": "",
+  "en": "Got mixed up with a Mothman girl",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F11",
   "jp": "…だいじょうぶ？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ファレナ"
  },
  {
   "id": "1F12",
   "jp": "……あなた　よそ者ね？\nもしかして　なにか見た？{page}ふ～ん…　見てないのね\nじゃあ　いいわ{page}わたしは　なにも見ていないし\n聞いていない　だから　なにもしらない{page}……もちろん　あなたもね？{page}もし　よけいなことをしたら…　あなたが\nだれだろうと　タダじゃおかないわ",
-  "en": "",
+  "en": "...You're an outsider, aren't you? Did you happen to see anything?{page}Hmmm... You didn't. Well, that's all right, then.{page}I didn't see anything, and I didn't hear anything. So I don't know anything.{page}...And neither do you, of course. Do you?{page}If you go and do anything uncalled for... I don't care who you are. You'll pay for it.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F15",
   "jp": "…なにごと？",
-  "en": "",
+  "en": "...What's going on?",
   "box": "SELECT",
   "note": "step 1, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1F16",
   "jp": "ちょっと前に　ファレナの弟が\nさらわれたみたいなのよね{page}そしてファレナは　さらった男のひとりを\nたまたま見つけて　鉄骨でブンなぐったの{page}…ゴインて　すごい音がしたわね　アレ\nあの男　生きてるのがふしぎなくらい{page}よそ者がかかわっても　いいことないけど\nそれでもクビをつっこみたい？{page}じゃあ　ファレナにいってあげてよ\n「キミたちを助けたい」ってね",
-  "en": "",
+  "en": "It looks like Falena's little brother got kidnapped a while ago.{page}Then Falena just happened to spot one of the men who took him, and walloped him with a steel beam.{page}...It went CLONNNG. What a noise that was! It's a wonder the man's still alive.{page}No good ever comes of an outsider getting involved. You still want to stick your nose in?{page}Then go and say it to Falena. \"I want to help you two.\"",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F17",
   "jp": "…なにごと？",
-  "en": "",
+  "en": "...What's going on?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F18",
   "jp": "ああ…　くそッ！　なんだ　いったい！？{page}おい　おまえ！　おれを\nなぐりつけたヤツを見なかったか！？{page}…たしか　なにか\nさけびながら　ガーンと…",
-  "en": "",
+  "en": "Aargh... Damn it! What the hell was that!?{page}Hey! You! Did you see who clobbered me!?{page}...I remember somebody yelling something, and then, BAM...",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1F19",
   "jp": "…なにごと？",
-  "en": "",
+  "en": "...What's going on?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ファレナ"
  },
  {
   "id": "1F1A",
   "jp": "しらないって　いったでしょ？{page}よそ者は　おとなしくどっかに\n行った方がいいんじゃないかしら？{page}……ケガしないうちにね",
-  "en": "",
+  "en": "I told you I don't know anything, didn't I?{page}Maybe an outsider should be good and quiet and run along somewhere else?{page}...Before you get hurt.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1F1B",
   "jp": "助けたい",
-  "en": "",
+  "en": "I want to help.",
   "box": "SELECT",
   "note": "step 2, choice when talking to ファレナ"
  },
  {
   "id": "1F1C",
   "jp": "助けたいって…　よそ者がモスマンを？{page}言葉も服も顔も持ち物もヘンだけど\nあなたは　きっとアタマもヘンなのね{page}……ごめんなさい{page}あなたを　しんじられるかどうか\nしんじていいのか　まだわからないの{page}もう少し　待ってもらえるかしら？",
-  "en": "",
+  "en": "You want to help...? An outsider, help a Mothman?{page}The way you talk is weird. Your clothes, your face and your things are weird. So I guess your head is weird, too.{page}...I'm sorry.{page}I don't know yet if I can trust you. Or if I should.{page}Could you give me a little more time?",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "1F1D",
   "jp": "……えぇ～？",
-  "en": "",
+  "en": "...Whaaat?",
   "box": "SELECT",
   "note": "step 2, choice when talking to いかりのファルファラ"
  },
  {
   "id": "1F1E",
   "jp": "だいじょうぶ　アンタなら\nファレナのことを助けてあげられる\nきっと　うまくいくわ{page}……まあ　コンキョは\nまったくないんだけどね",
-  "en": "",
+  "en": "You'll be fine! If anyone can help Falena, it's you. I'm sure it'll all work out!{page}...Well, I've got absolutely nothing to base that on.",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "2941",
   "jp": "…なにしてんの？",
-  "en": "",
+  "en": "...What're you doing?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "2942",
   "jp": "ああ　なにしてんだろうね　まったく{page}あたしらモスマンは　アメイジアでも\n生き方をあやまったヤツらばかりだけどね{page}なかでも　たった今\n足をふみ外しちまったばかりなのが\nあのファレナってワケだ{page}面白半分に近づいたら\nあんたもイタい目にあうよ？",
-  "en": "",
+  "en": "Dearie me, what IS that girl doing?{page}We Mothmen are nothing but folk who took a wrong turn in life, even by Amazia's standards. But...{page}...the one who's only just now lost her footing is that Falena, you see.{page}Go near her just for the fun of it, sweetie, and you'll end up getting hurt, too.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 0"

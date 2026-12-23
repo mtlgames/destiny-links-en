@@ -2,77 +2,77 @@
  {
   "id": "178E",
   "jp": "クエストが追加されました！\n「大船に乗った気で！」",
-  "en": "",
+  "en": "New quest added!\n\"Smooth Sailing Ahead!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "178F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1790",
   "jp": "「カザンボク」をとってきてくれんか？\nいままでの　おれいをかねて\nひとつ１００レンドで　かいとるぞ\nそして　{FA80}には\nグレード２のフネを　てにいれてほしいのだ",
-  "en": "",
+  "en": "Will you bring me Volcano Wood? As thanks for all you have done, I will buy it for 100 rend apiece. And then, {FA80}, I want you to get yourself a Grade 2 ship.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1791",
   "jp": "モームのエルウェルモンだ",
-  "en": "",
+  "en": "It is I, Elwelmon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1792",
   "jp": "クエストクリア！\n「大船に乗った気で！」\nほうしゅう：８６０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Smooth Sailing Ahead!\"\nReward: 860 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A5B",
   "jp": "大船に乗った気で！",
-  "en": "",
+  "en": "Smooth Sailing Ahead!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B1B",
   "jp": "エルウェルモンに「カザンボク」を\n売ってグレード２の船を手に入れる",
-  "en": "",
+  "en": "Sell Volcano Wood to Elwelmon and get a Grade 2 ship",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B1C",
   "jp": "島のみんなに\n船をかいぞうしたとほうこくする",
-  "en": "",
+  "en": "Tell everyone on the island that you remodeled your ship",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B1D",
   "jp": "みんなにしらせてきたことを\nエルウェルモンにつたえる",
-  "en": "",
+  "en": "Let Elwelmon know that you've told everyone",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1B1E",
   "jp": "…なんでみんなに？",
-  "en": "",
+  "en": "...Why tell everyone?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B1F",
   "jp": "あいつらも　{FA80}のことは\nきにしてたみたいだからな{page}ハツジョーにいる\nペルモンやアルンたちにも\nこえを　かけてやってくれよな",
-  "en": "",
+  "en": "It seems the others have been thinking about you too, {FA80}.{page}Go and say a word to Permon and Alun and the others by the Klokwurk as well, will you?",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 2"
@@ -80,14 +80,14 @@
  {
   "id": "1B20",
   "jp": "船を手に入れろ",
-  "en": "",
+  "en": "Get a ship",
   "box": "SELECT",
   "note": "step 0, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B21",
   "jp": "とうとつだが…　{FA80}\nグレード２のフネを　てにいれてくれんかな{page}もし　カネがひつようなら　ゼヒとも\nこのムラのを　もっていってくれ{page}コウエキで　もらったカネがあるんだが\nどうせモームはつかわんしな{page}ただし　タダで　わたすワケではないぞ{page}「カザンボク」を　もってきてくれたら\nひとつにつき　１００レンドわたそう{page}おれたちモームには　それがタカいのか\nヤスいのかも　よくわからんのだが…{page}…これで　グレード２のフネは\nてにいれられそうかな？",
-  "en": "",
+  "en": "This is sudden, but... {FA80}, will you get yourself a Grade 2 ship?{page}If you need money, then by all means take this village's.{page}We have money that we got from trading. We Momes never use it anyway.{page}But understand this: I am not handing it over for nothing!{page}Bring me Volcano Wood, and I will give you 100 rend for each piece.{page}Is that a lot? Is it a little? We Momes don't really know...{page}...Do you think you can get a Grade 2 ship with this?",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 0"
@@ -95,14 +95,14 @@
  {
   "id": "1B28",
   "jp": "カザンボクあったよ！",
-  "en": "",
+  "en": "Found Volcano Wood!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B29",
   "jp": "おお　ごくろうさん{page}では「カザンボク」ひとつで\n１００レンド…　たしかに",
-  "en": "",
+  "en": "Ah, good work.{page}Now then, for one piece of Volcano Wood, 100 rend... There. Count it.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1B2A",
   "jp": "船をかいぞうしたよ！",
-  "en": "",
+  "en": "I remodeled my ship!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B2B",
   "jp": "{FA80}　フネ　かいぞうしたの？\nそれは　おめでたいけど　でも…{page}どこか　いっちゃうの？{page}……また　くるの？{page}くるの！　…ね？",
-  "en": "",
+  "en": "{FA80}, did you remodel your ship? That's happy news, it is, but...{page}You're going away somewhere, you are?{page}...You'll come again, you will?{page}You'll come again, you will! ...Right?",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1B2C",
   "jp": "船をかいぞうしたよ！",
-  "en": "",
+  "en": "I remodeled my ship!",
   "box": "SELECT",
   "note": "step 2, choice when talking to しっかりカレルモン"
  },
  {
   "id": "1B2D",
   "jp": "かいぞうしたの？　へえ…　いいフネ？\nそうなんだ　すご～い…{page}フネでタビするのって\nとっても　おもしろそうね～？{page}あこがれるな～♪{page}ゆれると　すぐキモチわるくなるから\nわたしには　ムリなんだけどね～",
-  "en": "",
+  "en": "You remodeled it? My... Is it a good ship? It is? How wonderful...{page}Traveling by ship sounds like so much fun, doesn't it?{page}Oh, I'd love to do that!♪{page}But as soon as it rocks, I feel sick, so it's not for me.",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "1B2E",
   "jp": "船をかいぞうしたよ！",
-  "en": "",
+  "en": "I remodeled my ship!",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "1B2F",
   "jp": "……あら？\nちょっとまって　{FA80}！{page}あなた　カザンボク　あつめてたけど\nもしかして　あれでフネつくったの？{page}あったかいフネに　なるとはおもうけど\nナミで　すぐバラバラになっちゃうわよ…？{page}…ああ　ちがうのね\nそれはそうよね{page}あたらしくて　おおきなフネ？\nよかったわね～♪",
-  "en": "",
+  "en": "...Hm? Wait a minute, {FA80}!{page}You were collecting Volcano Wood. Don't tell me you built a ship out of THAT?{page}It would be a nice warm ship, I'm sure, but the waves would knock it to pieces in no time...{page}...Oh, you didn't? Well, no, of course not.{page}It's a big new ship? Good for you!♪",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "1B30",
   "jp": "船をかいぞうしたよ！",
-  "en": "",
+  "en": "I remodeled my ship!",
   "box": "SELECT",
   "note": "step 2, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "1B31",
   "jp": "あら～　あたらしいフネですか～\nおめでとうございます～！{page}すばらしいですわね～？\nわたくしも　ゼヒ\nのせていただきたいのですが～{page}アツいのも　サムいのも\nユレるのも　ヌレるのも\nニガテなんですの～",
-  "en": "",
+  "en": "Oh myyy, a new ship, is it? Congratulaaations!{page}How splendid! I should so love to have a ride on it myself, but...{page}I'm sooo bad with hot, and cold, and rocking, and getting wet...",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 2"
@@ -170,14 +170,14 @@
  {
   "id": "1B32",
   "jp": "船をかいぞうしたよ！",
-  "en": "",
+  "en": "I remodeled my ship!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1B33",
   "jp": "ぶじに　フネを\nかいぞうできたみたいだね？{page}おめでとう{page}ずいぶん　いろいろと　おせわになったね\nみんな　かんしゃしてるよ{page}みんな　{FA80}は\nモームの　なかまだと　おもってるんだ{page}どこにいったとしても\nまた　あそびにきてよね？",
-  "en": "",
+  "en": "So you got your ship remodeled, safe and sound, I see?{page}Congratulations.{page}You've done an awful lot for us, you know. Everybody's grateful.{page}We all think of you as one of the Momes, {FA80}.{page}Wherever you end up going, you'll come back and visit, won't you?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -185,14 +185,14 @@
  {
   "id": "2153",
   "jp": "船をかいぞうしたよ！",
-  "en": "",
+  "en": "I remodeled my ship!",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "2154",
   "jp": "……ほう？\nあたらしいフネに　かいぞうしたか{page}おおきくて　いいフネか？{page}うん　それはよかった{page}みんなに　フネをかいぞうしたと\nしらせてもらえるかな？{page}あいつらも　けっこう\nきにしてたみたいだからな{page}そのあとにでも　いっぺん\nおれのトコに　よってくれ",
-  "en": "",
+  "en": "...Oho? So you've had your ship remodeled.{page}Is it a good ship? A big one?{page}Mm. That's good to hear.{page}Now, could you go and tell everyone that your ship's been remodeled?{page}It seems they've been wondering about it quite a bit, too.{page}Once that's done, come back and see me.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -200,14 +200,14 @@
  {
   "id": "2155",
   "jp": "なんでいきなり？",
-  "en": "",
+  "en": "Why so sudden?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "2156",
   "jp": "ネツをもっていて　ヌクヌクなので\nサムいキセツに　カザンボクは\nいくらあっても　いいモノなのだが…{page}おカネを　もっていってほしいのは\nそれでフネを　かいぞうしてほしいからだ{page}チェルモンが　せわになった\nペルモンもアルンも　おれも\nそして　ほかのみんなもな{page}だから　モームから\nおれいをしたいと　おもったのだ\nそして　できれば…{page}{FA80}に　もっと\nあたらしい　おおきなフネにのって\nアメイジアを　タビしてほしいのだ",
-  "en": "",
+  "en": "Volcano Wood holds its heat and keeps you snug. In the cold season, there's no such thing as too much of it. However...{page}The real reason I wanted you to take the money was so you'd spend it on remodeling your ship.{page}You were good to Chermon. To Permon and Alun, and to me. And to everyone else, too.{page}So I decided that we Momes ought to thank you. And, if possible...{page}I wanted you, {FA80}, to travel around Amazia in a newer, bigger ship.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -215,14 +215,14 @@
  {
   "id": "2931",
   "jp": "船をかいぞうしたよ！",
-  "en": "",
+  "en": "I remodeled my ship!",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
  {
   "id": "2932",
   "jp": "……そっか　いい船なの？{page}よかったね　{FA80}\n探検　うまくいくといいね{page}…あのね？{page}ありがとう　いろいろと",
-  "en": "",
+  "en": "...Oh, it's a good ship?{page}I'm glad, {FA80}. I hope your exploring goes well.{page}...Um, listen...{page}Thank you. For everything.",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 2"
@@ -230,21 +230,21 @@
  {
   "id": "2D7E",
   "jp": "船が大きくなった！",
-  "en": "",
+  "en": "The ship got bigger!",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2D7F",
   "jp": "みんなにしらせてきた",
-  "en": "",
+  "en": "I've told everyone",
   "box": "SELECT",
   "note": "step 3, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "2D80",
   "jp": "ああ　ごくろうさん\nさいごに　８６０レンドみつけたんで\nこれも　オマケにあげようじゃないか{page}これから　もっとミナミに\nいくことになるんだろう？\nたのしいタビになるといいな？{page}あのな　{FA80}\nこれだけは　おぼえていてくれよ{page}おれたちにとって　おまえは\nいつでも　いつまでも\nモームの　なかまだ",
-  "en": "",
+  "en": "Ah, good work. I turned up another 860 rend at the last minute, so I'll throw that in as well.{page}You'll be heading further south from here, won't you? I hope it's a happy journey.{page}Listen, {FA80}. Remember this, if you remember nothing else.{page}To us, you are one of the Momes. Always, and for good.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 3"

@@ -2,63 +2,63 @@
  {
   "id": "26C5",
   "jp": "おつかれさ～ん！\nだいかつやく　だったらしいね{page}その上　神様の命まで　すくうなんて\nホントに　たいしたもんだよ！",
-  "en": "",
+  "en": "Heeey, nice work! I hear you were quite the hero.{page}And you even saved a god's life. You're really something!",
   "speaker": "のほほんゼッカ",
   "box": "DEMO0383"
  },
  {
   "id": "26C6",
   "jp": "…あれ？　キョトンとしてるけど\nイポから聞いてなかった？{page}ほらほら　{FA80}に\n助けてもらった　「神様」だよ！",
-  "en": "",
+  "en": "...Huh? You look all puzzled. Didn't Ipo tell you?{page}Look, look! It's the \"god\" you saved, {FA80}!",
   "speaker": "おとぼけフルル",
   "box": "DEMO0383"
  },
  {
   "id": "26C7",
   "jp": "神様…　ではないんですけれども…\nぼくは　プランタの　ポーチカです{page}{FA80}さん　助けていただき\n本当に　ありがとうございます{page}ここの氷の中に　とじこめられたまま\nずっと　この日を待っていました{page}あのカイブツがいたせいで　ずっと\nコオリついたままだったんですが…{page}ついさっき　氷が大きくクダけたので\nなんとか出てくることができました",
-  "en": "",
+  "en": "I'm... not actually a god, though... I'm Pochka, a Planta.{page}{FA80}-san, thank you so very much for saving me.{page}I was shut inside the ice here, and all this time I've been waiting for this day.{page}Because of that monster, I stayed frozen the whole time, but...{page}The ice broke up in a big way just now, so I finally managed to get out.",
   "speaker": "ふるえるポーチカ",
   "box": "DEMO0383"
  },
  {
   "id": "26C8",
   "jp": "……ビックリした？{page}かれは　プランタっていう\nしゃべる植物だよ{page}ステラーは　プランタのことを\n神様って　よんでいるらしいけどね{page}ぼくも　聞いたことはあったけど\nじっさいに会うのは　はじめてだ",
-  "en": "",
+  "en": "...Surprised?{page}He's what they call a Planta. A talking plant.{page}I hear the Steller call the Planta gods, though.{page}I'd heard of them too, but this is the first time I've actually met one.",
   "speaker": "のほほんゼッカ",
   "box": "DEMO0383"
  },
  {
   "id": "26C9",
   "jp": "ああ　それと…{page}神様ね　いそいで　おねがい\nしたいことが　あるらしいの{page}……きいてくれる？",
-  "en": "",
+  "en": "Oh, and also...{page}The god has something he needs to ask you, in a hurry, he says.{page}...Will you listen?",
   "speaker": "おとぼけフルル",
   "box": "DEMO0383"
  },
  {
   "id": "26CA",
   "jp": "ぼくらプランタは　はなれていても\nあるていどの会話ができるのですが…{page}あの氷に　とざされてからは\nまったく聞こえなくなっていました{page}氷から出たぼくが　なかまに\n声をかけたところ{page}南の方角から　ほんの小さな\n助けをよぶ声が　聞こえてきたんです{page}たぶん　なかまのプランタが\nこまっているんだと思います{page}どうか　おねがいです{page}南にある島まで\nつれて行ってもらえないでしょうか？",
-  "en": "",
+  "en": "We Planta can talk to each other to some extent, even when we're far apart, but...{page}Ever since that ice closed over me, I haven't been able to hear anyone at all.{page}When I got out of the ice and called to my friends...{page}I heard a voice from the south. A tiny, tiny voice, calling for help.{page}I think one of my fellow Planta must be in trouble.{page}Please, I beg you.{page}Could you possibly take me to the island in the south?",
   "speaker": "ふるえるポーチカ",
   "box": "DEMO0383"
  },
  {
   "id": "26CB",
   "jp": "南…っていうと　それ\n「クセロン島」じゃないかな？{page}ものすご～くアツい砂漠の島らしいから\nたぶん　キミが行くのはムリだよ{page}そのままだと　カレちゃうと思うな",
-  "en": "",
+  "en": "South... Then wouldn't that be Xeron Island?{page}I hear it's a suuuper hot island, all desert, so I don't think you can go.{page}You'd just wither away, the way you are.",
   "speaker": "のほほんゼッカ",
   "box": "DEMO0383"
  },
  {
   "id": "26CC",
   "jp": "……えッ　そんな～！",
-  "en": "",
+  "en": "...Wh-what!? Oh, no!",
   "speaker": "ふるえるポーチカ",
   "box": "DEMO0383"
  },
  {
   "id": "26CD",
   "jp": "……ええと\nねえ　{FA80}{page}村にもどって　イポに\n相談してみてくれない？{page}イポって　モッサリしてるけど\nこういうときには　たよりになるから！{page}…ね？　おねがい！",
-  "en": "",
+  "en": "...Ummm, hey, {FA80}?{page}Could you go back to the village and talk to Ipo about it?{page}Ipo's kind of a big lump, but at times like this, you can count on him!{page}...Okay? Pretty please?",
   "speaker": "おとぼけフルル",
   "box": "DEMO0383"
  }

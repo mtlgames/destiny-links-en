@@ -38,103 +38,103 @@
  {
   "id": "2835",
   "jp": "傭兵アクション売り上げ",
-  "en": "",
+  "en": "Mercenary action sales",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2836",
   "jp": "レアモンスター情報をもらいました",
-  "en": "",
+  "en": "You received rare monster information.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2837",
   "jp": "船が新しくなりました！",
-  "en": "",
+  "en": "Got a new ship!",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2838",
   "jp": "船員が新しくなりました！",
-  "en": "",
+  "en": "Got a new crew member!",
   "box": "DEMOINCOMING"
  },
  {
   "id": "283B",
   "jp": "お金をあらかせぎしたようです",
-  "en": "",
+  "en": "Seems to have raked in a lot of money.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "283C",
   "jp": "クエストをたくさんクリアしたようです",
-  "en": "",
+  "en": "Seems to have cleared a lot of quests.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "283D",
   "jp": "モンスターをたくさんたおしたようです",
-  "en": "",
+  "en": "Seems to have beaten a lot of monsters.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "283E",
   "jp": "探検記録を多くたっせいしたようです",
-  "en": "",
+  "en": "Seems to have completed a lot of exploration records.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "283F",
   "jp": "素材をたくさん集めたようです",
-  "en": "",
+  "en": "Seems to have gathered a lot of materials.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2842",
   "jp": "たくさんプレイしているようです",
-  "en": "",
+  "en": "Seems to be playing a lot.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2AAD",
   "jp": "施設売り上げ",
-  "en": "",
+  "en": "Facility sales",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2D4D",
   "jp": "フレンドが登録されていません",
-  "en": "",
+  "en": "No friends are registered.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2D4E",
   "jp": "レポートの更新はありません",
-  "en": "",
+  "en": "There are no report updates.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2D4F",
   "jp": "すでに　同じフレンドが\n港に登録されていたため\n更新されませんでした",
-  "en": "",
+  "en": "The report was not updated because the same friend is already registered at your port.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2D50",
   "jp": "フレンドの港にあなたが登録されていません",
-  "en": "",
+  "en": "You are not registered at your friend's port.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2D51",
   "jp": "Ｗｉ－Ｆｉコネクションでは更新できません\nこのフレンドとフレンドコードを交換するか\nＤＳワイヤレスプレイで更新してください",
-  "en": "",
+  "en": "Cannot update over Wi-Fi Connection. Exchange friend codes with this friend, or update over DS Wireless Play.",
   "box": "DEMOINCOMING"
  },
  {
   "id": "2D5E",
   "jp": "Ｗｉ－Ｆｉコネクションでは更新できません\nフレンドのレポートが　ゲームサーバに\nアップロードされるまで　お待ちください",
-  "en": "",
+  "en": "Cannot update over Wi-Fi Connection. Please wait until your friend's report has been uploaded to the game server.",
   "box": "DEMOINCOMING"
  }
 ]

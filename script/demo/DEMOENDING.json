@@ -2,77 +2,77 @@
  {
   "id": "2713",
   "jp": "えッ！？\n今　なんて…？",
-  "en": "",
+  "en": "Huh!? What did you just say...?",
   "speaker": "なきむしクリサリデ",
   "box": "DEMOENDING"
  },
  {
   "id": "29DA",
   "jp": "「すべての者は助けられない」\nといったんだよ　…「王様」",
-  "en": "",
+  "en": "I said, \"We can't save everyone\"... \"Your Majesty\".",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29DB",
   "jp": "…で　でも　他の島の大発条も\nみんな動かせば助かるんでしょ？{page}ステノンじゃ　ずっと\nそう聞いてたけど…　ちがうの？",
-  "en": "",
+  "en": "...B-but if we get all the Great Clockworks on the other islands running, everyone will be saved, right?{page}That's what I always heard on Stenon... Isn't it true?",
   "speaker": "なきむしクリサリデ",
   "box": "DEMOENDING"
  },
  {
   "id": "29DC",
   "jp": "動かすことができれば\nそうかもしれませんね{page}しかし　いくつかの\n大発条からは　起動にひつような\n「ぞうふく石」が　ぬかれているんです{page}そして　今のアメイジアに\nぞうふく石を作り出せる者はいません",
-  "en": "",
+  "en": "If we could get them running, then perhaps so.{page}However, several of the Great Clockworks have had their \"Amplifier Stones\" removed, and they can't be started without them.{page}And in the Amazia of today, there is no one who can create an Amplifier Stone.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29DD",
   "jp": "ど…　どうにかならないの？\nアメイジアの　スゴいギジュツとか\nそういうのがあるんでしょ？",
-  "en": "",
+  "en": "C... can't you do something? Amazia's got amazing technology and stuff like that, doesn't it?",
   "speaker": "なきむしクリサリデ",
   "box": "DEMOENDING"
  },
  {
   "id": "29DE",
   "jp": "あったのかもしれんが\n昔の話だ　それに…{page}その「スゴいギジュツ」を持った\nヤツらでさえ　首都をふきとばし\n大陸をバラバラにした{page}じっさい　ここの大発条だって\nいつ　そうなるか　わからんのだ",
-  "en": "",
+  "en": "Maybe it did, but that's ancient history. Besides...{page}even the guys who had that \"amazing technology\" blew away the capital and smashed the continent to pieces.{page}Fact is, there's no telling when the Great Clockwork right here will go the same way.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29DF",
   "jp": "だって…　それじゃ　島がくずれて\nみんなが海にしずむのを\nここで　だまって見てるの？",
-  "en": "",
+  "en": "But... but then, are you just going to stay here and watch while the islands crumble and everyone sinks into the sea?",
   "speaker": "なきむしクリサリデ",
   "box": "DEMOENDING"
  },
  {
   "id": "29E0",
   "jp": "そうならないように研究をしていますし\nぞうふく石を探してもいます{page}もし島がくずれたときには\n助けられるだけの人間を　この\nエクメーネに入れるつもりです",
-  "en": "",
+  "en": "We are doing research so that it won't come to that, and we are searching for Amplifier Stones as well.{page}If the islands do crumble, we intend to take in as many people as we can save, here in Ecumene.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29E1",
   "jp": "だったら　今から…",
-  "en": "",
+  "en": "Then why not start now...?",
   "speaker": "なきむしクリサリデ",
   "box": "DEMOENDING"
  },
  {
   "id": "29E2",
   "jp": "人間がふえれば　島をささえる\n大発条も　出力を上げることになる{page}首都メガニアは　それでふきとんだ\n……と　いわれているな",
-  "en": "",
+  "en": "More people means the Great Clockwork that holds up the island has to raise its output.{page}That's what blew away the capital, Megania. ...Or so they say.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29E3",
   "jp": "うぉ～ッ！　とらわれの者ども\nいま助けるぞ～ッ！",
-  "en": "",
+  "en": "Uwoooh! Captives, one and all! I'm coming to save youuu!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
@@ -86,210 +86,210 @@
  {
   "id": "29E5",
   "jp": "王国開拓局アメイジア調査団\nフラダル　ただいまサンジョーじゃ！{page}さあ　すぐにここを出るぞ\nついてくるがいい！",
-  "en": "",
+  "en": "Fladal, of the Royal Pioneer Bureau's Amazia Survey Team, has ARRIVED!{page}Come, we're leaving this place at once! Follow me!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29E6",
   "jp": "……だれだ　おまえら？\nいきなり　なにをいってる…？",
-  "en": "",
+  "en": "...Who the heck are you? Barging in here... What are you babbling about?",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29E7",
   "jp": "モスマン…　いや　ちがいますね\nこの武器は　アメイジアのものではない",
-  "en": "",
+  "en": "Mothmen...? No, they're not. These weapons weren't made in Amazia.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29E8",
   "jp": "では　東のハテにある\nなんだかいう国のヤツらか？\nどうやって　こんなところまで…{page}だいたい　アメイジオロスはどうしたんだ？{page}われわれでも　あれのせいで\n自由に出入りはできんというのに…",
-  "en": "",
+  "en": "Then are they from that country, whatever it's called, at the far eastern edge of the world? How'd they get all the way in here...?{page}And hang on, what happened to Amazioros?{page}Even we can't come and go as we like because of that thing...",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29E9",
   "jp": "ああ　あのデカブツか？{page}道をふさいどったのでな\nハリたおしてやったわい{page}…このスゴうで傭兵がな！",
-  "en": "",
+  "en": "Ah, you mean that great lump?{page}It was blocking the way, so it got a jolly good walloping!{page}...From this ace mercenary here!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29EA",
   "jp": "……しんじられん{page}あれを　たおせるようなヤツなんて\nそれこそ　バケモノじゃないか！",
-  "en": "",
+  "en": "...Unbelievable.{page}Anyone who can beat THAT has got to be a monster themselves!",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29EB",
   "jp": "ずいぶんな　いわれようだが…\nそんなことは　どうでもいいわい{page}わしはフラダル\nこっちは　{FA80}じゃ{page}ステノンの者たちから　キミらを\n助けるように　いわれてきた{page}さあ　にげるぞ！",
-  "en": "",
+  "en": "Well, that's a fine way to talk about a person... But never mind that!{page}I am Fladal, and this is {FA80}.{page}The people of Stenon asked us to rescue you all.{page}Now, let's make our escape!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29EC",
   "jp": "にげるって…　どこへ？",
-  "en": "",
+  "en": "Escape...? Where to?",
   "speaker": "なきむしクリサリデ",
   "box": "DEMOENDING"
  },
  {
   "id": "29ED",
   "jp": "どこ？　なにをいうておる\n自分らの　いるべき場所へじゃ{page}家族やら　なかまやらが\n待っておるんではないのか？",
-  "en": "",
+  "en": "Where? What are you talking about? To the place where you belong, of course!{page}Haven't you got families and friends waiting for you, eh?",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29EE",
   "jp": "……まあ　そうだろうな",
-  "en": "",
+  "en": "...Yeah, I guess they do.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29EF",
   "jp": "行けよ　クリサリデ\n王様ごっこは終わりだ{page}おまえを　さらったヤツらのことは\nこちらで　なんとかしておく",
-  "en": "",
+  "en": "Go on, Crisalide. Playtime's over, Your Majesty.{page}Leave the guys who kidnapped you to us.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29F0",
   "jp": "でも…　みんなはどうするの？",
-  "en": "",
+  "en": "But... what about all of you?",
   "speaker": "なきむしクリサリデ",
   "box": "DEMOENDING"
  },
  {
   "id": "29F1",
   "jp": "そうじゃ　いっしょに来んのか？\nもう　キミらも　とらわれの身では\nないのだぞ？",
-  "en": "",
+  "en": "Quite so! Aren't you coming with us, eh? You're not captives anymore, you know!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29F2",
   "jp": "おれは　島には帰れん\nここにのこるよ",
-  "en": "",
+  "en": "I can't go back to the island. I'm staying here.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29F3",
   "jp": "おまえも帰れ　ペルペトゥム\n村で弟が待ってるんだろ？",
-  "en": "",
+  "en": "You go home too, Perpetuum. You've got a little brother waiting in your village, right?",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29F4",
   "jp": "……イヤです",
-  "en": "",
+  "en": "...I refuse.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29F5",
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29F6",
   "jp": "イヤだといったんです　ストボー研究員{page}われわれは　新しいアメイジアを\n作り出すという理想のために集まった\n「エクメーネ人」です{page}わたしの　いるべき場所はここです\n家族もなかまも　ここにいる{page}あなたは　ちがうのですか？",
-  "en": "",
+  "en": "I said I refuse, Researcher Stobo.{page}We are \"Ecumeneans\", who came together for the ideal of creating a new Amazia.{page}The place where I belong is here. My family and my friends are here, too.{page}Is it not the same for you?",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29F7",
   "jp": "……バカじゃねえのか　おまえ\nなにも　こんなときに　そんな…",
-  "en": "",
+  "en": "...Are you stupid or something? Of all the times to come out with a thing like that...",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29F8",
   "jp": "ああ…　スマンな　キミたち\nわしには　いうてる意味が\nよく　わからんのだが…",
-  "en": "",
+  "en": "Er... I beg your pardon, my friends, but I'm afraid I can't quite follow what you're saying...",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29F9",
   "jp": "われわれは　とらわれていた\nワケではありません{page}すくなくとも　ここにのこったのは\n自分の意思なんですよ",
-  "en": "",
+  "en": "We were not being held captive here.{page}At the very least, we stayed here of our own free will.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29FA",
   "jp": "……そう　なのか？{page}エクメーネ人に　とらわれて\nヒドい目にあわされておるのでは…？",
-  "en": "",
+  "en": "...Is that so?{page}But weren't the Ecumeneans holding you captive and treating you abominably...?",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29FB",
   "jp": "…外のヤツらは　どうも\nカンちがいしているようだな{page}エクメーネ人というのは　さっき\nペルペトゥムがいったように\n「理想の下に集まった者」のことだ{page}その中には　モスマンも　プランタも\nファフネ人もいるし　モーム人や\nステラー族までいる{page}かれらが　なにもかも　すてて\nここで　がんばっているのは\n新しいアメイジアを　作るためだ{page}たしかに　なかには　クリサリデを\nさらってきたヤツらのような　クズもいる{page}他の島まで行って　メイワクをかけたり\nふんぞりかえって　いばりちらす\nどうしようもないのもな{page}しかし　「エクメーネ人にとらわれている」\nというようなヤツはいない{page}いるとしたら　せいぜい　ここの\n「エクメーネのなきむし王」くらいだな",
-  "en": "",
+  "en": "...Sounds like the folks outside have got the wrong idea.{page}Like Perpetuum just said, an \"Ecumenean\" is \"someone who came here for the sake of an ideal\".{page}There are Mothmen, Planta and Fafne among us, and even Momes and Steller.{page}They threw away everything they had and they're working hard here, all to build a new Amazia.{page}Sure, there's scum among us too, like the ones who kidnapped Crisalide.{page}And there are some hopeless cases who go and make trouble on other islands, or strut around throwing their weight about.{page}But there's nobody here who's \"a captive of the Ecumeneans\".{page}If there is one, it's got to be our \"Crybaby King of Ecumene\" here.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29FC",
   "jp": "外の者たちは　みんな\nキミらを　しんぱいしておったが…{page}…では　本当に助けはいらんのか？",
-  "en": "",
+  "en": "Everyone outside was terribly worried about you all...{page}...Then you truly don't need any help?",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "29FD",
   "jp": "それは…",
-  "en": "",
+  "en": "Well...",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29FE",
   "jp": "「あいかわらずね　ストボー？」",
-  "en": "",
+  "en": "\"You haven't changed a bit, have you, Stobo?\"",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
  {
   "id": "29FF",
   "jp": "……！？{page}ビッチェニー？",
-  "en": "",
+  "en": "...!?{page}Vicheny?",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2A00",
   "jp": "「こまってる　助けてくれって\n素直に　いえばいいじゃないの」{page}「のこりの大発条を動かすのに\nぞうふく石が　ひつようなんでしょ？」{page}「石はアィディオンにある\nプランタの村から　持ってきてほしい\nなんで　そう　いわないのかしら」",
-  "en": "",
+  "en": "\"Why don't you just come out and say it? 'I'm in trouble. Help me.'\"{page}\"You need Amplifier Stones to start the rest of the Great Clockworks, don't you?\"{page}\"'There are stones in the Planta Village on Aidion. Bring them to me.' Now, why can't you say that, I wonder?\"",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
  {
   "id": "2A01",
   "jp": "……そ　それは　なんの話だ？\nおれには　どういうことか…",
-  "en": "",
+  "en": "...Wh-what are you talking about? I've got no idea what you...",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2A02",
   "jp": "「もしかして…　こわいの？」",
-  "en": "",
+  "en": "\"Don't tell me... you're scared?\"",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
@@ -303,21 +303,21 @@
  {
   "id": "2A04",
   "jp": "ねえ　ストボー？{page}アィディオンで　花畑になっていた\n土の下から　ふしぎなモノが出てきたの{page}よごれを落として調べたところ　それは\n「あなたが　そこで守っているのと同じ」\n……ぞうふく石だったわ{page}花畑は　もともと　古代プランタの\nお墓があった場所で　石は\nその地中深くから掘り出されたの{page}さいしょは　なんで　そんなところに\nぞうふく石が　うまっていたのか\nだれにも　わからなかった{page}それが　なにで　できているかを\nつきとめるまではね{page}……あなたは　わかってたのよね？{page}死後　何千年か　何万年かかけて\nゆっくり石化したプランタ{page}それが　「ぞうふく石」の正体だった{page}プランタの身としては　手ばなしで\nよろこべない話ではあるんだけど…{page}そこは　アメイジアの住人が\nすくえるなら　ごせんぞさまにも\nガマンしてもらうしかないじゃない？{page}メガニア遺跡の４号大発条\nヘーシュコンの森にある５号大発条{page}そして　ここアィディオンの\n７号大発条には　もう石を入れたわ{page}モニモン島とプシュクロン島　そして\nステノン島には　昔の石が　まだのこってる{page}……すべて　いつでも動かせるわよ",
-  "en": "",
+  "en": "Say, Stobo?{page}On Aidion, something strange came out of the ground beneath what used to be a flower field.{page}When we cleaned off the dirt and examined it, it was \"the very same thing you're guarding there\".{page}...It was an Amplifier Stone.{page}That flower field was once a burial ground of the ancient Planta, and the stones were dug up from deep, deep below it.{page}At first, nobody could understand why Amplifier Stones would be buried in a place like that.{page}Not until we found out what they were made of.{page}...You knew, didn't you?{page}Planta who died, and slowly turned to stone over thousands, or tens of thousands, of years...{page}That's what the \"Amplifier Stones\" really were.{page}As a Planta, I can't say it's a story I'm entirely happy about...{page}But if it can save the people of Amazia, our ancestors will simply have to put up with it, won't they?{page}The No. 4 Great Clockwork in the Megania ruins. The No. 5 Great Clockwork in Hesychon Forest.{page}And the No. 7 Great Clockwork, here on Aidion. We've already put stones in all of them.{page}Monimon Island, Psychron Island and Stenon Island still have their stones from the old days.{page}...You can start them all, any time you like.",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
  {
   "id": "2A05",
   "jp": "……しっていたのか",
-  "en": "",
+  "en": "...So you knew.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2A06",
   "jp": "「掘り出されたのは　あなたとわたしが\n研究していた　インブリディアの畑よ」{page}「島にいたころ　あなたはいちど\n土の入れかえを行っているわね？」{page}「あなたほどのヒトが　あれを見て\nなんなのか　わからなかったとは\nいわせないわ」{page}「あなたが島を出た後だったわね？\n…エクメーネの大発条が動き出したのは」",
-  "en": "",
+  "en": "\"They were dug up from the Imbridia field, the one you and I were studying.\"{page}\"When you were on the island, you replaced the soil there once, didn't you?\"{page}\"I won't have you tell me that someone like you saw those things and didn't know what they were.\"{page}\"And it was after you left the island, wasn't it? ...That the Great Clockwork of Ecumene began to move.\"",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
@@ -331,7 +331,7 @@
  {
   "id": "2A08",
   "jp": "「アメイジアで　ただひとつ\nエクメーネの大発条だけが動いている」{page}「エクメーネのヤツらは\n外の人間を　しめ出している」{page}「それは　アメイジアがしずんだとき\n自分たちだけが　助かるため\n……そう思われてるわね」{page}「じっさいには　なにかが起きたとき\n研究者の他に　ヒガイを出さないため」{page}「ちがう？」",
-  "en": "",
+  "en": "\"In all of Amazia, only one Great Clockwork is running, and that's Ecumene's.\"{page}\"The people of Ecumene are shutting out everyone from outside.\"{page}\"It's so that they alone will be saved when Amazia sinks. ...That's what people think, you know.\"{page}\"But the real reason is so that if anything happens, no one but the researchers will be hurt.\"{page}\"Am I wrong?\"",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
@@ -345,392 +345,392 @@
  {
   "id": "2A0A",
   "jp": "「でも　なにも起きなかった\nバクハツも　ボウソウも\nハツネツも　ショウメツもなし」{page}「あなたは　もう　やりとげたのよ\nいつまで　まよっているのかしら」{page}「何千年も前の…\nそれも他人のしっぱいに\nいつまで　おびえてるつもり？」",
-  "en": "",
+  "en": "\"But nothing did happen. No explosion, no running wild, no overheating, no annihilation.\"{page}\"You've already done it, Stobo. How long are you going to go on doubting?\"{page}\"It was a failure from thousands of years ago... and somebody else's, at that. How long do you mean to be frightened of it?\"",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
  {
   "id": "2A0B",
   "jp": "……ビッチェニー{page}おれは…　おれたちは\n７つの大発条を　あつかえると思うか？{page}かつて「発条整備の神様」とまでいわれた\nファフネ人さえ　とりかえしのつかない\nけっかを出してしまったというのに{page}もし　なにかあったときには\nこんどこそ　アメイジアはほろびる",
-  "en": "",
+  "en": "...Vicheny.{page}Do you think I... Do you think we can handle seven Great Clockworks?{page}Even the Fafne, who were once called the \"gods of clockwork maintenance\", ended up doing something that could never be undone.{page}If anything goes wrong this time, it really will be the end of Amazia.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2A0C",
   "jp": "「あなたしだいよ　ストボー\n今は　あなたが神なんだもの」",
-  "en": "",
+  "en": "\"That's up to you, Stobo. After all, you're the god now.\"",
   "speaker": "しとやかビッチェニー",
   "box": "DEMOENDING"
  },
  {
   "id": "2A0D",
   "jp": "……ペルペトゥム？",
-  "en": "",
+  "en": "...Perpetuum?",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B83",
   "jp": "ここにいますよ　ストボー{page}われわれは　みんな　ずっと\nあなたと　いっしょにいます",
-  "en": "",
+  "en": "I'm right here, Stobo.{page}We are all with you, and we always will be.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B84",
   "jp": "……いなくていいから　おまえは\nぞうふく石の温度と電荷を確認してくれ\n安定回転に入るまでずっとだ",
-  "en": "",
+  "en": "...I don't need you with me. I need you checking the temperature and charge of the Amplifier Stones.{page}And don't stop till the rotation's stable.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B85",
   "jp": "…！！{page}…りょうかいですッ！",
-  "en": "",
+  "en": "...!!{page}...Yes, sir! Right away!",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B86",
   "jp": "アミエーラ　回り始めたら\nペルペトゥムに　しんどう数をつたえろ{page}動きにムラが出たら　すぐ止めろよ！\nおまえらと　ふきとぶのは　まっぴらだ",
-  "en": "",
+  "en": "Amiela, once they start turning, call out the vibration frequency to Perpetuum.{page}If the movement gets uneven, shut it down right away! No way am I getting blown to bits with you lot.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B87",
   "jp": "わかりました！",
-  "en": "",
+  "en": "Understood!",
   "speaker": "アミエーラ研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B88",
   "jp": "ウルティムム　全大発条　起動用意",
-  "en": "",
+  "en": "Ultimum, get all the Great Clockworks ready to start.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B89",
   "jp": "りょうかい　起動用意\n回転止め　かいじょ　運動歯車回転開始\n主発条に　「たわみ」つたえます{page}ぞうふく石活性　温度正常　電荷安定\n２号から７号　回転正常\n起動にもんだいありません",
-  "en": "",
+  "en": "Roger! Preparing to start. Rotation locks released. Drive gears turning. Applying \"flex\" to the main springs.{page}Amplifier Stones active. Temperature normal. Charge stable. No. 2 to No. 7, rotation normal. All clear for startup!",
   "speaker": "ウルティムム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B8A",
   "jp": "……いくぞ　全大発条を起動しろ！",
-  "en": "",
+  "en": "...Here we go. Start all the Great Clockworks!",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2B8B",
   "jp": "なッ！　ななな……！？",
-  "en": "",
+  "en": "Wha--! Wh-wh-wh-what...!?",
   "speaker": "ネジ回しのマジョリノ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B8C",
   "jp": "のッ！　ののの……！？",
-  "en": "",
+  "en": "Whoa--! Wh-wh-wh-whoa...!?",
   "speaker": "ネジ回しのキオチョラ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B8D",
   "jp": "また　なんかヘンなことしてるし…\n……ってあれ？　なんでコレ動いてんの？",
-  "en": "",
+  "en": "There they go, being weird again... ...Wait, huh? Why's this thing moving?",
   "speaker": "どろんこフォルミカ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B8E",
   "jp": "うぁああああ…！\nおまえも　ちっとは感動しろぉおお…！{page}大発条が　動き出したぞぉおお…！！",
-  "en": "",
+  "en": "Uwaaaaah...! Ya could at least be a LITTLE moved, dammiiiit...!{page}The Great Clockwork's started turniiiing...!!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B8F",
   "jp": "いいじゃないか　村に行こうよ\nみんなメレのこと　待ってるんだよ？",
-  "en": "",
+  "en": "Oh, come on. Let's go to the village. Everyone's waiting for you, Meere, you know?",
   "speaker": "ひねくれのコラ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B90",
   "jp": "うっるさいわねえ\nちょっと前まで　サルだったクセに…",
-  "en": "",
+  "en": "Oh, you are SO annoying! And you were a monkey until just a little while ago...",
   "speaker": "こまっしゃくれのメレ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B91",
   "jp": "……あら？{page}大発条　動いてる…{page}そっか…　きっと　ぶじに\nエクメーネまで着いたのね　あのヒト{page}……おめでとう　{FA80}",
-  "en": "",
+  "en": "...Huh?{page}The Great Clockwork... it's moving...{page}I see... So you made it to Ecumene, safe and sound.{page}...Congratulations, {FA80}.",
   "speaker": "こまっしゃくれのメレ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B92",
   "jp": "しょうがないわね　行ってあげるけど\nちょっとだけだからね！",
-  "en": "",
+  "en": "Oh, all right, I'll go. But only for a little while, got it!?",
   "speaker": "こまっしゃくれのメレ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B93",
   "jp": "うん！　動いてるよ　ちゃんと動いてる！\nとびっきりの　せんもんかがいたからね♪",
-  "en": "",
+  "en": "Yeah! It's moving! It's really, really moving! 'Cause we had the bestest expert ever!♪",
   "speaker": "ちっちゃなプラール",
   "box": "DEMOENDING"
  },
  {
   "id": "2B94",
   "jp": "本当に…　これで　よかったのかな\nぼくには　今でも　わからないよ",
-  "en": "",
+  "en": "Was this truly... the right thing to do, I wonder? Even now, I do not know.",
   "speaker": "ナゾの遊牧民",
   "box": "DEMOENDING"
  },
  {
   "id": "2B95",
   "jp": "それと…もうひとり　「発条整備の神様」の\nファフネ人ってヒトも　いるんだけど…",
-  "en": "",
+  "en": "And there's one more. He's a Fafne, and they say he's a \"god of clockwork maintenance\"...",
   "speaker": "ちっちゃなプラール",
   "box": "DEMOENDING"
  },
  {
   "id": "2B96",
   "jp": "…なんか　つらい思い出のせいとかで\nプランタと　お話はできないみたいなの",
-  "en": "",
+  "en": "...But he's got some sad memories or something, so I guess he can't talk with Planta.",
   "speaker": "ちっちゃなプラール",
   "box": "DEMOENDING"
  },
  {
   "id": "2B97",
   "jp": "しんじられんだな…\nあの大発条が動き出しただよ…！！",
-  "en": "",
+  "en": "Well, I can't hardly believe it... That there Great Clockwork's up and started movin'...!!",
   "speaker": "穴掘りメインゼル",
   "box": "DEMOENDING"
  },
  {
   "id": "2B98",
   "jp": "さささ…　寒いですねえ…\n大発条が動き出したら　少しは\nあったかくなるって聞いたんですけど…{page}ああ…　こちらは\nぶじに動き出しましたよ{page}もともと　こわれてたワケじゃ\nなかったみたいですね",
-  "en": "",
+  "en": "B-b-b... brrr, it's c-cold, isn't it...? I did hear it would get a little warmer once the Great Clockwork started moving, but...{page}Ah, yes... Over here, it started up without any trouble.{page}It seems it was never actually broken in the first place.",
   "speaker": "ふるえるポーチカ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B99",
   "jp": "すご～い…　神様が動かしたの？",
-  "en": "",
+  "en": "Wooow... Did the god make it moooove?",
   "speaker": "おとぼけフルル",
   "box": "DEMOENDING"
  },
  {
   "id": "2B9A",
   "jp": "それが　ぼくのことをいっているの\nでしたら　ちがいますけれども…{page}もしかしたら　どこかの神様が\n動かしてるのかもしれませんねえ？",
-  "en": "",
+  "en": "If it's me you mean by that, then I'm afraid you're mistaken, but...{page}perhaps there's a god somewhere who's making it move, don't you think?",
   "speaker": "ふるえるポーチカ",
   "box": "DEMOENDING"
  },
  {
   "id": "2B9B",
   "jp": "音がするって…　なんの音です？",
-  "en": "",
+  "en": "You hear a sound...? What sort of sound?",
   "speaker": "コーディエル",
   "box": "DEMOENDING"
  },
  {
   "id": "2B9C",
   "jp": "あのムシのモンスターが出す音に\nにてるんだけど…　こんどのは\nなんか楽しそうに歌ってるみたいな…",
-  "en": "",
+  "en": "It's like the sound that bug monster used to make, but... this time, it's sort of like it's singing, like it's having fun...",
   "speaker": "動物ずきのルチル",
   "box": "DEMOENDING"
  },
  {
   "id": "2B9D",
   "jp": "そのせいなのか　森のモンスターが\nどうも　元気になってるんだよなあ…",
-  "en": "",
+  "en": "Maybe that's what's doin' it, but the monsters in the forest have gotten awful lively, I'm tellin' ya...",
   "speaker": "チェメント村長",
   "box": "DEMOENDING"
  },
  {
   "id": "2B9E",
   "jp": "いわれてみれば　草木や花も\nゆたかになったように感じますね{page}めずらしい鉱石も　急にたくさん出て…",
-  "en": "",
+  "en": "Now that you mention it, the grass, the trees and the flowers all seem to be thriving, too.{page}And all of a sudden, we're finding lots of rare ores...",
   "speaker": "素材研究家のリネア",
   "box": "DEMOENDING"
  },
  {
   "id": "2B9F",
   "jp": "ここここっ…　コーディエルさんッ！\nアルンから　手紙が来たよ～ッ！？",
-  "en": "",
+  "en": "C-C-C-C... Cordiel-san! There's a letter! From ALUN!?",
   "speaker": "ちびっこマルテン",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA0",
   "jp": "……え？",
-  "en": "",
+  "en": "...Pardon?",
   "speaker": "コーディエル",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA1",
   "jp": "モームの子と　ケッコンするんだって！",
-  "en": "",
+  "en": "He says he's getting married to a Mome girl!",
   "speaker": "ちびっこマルテン",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA2",
   "jp": "えええ～ッ！？",
-  "en": "",
+  "en": "Whaaaaat!?",
   "speaker": "コーディエル",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA3",
   "jp": "……へぷしッ！",
-  "en": "",
+  "en": "...Ah-choo!",
   "speaker": "まいごのアルン",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA4",
   "jp": "…え？　カゼなの？\nハツジョーまわると　アルン　カゼひくの？{page}ちょっとだけ　ここでまってるの！\nいますぐ　いって　とめてもらうの！",
-  "en": "",
+  "en": "...Huh? Do you have a cold? When the Klokwurk turns, does Alun catch a cold, does he?{page}You wait here just a little while, you do! Permon will go and make them stop it right now, she will!",
   "speaker": "内気なペルモン",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA5",
   "jp": "…あ　いや　そんなんじゃないよ\nハナがムズムズしただけだってば{page}だいじょうぶだって…　ホントだよ！？",
-  "en": "",
+  "en": "...Oh, no, it's nothing like that. My nose was just itchy, that's all...{page}I'm fine, really... I mean it!",
   "speaker": "まいごのアルン",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA6",
   "jp": "……長老　しっていたんですか？",
-  "en": "",
+  "en": "...Elder, did you know?",
   "speaker": "きまじめシェーミア",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA7",
   "jp": "インブリディアの下に\nぞうふく石がうまっていたことか？\nそんなもの　しるわけがないだろう",
-  "en": "",
+  "en": "That there were Amplifier Stones buried beneath the Imbridia? How could I possibly have known that?",
   "speaker": "大木長老コーリニ",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA8",
   "jp": "いえ　ぞうふく石が　プランタの…",
-  "en": "",
+  "en": "No, I mean that Amplifier Stones are what we Planta...",
   "speaker": "きまじめシェーミア",
   "box": "DEMOENDING"
  },
  {
   "id": "2BA9",
   "jp": "…なれのはて　だということか？\nさあ　どうだろうな{page}ハッキリと　しっていたわけでは\nないんだが…　どこかで　なんとなく\n感じてはいたのかもしれん{page}今なら　よくわかる\n自分がもうすぐ　動きを止めることも\nやがて　石になることも…{page}あの中にいる　「だれか」と\n入れ代わる日が来ることもな{page}大発条を　にくみ　きらい　おそれ\nそれでいて　どうしても　そのそばを\nはなれられずにいたのは…{page}そういうことなのではないかと思うのだ",
-  "en": "",
+  "en": "...What we become in the end, you mean? Well, now. I wonder.{page}I can't say I knew it for certain... But perhaps, somewhere, somehow, I had sensed it.{page}Now I understand it well. That I, too, will soon cease to move, and in time become a stone...{page}And that the day will come when I trade places with that \"somebody\" inside there.{page}I hated the Great Clockwork, loathed it, feared it, and yet I could never bring myself to leave its side...{page}And I think, perhaps, that this is why.",
   "speaker": "大木長老コーリニ",
   "box": "DEMOENDING"
  },
  {
   "id": "2BAA",
   "jp": "……長老",
-  "en": "",
+  "en": "...Elder.",
   "speaker": "きまじめシェーミア",
   "box": "DEMOENDING"
  },
  {
   "id": "2BAB",
   "jp": "４号はどうなってる？",
-  "en": "",
+  "en": "How's No. 4 doing?",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2BAC",
   "jp": "４号から７号まで　出力安定\n間もなく　定速運転に入ります{page}２号３号も　もんだいありません",
-  "en": "",
+  "en": "No. 4 to No. 7, output stable. They will shortly reach constant speed.{page}No. 2 and No. 3 have no problems, either.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2BAD",
   "jp": "しかし…　わしらは\nなんだったんじゃ？{page}ハリキッて　のりこんだはいいが\nかんぜんに　ハズしてしまったようじゃな{page}ジャマをするのも　なんだし\nそろそろ　おいとましようかの",
-  "en": "",
+  "en": "But I say... What on earth were WE here for?{page}We came charging in, all fired up, and it seems we missed the mark completely.{page}Well, we'd only be in the way. Perhaps it's time we took our leave, eh?",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "2BAE",
   "jp": "ああ　お待ちください\nフラダルさん　{FA80}さん",
-  "en": "",
+  "en": "Oh, please wait! Fladal-san, {FA80}-san!",
   "speaker": "アミエーラ研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2BAF",
   "jp": "コーリニから　おふたりに\nなにか　お話したいことと…\nおわたししたい物があるそうです{page}お手数ですが　近いうちに\nアィディオンまで\nお立ちよりいただけますか？",
-  "en": "",
+  "en": "Korni says there's something he'd like to talk to you both about, you see, and...{page}something he'd like to give you, too.{page}I'm sorry to trouble you, but could you stop by Aidion sometime soon?",
   "speaker": "アミエーラ研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2BB0",
   "jp": "…うむ　そうしよう",
-  "en": "",
+  "en": "...Hm. Very well, we shall.",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "2BB1",
   "jp": "フラダル！　{FA80}！",
-  "en": "",
+  "en": "Fladal! {FA80}!",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2BB2",
   "jp": "見てろよ　王国人{page}おれたちは　新しいアメイジア文明を\n作り上げてみせるからな！",
-  "en": "",
+  "en": "Just you watch, you Kingdom folk.{page}We're going to build a new Amazian civilization, you'll see!",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2BB3",
   "jp": "……楽しみにしておる",
-  "en": "",
+  "en": "...I shall look forward to it.",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "2C07",
   "jp": "いけますよ　いつでも！",
-  "en": "",
+  "en": "We're ready! Any time you like!",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "2C48",
   "jp": "おお　{FA80}\nよくやってくれた！",
-  "en": "",
+  "en": "Oho, {FA80}! Splendidly done!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
  {
   "id": "2C49",
   "jp": "いよいよ　エクメーネの中心部か\nこの先が大発条じゃな{page}年がいもなく　なんだか\n血わきニクおどるわい♪{page}さぁ　バシーンと　のりこんで\nとらわれの者たちを　カッコよく\n助けてやろうではないか！",
-  "en": "",
+  "en": "So this is the heart of Ecumene at last, eh? The Great Clockwork must be just ahead.{page}I say, at my age, too... My blood's pumping and my heart's dancing!♪{page}Come, let's burst in there with a BANG and rescue those captives in style!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  }

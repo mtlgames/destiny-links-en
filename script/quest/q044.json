@@ -2,70 +2,70 @@
  {
   "id": "17CE",
   "jp": "クエストが追加されました！\n「きょうふ！　ジョオウコウモリなの」",
-  "en": "",
+  "en": "New quest added!\n\"It's the Scary Queen Bat, It Is!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17CF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17D0",
   "jp": "{FA80}に　たすけてもらった\nトリエルモンのようすが　おかしいんだ\nいったい　どうなっているのか\nハツジョーのトコにいる　ペルモンから\nはなしを　きいてきてくれないかな？",
-  "en": "",
+  "en": "Something's wrong with Trielmon, the boy you saved for us, {FA80}. What can be going on, I wonder? Could you go and hear what Permon has to say? She's over by the Klokwurk, you see.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17D1",
   "jp": "モームのシュメールモンより",
-  "en": "",
+  "en": "From Shumermon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17D2",
   "jp": "クエストクリア！\n「きょうふ！　ジョオウコウモリなの」\nほうしゅう：発条ユニット＋３２００",
-  "en": "",
+  "en": "Quest clear!\n\"It's the Scary Queen Bat, It Is!\"\nReward: Clockwork Unit + 3200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A63",
   "jp": "きょうふ！　ジョオウコウモリなの",
-  "en": "",
+  "en": "It's the Scary Queen Bat, It Is!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B96",
   "jp": "ペルモンから　きょだいコウモリを\nたおす方法を聞く",
-  "en": "",
+  "en": "Ask Permon how to beat the giant bat",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B97",
   "jp": "きょだいコウモリをたおして\nシュメールモンにほうこくする",
-  "en": "",
+  "en": "Beat the giant bat and report to Shumermon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B99",
   "jp": "トリエルモンのいへん",
-  "en": "",
+  "en": "Trielmon's acting odd",
   "box": "SELECT",
   "note": "step 0, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1B9A",
   "jp": "せっかく　たすけてもらった\nトリエルモンなんだけど\nまだ　なんかヘンなんだよ{page}ぜったい　おかしいんだ\nどうしても　どうくつのおくに\nもどるって　きかないし…{page}そこで　じぶんはコウモリになる\nとかいってるんだもの{page}もしかして　ペルモンなら\nなんか　しってるのかな…\nねえ　きいてきてくれない？",
-  "en": "",
+  "en": "It's about Trielmon. You went to all that trouble to save him, but there's still something odd about him, you see.{page}Something's definitely wrong. He insists he's going back deep into the cave, and he just won't listen...{page}And he says that once he's there, he'll become a bat.{page}Perhaps Permon might know something about it... Say, could you go and ask her?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1BA5",
   "jp": "トリエルモンが…",
-  "en": "",
+  "en": "It's Trielmon...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1BA6",
   "jp": "やっぱりなの…{page}さっき　ペルモンたち\nすごくおおきなコウモリみたの{page}ハモニカみたいなオトだして\nどうくつのおくに　とんでいったの{page}{FA80}　おねがいなの\nあれを　やっつけてほしいの{page}トリエルモン…　きっと\nあのコウモリに　なにかされてるの！",
-  "en": "",
+  "en": "Permon knew it, she did...{page}Just now, Permon and Alun saw a really big bat, they did.{page}It made a sound like a harmonica, and it flew off deep into the cave, it did.{page}{FA80}, please. Permon wants you to beat that thing, she does.{page}Trielmon... That bat is doing something to him, it is!",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1BA7",
   "jp": "トリエルモンが…",
-  "en": "",
+  "en": "It's Trielmon...",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
  {
   "id": "1BA8",
   "jp": "あのね？　さっき　どうくつで\nトリエルモンのハモニカを見つけたんだ{page}すごい血がいっぱいついてて\nぐんにゃり　ひん曲がっていたんだ{page}ヘンなこというみたいだけど…\nあの子　本当に生きてるのかな？",
-  "en": "",
+  "en": "Um, listen... I found Trielmon's harmonica in the cave just now.{page}It was covered in blood, an awful lot of blood, and it was all bent out of shape...{page}I know this is a strange thing to say, but... is that boy really alive?",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1BA9",
   "jp": "コウモリになる…？",
-  "en": "",
+  "en": "Become a bat...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1BAA",
   "jp": "ワケがわかんないんだけどね\nトリエルモン　もしかしたら…{page}コウモリに\nあやつられてるのかな？",
-  "en": "",
+  "en": "It makes no sense to me, but perhaps Trielmon is...{page}Could he be under the control of a bat, I wonder?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 1"
@@ -118,14 +118,14 @@
  {
   "id": "2236",
   "jp": "トリエルモンのいへん",
-  "en": "",
+  "en": "Trielmon's acting odd",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "2237",
   "jp": "また　どうくつにもどるっていってる…\nなんだか　めつきがヘンなんだよ{page}{FA80}…\nなにが　おきてるのかな？",
-  "en": "",
+  "en": "He keeps saying he's going back to the cave, back to the cave... And his eyes look kind of weird.{page}{FA80}... What's happening?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 0"
@@ -133,21 +133,21 @@
  {
   "id": "2242",
   "jp": "ジョオウコウモリをたおした",
-  "en": "",
+  "en": "Defeated the Queen Bat",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2243",
   "jp": "コウモリやっつけた！ ",
-  "en": "",
+  "en": "I beat the bat!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2244",
   "jp": "どうもありがとう{page}{FA80}が　いなかったら\nいまごろトリエルモンは\nコウモリのエサになってたね{page}なにからなにまで\nおせわになってばかりだけど\nほんとうに　かんしゃしてるよ{page}これ　おれいに　うけとってくれる？\n「発条ユニット」っていうんだ{page}なににつかうのかは　しらないけど\n{FA80}が　しらべてる\nハツジョーと　おなじものだよ{page}ふしぎなのは　これを…\n…モンスターが　おとしたって\nことなんだけどね{page}まぁとにかく　トリエルモンが\nしょうきにもどったから\nとなりのシマへは　いけるようになったよ{page}きをつけてね　{FA80}",
-  "en": "",
+  "en": "Thank you so much.{page}If it weren't for you, {FA80}, Trielmon would be bat food by now.{page}You're always doing one thing after another for us, and I truly am grateful.{page}Will you take this as a thank-you? It's called a Clockwork Unit.{page}I don't know what it's used for, but it's the same sort of thing as the Klokwurk you're looking into, {FA80}.{page}The curious thing is that this was... ...well, that it was dropped by a monster, you see.{page}Anyway, now that Trielmon's back to his senses, you can get across to the next island.{page}Take care, {FA80}.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "2245",
   "jp": "トリエルモンは？",
-  "en": "",
+  "en": "How's Trielmon?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2246",
   "jp": "めを　あけたまま　うなされてるよ\nこちらへくるなって　ずっといってる{page}それで「こちら」っていうのは…{page}…どうも「どうくつの　いちばんおく」\nってことみたいなんだよね",
-  "en": "",
+  "en": "He's having nightmares with his eyes wide open. He keeps on saying, \"Don't come here.\"{page}And by \"here\", he means...{page}...the very deepest part of the cave, it seems.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -170,14 +170,14 @@
  {
   "id": "227B",
   "jp": "なにかされてる？",
-  "en": "",
+  "en": "Doing what to him?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "227C",
   "jp": "ハモニカみたいなオト　きいてたら\nアルンが　ボンヤリしてきたの{page}どうくつの　おくのほうに\nフラフラ　いこうとしたの{page}コウモリから　はなれて\nここに　もどったら　なおったの{page}あのコウモリ　ほっといたら\nトリエルモンだけじゃなくて\nたぶん　みんなが　あぶないの…！",
-  "en": "",
+  "en": "When Alun heard that sound like a harmonica, he went all dazed, he did.{page}He started to wobble off, deeper into the cave, he did.{page}When Permon got him away from the bat and back here, he was all right again, he was.{page}If we leave that bat alone, it won't be just Trielmon. Everybody will be in danger, they will...!",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"
@@ -185,14 +185,14 @@
  {
   "id": "227D",
   "jp": "トリエルモンは？",
-  "en": "",
+  "en": "How's Trielmon?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "227E",
   "jp": "ずっと　かわらないよ\nうなされてるっていうか…{page}アセだくで　イヤなカオで\nヒクヒク　わらってるんだ{page}あれ　ホントにコウモリが\nなにかしてるのかな？{page}コウモリたおしたら\nトリエルモン　なおるのかな？",
-  "en": "",
+  "en": "He's still the same, still the same. It's like he's having a bad dream...{page}He's all sweaty, and he's got a nasty look on his face, and he's laughing in little twitches.{page}Is the bat really, really doing that to him?{page}If you beat the bat, will Trielmon get better?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 2"
@@ -200,14 +200,14 @@
  {
   "id": "295E",
   "jp": "コウモリやっつけた！",
-  "en": "",
+  "en": "I beat the bat!",
   "box": "SELECT",
   "note": "step 2, choice when talking to しっかりカレルモン"
  },
  {
   "id": "295F",
   "jp": "シュメールモンが　まってるから\nひとこえ　かけてあげてね{page}もし　わたしたちのことを\nしんぱいしてるんなら\nもう　だいじょうぶ{page}{FA80}の　おかげで\nしばらくは　へいわに　くらせそうよ{page}ステラーのマイゴも　まってることだし\nプシュクロンまで　いってきたら？{page}ただし…{page}またきてね　{FA80}",
-  "en": "",
+  "en": "Shumermon is waiting for you, so do go and have a word with him.{page}And if you're worried about us, don't be. We're all right now.{page}Thanks to you, {FA80}, it looks like we can live in peace for a while.{page}That lost Steller is waiting too, so why not take a trip over to Psychron?{page}But on one condition...{page}Come back and see us, {FA80}.",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 2"
@@ -215,14 +215,14 @@
  {
   "id": "2960",
   "jp": "コウモリやっつけた！",
-  "en": "",
+  "en": "I beat the bat!",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "2961",
   "jp": "あなたが　がんばってくれたから\nずいぶん　あんしんして\nすごせるようになったわ{page}ペルモンちゃんによるとね\nモンスターが　あんまりモームを\nおそわなくなってきたんだって{page}そのかわり　レイオンのひとを\nみかけると　すごいいきおいで\nおそってくるらしいけど…{page}アルンが　なきそうになってたわ{page}さあ…　{FA80}\nシュメールモンと　マイゴのステラーぞくが\nあなたを　まってるわよ",
-  "en": "",
+  "en": "Thanks to all your hard work, we can get through the day with a lot less worry.{page}According to Permon-chan, the monsters hardly attack Momes anymore.{page}Though it seems that when they spot someone from Leion, they come charging at them like mad...{page}Alun was just about in tears.{page}Well then, {FA80}... Shumermon and that lost Steller are waiting for you.",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 2"
@@ -230,14 +230,14 @@
  {
   "id": "2962",
   "jp": "コウモリやっつけた！",
-  "en": "",
+  "en": "I beat the bat!",
   "box": "SELECT",
   "note": "step 2, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "2963",
   "jp": "これで　プシュクロンにいけますね～{page}シュメールモンが　わたしたいものが\nあるそうなので　いくまえに\nひとこえ　かけてくださいな～{page}おさがしのものが　みつかったら\nまた　おいでくださいね～♪",
-  "en": "",
+  "en": "Oh myyy, now you can go to Psychron, can't you?{page}Shumermon says he has something to give you, so do pleeease have a word with him before you go.{page}And once you find what you're looking for, come and see us again, won't you♪",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 2"

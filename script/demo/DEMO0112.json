@@ -2,43 +2,43 @@
  {
   "id": "1450",
   "jp": "画面左にあるのが\nプレイヤーの体力を表す\nＨＰメーターです",
-  "en": "",
+  "en": "At the left of the screen is the HP meter. It shows the player's health.",
   "box": "DEMO0112"
  },
  {
   "id": "1451",
   "jp": "画面右上にあるのがスキルゲージで\nここには　今　装備している武器の\nアクティブスキルがしめされます{page}アクティブスキルは\nそれぞれの武器によってちがい\nＡボタン・Ｂボタンで使用できます{page}スキルを使用すると　スキルゲージが\nリセットされます",
-  "en": "",
+  "en": "At the top right of the screen is the skill gauge. It shows the active skills of the weapon you have equipped.{page}Active skills differ from weapon to weapon. Use them with the A Button and B Button.{page}Using a skill resets the skill gauge.",
   "box": "DEMO0112"
  },
  {
   "id": "1452",
   "jp": "画面左上にあるのが道具メニューで\nＬボタンで道具アイテムの切りかえ\nＹボタンで使用することができます",
-  "en": "",
+  "en": "At the top left of the screen is the tool menu. Switch tools with the L Button and use them with the Y Button.",
   "box": "DEMO0112"
  },
  {
   "id": "1453",
   "jp": "アメイジアの探検を開始する前に\n上画面で　しめされている\nゲージのせつめいを行います",
-  "en": "",
+  "en": "Before you start exploring Amazia, here is an explanation of the gauges shown on the top screen.",
   "box": "DEMO0112"
  },
  {
   "id": "1454",
   "jp": "また　まわりにモンスターがいなければ\nダンジョンの中でも　スタートボタンで\nメニュー画面がひらきます{page}メニュー画面から「港へもどる」を\nえらぶと　いつでも今いる島の港へと\nもどることができるので　べんりです{page}せつめいは　いじょうです",
-  "en": "",
+  "en": "Also, if there are no monsters around, you can open the menu screen with START, even in a dungeon.{page}Choose \"Return to Port\" on the menu screen to go back to the port of your current island at any time. It's very handy.{page}That's all for the explanation.",
   "box": "DEMO0112"
  },
  {
   "id": "1638",
   "jp": "もういちどスキルゲージがたまるまで\nスキルは使用できません",
-  "en": "",
+  "en": "You can't use skills until the skill gauge fills up again.",
   "box": "DEMO0112"
  },
  {
   "id": "1639",
   "jp": "ＨＰが０になると\nせんとうふのう状態となり\n港までもどされます{page}そのさいに　港までの\nきゅうじょ料金として　お金を\nしはらわなくてはいけません",
-  "en": "",
+  "en": "When your HP drops to 0, you can no longer fight and are taken back to the port.{page}When that happens, you have to pay a fee for your rescue.",
   "box": "DEMO0112"
  }
 ]

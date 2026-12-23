@@ -2,77 +2,77 @@
  {
   "id": "1786",
   "jp": "クエストが追加されました！\n「ふうしゃを　なおそう！」",
-  "en": "",
+  "en": "New quest added!\n\"Let's Fix the Windmill!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1787",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1788",
   "jp": "たいへん　ふうしゃがとまっちゃった！\nだれか　しゅうりできるひとを\nよんでもらえないかな？\nよろしくね！",
-  "en": "",
+  "en": "This is terrible, the windmill's stopped! Could you call somebody who can repair it for us? I'm counting on you!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1789",
   "jp": "モームのリエルモンより",
-  "en": "",
+  "en": "From Lielmon of the Momes",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "178A",
   "jp": "クエストクリア！\n「ふうしゃを　なおそう！」\nほうしゅう：３２４０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Let's Fix the Windmill!\"\nReward: 3240 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A5A",
   "jp": "ふうしゃを　なおそう！",
-  "en": "",
+  "en": "Let's Fix the Windmill!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B04",
   "jp": "風車を直せるひとを探す",
-  "en": "",
+  "en": "Find someone who can fix the windmill",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B05",
   "jp": "「ボカボカの木」を５コ\nシュメールモンにわたす",
-  "en": "",
+  "en": "Give Shumermon 5 pieces of Bashing Wood",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B06",
   "jp": "風車を直す材木を\nシュメールモンにわたした",
-  "en": "",
+  "en": "Gave Shumermon the wood to fix the windmill",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1B07",
   "jp": "あわててどうしたの？",
-  "en": "",
+  "en": "Why the panic?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "1B08",
   "jp": "たいへん\nふうしゃが　とまっちゃったわ！{page}ふうしゃよ　ふうしゃ！\nわたしのあたまのうえで\nグルグルまわっていたやつよ{page}さいきん　ず～っとみょうなオトが\nしているとおもったら\nこわれてたのね…{page}ねぇ\n{FA80}\nふうしゃ　なおせる？{page}……ムリ？\nまあ　そうよね{page}じゃあ…　だれか　しゅうりを\nできそうなヒト　よんできてくれる？",
-  "en": "",
+  "en": "This is terrible! The windmill's stopped!{page}The windmill! The WINDMILL! That thing that was spinning round and round over my head!{page}I did think it was making funny noises all this time. So it was broken...{page}Hey, {FA80}. Can you fix a windmill?{page}...You can't? Well, no, of course not.{page}Then... could you go and get somebody who might be able to repair it?",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1B09",
   "jp": "風車なおせる？",
-  "en": "",
+  "en": "Can you fix windmills?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1B0A",
   "jp": "…う～ん{page}なおせるってだけなら　なおせるけど\nなおすブヒンがないんだ{page}ジクをハメるところに　「ボカボカの木」が\n５コは　ひつようなんだけど…{page}それはミナミのステノンて\nシマにしか　はえてないらしいんだよね{page}ねぇ　{FA80}{page}もし　ミナミのステノンに\nいくことがあったら　「ボカボカの木」を\nとってきてくれないかな？{page}ふうしゃが　まわらないと\nおダンゴのコナとか　つくれなくて\nとっても　こまっちゃうんだ…{page}ごめんね\nたいへんなこと　たのんじゃって{page}たべものは　とっておいたのが\nあるから　しばらくは\nだいじょうぶだから…{page}「ボカボカの木」が５コあつまったら\nぼくのところに　もってきてくれる？",
-  "en": "",
+  "en": "...Hmmm.{page}If it's only the fixing, I can do that. But I don't have the parts to fix it with, you see.{page}I need 5 pieces of Bashing Wood for the place where the shaft fits in...{page}But they say it only grows on an island in the south called Stenon.{page}Hey, {FA80}...{page}If you ever go south to Stenon, could you bring back some Bashing Wood?{page}When the windmill doesn't turn, we can't make flour for our dumplings, so we're in real trouble...{page}I'm sorry to ask you for such a hard thing.{page}We have some food put away, so we'll be all right for a while...{page}When you have 5 pieces of Bashing Wood, could you bring them to me?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1B0B",
   "jp": "風車なおせる？",
-  "en": "",
+  "en": "Can you fix windmills?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "1B0C",
   "jp": "ぼくにはムリだよ　あんな\nおっきいものなんて…{page}おダンゴのコナ　つくるのも\nチーズ　かわかすのも\nふうしゃがなくちゃダメなのに{page}どうしたらいいか　シュメールモンに\nきいてみてくれる？",
-  "en": "",
+  "en": "I can't do it! I can't! It's such a biiig thing...{page}But we need the windmill to make dumpling flour, and we need the windmill to dry the cheese!{page}Could you ask Shumermon what to do?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1B0D",
   "jp": "風車なおせる？",
-  "en": "",
+  "en": "Can you fix windmills?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B0E",
   "jp": "ペルモンにはムリなの\nたぶん　だれでも　ムリだとおもうの{page}ふうしゃ　もう　ずいぶんフルいの\nおとうさんの　おとうさんの\nおとうさんが　つくったの{page}だからシュメールモンも　もうブヒンが\nみつけられないって　いってたの",
-  "en": "",
+  "en": "Permon can't do it, she can't. Permon thinks it's too hard for anybody, she does.{page}The windmill is very, very old, it is. Papa's papa's papa made it, he did.{page}So even Shumermon can't find the parts anymore. That's what he said, he did.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "1B0F",
   "jp": "風車なおせる？",
-  "en": "",
+  "en": "Can you fix windmills?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ヒゲのエルウェルモン"
  },
  {
   "id": "1B10",
   "jp": "イヤイヤイヤ…{page}なおすって　カンタンにいうけど\nなおしかたも　しらないし\nブヒンも　ないんだよな{page}シュメールモンなら　なんか\nしってるかも　しれないな",
-  "en": "",
+  "en": "No, no, no...{page}\"Fix it,\" you say, as if it were easy. But I don't know how to fix it, and we don't have the parts.{page}If anyone knows something, it may be Shumermon.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -140,14 +140,14 @@
  {
   "id": "1B11",
   "jp": "風車なおせる？",
-  "en": "",
+  "en": "Can you fix windmills?",
   "box": "SELECT",
   "note": "step 1, choice when talking to しっかりカレルモン"
  },
  {
   "id": "1B12",
   "jp": "わたしには　なおせないわねえ…\nシュメールモンに　きいてくれる？{page}さいきん　カメがゲップするみたいな\nオトさせるとおもったら　こわれてたのね",
-  "en": "",
+  "en": "I can't fix it, I'm afraid... Could you ask Shumermon?{page}Lately it was making a noise like a turtle burping, and I did wonder. So it was broken...",
   "speaker": "しっかりカレルモン",
   "box": "TALK",
   "note": "step 1"
@@ -155,14 +155,14 @@
  {
   "id": "1B13",
   "jp": "風車なおせる？",
-  "en": "",
+  "en": "Can you fix windmills?",
   "box": "SELECT",
   "note": "step 1, choice when talking to おっとりアンセルモン"
  },
  {
   "id": "1B14",
   "jp": "わたくしにはムリです～{page}シュメールモンなら\nなにか　わかるかもしれませんので\nちょっと　きいてくださいますか～？",
-  "en": "",
+  "en": "Oh, I couldn't possiblyyy...{page}Shumermon might know something about it, so would you be sooo kind as to ask him?",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "1B15",
   "jp": "木を取ってきたよ！",
-  "en": "",
+  "en": "I brought the wood!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1B16",
   "jp": "あッ！　「ボカボカの木」だ！\nとってきてくれたの！？{page}ありがとう　これで\nふうしゃを　しゅうりできるよ～♪",
-  "en": "",
+  "en": "Oh! It's Bashing Wood! You got it for us!?{page}Thank you! Now I can repair the windmill!♪",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -185,14 +185,14 @@
  {
   "id": "1B46",
   "jp": "なにがひつよう？",
-  "en": "",
+  "en": "What do you need?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "1B47",
   "jp": "そうだなあ…\n「ボカボカの木」かな{page}なんかのついでで　いいんだけど\nもしステノンに　いくことがあれば…{page}「ボカボカの木」を　５コ\nとってきてもらえないかな？{page}あの　ふうしゃは　ぼくら\nモームの　いのちヅナなんだ",
-  "en": "",
+  "en": "Let me see... Bashing Wood, I suppose.{page}Only when you're going that way anyway, but if you ever happen to be on Stenon...{page}...could you bring us 5 pieces of Bashing Wood?{page}That windmill is our lifeline, you see. We Momes can't live without it.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -200,14 +200,14 @@
  {
   "id": "2170",
   "jp": "風車なおせる？",
-  "en": "",
+  "en": "Can you fix windmills?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "2171",
   "jp": "もちろん　なおせないわ？{page}しゅうりを　できそうなひとに\nきいてほしいの",
-  "en": "",
+  "en": "Well, of course I can't fix it.{page}I want you to ask somebody who might be able to repair it.",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 1"
@@ -215,14 +215,14 @@
  {
   "id": "2172",
   "jp": "木を取ってきたよ！",
-  "en": "",
+  "en": "I brought the wood!",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちゃっかりリエルモン"
  },
  {
   "id": "2173",
   "jp": "あら～？　「ボカボカの木」…！\nとってきてくれたの～♪{page}シュメールモンに　きいたら\nそれさえあれば　なんとか\nしゅうりできそうなんだって！{page}どうもありがとう～！\nホントにたすかったわ～♪{page}シュメールモンのところまで\nもっていってくれたら\nあとはモームでやるから…{page}……っていっても　わたしが\nやるワケじゃないんだけどね♪",
-  "en": "",
+  "en": "Oh, my! Is that Bashing Wood...!? You went and got it for us!♪{page}I asked Shumermon, and he says that as long as we have that, he can repair it somehow!{page}Thank you so much! You really saved us!♪{page}Just take it over to Shumermon, and we Momes will do the rest...{page}...Well, I say \"we,\" but it's not like I'LL be the one doing it.♪",
   "speaker": "ちゃっかりリエルモン",
   "box": "TALK",
   "note": "step 2"
@@ -230,14 +230,14 @@
  {
   "id": "279B",
   "jp": "ポカポカの木入手！",
-  "en": "",
+  "en": "Got Basking Wood!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "279C",
   "jp": "あっ！　おしい…\nおしいよ{FA80}{page}これ　「ボカボカの木」じゃなくて\n「ポカポカの木」だよ{page}これなら　わりとちかくにあるんだよね…\nでも　すこし　こわれやすいんだ{page}しゅうりするのって　けっこう\nタイヘンな　さぎょうだから…{page}ちゃんと「ボカボカの木」が\nみつかってから　やろうかとおもうんだよ",
-  "en": "",
+  "en": "Oh! So close... That was so close, {FA80}!{page}This isn't Bashing Wood. It's BASKING Wood, you see.{page}You can find this kind quite near here... But it breaks a little too easily.{page}And repairing the windmill is rather a big job, so...{page}I suppose I'd better wait to start until we've found real Bashing Wood.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"

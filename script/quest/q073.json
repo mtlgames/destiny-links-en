@@ -2,77 +2,77 @@
  {
   "id": "18B6",
   "jp": "クエストが追加されました！\n「ドクロに聞け」",
-  "en": "",
+  "en": "New quest added!\n\"Ask the Skull\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18B7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18B8",
   "jp": "わたしの　せんぞのドクロを\nサッサと持ってきて\n……いい？\nわたしの・せんぞの・ドクロだからね",
-  "en": "",
+  "en": "Bring me the skull of my ancestor, and make it snappy. ...Got that? MY. ANCESTOR'S. SKULL.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18B9",
   "jp": "メレより",
-  "en": "",
+  "en": "From Meere",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18BA",
   "jp": "クエストクリア！\n「ドクロに聞け」\nほうしゅう：２１００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Ask the Skull\"\nReward: 2100 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A80",
   "jp": "ドクロに聞け",
-  "en": "",
+  "en": "Ask the Skull",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E5E",
   "jp": "ドクロのありかを聞く",
-  "en": "",
+  "en": "Ask where to find a skull",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E5F",
   "jp": "「ファフネドクロ」を\nメレにわたす",
-  "en": "",
+  "en": "Give the Fafne Skull to Meere",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E60",
   "jp": "ファフネのマジナイに手をかした",
-  "en": "",
+  "en": "Lent a hand with a Fafne charm",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E61",
   "jp": "ドクロもとむ",
-  "en": "",
+  "en": "Skull wanted",
   "box": "SELECT",
   "note": "step 0, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E62",
   "jp": "……そう　まだ\n受け入れてもらえなかったの{page}しょうがないわよね\n…だって　よそ者なんだもん{page}じゃあ　もういっぺんたのむわね\nわたし　せんぞのドクロがほしいの{page}どこにあるか？　しらないわよ！{page}マルか　長老か\n穴掘りおじさんにでも聞けば？",
-  "en": "",
+  "en": "...I see. So they still won't accept you.{page}Well, what can you do? ...That's how it goes when you're an outsider.{page}Then I'll ask you for one more thing. I want a skull. My ancestor's.{page}Where is it? How should I know!?{page}Why don't you ask Mahl, or the Elder, or that old hole-digger?",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1E63",
   "jp": "ドクロ探してて…",
-  "en": "",
+  "en": "Looking for a skull...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1E64",
   "jp": "ああ　メーレスシュトレムングに\nなんか　いわれただな？{page}ドクロは　地面を掘ればゴロゴロ出るだよ\nファフネ人はウラナイやマジナイに使うだ{page}あの子は　今どうしてるだ？{page}…大発条でひとりぼっち！？{page}なんというバカなことを…　長老や\nマールシュトロームは　なにをしとるだ？{page}だれも　しゃべってもくれんて…\nあの能ナシども　まだわからんだか！？{page}……なさけない……{page}なあ　{FA80}\nおめさんに　おねがいするだよ{page}あの子を…　メーレスシュトレムングを\nどうか　助けてやってくれんだかね？",
-  "en": "",
+  "en": "Ah. Meeresstromung put ya up to somethin', did she?{page}Dig in the ground and ya'll turn up skulls by the bucketful. The Fafne use 'em for fortune-tellin' and charms.{page}How's that girl doin' these days?{page}...All by her lonesome in the Great Clockwork!?{page}Of all the fool things... What are the Elder and Mahlstrom playin' at?{page}Nobody'll even talk to her, ya say... Them good-for-nothin's! Ain't they learned a thing yet!?{page}...It's a cryin' shame...{page}Listen, {FA80}. I'm beggin' ya, friend.{page}That girl... Meeresstromung... Won't ya please help her?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1E65",
   "jp": "ドクロ…？",
-  "en": "",
+  "en": "A skull...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E66",
   "jp": "だから　どこにあるかなんて\nしらないわよ！{page}マルか　長老か\n穴掘りおじさんにでも聞けば？{page}なにに使うのかって…\nそんなの　かんけいないでしょ！？{page}いいから取ってきて！\nサッサと取ってきてくれないと…{page}…あなたのことキライになるわ",
-  "en": "",
+  "en": "I told you, I don't KNOW where it is!{page}Why don't you ask Mahl, or the Elder, or that old hole-digger?{page}What do I want it for...? That's got nothing to do with you, does it!?{page}Just go and get it! And if you don't get it for me quick...{page}...I won't like you anymore.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1E67",
   "jp": "ドクロ取ってきた…",
-  "en": "",
+  "en": "I brought the skull...",
   "box": "SELECT",
   "note": "step 2, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E68",
   "jp": "……ふ～ん{page}じゃあコレに　ねがいごとをするのね？\nとくにないんだけどな…　ええと…{page}「みんなが幸せになりますように」{page}……にあわない？　うるさいわね！\nいいのよ　そんなの　どうでも{page}これで死んだら　わたしは　よそ者\nみんなが幸せになればファフネってことね？{page}なんか　あんまり　わりのいいカケじゃ\nないような気がするんだけどな{page}ねえ　{FA80}\n死ぬ前に　いちおう　いっとくわね{page}……ありがと",
-  "en": "",
+  "en": "...Hmmm.{page}So I make a wish on this thing, right? I don't really have one, though... Let's see...{page}\"May everyone be happy.\"{page}...It doesn't suit me? Oh, shut up! It's fine. Who cares about that, anyway?{page}So if I die now, I'm an outsider, and if everyone ends up happy, I'm a Fafne. Is that it?{page}Somehow I get the feeling the odds on this bet aren't all that good.{page}Hey, {FA80}. Before I die, I'd better say this, just in case.{page}...Thanks.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1E69",
   "jp": "メインゼルがいってた",
-  "en": "",
+  "en": "Meinsel told me...",
   "box": "SELECT",
   "note": "step 2, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E6A",
   "jp": "……わたしを助けてやれって？{page}あははは…　砂漠でひとりぼっちの\nあの人にだけは　同情されたくないわね{page}…それじゃあ　助けてくれる？\nせんぞのドクロをみつけてきて",
-  "en": "",
+  "en": "...He said to help me?{page}Ahahaha... He's all alone out in the desert. He's the one person I don't want pity from.{page}...So, will you help me, then? Go and find my ancestor's skull.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "1E6B",
   "jp": "ウラナイやマジナイ？",
-  "en": "",
+  "en": "Fortunes and charms?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1E6C",
   "jp": "まあ　あまり感心はせんのだども\n昔からある　いいつたえだでな{page}「せんぞの骨を使えば　ねがいがかない\n他の民族の骨を使えば　その場で死ぬ」てな{page}もんだいは…　メーレスシュトレムングが\n両親の顔を　しらないことだなや{page}だから　あの子は　自分が\nファフネ人じゃないと思っとるだ{page}おめさんが　どこからどんなドクロを\n持ってくるか　ためしてるだよ{page}よくいえば　おめさんに命をあずけてるだが\n悪くいえば　自分の命を軽く見てるだ{page}スマンだども　ファフネのドクロを\nあの子に　持っていってくれんだか？{page}マジナイはマジナイだども　それで\n気が晴れるなら　それなりの意味はあるだ",
-  "en": "",
+  "en": "Well, I can't say I think too highly of it, but it's a sayin' that's been around since the old days.{page}\"Use yer ancestor's bones, and yer wish comes true. Use the bones of another people, and ya die on the spot.\"{page}Trouble is... Meeresstromung don't know her own parents' faces.{page}So that girl's got it in her head that she ain't Fafne.{page}She's testin' ya, friend. She wants to see what skull ya bring, and where from.{page}Put it kindly, and she's trustin' ya with her life. Put it unkindly, and she's holdin' her own life cheap.{page}Sorry to ask it of ya, but could ya take that girl a Fafne skull?{page}A charm's only a charm, but if it eases her heart, then I reckon there's some meanin' in it.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "249A",
   "jp": "ドクロ探してて…",
-  "en": "",
+  "en": "Looking for a skull...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "249B",
   "jp": "……{page}いいかげんにしておけ\nこの　きたならしい　よそ者が！{page}ファフネの村を　これいじょう\nカギ回ると　タダではおかんぞ！{page}うせろ！",
-  "en": "",
+  "en": "...{page}That is enough, you filthy outsider!{page}Go on sniffing around the Fafne Village, and you will pay for it!{page}Get out!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"
@@ -170,14 +170,14 @@
  {
   "id": "249C",
   "jp": "ドクロ探してて…",
-  "en": "",
+  "en": "Looking for a skull...",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
  {
   "id": "249D",
   "jp": "……まったく{page}しらずにやっているなら\nソコヌケのバカだが…{page}わかっていてやっているなら\n相当なドキョウだな{page}ファフネ人すべてを敵に回して\nおまえはいったい　なにがしたいんだ！？",
-  "en": "",
+  "en": "...Honestly.{page}If you're doing this without knowing what it means, you're an utter fool...{page}If you do know, then you've got considerable guts.{page}You're making enemies of every last Fafne. What in the world are you after!?",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -185,14 +185,14 @@
  {
   "id": "249E",
   "jp": "メレをほっとくの？",
-  "en": "",
+  "en": "You'd ignore Meere?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 図書館長のマル"
  },
  {
   "id": "249F",
   "jp": "この村のことも　ファフネ人のことも\nよそ者が口をはさむことではない{page}「よそ者だからしょうがない」？\nそれは　本当にメレがいったのか？{page}……くそッ",
-  "en": "",
+  "en": "This village and the Fafne are no business of an outsider's.{page}\"That's how it goes when you're an outsider\"? Did Meere really say that?{page}...Damn it.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"

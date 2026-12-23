@@ -2,1201 +2,1201 @@
  {
   "id": "1377",
   "jp": "５０００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 5000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1378",
   "jp": "１００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 10,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1379",
   "jp": "３００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 30,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "137A",
   "jp": "５００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 50,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "137B",
   "jp": "１０００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 100,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "137C",
   "jp": "３０００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 300,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "137D",
   "jp": "５０００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 500,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "137E",
   "jp": "８０００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 800,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "137F",
   "jp": "１００００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 1,000,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1380",
   "jp": "３００００００レンドをかせいだ",
-  "en": "",
+  "en": "Earned 3,000,000 rend",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1381",
   "jp": "ランクＥの素材を手にいれた",
-  "en": "",
+  "en": "Got a rank E material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1382",
   "jp": "ランクＤの素材を手にいれた",
-  "en": "",
+  "en": "Got a rank D material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1383",
   "jp": "ランクＣの素材を手にいれた",
-  "en": "",
+  "en": "Got a rank C material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1384",
   "jp": "ランクＢの素材を手にいれた",
-  "en": "",
+  "en": "Got a rank B material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1385",
   "jp": "ランクＡの素材を手にいれた",
-  "en": "",
+  "en": "Got a rank A material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1386",
   "jp": "ランクＳの素材を手にいれた",
-  "en": "",
+  "en": "Got a rank S material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1387",
   "jp": "ランクＳＳの素材を手にいれた",
-  "en": "",
+  "en": "Got a rank SS material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1388",
   "jp": "素材を１０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 10 kinds of materials",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1389",
   "jp": "素材を３０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 30 kinds of materials",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "138A",
   "jp": "素材を５０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 50 kinds of materials",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "138B",
   "jp": "素材を１００しゅるい手にいれた",
-  "en": "",
+  "en": "Got 100 kinds of materials",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "138C",
   "jp": "素材を２００しゅるい手にいれた",
-  "en": "",
+  "en": "Got 200 kinds of materials",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "138D",
   "jp": "素材を３００しゅるい手にいれた",
-  "en": "",
+  "en": "Got 300 kinds of materials",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "138E",
   "jp": "素材を３５０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 350 kinds of materials",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "138F",
   "jp": "すべての素材を手にいれた",
-  "en": "",
+  "en": "Got every material",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1390",
   "jp": "さいしょのクエストをクリアした",
-  "en": "",
+  "en": "Cleared the first quest",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1391",
   "jp": "クエストを１０コクリアした",
-  "en": "",
+  "en": "Cleared 10 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1392",
   "jp": "クエストを２０コクリアした",
-  "en": "",
+  "en": "Cleared 20 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1393",
   "jp": "クエストを３０コクリアした",
-  "en": "",
+  "en": "Cleared 30 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1394",
   "jp": "クエストを４０コクリアした",
-  "en": "",
+  "en": "Cleared 40 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1395",
   "jp": "クエストを５０コクリアした",
-  "en": "",
+  "en": "Cleared 50 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1396",
   "jp": "クエストを６０コクリアした",
-  "en": "",
+  "en": "Cleared 60 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1397",
   "jp": "クエストを７０コクリアした",
-  "en": "",
+  "en": "Cleared 70 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1398",
   "jp": "クエストを８０コクリアした",
-  "en": "",
+  "en": "Cleared 80 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1399",
   "jp": "クエストを９０コクリアした",
-  "en": "",
+  "en": "Cleared 90 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "139A",
   "jp": "クエストを１００コクリアした",
-  "en": "",
+  "en": "Cleared 100 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "139B",
   "jp": "クエストを１１０コクリアした",
-  "en": "",
+  "en": "Cleared 110 quests",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "139C",
   "jp": "すべてのクエストをクリアした",
-  "en": "",
+  "en": "Cleared every quest",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "139D",
   "jp": "調査団の人たちとなかよくなった",
-  "en": "",
+  "en": "Made friends with the Survey Team",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "139E",
   "jp": "モーム人となかよくなった",
-  "en": "",
+  "en": "Made friends with the Momes",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "139F",
   "jp": "ステラー族となかよくなった",
-  "en": "",
+  "en": "Made friends with the Steller",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A0",
   "jp": "ファフネ人となかよくなった",
-  "en": "",
+  "en": "Made friends with the Fafne",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A1",
   "jp": "モスマンとなかよくなった",
-  "en": "",
+  "en": "Made friends with the Mothmen",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A2",
   "jp": "プランタとなかよくなった",
-  "en": "",
+  "en": "Made friends with the Planta",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A3",
   "jp": "ランクＥの武器を手にいれた",
-  "en": "",
+  "en": "Got a rank E weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A4",
   "jp": "ランクＤの武器を手にいれた",
-  "en": "",
+  "en": "Got a rank D weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A5",
   "jp": "ランクＣの武器を手にいれた",
-  "en": "",
+  "en": "Got a rank C weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A6",
   "jp": "ランクＢの武器を手にいれた",
-  "en": "",
+  "en": "Got a rank B weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A7",
   "jp": "ランクＡの武器を手にいれた",
-  "en": "",
+  "en": "Got a rank A weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A8",
   "jp": "ランクＳの武器を手にいれた",
-  "en": "",
+  "en": "Got a rank S weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13A9",
   "jp": "ランクＳＳの武器を手にいれた",
-  "en": "",
+  "en": "Got a rank SS weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13AA",
   "jp": "武器を５しゅるい手にいれた",
-  "en": "",
+  "en": "Got 5 kinds of weapons",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13AB",
   "jp": "武器を１０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 10 kinds of weapons",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13AC",
   "jp": "武器を３０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 30 kinds of weapons",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13AD",
   "jp": "武器を５０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 50 kinds of weapons",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13AE",
   "jp": "武器を１００しゅるい手にいれた",
-  "en": "",
+  "en": "Got 100 kinds of weapons",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13AF",
   "jp": "武器を１５０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 150 kinds of weapons",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B0",
   "jp": "武器を２００しゅるい手にいれた",
-  "en": "",
+  "en": "Got 200 kinds of weapons",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B1",
   "jp": "すべての武器を手にいれた",
-  "en": "",
+  "en": "Got every weapon",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B2",
   "jp": "ランクＥのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got a rank E accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B3",
   "jp": "ランクＤのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got a rank D accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B4",
   "jp": "ランクＣのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got a rank C accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B5",
   "jp": "ランクＢのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got a rank B accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B6",
   "jp": "ランクＡのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got a rank A accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B7",
   "jp": "ランクＳのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got a rank S accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B8",
   "jp": "ランクＳＳのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got a rank SS accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13B9",
   "jp": "アクセサリを５しゅるい手にいれた",
-  "en": "",
+  "en": "Got 5 kinds of accessories",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13BA",
   "jp": "アクセサリを１０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 10 kinds of accessories",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13BB",
   "jp": "アクセサリを３０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 30 kinds of accessories",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13BC",
   "jp": "アクセサリを５０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 50 kinds of accessories",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13BD",
   "jp": "アクセサリを７０しゅるい手にいれた",
-  "en": "",
+  "en": "Got 70 kinds of accessories",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13BE",
   "jp": "すべてのアクセサリを手にいれた",
-  "en": "",
+  "en": "Got every accessory",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13BF",
   "jp": "強化スコップを手にいれた",
-  "en": "",
+  "en": "Got the Strong Shovel",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C0",
   "jp": "ちょうスコップを手にいれた",
-  "en": "",
+  "en": "Got the Super Shovel",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C1",
   "jp": "すべての道具を手にいれた",
-  "en": "",
+  "en": "Got every tool",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C2",
   "jp": "レイオン島の地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Leion Island",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C3",
   "jp": "モニモン島の地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Monimon Island",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C4",
   "jp": "プシュクロン島の地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Psychron Island",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C5",
   "jp": "クセロン島の地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Xeron Island",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C6",
   "jp": "ヘーシュコン島の地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Hesychon Island",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C7",
   "jp": "ステノン島の地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Stenon Island",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C8",
   "jp": "アィディオン島の地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Aidion Island",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13C9",
   "jp": "エクメーネの地図をかんせいさせた",
-  "en": "",
+  "en": "Completed the map of Ecumene",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13CA",
   "jp": "モンスターを１０ぴきたおした",
-  "en": "",
+  "en": "Defeated 10 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13CB",
   "jp": "モンスターを１００ぴきたおした",
-  "en": "",
+  "en": "Defeated 100 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13CC",
   "jp": "モンスターを２００ぴきたおした",
-  "en": "",
+  "en": "Defeated 200 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13CD",
   "jp": "モンスターを４００ぴきたおした",
-  "en": "",
+  "en": "Defeated 400 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13CE",
   "jp": "モンスターを６００ぴきたおした",
-  "en": "",
+  "en": "Defeated 600 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13CF",
   "jp": "モンスターを８００ぴきたおした",
-  "en": "",
+  "en": "Defeated 800 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D0",
   "jp": "モンスターを１０００びきたおした",
-  "en": "",
+  "en": "Defeated 1000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D1",
   "jp": "モンスターを１５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 1500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D2",
   "jp": "モンスターを２０００びきたおした",
-  "en": "",
+  "en": "Defeated 2000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D3",
   "jp": "モンスターを２５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 2500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D4",
   "jp": "モンスターを３０００びきたおした",
-  "en": "",
+  "en": "Defeated 3000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D5",
   "jp": "モンスターを３５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 3500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D6",
   "jp": "モンスターを４０００びきたおした",
-  "en": "",
+  "en": "Defeated 4000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D7",
   "jp": "モンスターを４５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 4500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D8",
   "jp": "モンスターを５０００びきたおした",
-  "en": "",
+  "en": "Defeated 5000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13D9",
   "jp": "モンスターを５５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 5500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13DA",
   "jp": "モンスターを６０００びきたおした",
-  "en": "",
+  "en": "Defeated 6000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13DB",
   "jp": "モンスターを６５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 6500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13DC",
   "jp": "モンスターを７０００びきたおした",
-  "en": "",
+  "en": "Defeated 7000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13DD",
   "jp": "モンスターを７５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 7500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13DE",
   "jp": "モンスターを８０００びきたおした",
-  "en": "",
+  "en": "Defeated 8000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13DF",
   "jp": "モンスターを８５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 8500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E0",
   "jp": "モンスターを９０００びきたおした",
-  "en": "",
+  "en": "Defeated 9000 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E1",
   "jp": "モンスターを９５００ぴきたおした",
-  "en": "",
+  "en": "Defeated 9500 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E2",
   "jp": "モンスターを９９９９ひきたおした",
-  "en": "",
+  "en": "Defeated 9999 monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E3",
   "jp": "一撃で３００ダメージいじょうあたえた",
-  "en": "",
+  "en": "Dealt 300 or more damage in one hit",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E4",
   "jp": "一撃で９９９ダメージいじょうあたえた",
-  "en": "",
+  "en": "Dealt 999 or more damage in one hit",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E5",
   "jp": "ジュエルカミキリをたおした",
-  "en": "",
+  "en": "Defeated the Jewel Longhorn",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E6",
   "jp": "ジョオウコウモリをたおした",
-  "en": "",
+  "en": "Defeated the Queen Bat",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E7",
   "jp": "ヒョウザンカリをたおした",
-  "en": "",
+  "en": "Defeated the Iceberg Hermit",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E8",
   "jp": "メガレプテリアンをたおした",
-  "en": "",
+  "en": "Defeated the Mega Lepterian",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13E9",
   "jp": "ギガントフラワーをたおした",
-  "en": "",
+  "en": "Defeated the Gigant Flower",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13EA",
   "jp": "テラーアサシンをたおした",
-  "en": "",
+  "en": "Defeated the Terror Assassin",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13EB",
   "jp": "アメイジオロスをたおした",
-  "en": "",
+  "en": "Defeated the Amazioros",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13EC",
   "jp": "ヘルハルバルトをたおした",
-  "en": "",
+  "en": "Defeated the Hellhalbard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13ED",
   "jp": "むきずでジュエルカミキリをたおした",
-  "en": "",
+  "en": "Defeated the Jewel Longhorn without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13EE",
   "jp": "むきずでジョオウコウモリをたおした",
-  "en": "",
+  "en": "Defeated the Queen Bat without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13EF",
   "jp": "むきずでヒョウザンカリをたおした",
-  "en": "",
+  "en": "Defeated the Iceberg Hermit without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F0",
   "jp": "むきずでメガレプテリアンをたおした",
-  "en": "",
+  "en": "Defeated the Mega Lepterian without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F1",
   "jp": "むきずでギガントフラワーをたおした",
-  "en": "",
+  "en": "Defeated the Gigant Flower without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F2",
   "jp": "むきずでテラーアサシンをたおした",
-  "en": "",
+  "en": "Defeated the Terror Assassin without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F3",
   "jp": "むきずでアメイジオロスをたおした",
-  "en": "",
+  "en": "Defeated the Amazioros without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F4",
   "jp": "むきずでヘルハルバルトをたおした",
-  "en": "",
+  "en": "Defeated the Hellhalbard without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F5",
   "jp": "ハードでジュエルカミキリをたおした",
-  "en": "",
+  "en": "Defeated the Jewel Longhorn on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F6",
   "jp": "ハードでジョオウコウモリをたおした",
-  "en": "",
+  "en": "Defeated the Queen Bat on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F7",
   "jp": "ハードでヒョウザンカリをたおした",
-  "en": "",
+  "en": "Defeated the Iceberg Hermit on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F8",
   "jp": "ハードでメガレプテリアンをたおした",
-  "en": "",
+  "en": "Defeated the Mega Lepterian on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13F9",
   "jp": "ハードでギガントフラワーをたおした",
-  "en": "",
+  "en": "Defeated the Gigant Flower on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13FA",
   "jp": "ハードでテラーアサシンをたおした",
-  "en": "",
+  "en": "Defeated the Terror Assassin on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13FB",
   "jp": "ハードでアメイジオロスをたおした",
-  "en": "",
+  "en": "Defeated the Amazioros on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13FC",
   "jp": "ハードでヘルハルバルトをたおした",
-  "en": "",
+  "en": "Defeated the Hellhalbard on Hard",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13FD",
   "jp": "採掘を１０回おこなった",
-  "en": "",
+  "en": "Went digging 10 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13FE",
   "jp": "採掘を５０回おこなった",
-  "en": "",
+  "en": "Went digging 50 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "13FF",
   "jp": "採掘を１００回おこなった",
-  "en": "",
+  "en": "Went digging 100 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1400",
   "jp": "採掘を５００回おこなった",
-  "en": "",
+  "en": "Went digging 500 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1401",
   "jp": "採掘を１０００回おこなった",
-  "en": "",
+  "en": "Went digging 1000 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1402",
   "jp": "モンスターを１０しゅるい登録した",
-  "en": "",
+  "en": "Registered 10 kinds of monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1403",
   "jp": "モンスターを２０しゅるい登録した",
-  "en": "",
+  "en": "Registered 20 kinds of monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1404",
   "jp": "モンスターを３０しゅるい登録した",
-  "en": "",
+  "en": "Registered 30 kinds of monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1405",
   "jp": "モンスターを４０しゅるい登録した",
-  "en": "",
+  "en": "Registered 40 kinds of monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1406",
   "jp": "モンスターを５０しゅるい登録した",
-  "en": "",
+  "en": "Registered 50 kinds of monsters",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1407",
   "jp": "すべてのモンスターを登録した",
-  "en": "",
+  "en": "Registered every monster",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1408",
   "jp": "港にフレンドが１人いる",
-  "en": "",
+  "en": "Have 1 friend at the port",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1409",
   "jp": "港にフレンドが２人いる",
-  "en": "",
+  "en": "Have 2 friends at the port",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "140A",
   "jp": "港にフレンドが３人いる",
-  "en": "",
+  "en": "Have 3 friends at the port",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "140B",
   "jp": "フレンドと５回レポート交換をした",
-  "en": "",
+  "en": "Exchanged reports with friends 5 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "140C",
   "jp": "フレンドと１０回レポート交換をした",
-  "en": "",
+  "en": "Exchanged reports with friends 10 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "140D",
   "jp": "フレンドと２０回レポート交換をした",
-  "en": "",
+  "en": "Exchanged reports with friends 20 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "140E",
   "jp": "フレンドと３０回レポート交換をした",
-  "en": "",
+  "en": "Exchanged reports with friends 30 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "140F",
   "jp": "フレンドと５０回レポート交換をした",
-  "en": "",
+  "en": "Exchanged reports with friends 50 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1410",
   "jp": "フレンドと７０回レポート交換をした",
-  "en": "",
+  "en": "Exchanged reports with friends 70 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1411",
   "jp": "傭兵を１回よびだした",
-  "en": "",
+  "en": "Called a mercenary once",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1412",
   "jp": "傭兵を１０回よびだした",
-  "en": "",
+  "en": "Called a mercenary 10 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1413",
   "jp": "傭兵を２０回よびだした",
-  "en": "",
+  "en": "Called a mercenary 20 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1414",
   "jp": "傭兵を５０回よびだした",
-  "en": "",
+  "en": "Called a mercenary 50 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1415",
   "jp": "傭兵を１００回よびだした",
-  "en": "",
+  "en": "Called a mercenary 100 times",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1416",
   "jp": "グレード１の船を手にいれた",
-  "en": "",
+  "en": "Got a Grade 1 ship",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1417",
   "jp": "グレード２の船を手にいれた",
-  "en": "",
+  "en": "Got a Grade 2 ship",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1418",
   "jp": "グレード３の船を手にいれた",
-  "en": "",
+  "en": "Got a Grade 3 ship",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1419",
   "jp": "グレード４の船を手にいれた",
-  "en": "",
+  "en": "Got a Grade 4 ship",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "141A",
   "jp": "ギガノトグラーフにかいぞうした",
-  "en": "",
+  "en": "Remodeled the ship into the Giganotograph",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "141B",
   "jp": "フュージョンにかいぞうした",
-  "en": "",
+  "en": "Remodeled the ship into the Fusion",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "141C",
   "jp": "ブロンズメダルをもらった",
-  "en": "",
+  "en": "Received the Bronze Medal",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "141D",
   "jp": "シルバーメダルをもらった",
-  "en": "",
+  "en": "Received the Silver Medal",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "141E",
   "jp": "ゴールドメダルをもらった",
-  "en": "",
+  "en": "Received the Gold Medal",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "141F",
   "jp": "プラチナメダルをもらった",
-  "en": "",
+  "en": "Received the Platinum Medal",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1420",
   "jp": "小さなこうえき船がはじめて入港した",
-  "en": "",
+  "en": "A small trade ship made its first call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1421",
   "jp": "大きなこうえき船がはじめて入港した",
-  "en": "",
+  "en": "A large trade ship made its first call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1422",
   "jp": "しょくにん船がはじめて入港した",
-  "en": "",
+  "en": "An artisan ship made its first call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1423",
   "jp": "小さな客船がはじめて入港した",
-  "en": "",
+  "en": "A small passenger ship made its first call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1424",
   "jp": "大きな客船がはじめて入港した",
-  "en": "",
+  "en": "A large passenger ship made its first call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1425",
   "jp": "かいぞく船がはじめて入港した",
-  "en": "",
+  "en": "A pirate ship made its first call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1426",
   "jp": "ごえい船がはじめて入港した",
-  "en": "",
+  "en": "An escort ship made its first call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1427",
   "jp": "すべての定期船が入港した",
-  "en": "",
+  "en": "Every regular ship has called at the port",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1428",
   "jp": "はじめての船員をやとった",
-  "en": "",
+  "en": "Hired the first crew member",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1429",
   "jp": "５人目の船員をやとった",
-  "en": "",
+  "en": "Hired the 5th crew member",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "142A",
   "jp": "１０人目の船員をやとった",
-  "en": "",
+  "en": "Hired the 10th crew member",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "142B",
   "jp": "２０人目の船員をやとった",
-  "en": "",
+  "en": "Hired the 20th crew member",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "142C",
   "jp": "３０人目の船員をやとった",
-  "en": "",
+  "en": "Hired the 30th crew member",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "142D",
   "jp": "すべての船員をやとった",
-  "en": "",
+  "en": "Hired every crew member",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "142E",
   "jp": "チャレンジを１コクリアした",
-  "en": "",
+  "en": "Cleared 1 challenge",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "142F",
   "jp": "チャレンジを１０コクリアした",
-  "en": "",
+  "en": "Cleared 10 challenges",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1430",
   "jp": "チャレンジをすべてクリアした",
-  "en": "",
+  "en": "Cleared every challenge",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1431",
   "jp": "ハードのチャレンジを１コクリアした",
-  "en": "",
+  "en": "Cleared 1 Hard challenge",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1432",
   "jp": "ハードのチャレンジを１０コクリアした",
-  "en": "",
+  "en": "Cleared 10 Hard challenges",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1433",
   "jp": "ハードのチャレンジをすべてクリアした",
-  "en": "",
+  "en": "Cleared every Hard challenge",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1434",
   "jp": "宝クジを買った",
-  "en": "",
+  "en": "Bought a lottery ticket",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1435",
   "jp": "宝クジで１ヒットした",
-  "en": "",
+  "en": "Got 1 hit in the lottery",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1436",
   "jp": "宝クジで２ヒットした",
-  "en": "",
+  "en": "Got 2 hits in the lottery",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1437",
   "jp": "宝クジで３ヒットした",
-  "en": "",
+  "en": "Got 3 hits in the lottery",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1438",
   "jp": "宝クジで４ヒットした",
-  "en": "",
+  "en": "Got 4 hits in the lottery",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1439",
   "jp": "宝クジで５ヒットした",
-  "en": "",
+  "en": "Got 5 hits in the lottery",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "143A",
   "jp": "プレイ時間が５時間をこえた",
-  "en": "",
+  "en": "Played for more than 5 hours",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "143B",
   "jp": "プレイ時間が１０時間をこえた",
-  "en": "",
+  "en": "Played for more than 10 hours",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "143C",
   "jp": "プレイ時間が２０時間をこえた",
-  "en": "",
+  "en": "Played for more than 20 hours",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "143D",
   "jp": "プレイ時間が５０時間をこえた",
-  "en": "",
+  "en": "Played for more than 50 hours",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "143E",
   "jp": "プレイ時間が１００時間をこえた",
-  "en": "",
+  "en": "Played for more than 100 hours",
   "box": "ACHIEVETEXT"
  }
 ]

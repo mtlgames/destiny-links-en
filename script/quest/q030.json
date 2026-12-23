@@ -2,63 +2,63 @@
  {
   "id": "175E",
   "jp": "クエストが追加されました！\n「カリーのおかわり！」",
-  "en": "",
+  "en": "New quest added!\n\"Seconds of Curry!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "175F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1760",
   "jp": "ミメットが　なにか　たのみたいんだって\nちょくせつ　いえばいいのに…\nくわしいことは本人に聞いてね？",
-  "en": "",
+  "en": "Mimet says there's something she wants you to do. I wish she'd just tell you herself... Um, ask her about the rest, okay?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1761",
   "jp": "早く大人になりたいマルテンより",
-  "en": "",
+  "en": "From Marten, who wants to grow up soon",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1762",
   "jp": "クエストクリア！\n「カリーのおかわり！」\nほうしゅう：１６７０レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Seconds of Curry!\"\nReward: 1670 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A55",
   "jp": "カリーのおかわり！",
-  "en": "",
+  "en": "Seconds of Curry!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "2027",
   "jp": "ミメットのたのみを聞く",
-  "en": "",
+  "en": "Hear what Mimet wants",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "2028",
   "jp": "カリーのおかわり",
-  "en": "",
+  "en": "Seconds of curry",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちびっこマルテン"
  },
  {
   "id": "2029",
   "jp": "ミメットから　{FA80}に\nたのみたいことがあるらしいよ？{page}…そういえば　ミメット\n目が真っ赤だったんだけど　なにか\nツラいことでもあったのかな…？",
-  "en": "",
+  "en": "Mimet says there's something she wants you to do, {FA80}.{page}...Oh, and Mimet's eyes were all red. I wonder if something sad happened to her...?",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 0"
@@ -66,35 +66,35 @@
  {
   "id": "202A",
   "jp": "フラダルからカリーの注文を聞く",
-  "en": "",
+  "en": "Take Fladal's order for curry",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "202B",
   "jp": "ミメットにほうこくする",
-  "en": "",
+  "en": "Report to Mimet",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "202C",
   "jp": "カリーの注文を聞いてきた",
-  "en": "",
+  "en": "Took the order for curry",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "202D",
   "jp": "なんか用でも？",
-  "en": "",
+  "en": "You wanted me?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "202E",
   "jp": "{FA80}に\n持ってきてもらったスパイスで\nカリーを作ったんだけどね？{page}今でも目がイタいんだけど\nそれはそれとして…{page}持って行ったら　フラダルおじさんが\n「カラいのなど　ぜんぜん平気じゃ」\nとか　すごーくイバッてたのね？{page}で…　まだスパイスのこってるから\nこんどは　あれをはるかに\nこえるくらいカラいの作ろうと思うの{page}まだ食べる気はあるのか\n聞いてきてくれる？",
-  "en": "",
+  "en": "So, you know how I made curry with that spice you brought me, {FA80}?{page}My eyes STILL hurt, but never mind that...{page}When I took it to him, Uncle Fladal was showing off like crazy! \"Spicy food doesn't bother me in the slightest!\" he says.{page}So... I've still got some spice left, and this time I'm going to make one that's way, WAY hotter than the last!{page}Could you go ask him if he's still up for eating it?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -102,14 +102,14 @@
  {
   "id": "202F",
   "jp": "カリーのおかわりは？",
-  "en": "",
+  "en": "Seconds of curry?",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "2030",
   "jp": "かッ　カリーか…　いやあ…\nじつに　うまかったし　カラいのも\nじっさい　ぜんぜん平気だったんだが…{page}…ひとつだけ　もんだいがあってな\n食べると　ヘンなアセが出るんじゃ{page}なんかこう…　ねッとりした黄緑色のアセが\nタキのようにダラダラとな{page}わらいごとではなく　今も体から\n弱ったバッタのようなニオイがしておって…\nだいじょうぶなんか　わし！？{page}……というわけで　シェフには\nやんわり　カドが立たんように\nおことわりしといてくれ",
-  "en": "",
+  "en": "C-Curry, you say...? Well, now... It was truly delicious, and the spice really didn't bother me in the slightest, but...{page}...There is just one small problem. When I eat it, I break out in a peculiar sweat.{page}A sort of... stiiicky, yellow-green sweat, pouring off me like a waterfall...{page}It's no laughing matter! Even now, my body gives off a smell like a sickly grasshopper... Am I going to be all right!?{page}...And so, do decline for me, would you? Gently, mind, so as not to ruffle the chef's feathers.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -117,14 +117,14 @@
  {
   "id": "2031",
   "jp": "カリーのおかわりは…",
-  "en": "",
+  "en": "About that curry...",
   "box": "SELECT",
   "note": "step 3, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "2032",
   "jp": "ようするに　えんりょしとくってこと？\nまあ　そうでしょうね{page}味は　われながら\nなかなかのデキだと思うんだけど…\nいろいろと　ふつうじゃなかったもん{page}ナゾのアワが　ボコボコわいてきて\nケモノは　ほえだすわ　ナベの\nまわりから　人はいなくなるわ…{page}ハナが　びんかんな　リネアとか\nルチルとか　あれいらい\nぜんぜん　近づいてこないのよ？{page}あれは　シェフというより\nマホー使いの仕事だわ",
-  "en": "",
+  "en": "So basically, he'll pass? Well, yeah, I figured.{page}If I do say so myself, I think the flavor came out pretty great... But in a lot of other ways, it just wasn't normal.{page}Mystery froth came bubbling up, animals started howling, everybody around the pot disappeared...{page}Linnea and Rutile and the others with sensitive noses haven't come anywhere NEAR me since, you know?{page}That's not a job for a chef. That's a job for a wizard!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 3"
@@ -132,14 +132,14 @@
  {
   "id": "2033",
   "jp": "目が真っ赤…？",
-  "en": "",
+  "en": "Her eyes were red...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこマルテン"
  },
  {
   "id": "2034",
   "jp": "ちょっと前まで　ナベをまぜながら\nボロボロないてたらしいんだよね{page}ナベのなかみも　ヘンなニオイのする\nドロドロした赤グロいものだったし…\nミメット　なにかあったのかな？",
-  "en": "",
+  "en": "They say that until a little while ago, she was stirring her pot and crying big, big tears.{page}And the stuff in the pot was all gloopy and dark red, and it smelled funny... I wonder if something happened to Mimet?",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 1"
@@ -147,14 +147,14 @@
  {
   "id": "2035",
   "jp": "スパイスのこったの？",
-  "en": "",
+  "en": "There's spice left?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "2036",
   "jp": "のこったっていうか…{page}ナベから　たちのぼるニオイで\nキゼツしそうになったんで\nとちゅうで　入れるの止めたの{page}もしフラダルおじさんが\nホントに　カラいの平気なら\n今度は　あのコナ全部いれちゃうわ",
-  "en": "",
+  "en": "Left over, well...{page}The smell coming up from the pot nearly knocked me out, so I stopped putting it in halfway through.{page}If Uncle Fladal's REALLY okay with spicy food, then this time I'm dumping in the whole lot!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -162,14 +162,14 @@
  {
   "id": "2037",
   "jp": "そんなにマズかった？",
-  "en": "",
+  "en": "Was it that bad?",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
  {
   "id": "2038",
   "jp": "いや…　マズくはない\nむしろ　かなりウマかったぞ{page}さいしょの　ひとクチ目まではな\nその後は　なにがなにやら…{page}ミメットには　とてもウマかったので\nまた　いずれごちそうになると\nいっといてくれんかな{page}そして…{page}わしが次に　あのカラさを味わうときは\nぜひ{FA80}も　来てくれたまえ！",
-  "en": "",
+  "en": "No, no... Not bad at all! In fact, it was really rather delicious.{page}For the very first mouthful, that is. After that, I hardly knew what was what...{page}Do tell Mimet that it was most delicious, and that I'll gladly have it again someday, would you?{page}And...{page}The next time I taste that fire, you simply MUST join me, {FA80}!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"

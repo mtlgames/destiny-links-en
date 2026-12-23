@@ -2,49 +2,49 @@
  {
   "id": "268E",
   "jp": "ねえ　ペルモン…{page}どうして　こんなとこに\n隠れてなきゃいけないの？",
-  "en": "",
+  "en": "Hey, Permon...{page}Why do I have to hide in a place like this?",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
  {
   "id": "268F",
   "jp": "どうしてもなの！{page}アルン　ぜったい　ここから\nうごいちゃダメなの！{page}かくれてないと　コワいヒトがきて\nアルンつれてかれちゃうの",
-  "en": "",
+  "en": "Because Alun has to, he has to!{page}Alun can't ever move from here, he can't!{page}If Alun doesn't hide, scary people will come and take him away, they will!",
   "speaker": "内気なペルモン",
   "box": "DEMO0281"
  },
  {
   "id": "2690",
   "jp": "……でも　もし見つかったら？",
-  "en": "",
+  "en": "...But what if they find me?",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
  {
   "id": "2691",
   "jp": "アルンも　モームなのって　いうの！",
-  "en": "",
+  "en": "Then Alun has to say he's a Mome too, he has to!",
   "speaker": "内気なペルモン",
   "box": "DEMO0281"
  },
  {
   "id": "2692",
   "jp": "え…？{page}どう考えたって　ぼくは\nモーム人には見えないと思うけど…",
-  "en": "",
+  "en": "Huh...?{page}However you look at it, I really don't think I could pass for a Mome...",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
  {
   "id": "2693",
   "jp": "モームなの！{page}アルンはモームなの！\nずっとずっとモームなの！　だって…",
-  "en": "",
+  "en": "He's a Mome!{page}Alun is a Mome, he is! He's been a Mome forever and ever, he has! Because...",
   "speaker": "内気なペルモン",
   "box": "DEMO0281"
  },
  {
   "id": "2694",
   "jp": "あれ？　…だれか来たよ",
-  "en": "",
+  "en": "Huh? ...Somebody's coming.",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
@@ -58,56 +58,56 @@
  {
   "id": "2696",
   "jp": "やあ　こんにちは　ぼく…",
-  "en": "",
+  "en": "Oh, hello. I'm...",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
  {
   "id": "2697",
   "jp": "ア…　アルアルモンなの！\nわたしの　おにいちゃんなの！",
-  "en": "",
+  "en": "A... Alalmon! He's Permon's big brother, he is!",
   "speaker": "内気なペルモン",
   "box": "DEMO0281"
  },
  {
   "id": "2698",
   "jp": "……え？",
-  "en": "",
+  "en": "...Huh?",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
  {
   "id": "2699",
   "jp": "レイオンとうで　チェルモンを\nたすけてくれた　{FA80}なの？{page}ホントに　どうもありがとうなの\nおにいちゃんも　おれいいうの",
-  "en": "",
+  "en": "You're the {FA80} who saved Chermon on Leion Island, you are?{page}Permon thanks you so, so much, she does! And her brother has to say thank you too, he does.",
   "speaker": "内気なペルモン",
   "box": "DEMO0281"
  },
  {
   "id": "269A",
   "jp": "……おに",
-  "en": "",
+  "en": "...B-brother...?",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
  {
   "id": "269B",
   "jp": "いうの！",
-  "en": "",
+  "en": "You have to say it, you do!",
   "speaker": "内気なペルモン",
   "box": "DEMO0281"
  },
  {
   "id": "269C",
   "jp": "チェ　…チェルモンを助けてくれて\nどうもありがとう…なの",
-  "en": "",
+  "en": "Th... Alalmon thanks you for saving Chermon... he does.",
   "speaker": "まいごのアルン",
   "box": "DEMO0281"
  },
  {
   "id": "269D",
   "jp": "「なの」は　いらないの！",
-  "en": "",
+  "en": "You don't need the \"he does,\" you don't!",
   "speaker": "内気なペルモン",
   "box": "DEMO0281"
  }

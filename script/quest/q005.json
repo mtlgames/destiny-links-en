@@ -2,7 +2,7 @@
  {
   "id": "0094",
   "jp": "クエストが追加されました！\n「ケーキをとどけよう」",
-  "en": "",
+  "en": "New quest added!\n\"Deliver the Cake\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -16,42 +16,42 @@
  {
   "id": "0096",
   "jp": "ケーキを作ったのは　いいんだけど\nかんじんの　わたす相手がいないのよ～\nわるいけど　この島にいる女の子で\nもうすぐたんじょうびの人をさがして！",
-  "en": "",
+  "en": "So we made a cake, and that's great, but we don't have anyone to give it to! Sorry, but find me a girl on this island whose birthday is coming up soon!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "0097",
   "jp": "シェフ！　のミメットより",
-  "en": "",
+  "en": "From Mimet, the CHEF!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "043C",
   "jp": "ケーキをとどけよう",
-  "en": "",
+  "en": "Deliver the Cake",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "0467",
   "jp": "女の子のたんじょうびを調べる",
-  "en": "",
+  "en": "Find out about the girls' birthdays",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "0468",
   "jp": "ハッピーバースデー",
-  "en": "",
+  "en": "Happy birthday",
   "box": "SELECT",
   "note": "step 0, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "0469",
   "jp": "ねえ　{FA80}\nひとつ　たのまれてほしいの{page}わたしのために　じゃないわよ\nじゃあ　だれのためかというと…\nそれを　アンタが調べるの！{page}実は　わたしたち研究チームが　ついに\n生クリームのケーキを作り上げたのよ！{page}この　かんきょうでケーキ\nそれも生クリームだなんて\nすごいでしょ？　カンドーでしょ？{page}上には　アンタが取ってきてくれた\nあまい実まで　のってるの♪{page}それはいいんだけど　コレ\nすぐ食べないと　いたんじゃうのよ{page}……それでね？\nたんじょうびの近い人が\nだれなのか探してほしいの{page}ただし　ちょくせつ聞くのはダメ\nおどろかせてあげたいからね\nケーキだから　女の子がいいわ{page}コーディエルさんに聞けば\nすぐ　わかるかもしれないけど\nそれもダメよ{page}あの人も　女の子の\nひとりなんだから{page}コレは　アンタにしか　たのめない\nとても大事なことなの\nおねがいね？",
-  "en": "",
+  "en": "Hey, {FA80}. There's something I need you to do.{page}And no, it's not for me! So who IS it for, you ask? That's what YOU'RE going to find out!{page}You see, my research team has finally done it. We've made a real cream cake!{page}A cake, out here! And with fresh cream, too! Amazing, right? Aren't you moved?{page}It's even got the sweet fruit you brought us on top!♪{page}That's all well and good, but if it doesn't get eaten right away, it'll spoil.{page}...So, you know what?{page}I want you to find out who's got a birthday coming up.{page}But NO asking them directly! I want it to be a surprise. And it's a cake, so it should be a girl.{page}Cordiel-san could probably tell you in a second, but that's not allowed either!{page}She's one of the girls too, after all.{page}You're the only one I can ask, and it's really important. So I'm counting on you, okay?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -59,42 +59,42 @@
  {
   "id": "050F",
   "jp": "調べたけっかをミメットに教える",
-  "en": "",
+  "en": "Tell Mimet what you found out",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "0510",
   "jp": "たんじょうびの人に\nケーキを　とどける",
-  "en": "",
+  "en": "Deliver the cake to the birthday girl",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "0511",
   "jp": "わたしてほしい物を受け取る",
-  "en": "",
+  "en": "Collect the item to pass on",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "0512",
   "jp": "手紙をミメットにとどける",
-  "en": "",
+  "en": "Deliver the letter to Mimet",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "0513",
   "jp": "…どうかした？",
-  "en": "",
+  "en": "...Is something wrong?",
   "box": "SELECT",
   "note": "step 0, choice when talking to コーディエル"
  },
  {
   "id": "0514",
   "jp": "ミメットさんが　探してましたよ？\nたしか　ナマモノがどうのとか…{page}お急ぎでなければ\n行ってみてあげてくださいな",
-  "en": "",
+  "en": "Mimet-san was looking for you, you know. Something about it being perishable, I believe...{page}If you're not in a rush, do look in on her, won't you?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -102,14 +102,14 @@
  {
   "id": "0515",
   "jp": "たんじょうびが近い人",
-  "en": "",
+  "en": "Any birthdays soon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "0516",
   "jp": "たんじょうび…？\nしかも女の子でか　ええと…{page}ハッキリ思い出せないが\nたしか　コーディエルさんと\nミメットとルチルは　終わってる{page}調査団のめいぼがあれば　すぐに\nわかるんだが…　あいにく　今は\nコーディエルさんが持ってるんだよ{page}ああ…　いや　待て！\n思い出した　パーリエ先生だ{page}たしか　おれの母親と同じ\nたんじょうびだったからな\nまず　まちがいないぞ",
-  "en": "",
+  "en": "A birthday...? And it's gotta be a girl? Lemme see...{page}I can't remember for sure, but I'm pretty certain Cordiel-san, Mimet and Rutile have all had theirs.{page}If I had the Survey Team's roster, I'd know in a flash... but Cordiel-san's got it right now, worse luck.{page}Ahh... no, hold on! I've got it! It's Pearlie-sensei!{page}Her birthday's the same day as my mother's, see. So there's no mistake about it, I'm tellin' ya!",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -117,14 +117,14 @@
  {
   "id": "0517",
   "jp": "たんじょうびの人？",
-  "en": "",
+  "en": "Whose birthday is it?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "0518",
   "jp": "…わたしに聞いてどうするのよ？\nわからないから　アンタに\nたのんでるんじゃないの{page}他の人から聞いてきて！\nいい？　男の人から聞くのよ！",
-  "en": "",
+  "en": "...What are you asking ME for? I'm asking you BECAUSE I don't know!{page}Go and ask somebody else! And listen, make sure it's a man you ask!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 1"
@@ -132,14 +132,14 @@
  {
   "id": "0519",
   "jp": "たんじょうびが近い人",
-  "en": "",
+  "en": "Any birthdays soon?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこマルテン"
  },
  {
   "id": "051A",
   "jp": "女の人の　たんじょうびを\nしらべてるの？\nう～ん…　ぼくは　しらないなあ{page}しってるとしたら…\nでも　コーディエルさんも\nダメなんだよね？{page}じゃあ　フラダル卿とか？\nええと…　あとは…\nチェメント村長くらいかなあ",
-  "en": "",
+  "en": "You're finding out when the ladies' birthdays are? Ummm... I don't know.{page}Somebody who'd know is... Oh, but Cordiel-san's no good either, right?{page}Then maybe Lord Fladal? Um, and then... just Mayor Chemento, I guess.",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 1"
@@ -147,14 +147,14 @@
  {
   "id": "0525",
   "jp": "たんじょうびわかった",
-  "en": "",
+  "en": "Found a birthday!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "0526",
   "jp": "わかったの？　ホントに？{page}チェメントさんが　しってたんだ\nああ　なるほど　村長だもんね{page}……村　ないけど{page}じゃあ　このスペシャルケーキを\n本人に　とどけてきてちょうだい{page}レイオン島のみんなを代表して\nおたんじょうび　おめでとうって\nちゃんと　いってくるのよ！",
-  "en": "",
+  "en": "You found out? For real?{page}So Chemento-san knew! Well, that figures. He's the mayor, after all.{page}...Not that there's a town.{page}Okay, now take this special cake and deliver it to the birthday girl in person!{page}And make sure you say \"happy birthday\" properly, on behalf of everyone on Leion Island!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"
@@ -162,14 +162,14 @@
  {
   "id": "0527",
   "jp": "ハッピーバースデー♪",
-  "en": "",
+  "en": "Happy birthday!♪",
   "box": "SELECT",
   "note": "step 3, choice when talking to パーリエ先生"
  },
  {
   "id": "0528",
   "jp": "……！？{page}なんで　わたしが\nたんじょうびだって…\nいいえ　そんなことより{page}……どうして　こんな…\nなんにもない所で　こんなに\nちゃんとした　ケーキがあるの！？{page}しんじられない…！！\n素材なんて　ひとつもないはずなのに\nいったい　どうやって…？{page}だ…　だれが　作ったの？\nミメットさんと　なかまたち？{page}…ちょ　ちょっと　待ってね！\nわたしてほしい物があるの",
-  "en": "",
+  "en": "...!?{page}How did you know it was my birthday...? No, never mind that!{page}...How in the world... Out here, where there's nothing at all, how can there be such a proper cake!?{page}I can't believe it...!! There can't be a single ingredient for it here! How on earth did you...?{page}Wh-who made it? Mimet-san and her friends?{page}...W-wait just a moment, please! There's something I'd like you to pass on for me.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 3"
@@ -177,14 +177,14 @@
  {
   "id": "0529",
   "jp": "ハッピーバースデー♪",
-  "en": "",
+  "en": "Happy birthday!♪",
   "box": "SELECT",
   "note": "step 3, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "052A",
   "jp": "……だーかーら！！\nわたしに持ってきて　どうすんのよ！？{page}「たんじょうびが近い女の子」に\nちゃ～んと　わたしてきて！",
-  "en": "",
+  "en": "...Like I SAID!! What good is it bringing it to ME!?{page}Go and give it to the GIRL with a BIRTHDAY coming up, and do it right!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 3"
@@ -192,14 +192,14 @@
  {
   "id": "052F",
   "jp": "わたしてほしい物…？",
-  "en": "",
+  "en": "Pass something on...?",
   "box": "SELECT",
   "note": "step 4, choice when talking to パーリエ先生"
  },
  {
   "id": "0530",
   "jp": "はい　すみませんが……{page}これを　ミメットさんに\nわたしておいてもらえますか？",
-  "en": "",
+  "en": "Yes, I'm sorry to trouble you, but...{page}Could you give this to Mimet-san for me?",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 4"
@@ -207,21 +207,21 @@
  {
   "id": "05C0",
   "jp": "クエストクリア！\n「ケーキをとどけよう」\nほうしゅう：２００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Deliver the Cake\"\nReward: 200 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "12F6",
   "jp": "たんじょうび近い？",
-  "en": "",
+  "en": "Any birthdays soon?",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "12F7",
   "jp": "パーリエ先生は　かなり近いぞ\nおれを　しんじろ！",
-  "en": "",
+  "en": "Pearlie-sensei's is comin' up real soon. Trust me on this one!",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"
@@ -229,21 +229,21 @@
  {
   "id": "1DA0",
   "jp": "たんじょうびの人に\nケーキをとどけた",
-  "en": "",
+  "en": "Delivered the cake to the birthday girl",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "1DA1",
   "jp": "ケーキわたしてきた～",
-  "en": "",
+  "en": "I delivered the cake!",
   "box": "SELECT",
   "note": "step 5, choice when talking to 料理研究家のミメット"
  },
  {
   "id": "1DA2",
   "jp": "ごくろうさーん\nよろこんでくれてた？{page}……ないちゃった！？　ホントに？\nうわあ…　インパクトありすぎたか…{page}なにそれ　手紙？{page}……あら{page}ねえ　{FA80}…\nあの人　いつでもおだやかなのに\nめずらしいこともあるもんね{page}この手紙　すっごく大きな字で\nこう書いてあるわよ{page}「ありがとう\n　みんな　だいすき！」",
-  "en": "",
+  "en": "Thaaanks! Was she happy with it?{page}...She CRIED!? For real? Wow... Guess we made a bit TOO much of an impact...{page}What's that? A letter?{page}...Oh, my.{page}Hey, {FA80}... She's always so calm and gentle. This isn't like her at all, is it?{page}You know what this letter says? It's in really huge writing, too!{page}\"Thank you!\nI love you all!\"",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 5"
@@ -251,14 +251,14 @@
  {
   "id": "1DAC",
   "jp": "お礼の手紙…？",
-  "en": "",
+  "en": "A thank-you letter...?",
   "box": "SELECT",
   "note": "step 5, choice when talking to パーリエ先生"
  },
  {
   "id": "1DAD",
   "jp": "…ええ　そうです\nミメットさんに　わたしてくださいね？{page}こんなにうれしい\nたんじょうびのプレゼントは\n生まれてはじめてです♪",
-  "en": "",
+  "en": "...Yes, that's right. You will give it to Mimet-san, won't you?{page}I've never in my life had a birthday present that made me so happy!♪",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 5"

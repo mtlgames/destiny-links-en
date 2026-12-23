@@ -2,70 +2,70 @@
  {
   "id": "17C6",
   "jp": "クエストが追加されました！\n「コウモリしょうねんなの」",
-  "en": "",
+  "en": "New quest added!\n\"He's a Bat Boy, He Is\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17C7",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17C8",
   "jp": "ペルモンが　{FA80}に\nおねがいしたいことが　あるんだって\nなんか　「コウモリの翼」を２コ\nあつめてほしいみたいだよ？\nシンコクなカオしてたから　いそいであげて",
-  "en": "",
+  "en": "Permon says she's got something to ask you, {FA80}! I think she wants you to get 2 Bat Wings? She looked really, really serious, so hurry, okay?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17C9",
   "jp": "モームのチェルモンだよ",
-  "en": "",
+  "en": "It's me, Chermon of the Momes!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17CA",
   "jp": "クエストクリア！\n「コウモリしょうねんなの」\nほうしゅう：６００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"He's a Bat Boy, He Is\"\nReward: 600 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A62",
   "jp": "コウモリしょうねんなの",
-  "en": "",
+  "en": "He's a Bat Boy, He Is",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1B82",
   "jp": "ペルモンに「コウモリの翼」を\n２コ　とどける",
-  "en": "",
+  "en": "Bring 2 Bat Wings to Permon",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1B83",
   "jp": "ペルモンに「ウロコのかけら」を\n３コ　とどける",
-  "en": "",
+  "en": "Bring 3 Scale Shards to Permon",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1B84",
   "jp": "ねむったままのモーム",
-  "en": "",
+  "en": "The sleeping Mome",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "1B85",
   "jp": "あのね　ペルモンから\nおねがいしてきてって\nいわれたんだ{page}なんだか　よくわかんないんだけど\nすっごく　シンコクそうな\nカオしてたよ？{page}「コウモリの翼」を２コ\nペルモンのところまで\nもってきてほしいんだって{page}コウモリは　ハツジョーにいくとき\nとおりミチに　ウヨウヨしてるから\nすぐ　てに　はいるんじゃないかな",
-  "en": "",
+  "en": "Hey, hey! Permon told me to come and ask you something!{page}I don't really, really get it, but she looked super, super serious, you know?{page}She wants you to get 2 Bat Wings and bring them to her.{page}There are bats all over the place on the way to the Klokwurk. Bats, bats, bats! So I bet you'll get some right away.",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 0"
@@ -73,14 +73,14 @@
  {
   "id": "1B86",
   "jp": "コウモリの翼入手！",
-  "en": "",
+  "en": "Got the Bat Wings!",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B87",
   "jp": "ありがとうなの{page}これは　ヘンな　おねがいだけど\nホントは　ホントに　だいじなことなの{page}あのね？　それと…　こんどは\n「ウロコのかけら」を３コ\nとってきてもらいたいの{page}トリエルモンを　たすけたいの\nそのために　ひつようなの{page}おねがい　いそいでほしいの\nはやくしなきゃいけない…\nそんな　きがするの",
-  "en": "",
+  "en": "Permon is so grateful, she is.{page}This is a funny thing to ask, but it's really, truly important, it is.{page}Um, and also... next, Permon wants you to get 3 Scale Shards, she does.{page}Permon wants to save Trielmon, she does. She needs them for that, she does.{page}Please, please hurry. It has to be soon... Permon has that feeling, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -88,14 +88,14 @@
  {
   "id": "1B88",
   "jp": "コウモリの翼？",
-  "en": "",
+  "en": "Bat Wings?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 内気なペルモン"
  },
  {
   "id": "1B89",
   "jp": "チェルモンから　きいてくれたの？{page}ペルモン　「コウモリの翼」が\n２コ　いそいで　ひつようなの{page}…トリエルモン　たすけるのに\nどうしても　それがほしいの",
-  "en": "",
+  "en": "Did Chermon tell you?{page}Permon needs 2 Bat Wings in a hurry, she does.{page}...To save Trielmon, Permon just has to have them, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "1B8A",
   "jp": "コウモリの翼？",
-  "en": "",
+  "en": "Bat Wings?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "1B8B",
   "jp": "うん　そういうふうに\nたのまれたけど…{page}なんにつかうとか\nどうして　ひつようなのか　とか\nそういうことは　いってなかったの{page}ただ…　なんだか\nあわててるみたいだったよ？{page}ペルモンに「コウモリの翼」を\n２コ　できれば　はやめに\nとどけてくれる？",
-  "en": "",
+  "en": "Yeah, that's what she asked me to say, but...{page}She didn't say what they're for, or why she needs them. She didn't say anything like that.{page}It's just... she kind of seemed like she was in a hurry, in a big hurry?{page}Can you take 2 Bat Wings to Permon? Soon, if you can? Really soon?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 1"
@@ -118,21 +118,21 @@
  {
   "id": "217D",
   "jp": "ペルモンに「マーマンズネイル」を\n４コ　とどける",
-  "en": "",
+  "en": "Bring 4 Merman's Nails to Permon",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "217E",
   "jp": "トリエルモンを…？",
-  "en": "",
+  "en": "Save Trielmon...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "217F",
   "jp": "そうなの　どうにかして\nたすけてあげたいの{page}うまくいくかどうか　わからないけど\nだまって　みていられないの{page}そのために　{FA80}にも\nてを　かしてもらいたいの",
-  "en": "",
+  "en": "That's right. Permon wants to save him somehow, she does.{page}Permon doesn't know if it will work. But she can't just stand and watch, she can't.{page}So she wants {FA80} to help too, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "2180",
   "jp": "ウロコのかけら入手",
-  "en": "",
+  "en": "Got the Scale Shards!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "2181",
   "jp": "{FA80}　ありがとうなの{page}ええと…　「コウモリの翼」２コ\n「ウロコのかけら」３コ\nあとは…　あとは…{page}あとは　さいごに\n「マーマンズネイル」が４コほしいの{page}これで　ぜんぶなの\nいろいろ　おねがいしちゃったけど\nもういちどだけ　おねがいなの",
-  "en": "",
+  "en": "Permon thanks you, {FA80}, she does.{page}Um... 2 Bat Wings. 3 Scale Shards. And then... and then...{page}And then, last of all, Permon wants 4 Merman's Nails, she does.{page}That's everything. Permon has asked you for a lot of things, but she's asking just one more time, she is.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "222E",
   "jp": "ウロコのかけら？",
-  "en": "",
+  "en": "Scale Shards?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 内気なペルモン"
  },
  {
   "id": "222F",
   "jp": "マーマンが　おとす\nヌルヌルしたものなの{page}それが　いいオトをならすのに\nひつようらしいの{page}オトがどうしたのかって…\nそのハナシは　あとでするの{page}いまは　いそいで\nとってきてほしいの",
-  "en": "",
+  "en": "They're slimy things that Mermen drop, they are.{page}You need them to make a good sound, it seems.{page}What's this about a sound, you ask...? Permon will tell you that later, she will.{page}Right now, Permon wants you to hurry and get them, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 2"
@@ -170,14 +170,14 @@
  {
   "id": "2234",
   "jp": "トリエルモンって…？",
-  "en": "",
+  "en": "How's Trielmon...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
  {
   "id": "2235",
   "jp": "あのコの様子が　おかしくなって\nもう　ずいぶん長くなるんだよね{page}クスリもきかないし　話しかけても\nぜんぜん　はんのうしない\nいろいろやったけど　もう　お手上げでね{page}もしかしたら　なにかの　のろい\nなんじゃないかっていう人までいるんだ{page}もちろん　そんなの　メイシンだよ{page}モームの人たちも　そういうことを\n本気では　しんじてないハズなんだけどね",
-  "en": "",
+  "en": "It's been a really long time now since that boy started acting strange.{page}Medicine doesn't work, and he doesn't respond at all when you talk to him. We've tried all sorts of things, but we're out of ideas...{page}There are even people who say it might be some kind of curse.{page}That's just superstition, of course.{page}I don't think the Momes seriously believe that sort of thing either, but...",
   "speaker": "まいごのアルン",
   "box": "TALK",
   "note": "step 2"
@@ -185,14 +185,14 @@
  {
   "id": "23ED",
   "jp": "トリエルモンって…？",
-  "en": "",
+  "en": "How's Trielmon...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "23EE",
   "jp": "{FA80}に　コウモリを\nたいじしてもらったことあったよね？{page}あのとき　すこしだけ　めがさめたの\nすぐ　もとに　もどっちゃったんだけど{page}トリエルモン　スゴ～い　コワいカオで\n{FA80}のほうみて…{page}「おぼえておけ」って　いったの",
-  "en": "",
+  "en": "You beat some bats for us once, {FA80}, remember, remember?{page}Trielmon woke up back then, just a little bit! He went right back to how he was, though.{page}He looked at you, {FA80}, with a really, REALLY scary face, and...{page}He said, \"You'll pay for this.\"",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 2"
@@ -200,35 +200,35 @@
  {
   "id": "2B70",
   "jp": "チェルモンから\n「マーマンハモニカ」を受け取る",
-  "en": "",
+  "en": "Get the Mermonica from Chermon",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2B71",
   "jp": "「マーマンハモニカ」を\n持ってトリエルモンに会う",
-  "en": "",
+  "en": "Take the Mermonica and go to see Trielmon",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2B72",
   "jp": "「マーマンハモニカ」の力で\nモームの少年を目ざめさせた",
-  "en": "",
+  "en": "Woke the Mome boy with the power of the Mermonica",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2B73",
   "jp": "ほらハモニカだよ…？",
-  "en": "",
+  "en": "Look, a harmonica...?",
   "box": "SELECT",
   "note": "step 5, choice when talking to ぼんやりトリエルモン"
  },
  {
   "id": "2B74",
   "jp": "はも…　にか……{page}ぼくの…　ハモニカ…",
-  "en": "",
+  "en": "Har... moni... ca...{page}My... harmonica...",
   "speaker": "ぼんやりトリエルモン",
   "box": "TALK",
   "note": "step 5"
@@ -236,14 +236,14 @@
  {
   "id": "2B75",
   "jp": "ハモニカをどうする？",
-  "en": "",
+  "en": "What do I do with it?",
   "box": "SELECT",
   "note": "step 5, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "2B76",
   "jp": "う～ん…　ぼくも　そこまでは\nわかんないんだけど…{page}とりあえず　トリエルモンに\nあってあげてくれる？",
-  "en": "",
+  "en": "Hmm... I don't know that part either, not that part...{page}Can you just go and see Trielmon for now?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 5"
@@ -251,14 +251,14 @@
  {
   "id": "2B77",
   "jp": "トリエルモンって…？",
-  "en": "",
+  "en": "How's Trielmon...?",
   "box": "SELECT",
   "note": "step 5, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "2B78",
   "jp": "{FA80}に　コウモリを\nたいじしてもらったことあったよね？{page}あのとき　すこしだけ　めがさめたの\nすぐ　もとに　もどっちゃったんだけど{page}トリエルモン　スゴ～い　コワいカオで\n{FA80}のほうみて…{page}「おぼえておけ」って　いったの",
-  "en": "",
+  "en": "You beat some bats for us once, {FA80}, remember, remember?{page}Trielmon woke up back then, just a little bit! He went right back to how he was, though.{page}He looked at you, {FA80}, with a really, REALLY scary face, and...{page}He said, \"You'll pay for this.\"",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 5"
@@ -266,14 +266,14 @@
  {
   "id": "2B79",
   "jp": "トリエルモンって…？",
-  "en": "",
+  "en": "How's Trielmon...?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 実直なシュメールモン"
  },
  {
   "id": "2B7A",
   "jp": "もう　ずいぶん　ながいこと\nねむったみたいになってたんだ{page}もしかしたら　ずっと\nなおらないんじゃないかって\nイヤなこと　かんがえそうになってた{page}……ねえ　{FA80}{page}あのコを　たすけてくれる？",
-  "en": "",
+  "en": "He's been as good as asleep for a very long time now.{page}I was starting to think awful things, you see. That maybe he'd never get better...{page}...Say, {FA80}.{page}Will you save that boy?",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 5"
@@ -281,14 +281,14 @@
  {
   "id": "2B7B",
   "jp": "ペルモンにたのまれた",
-  "en": "",
+  "en": "Permon sent me",
   "box": "SELECT",
   "note": "step 4, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "2B7C",
   "jp": "ああ…　きいてるよ\nはい　「マーマンハモニカ」{page}ペルモンが　{FA80}に\nこれを　わたしてくれって{page}なんか　ちょっとだけ\nなまグサいのが　きになるけど…\nけっこう　いいモノらしいよ？{page}これで　なにをするのかって…{page}ホラ　このさきに　ひとりだけ\nしゃべらないコがいるでしょ？{page}トリエルモンっていうんだけど…{page}おきてるのに　なんでか　ず～っと\nねむったみたいになっちゃったんだ{page}あのコの　めを　さますために\nこのハモニカがいるんだって{page}ぼくも　リクツは　わかんないんだけど\nペルモンのために　いっぺん\nためしてみてくれる？",
-  "en": "",
+  "en": "Oh, yeah, yeah, she told me! Here you go, the Mermonica!{page}Permon said to give it to you, {FA80}.{page}It does smell a little bit fishy, just a little bit... But I hear it's a pretty good one, you know?{page}What's it for...?{page}Look, look, there's one boy up ahead who doesn't talk, right?{page}His name's Trielmon...{page}He's awake, but for some reason he's been like he's asleep for ages and ages.{page}They say we need this harmonica to wake him up.{page}I don't know how it works either, but can you try it once, just once, for Permon?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 4"
@@ -296,14 +296,14 @@
  {
   "id": "2B7D",
   "jp": "マーマンズネイル入手",
-  "en": "",
+  "en": "Got Merman's Nails!",
   "box": "SELECT",
   "note": "step 3, choice when talking to 内気なペルモン"
  },
  {
   "id": "2B7E",
   "jp": "どうもありがとうなの…\nこれで　やっと　てにはいるの{page}チェルモンに　おねがいしておくから\nあとで　うけとってほしいの{page}そして　トリエルモンのこと\nどうか　たすけてあげてほしいの\nおねがいなの",
-  "en": "",
+  "en": "Permon thanks you so much, she does... Now she can finally get it, she can.{page}Permon will leave it with Chermon, so go and get it from him later, please do.{page}And then, please save Trielmon. Permon is begging you, she is.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 3"
@@ -311,14 +311,14 @@
  {
   "id": "2B7F",
   "jp": "なにを受け取るの？",
-  "en": "",
+  "en": "What am I picking up?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 内気なペルモン"
  },
  {
   "id": "2B80",
   "jp": "……ハモニカなの{page}トリエルモン　ハモニカだいすきで\nいつも　どこいくにも　もってたの{page}うまれたときから　もってたハモニカ\nとっても　だいじにしてたのに…{page}トリエルモン　どうくつのおくで\nコトバといっしょになくしちゃったの{page}ハモニカがあれば　あんなふうに\nならなかったとおもうの{page}きっと　どうくつのおくで\nだいじなハモニカをなくすような\nなにかあったの{page}なにかって…　それが\nなんなのかは　わからないの{page}でも　トリエルモンのところで\nハモニカ　ならしたら\nなにか　おきるような　きがするの",
-  "en": "",
+  "en": "...A harmonica, it is.{page}Trielmon loves his harmonica. He always had it with him, wherever he went, he did.{page}He had that harmonica from the day he was born. He took such good care of it, and yet...{page}Trielmon lost it deep in the cave, together with his words, he did.{page}If he still had his harmonica, Permon thinks he wouldn't be like that, she does.{page}Something must have happened deep in the cave. Something that made him lose his precious harmonica, it did.{page}What was it...? Permon doesn't know what it was, she doesn't.{page}But if you play a harmonica near Trielmon, something will happen. Permon has that feeling, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 4"
@@ -326,14 +326,14 @@
  {
   "id": "2B81",
   "jp": "マーマンズネイル？",
-  "en": "",
+  "en": "Merman's Nails?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 内気なペルモン"
  },
  {
   "id": "2B82",
   "jp": "マーマンのツメなの\nモームには　あぶなくて\nちかよることもできないけど…{page}でも　{FA80}なら\nきっと　たおしてもらえるとおもうの{page}おねがい　「マーマンズネイル」を\n４コ　もってきてもらいたいの",
-  "en": "",
+  "en": "They're the claws of a Merman, they are. It's so dangerous that Momes can't even get close, but...{page}But {FA80} can beat one for us. Permon is sure of it, she is.{page}Please bring 4 Merman's Nails. Permon needs them, she does.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 3"
@@ -341,14 +341,14 @@
  {
   "id": "2D0C",
   "jp": "きょだいコウモリ",
-  "en": "",
+  "en": "A giant bat",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちびっこチェルモン"
  },
  {
   "id": "2D0D",
   "jp": "あのね　{FA80}　ちょっと\nききたいんだけど　このへんでコウモリ…{page}ネペンテスバットじゃなく　もっと\nずっとでっかいコウモリって　みた？{page}ずっとぼんやりしてる　トリエルモンがね\nあんなになるまえ　ヘンなこといってたの{page}どうくつの　おくにいる　でっかい\nコウモリが　じぶんを　よぶんだって{page}……そんなの　あるわけないよね？\nユメだよね？　…ね？",
-  "en": "",
+  "en": "Hey, {FA80}, can I ask you something? Have you seen any bats around here...{page}Not Nepenthes Bats. Bigger ones, much, much bigger?{page}You know Trielmon, who's always in a daze? Before he got like that, he was saying weird things.{page}He said there's a great big bat deep in the cave, and it's calling him.{page}...That can't be real, right? It was a dream, right? ...Right?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK",
   "note": "step 0"

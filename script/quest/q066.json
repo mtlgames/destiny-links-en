@@ -2,77 +2,77 @@
  {
   "id": "187E",
   "jp": "クエストが追加されました！\n「なかまをさがして」",
-  "en": "",
+  "en": "New quest added!\n\"Find My People\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "187F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1880",
   "jp": "あのね？　ぼくのことを\n{FA80}に教えてくれた\nプシュクロンのポーチカに　他の\nプランタがどこにいるか聞いてくれる？\nいつか　みんなと会ってみたいの",
-  "en": "",
+  "en": "Um, you know Pochka on Psychron, who told you about me, {FA80}? Can you ask him where the other Planta are? I want to meet everybody someday.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1881",
   "jp": "オアシスのプラールより",
-  "en": "",
+  "en": "From Pral at the oasis",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1882",
   "jp": "クエストクリア！\n「なかまをさがして」\nほうしゅう：１０００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Find My People\"\nReward: 1000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A79",
   "jp": "なかまをさがして",
-  "en": "",
+  "en": "Find My People",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1DBA",
   "jp": "プシュクロンのプランタに\nなかまのいる場所を聞く",
-  "en": "",
+  "en": "Ask the Planta on Psychron where the others are",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1DBB",
   "jp": "「アィディオン」の意味を調べる",
-  "en": "",
+  "en": "Find out what \"Aidion\" means",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1DBC",
   "jp": "プラールにほうこくする",
-  "en": "",
+  "en": "Report to Pral",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1DD5",
   "jp": "なかまをさがして",
-  "en": "",
+  "en": "Find My People",
   "box": "SELECT",
   "note": "step 0, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "1DD6",
   "jp": "おねがい　あるんだけど{page}ぼくの声を　ひろってくれた\nプランタのポーチカに　他のなかまが\nどこにいるのか　聞いてほしいの{page}すぐには　動けないかもしれないけど\nどこにいるのかは　おぼえておきたいから{page}おねがいできる？",
-  "en": "",
+  "en": "Can you do something for me?{page}You know Pochka, the Planta who picked up my voice? I want you to ask him where all the others are.{page}Maybe I can't move for a while yet, but I want to remember where they are.{page}Will you do it?",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1DD8",
   "jp": "他のプランタはどこ？",
-  "en": "",
+  "en": "The other Planta?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "1DD9",
   "jp": "う～ん…　それについては\nぼくも　わかりません{page}目がさめてみたら　ぼくひとりで\n他のプランタは　どこにいるやら{page}氷の中で「アィディオンで待ってる」\nという声を聞いたことがあったんですが…{page}かんじんの「アィディオン」というのが\nなんなのかが　よくわからないんです{page}たよりにならないですみません",
-  "en": "",
+  "en": "Hmm... I'm afraid I don't know that either.{page}When I woke up, I was all alone. I haven't any idea where the other Planta might be...{page}While I was in the ice, I did once hear a voice saying, \"We're waiting in Aidion\"...{page}But that's the trouble. I don't really know what this \"Aidion\" is.{page}I'm sorry I'm not more help.",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1DDA",
   "jp": "アィディオンって？",
-  "en": "",
+  "en": "What does Aidion mean?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "1DDB",
   "jp": "……ほう？{page}おめさん　なかなか勉強家だなや\nこっちの言葉を調べただか？{page}「アィディオン」っちゅうのは\n古いアメイジア語でな{page}「いつまでもなくならない」\n「ほろびない」て意味になるだよ{page}たしかファフネのボウズから　どこか遠くに\nそんな場所があるって聞いたことがあるだな",
-  "en": "",
+  "en": "...Oho?{page}Yer quite the scholar, friend! Been studyin' the language o' these parts, have ya?{page}\"Aidion\" is a word in Old Amazian.{page}It means \"never vanishin'\", or \"never perishin'\".{page}If I remember right, I heard from a Fafne boy that there's a place by that name, somewhere far away.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "2438",
   "jp": "ポーチカと会うの？",
-  "en": "",
+  "en": "Go and see Pochka?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "2439",
   "jp": "う～ん…　こちらから\n話しかけることもできるんだけどね{page}でもポーチカは　寒いところにいて\nだいぶ　体力が落ちているみたいなの{page}聞いてる方は楽だけど　話をするのって\nけっこう体力を使うから…{page}体力が落ちてたら　気がつかないうちに\nこおっちゃうかもしれないの{page}だから　めんどうかもしれないけど\nプシュクロン島の　ポーチカのところに\n行ってもらえないかな？",
-  "en": "",
+  "en": "Hmm... I can talk to him from here, too, you know.{page}But Pochka's in a cold place, and I think he's gotten pretty weak.{page}Listening is easy, but talking uses up a lot of strength...{page}So if he's weak, he might freeze solid before he even notices.{page}I know it's a bother, but could you go to Pochka on Psychron Island for me?",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "243A",
   "jp": "プラールからでんごん",
-  "en": "",
+  "en": "A message from Pral",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "243B",
   "jp": "植物であるプランタには　寒いのも\nなかなかキビシイですけれども\n砂漠というのも　タイヘンですね{page}プラールくんのこと　どうか\nよろしくおねがいします{page}たまには　ぼくからも\n声をかけてみようかと思いますが……{page}……え？　でんごん？\nプラールくんからですか？{page}ココロの声で　おしゃべりすると\n…こおっちゃうかも！？{page}どうりでプラールくんと話した後\nみょうにふるえが来ると思ったら…{page}だ…　だだだイじょうぶでス！\nムリしないように話しますかラ！",
-  "en": "",
+  "en": "We Planta are plants, so the cold is rather hard on us, but a desert must be dreadful, too.{page}Please, do take good care of Pral-kun.{page}I was thinking I might call out to him myself now and then...{page}...Pardon? A message? From Pral-kun?{page}If I chat with the voice of my heart... I might FREEZE SOLID!?{page}So that's why I get such strange shivers after I talk with Pral-kun...{page}I-I'm... f-f-f-fine! I'll t-talk without overd-d-doing it!",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 2"
@@ -140,21 +140,21 @@
  {
   "id": "2440",
   "jp": "プランタは　ふめつの場所で\n待ってるとわかった",
-  "en": "",
+  "en": "Learned that the Planta are waiting in a place that never perishes",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2441",
   "jp": "アィディオンで待つ",
-  "en": "",
+  "en": "Waiting in Aidion",
   "box": "SELECT",
   "note": "step 3, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "2442",
   "jp": "アィディオンっていわれても\nどういう意味だかよく…{page}……えッ！？{page}「いつまでもなくならない」\n「ほろびない」…{page}それで…　どこか　遠くにある…？\nねえねえ…　まさかとは思うんだけど{page}それって「天国」のことじゃないよね？\nね？　…ね！？{page}天国で待っていられたって\nそんなトコまだ行きたくないよ～！？{page}うわわわ～ッ　ふあんになってきた…",
-  "en": "",
+  "en": "Aidion? But I don't really know what that means...{page}...Huh!?{page}\"Never vanishing\"... \"Never perishing\"...{page}And it's... somewhere far away...? Um, um... I don't think so, but...{page}You don't mean HEAVEN, do you? Right? ...Right!?{page}They can wait for me in heaven all they like, but I don't want to go there yet!{page}Waaah! Now I'm getting scared...",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 3"
@@ -162,14 +162,14 @@
  {
   "id": "2445",
   "jp": "アィディオンだって",
-  "en": "",
+  "en": "He said \"Aidion\"",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちっちゃなプラール"
  },
  {
   "id": "2446",
   "jp": "……あぃでぃおん？{page}そこに行けばみんなに会えるんだね？\nでも　それって　どこなんだろ？{page}……う～ん　あぃでぃおん…？{page}ねえ…　あの穴掘ってるおじさんなら\nものしりだし　なにかわからないかな？{page}おじさん　ぼくと話せないみたいなの\n代わりに聞いてきてくれない？",
-  "en": "",
+  "en": "...Eye-dee-on?{page}If I go there, I can meet everybody, right? But where is it, I wonder?{page}...Hmm. Eye-dee-on...?{page}Hey... What about that digging man over there? He knows lots of things. Maybe he knows this, too?{page}I don't think he can hear me when I talk. Can you go ask him for me?",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 2"

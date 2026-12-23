@@ -2,70 +2,70 @@
  {
   "id": "19FE",
   "jp": "クエストが追加されました！\n「ファレナのわがまま」",
-  "en": "",
+  "en": "New quest added!\n\"Falena's Demands\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "19FF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A00",
   "jp": "あなたに　おねがいしたいことがあるの\nそんなにタイヘンなことじゃないわ\nいっぺんには　いえないから\nひとつずつ　つたえていくわね？\n…まずは「骨」が２７コほしいの",
-  "en": "",
+  "en": "There's something I'd like you to do for me. It's nothing so very difficult. I can't tell you all of it at once, so I'll give it to you one thing at a time, all right? ...First, I want 27 Bones.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A01",
   "jp": "モスマンのファレナより",
-  "en": "",
+  "en": "From Falena of the Mothmen",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A02",
   "jp": "クエストクリア！\n「ファレナのわがまま」\nほうしゅう：イクサバナ＋５４００",
-  "en": "",
+  "en": "Quest clear!\n\"Falena's Demands\"\nReward: Warbloom + 5400",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1AA9",
   "jp": "ファレナのわがまま",
-  "en": "",
+  "en": "Falena's Demands",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "24A2",
   "jp": "「骨」を２７コ\nファレナにわたす",
-  "en": "",
+  "en": "Give Falena 27 Bones",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "24A3",
   "jp": "「強化スコップ」を９本\n作ってファレナにわたす",
-  "en": "",
+  "en": "Have 9 Strong Shovels made and give them to Falena",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "24A4",
   "jp": "なんか用？",
-  "en": "",
+  "en": "Need something?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ファレナ"
  },
  {
   "id": "24A5",
   "jp": "そうね　用があるわ\n「骨」を２７コ　今すぐほしいの{page}…取ってきてくれる？",
-  "en": "",
+  "en": "Yes, as it happens, I do. I want 27 Bones, right now.{page}...Will you go and get them for me?",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 0"
@@ -73,21 +73,21 @@
  {
   "id": "28FF",
   "jp": "ファレナから\nおかしな友情を見せられた",
-  "en": "",
+  "en": "Was shown a strange sort of friendship by Falena",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2903",
   "jp": "骨入手…",
-  "en": "",
+  "en": "Got the Bones...",
   "box": "SELECT",
   "note": "step 1, choice when talking to ファレナ"
  },
  {
   "id": "2904",
   "jp": "ありがとう　{FA80}{page}じゃあ　集めた素材を　道具屋さんに\n持って行って　「強化スコップ」を\n９本　作ってきてほしいの{page}……おねがいね？",
-  "en": "",
+  "en": "Thank you, {FA80}.{page}Now, I want you to take the materials you've gathered to the Tool Shop and have 9 Strong Shovels made.{page}...You'll do that for me, won't you?",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "2905",
   "jp": "……えぇ～？",
-  "en": "",
+  "en": "...Whaaat?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ファレナ"
  },
  {
   "id": "2906",
   "jp": "早く取ってきて{page}取ってきてくれなかったら\nわたしが自分で行くわ{page}……しかも　丸ゴシでね？{page}それで　わたしがモンスターに\n食べられちゃったりしたら　まいばん\nあなたの夢に出て　ウラミごというわよ？",
-  "en": "",
+  "en": "Hurry up and get them.{page}If you don't, I'll go myself.{page}...And unarmed, at that.{page}And if I should happen to get eaten by a monster, I'll haunt your dreams every single night and tell you it's all your fault, you know.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "2907",
   "jp": "…どうかした？",
-  "en": "",
+  "en": "...Is something wrong?",
   "box": "SELECT",
   "note": "step 0, choice when talking to スネたコチネラ"
  },
  {
   "id": "2908",
   "jp": "わたしは　どうもしないけど\nファレナが　よんでたわよ？{page}なんか用があるんだって",
-  "en": "",
+  "en": "Nothing's up with ME. Falena was calling for you, though.{page}She wants you for something or other, apparently.",
   "speaker": "スネたコチネラ",
   "box": "TALK",
   "note": "step 0"
@@ -125,14 +125,14 @@
  {
   "id": "2909",
   "jp": "…どうかした？",
-  "en": "",
+  "en": "...Is something wrong?",
   "box": "SELECT",
   "note": "step 0, choice when talking to いかりのファルファラ"
  },
  {
   "id": "290A",
   "jp": "どうかしてんのは　いつものことよ\n…だって　モスマンだもの{page}そんなことより　ファレナが\nあなたを探してたみたいよ？{page}なんか用があるとかないとか\nよくわかんないけど　行ってみれば？",
-  "en": "",
+  "en": "Something's wrong with us? Something's ALWAYS wrong with us! ...We're Mothmen, what do you expect!?{page}Never mind that, it looked like Falena was looking for you!{page}She wants you for something, or maybe she doesn't, how should I know, so why don't you just go and see her!?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 0"
@@ -140,14 +140,14 @@
  {
   "id": "2917",
   "jp": "強化スコップ入手…",
-  "en": "",
+  "en": "Got Strong Shovels...",
   "box": "SELECT",
   "note": "step 2, choice when talking to ファレナ"
  },
  {
   "id": "2918",
   "jp": "そう？　どうもありがとう{page}その強化スコップは　あなたに\nエクメーネまで持って行ってほしいの\nきっと役に立ってくれるわ{page}わたしは　なんにも持ってないから\nこんなやり方しか　思いつかなかったの{page}…わがままいって　ごめんなさい{page}せめて　わたしがつんできた\nこの　もうどくを持ったこの島の植物\n「イクサバナ」を受け取ってもらえる？{page}なにに使うのかって…{page}生きてるのがツラくなったときにでも\n一気にモシャモシャ食べてみるとか？{page}……いちおう　いっとくけど\nモスマンズジョークだからね\nホントにやっちゃダメよ？",
-  "en": "",
+  "en": "You did? Well, thank you very much.{page}Those Strong Shovels are for you. I want you to take them with you to Ecumene. I'm sure they'll come in handy.{page}I don't own a thing, you see. This was the only way I could think of to do it.{page}...I'm sorry I was so selfish about it.{page}At least let me give you something I picked myself. It's a plant from this island, and it's deadly poisonous. Will you take this Warbloom?{page}What's it for? Well...{page}When you just can't bear to go on living, you could always stuff the whole thing in your mouth and munch away?{page}...Just so we're clear, that was a Mothman joke. Don't you actually do it, all right?",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "293B",
   "jp": "……えぇ～？",
-  "en": "",
+  "en": "...Whaaat?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ファレナ"
  },
  {
   "id": "293C",
   "jp": "「強化スコップ」が９本もあれば\n掘り出せる素材もケタちがいになるハズ{page}ステノン島で使っても　何年か\n遊んでくらせるくらいになるらしいわ{page}ねえ　{FA80}\nそういうのって　ワクワクしない？",
-  "en": "",
+  "en": "With nine Strong Shovels, the materials you dig up should be in a whole different league.{page}They say that even here on Stenon Island, you could dig up enough to live in idle comfort for years.{page}Tell me, {FA80}, doesn't that make your heart beat a little faster?",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 2"

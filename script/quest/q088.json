@@ -2,77 +2,77 @@
  {
   "id": "192E",
   "jp": "クエストが追加されました！\n「エクメーネへ」",
-  "en": "",
+  "en": "New quest added!\n\"To Ecumene\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "192F",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1930",
   "jp": "クリサリデを探したいの\nどうやっても見つけたいの\nなんでもいいから手がかりがほしいの\nおねがいだから　力をかしてくれない？",
-  "en": "",
+  "en": "I want to look for Crisalide. I want to find him, no matter what it takes. Any clue will do, anything at all. Please, won't you help me?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1931",
   "jp": "モスマンのファレナより",
-  "en": "",
+  "en": "From Falena of the Mothmen",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1932",
   "jp": "クエストクリア！\n「エクメーネへ」\nほうしゅう：４５００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"To Ecumene\"\nReward: 4500 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A8F",
   "jp": "エクメーネへ",
-  "en": "",
+  "en": "To Ecumene",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F1F",
   "jp": "クリサリデの手がかりを探す",
-  "en": "",
+  "en": "Look for clues to Crisalide",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F20",
   "jp": "エクメーネに入るパスを探す",
-  "en": "",
+  "en": "Look for a pass to enter Ecumene",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F21",
   "jp": "「銀のかけら」を３コ\nエフィメラにわたす",
-  "en": "",
+  "en": "Hand 3 Silver Nuggets to Effimera",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F22",
   "jp": "こまってない？",
-  "en": "",
+  "en": "Are you in trouble?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ファレナ"
  },
  {
   "id": "1F23",
   "jp": "ええ　こまってるわ　ずっと\nとっても　こまってる{page}ホントは…　今でも　あなたが\nなにか　たくらんでるのかも\nしれないと思ってるの　わたし{page}でも　いいわ　そんなこと\nクリサリデを　とりもどせるなら\nワナでもなんでもかまわない{page}おねがい　あの子を探す\n手がかりだけでも見つけてくれる？",
-  "en": "",
+  "en": "Yes, I'm in trouble. I have been all along. Terrible trouble.{page}To tell the truth... even now, part of me thinks you might be up to something.{page}But I don't care about that. If I can get Crisalide back, it can be a trap or anything else, for all I care.{page}Please. Will you look for him? Even if all you find is a clue?",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F24",
   "jp": "クリサリデの手がかり",
-  "en": "",
+  "en": "A clue to Crisalide?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F25",
   "jp": "うるせえ！　おまえみたいなのに\n話すことなんかねえよ！{page}くそッ　じょうだんじゃねえぞ！\nおれのパスはどこだ！{page}あれがないと　おれは…　おれは\nエクメーネに　もどれないじゃねぇか！{page}この　うすぎたない　よそ者が！\nおれのパスを　どこにやったんだ！{page}かえせ！　おれのパスをかえせよ！",
-  "en": "",
+  "en": "Shut it! I've got nothing to say to the likes of you!{page}Damn it! This is no joke! Where's my pass!?{page}Without it, I... I can't get back into Ecumene!{page}You filthy outsider! What have you done with my pass!?{page}Give it back! Give me back my pass!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F26",
   "jp": "クリサリデの手がかり",
-  "en": "",
+  "en": "A clue to Crisalide?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ファレナ"
  },
  {
   "id": "1F27",
   "jp": "クリサリデを　さらったのは\nこの村にいるのと同じ黒服の男たちよ{page}どこに運ばれたのか　見てはいないけど\nあの男の　なかまが　やったんだとしたら…{page}……行き先は　エクメーネだわ",
-  "en": "",
+  "en": "The ones who took Crisalide were blacksuits, just like the man here in the village.{page}I didn't see where they took him, but if it was that man's friends who did it...{page}...then they were headed for Ecumene.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1F28",
   "jp": "パスって？",
-  "en": "",
+  "en": "What's this pass?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ファレナ"
  },
  {
   "id": "1F29",
   "jp": "……なんのこと？{page}ああ　エクメーネに入れるパスね\nわたしは見たことないけど…{page}エクメーネに出入りする人たちは\nみんな持ってるらしいわね",
-  "en": "",
+  "en": "...What do you mean?{page}Oh, a pass to get into Ecumene. I've never seen one myself, but...{page}I hear the people who go in and out of Ecumene all have one.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1F2A",
   "jp": "パスって？",
-  "en": "",
+  "en": "What's this pass?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 黒服ウェトゥム"
  },
  {
   "id": "1F2B",
   "jp": "……エクメーネに入るあのパスを\n使えるのはモスマンだけだ{page}ということは　ぬすんだのは\nモスマンに決まってる{page}おぼえておけよ　虫ケラども…！",
-  "en": "",
+  "en": "...Only a Mothman can use that pass to get into Ecumene.{page}Which means a Mothman stole it. It's got to be.{page}I won't forget this, you bugs...!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 2"
@@ -140,28 +140,28 @@
  {
   "id": "2552",
   "jp": "ラニョから\nモスマンのパスを受け取る",
-  "en": "",
+  "en": "Get the Mothman's Pass from Ragno",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "2553",
   "jp": "モスマンのパスをファレナに見せる",
-  "en": "",
+  "en": "Show the Mothman's Pass to Falena",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "2554",
   "jp": "銀のかけら入手",
-  "en": "",
+  "en": "Got Silver Nuggets",
   "box": "SELECT",
   "note": "step 3, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "2555",
   "jp": "へえ…　ちゃんと取ってきたね\nほら　「銀のかけら」をよこしな{page}あんたのほしがってた「モスマンのパス」は\n「店番ラニョ」から受け取るといいよ",
-  "en": "",
+  "en": "Well, well... So you really did go and get them. Come on, hand over those Silver Nuggets, sweetie.{page}That Mothman's Pass you wanted? You can pick it up from Shopkeeper Ragno.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 3"
@@ -169,14 +169,14 @@
  {
   "id": "2556",
   "jp": "パスって？",
-  "en": "",
+  "en": "What's this pass?",
   "box": "SELECT",
   "note": "step 2, choice when talking to スネたコチネラ"
  },
  {
   "id": "2557",
   "jp": "ああ…　黒服の持ってたパスね\nエクメーネに入れるってヤツでしょ？{page}どこにあるかは　しらないけど\nほしければ　手に入れる方法はわかるわ{page}エフィメラに　たのんでみればいいのよ\nパスを「売ってくれ」ってね",
-  "en": "",
+  "en": "Oh, right... The pass that blacksuit had. The one that gets you into Ecumene, right?{page}I don't know where it is. But if you want it, I know how you can get it.{page}You just ask Effimera. Like, \"Sell me the pass.\" That's all.",
   "speaker": "スネたコチネラ",
   "box": "TALK",
   "note": "step 2"
@@ -184,21 +184,21 @@
  {
   "id": "2558",
   "jp": "モスマンのパスで\nエクメーネに入る",
-  "en": "",
+  "en": "Enter Ecumene with the Mothman's Pass",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "2559",
   "jp": "パスの使い方",
-  "en": "",
+  "en": "How to use the pass",
   "box": "SELECT",
   "note": "step 5, choice when talking to つわものリベリュー"
  },
  {
   "id": "255A",
   "jp": "「モスマンのパス」を手に入れたのか\nつまり　それでいよいよ\nエクメーネに入れるということだな{page}中に入れば　ここの大発条も動かせる\nなんならモスマンだって探せる\nよかったな　{FA80}{page}よし　あんたの持ってる\n「ワールドマップ」にエクメーネの場所を\n書きこんでやる　ちょっとかしなさい{page}……{page}ほら　これでいつでもエクメーネに\n行くことができるさ　気をつけてな",
-  "en": "",
+  "en": "So you've got yourself a Mothman's Pass? Then you can finally get into Ecumene, can't you?{page}Once you're inside, you can start the Great Clockwork here. You could even look for Mothmen in there, if you like. Good for you, {FA80}.{page}Right. I'll mark Ecumene on that World Map of yours. Lend it here a moment.{page}...{page}There. Now you can go to Ecumene whenever you like. Mind how you go.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 5"
@@ -206,14 +206,14 @@
  {
   "id": "255B",
   "jp": "パスはどこ？",
-  "en": "",
+  "en": "Where's the pass?",
   "box": "SELECT",
   "note": "step 4, choice when talking to 店番ラニョ"
  },
  {
   "id": "255C",
   "jp": "なんだよ　おまえが買ったのか\nいくらで…{page}え？　「銀のかけら」３コ！？{page}なんぼなんでも　ふっかけすぎ\nなんじゃねえのか　あのバアさん…{page}まあ　いいや　ホラ持ってきな！{page}使い方は…　リベリューあたりが\nしってるんじゃねえのかな？",
-  "en": "",
+  "en": "Whaddaya know, YOU'RE the one who bought it? How much did ya...{page}Huh? 3 Silver Nuggets!?{page}Ain't that a bit steep, even for that old woman...?{page}Ah, whatever. Here, take it, it's yours!{page}How d'ya use it...? Libellu or somebody might know, I guess?",
   "speaker": "店番ラニョ",
   "box": "TALK",
   "note": "step 4"
@@ -221,14 +221,14 @@
  {
   "id": "255D",
   "jp": "パスって？",
-  "en": "",
+  "en": "What's this pass?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "255E",
   "jp": "エクメーネに入れるパスかい？{page}もちろん　あたしは　ぬすんだり\nしてないけど　売ることはできるよ{page}「銀のかけら」を３コ　出すんなら\nパスを仕入れてあげようじゃないか{page}……どうだい　安いモンだろ？",
-  "en": "",
+  "en": "A pass to get into Ecumene, is it?{page}Of course, I'd never go stealing one, dearie me, no. But I can sell you one.{page}Give me 3 Silver Nuggets, and I'll get a pass in stock for you.{page}...Well, sweetie? Cheap at the price, isn't it?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"
@@ -236,14 +236,14 @@
  {
   "id": "2575",
   "jp": "なんでラニョ？",
-  "en": "",
+  "en": "Why Ragno?",
   "box": "SELECT",
   "note": "step 4, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "2576",
   "jp": "ぶようじんだからね{page}ラニョなら　見るからにボヤッとしてて\n大事な物を持ってるようには見えないし{page}もしエクメーネの人間にふみこまれても\nつかまるのは　あいつだけですむじゃないか",
-  "en": "",
+  "en": "Because it's not safe, you see.{page}Ragno looks like his head's in the clouds. Nobody would ever think he's holding anything valuable.{page}And if the Ecumene people do come bursting in, well now, he's the only one who gets caught.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 4"
@@ -251,14 +251,14 @@
  {
   "id": "2577",
   "jp": "パスはどこ？",
-  "en": "",
+  "en": "Where's the pass?",
   "box": "SELECT",
   "note": "step 3, choice when talking to ファレナ"
  },
  {
   "id": "2578",
   "jp": "ぬすまれたとしたら　持ってったのは\n村のだれかじゃないかしら？{page}あの男がたおれたとたんに　みんな\nよってたかって　身ぐるみハギ取ってたし{page}あんなシュミの悪い黒服じゃなければ\n今ごろ服やクツまで　なくなってるわね",
-  "en": "",
+  "en": "If it was stolen, wouldn't it be somebody in the village who took it?{page}The moment that man went down, they all swarmed over him and stripped him of everything he had.{page}If his blacksuit uniform weren't in such awful taste, his clothes and shoes would be gone by now, too.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 3"
@@ -266,14 +266,14 @@
  {
   "id": "2579",
   "jp": "パスはどこ？",
-  "en": "",
+  "en": "Where's the pass?",
   "box": "SELECT",
   "note": "step 3, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "257A",
   "jp": "さあね{page}ほしけりゃ「銀のかけら」３コで\nあたしが仕入れてあげるよ{page}「銀のかけら」は　ステノン荒野のおくで\nたまに採掘できるみたいだよ\nさあさあ　はやくいっといで！",
-  "en": "",
+  "en": "Who can say?{page}If you want it, sweetie, I'll get one in stock for you. 3 Silver Nuggets.{page}I hear people dig up Silver Nuggets now and then, deep in the Stenon Wilds. Now, now, off you go, quick!",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 3"
@@ -281,14 +281,14 @@
  {
   "id": "25FC",
   "jp": "クリサリデの手がかり",
-  "en": "",
+  "en": "A clue to Crisalide?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "25FD",
   "jp": "エクメーネに　つれてかれたんだろ？\nそう聞いてるけどねえ{page}今ごろ　どうしてるのかなんて\nエクメーネの人間にしかわからないよ{page}たとえば…　あの黒服とかねえ",
-  "en": "",
+  "en": "He was taken off to Ecumene, wasn't he? That's what I hear, anyway.{page}As for how he's doing now, only the Ecumene people would know, sweetie.{page}People like... well, that blacksuit, for one.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -296,28 +296,28 @@
  {
   "id": "28CC",
   "jp": "エフィメラにほうこくする",
-  "en": "",
+  "en": "Report to Effimera",
   "box": "QUESTSTEP",
   "note": "step 7 goal"
  },
  {
   "id": "28CD",
   "jp": "エクメーネには行けたが\n入れなかった",
-  "en": "",
+  "en": "Got to Ecumene, but couldn't get in",
   "box": "QUESTSTEP",
   "note": "step 8 goal"
  },
  {
   "id": "28CE",
   "jp": "中に入るには？",
-  "en": "",
+  "en": "How do I get inside?",
   "box": "SELECT",
   "note": "step 6, choice when talking to かつぎ屋ルッチョラ"
  },
  {
   "id": "28CF",
   "jp": "ムリだ　あんたには入れん{page}チカラづくで　つっこめば　あの黒服の\n門番くらいは　たおせるかもしれんがな{page}エクメーネじゅうの黒服が\nワラワラと　集まってくるぞ{page}黒服のなかには　半分モンスターみたいに\nなったヤツもいると聞いている{page}……やめとけ",
-  "en": "",
+  "en": "It's no good. You'll not get in.{page}If you tried to force your way through, you might manage to beat those blacksuits on the gate, mind.{page}But then every blacksuit in Ecumene would come swarming out.{page}And I've heard there are some among them that have turned half monster.{page}...Give it up.",
   "speaker": "かつぎ屋ルッチョラ",
   "box": "TALK",
   "note": "step 6"
@@ -325,14 +325,14 @@
  {
   "id": "28D0",
   "jp": "中に入るには？",
-  "en": "",
+  "en": "How do I get inside?",
   "box": "SELECT",
   "note": "step 6, choice when talking to ボヤキ屋プシケ"
  },
  {
   "id": "28D1",
   "jp": "マトモなパスを持った　ふつうの\nモスマンなら　だれでも入れるさ{page}でも　あんたはどう見ても\nモスマンじゃねえ{page}パスも持ってないか　あっても\nマトモなモンじゃねえだろ{page}ステノンで黒服がパスをぬすまれた\nって話は　もう広まってるんだ{page}そのパスが　ぬすんだモンだって\nバレたら死ぬぜ？\nわるいことはいわねえから　出直せよ",
-  "en": "",
+  "en": "Any regular Mothman with a proper pass can stroll right in.{page}But anybody can see ya ain't no Mothman.{page}And ya've either got no pass, or ya've got one that ain't proper.{page}A blacksuit on Stenon had his pass stolen, and word of it's all over the place by now.{page}If they find out that's the stolen one, you're dead, ya know? I'm tellin' ya for yer own good. Go home, and come back when ya got somethin' better.",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK",
   "note": "step 6"
@@ -340,14 +340,14 @@
  {
   "id": "28D2",
   "jp": "入れなかった！",
-  "en": "",
+  "en": "I couldn't get in!",
   "box": "SELECT",
   "note": "step 7, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "28D3",
   "jp": "おや？　パスは使えなかったのかい？\nそれはざんねんだったねえ…{page}でも　あたしはあんたのほしい物を\nちゃんとわたしたんだ\n「銀のかけら」は　かえさないよ？{page}う～ん…　それでも　ここで\n見はなすってのも　かわいそうだねえ{page}そっから先に進む方法も\nいい考えが　ないこともないんだよ{page}しかし　タダってワケには\nいかないねえ…？{page}もうちょっと　あたしたちに\nつきあってもらおうじゃないか",
-  "en": "",
+  "en": "Oh? The pass didn't work? Dearie me, what a shame...{page}But I did give you just what you asked for, sweetie. You won't be getting those Silver Nuggets back.{page}Hmmm... Still, it would be a pity to abandon you now, wouldn't it?{page}It's not as if I haven't got a good idea or two about how you could get further.{page}But I can't very well give it away for nothing, now, can I...?{page}So you'll just have to play along with us a little while longer, won't you?",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 7"
@@ -355,14 +355,14 @@
  {
   "id": "28D4",
   "jp": "パス入手",
-  "en": "",
+  "en": "Got the pass",
   "box": "SELECT",
   "note": "step 5, choice when talking to ファレナ"
  },
  {
   "id": "28D5",
   "jp": "エクメーネのパス…\n…わざわざ手に入れてくれたの？{page}どうもありがとう　{FA80}\nモスマンを助けてくれようと\nしただけでも　本当にうれしかった{page}ねぇ…こんなこと　あなたにたのむのは\nまちがってるのはわかってるんだけど{page}あなたが　エクメーネに\nいってもらえないかしら？{page}もうクリサリデだけの話じゃないの{page}モスマンみんながあなたに期待して\nそして　かんしゃしているのよ{page}エクメーネの場所なら\nリベリューが　くわしいはずよ",
-  "en": "",
+  "en": "A pass to Ecumene... You went to all that trouble to get it for me?{page}Thank you so much, {FA80}. Just the fact that you tried to help us Mothmen made me really happy.{page}Listen... I know it's wrong of me to ask this of you, but...{page}Would you go to Ecumene for us?{page}It's not only about Crisalide any more.{page}All the Mothmen have their hopes on you. And we're all grateful to you.{page}If you want to know where Ecumene is, Libellu should know all about it.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 5"
@@ -370,14 +370,14 @@
  {
   "id": "28D6",
   "jp": "エクメーネへの行き方",
-  "en": "",
+  "en": "The way to Ecumene?",
   "box": "SELECT",
   "note": "step 6, choice when talking to つわものリベリュー"
  },
  {
   "id": "28D7",
   "jp": "エクメーネの行き方…？{page}…さっき　あんたの持ってる\n「ワールドマップ」に場所を\n書いてやっただろう{page}ここから　船で北に向かうだけだ\nそんなに遠くはないが　気をつけろよ",
-  "en": "",
+  "en": "The way to Ecumene...?{page}...Didn't I mark it on that World Map of yours just a while ago?{page}You simply sail north from here. It's not so very far, but take care.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 6"
@@ -385,14 +385,14 @@
  {
   "id": "28D8",
   "jp": "パスの使い方",
-  "en": "",
+  "en": "How to use the pass",
   "box": "SELECT",
   "note": "step 6, choice when talking to かつぎ屋ルッチョラ"
  },
  {
   "id": "28D9",
   "jp": "カンタンだよ{page}あそこにいる黒服の前で\nパスの名前と番号をいうだけだ{page}…だが　あんたが持っている\nそのパスは…{page}ステノンにいる黒服から\nぬすまれたってウワサの\nパスじゃないのか？{page}もしそうなら　やめておけ\n死ぬことになるぞ",
-  "en": "",
+  "en": "It's simple.{page}You just go up to that blacksuit over there and tell him the name and number on the pass.{page}...But that pass you've got there...{page}Wouldn't that be the one they say was stolen from the blacksuit on Stenon?{page}If it is, give it up. You'll end up dead.",
   "speaker": "かつぎ屋ルッチョラ",
   "box": "TALK",
   "note": "step 6"
@@ -400,14 +400,14 @@
  {
   "id": "28DA",
   "jp": "パスの使い方",
-  "en": "",
+  "en": "How to use the pass",
   "box": "SELECT",
   "note": "step 6, choice when talking to ボヤキ屋プシケ"
  },
  {
   "id": "28DB",
   "jp": "あの黒服が　ず～っといってるだろ？\nパスを出して名前と番号をいうだけだ{page}でも　やめといた方がいいぞ？{page}アンタがそのパスの人間じゃないって\nことくらい　おれにでもわかる",
-  "en": "",
+  "en": "That blacksuit keeps on sayin' it, don't he? Show yer pass, and give yer name and number. That's all there is to it.{page}But ya'd be better off not tryin', ya know?{page}Even I can tell ya ain't the person on that pass.",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK",
   "note": "step 6"
@@ -415,14 +415,14 @@
  {
   "id": "28DC",
   "jp": "パス入手",
-  "en": "",
+  "en": "Got the pass",
   "box": "SELECT",
   "note": "step 5, choice when talking to ごうよくエフィメラ"
  },
  {
   "id": "28DD",
   "jp": "ああ　よかったじゃないか\nいい買い物したねえ{page}これであんたも　はれて\nエクメーネに行けるってことだよ{page}行くだけならだれでも行けるんだけど\n行ったことがあるのはリベリューくらいだ",
-  "en": "",
+  "en": "Ah, isn't that nice? That was a good buy, sweetie.{page}So now you can go to Ecumene, all fair and square.{page}Mind you, anyone can go there, if going is all you want. But about the only one who ever has is Libellu.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 5"
@@ -430,14 +430,14 @@
  {
   "id": "28E6",
   "jp": "なんで…？",
-  "en": "",
+  "en": "Why...?",
   "box": "SELECT",
   "note": "step 7, choice when talking to かつぎ屋ルッチョラ"
  },
  {
   "id": "28E7",
   "jp": "なんでって　他人のパスでアッサリ\n入れるくらいなら　だれもくろうせんよ{page}そんなことはモスマンなら…{page}少なくとも　モスマンの商人なら\nだれでもしっとると思うがな{page}…なに？　エフィメラから買ったのか？\nあの「ステノンのマジョ」から？{page}これは　ハメられたな\nこんなパスが　役に立たんことなど\nあいつに　わからんハズがない{page}……モスマンの村にもどってみろ{page}マジョはおそらく　あんたになにか\n取り引きを持ちかけてくるぞ",
-  "en": "",
+  "en": "Why, you ask? If you could stroll in on somebody else's pass, none of us would have such a hard time of it.{page}Any Mothman knows that much...{page}Well, any Mothman who's a trader, at the very least.{page}...What? You bought it from Effimera? From the Witch of Stenon?{page}Then you've been had. There's no way she didn't know a pass like this would be useless.{page}...Go back to Mothman Village and see.{page}I'd wager the Witch will come to you with some sort of deal.",
   "speaker": "かつぎ屋ルッチョラ",
   "box": "TALK",
   "note": "step 7"
@@ -445,14 +445,14 @@
  {
   "id": "293D",
   "jp": "ファレナと話した",
-  "en": "",
+  "en": "I talked to Falena",
   "box": "SELECT",
   "note": "step 0, choice when talking to いかりのファルファラ"
  },
  {
   "id": "293E",
   "jp": "え？　ホントにいったんだ…\nあの子に　「助けたい」って？{page}面白いわね　アンタ…\nそれで　ことわられたの？{page}…「ちょっと待ってくれ」？\nへえ…　あのファレナがねえ…{page}いきなり　しらない　よそ者から\n「助けたい」なんていわれて\nすぐに　しんじろっていうのはムリだわ{page}しばらく　この村にいて　ファレナや\n他のモスマンと　なかよくなってみたら？{page}「ちょっと待ってくれ」っていうのは\nそれ　あの子なりに　アンタを\n受け入れようとしてるんだからさ",
-  "en": "",
+  "en": "Huh? You really said it...? You told her \"I want to help\"?{page}You're a funny one, you know that...? So, did she turn you down?{page}...\"Give me a little more time\"? Wow... Falena said that, did she...?{page}Some outsider she's never met pops up and says \"I want to help\". You can't expect her to trust you just like that!{page}Why don't you stay in the village for a while and make friends with Falena and the other Mothmen?{page}When she says \"a little more time\", that's her own way of trying to accept you, all right?",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 0"
@@ -460,14 +460,14 @@
  {
   "id": "2943",
   "jp": "こまってない？",
-  "en": "",
+  "en": "Are you in trouble?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ファレナ"
  },
  {
   "id": "2944",
   "jp": "ええ　こまってるわ\nそして　あなたのことふしぎに思ってる{page}よそ者なのに　どうしてモスマンの\nもめごとに　かかわろうとするの？{page}なにか　たくらんでる？\nでもモスマンから　うばえるモノなんて\n命とコゼニと　ボロいハギレくらいよね？{page}エクメーネ人の　なかまなの？\nでも　そのわりには　キタナいし\nあんまりエラそうでもないわよね？{page}正直にいうと　あなたのこと\nしんじたいけど…{page}……まだムリね　あやしすぎるもの",
-  "en": "",
+  "en": "Yes, I'm in trouble. And I'm wondering about you.{page}You're an outsider. So why do you want to get mixed up in the Mothmen's troubles?{page}Are you up to something? But the only things anyone could take from us Mothmen are our lives, our small change, and some tattered rags, wouldn't you say?{page}Are you in with the Ecumeneans? But if you were, you wouldn't be so grubby. And you'd act a lot more high and mighty, wouldn't you?{page}To be honest, I do want to believe you, but...{page}...I can't yet. You're far too shady.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 0"
@@ -475,14 +475,14 @@
  {
   "id": "2945",
   "jp": "なんでうれしそう？",
-  "en": "",
+  "en": "Why so happy?",
   "box": "SELECT",
   "note": "step 0, choice when talking to いかりのファルファラ"
  },
  {
   "id": "2946",
   "jp": "うれしかないわよ　べつに{page}でもね　ファレナからアンタに\nなんか用があるんだって{page}ようやく　あの子に\nしんようされたってことかしら{page}それか　目ざわりだから\nひと思いに消すことにしたとか…？{page}…まあいいわ　どっちにしても\n面白そうだし　ちょっと行ってみてよ",
-  "en": "",
+  "en": "Happy? Who's happy? I'm not!{page}But listen. Falena says there's something she wants from you.{page}I guess that means she's finally decided to trust you.{page}Or maybe you're an eyesore, and she's decided to get rid of you once and for all...?{page}...Whatever. Sounds like fun either way, so just go and see her!",
   "speaker": "いかりのファルファラ",
   "box": "TALK",
   "note": "step 0"

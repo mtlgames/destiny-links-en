@@ -2,49 +2,49 @@
  {
   "id": "176E",
   "jp": "クエストが追加されました！\n「友情マックス！」",
-  "en": "",
+  "en": "New quest added!\n\"Friendship to the Max!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "176F",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1770",
   "jp": "この島の人たちのおねがいを　すべて\nかなえてくださいましたので　調査団から\nお礼の品が用意されたそうです　が…\nだれからわたされるのか　わかりません\n合言葉は「心の友よ！」だそうです",
-  "en": "",
+  "en": "You have granted every single wish of the people on this island, so I hear the Survey Team has a gift of thanks ready for you. But... I don't know who will be handing it over. The password is \"Friend of my heart!\", apparently.",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1771",
   "jp": "アメイジア調査団　コーディエルより",
-  "en": "",
+  "en": "Cordiel, Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1772",
   "jp": "クエストクリア！\n「友情マックス！」\nほうしゅう：１００００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Friendship to the Max!\"\nReward: 10,000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A57",
   "jp": "友情マックス！",
-  "en": "",
+  "en": "Friendship to the Max!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1FC4",
   "jp": "「心の友」を探す",
-  "en": "",
+  "en": "Find the \"friend of my heart\"",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
@@ -58,7 +58,7 @@
  {
   "id": "1FC6",
   "jp": "{FA80}さん\nおめでとうございますッ！{page}あなたは　このレイオン島で発生した\nたくさんの　むずかしい　おねがいを\nすべて　かなえてくださいましたので…{page}わが王国開拓局アメイジア調査団\n装備開発部から　お礼の品が\n用意されるそうですッ！{page}……とは申し上げたものの\nどなたが装備開発部の方なのか\nわたしは聞いていないのですが…{page}ちょっと　みなさんに\n聞いてみていただけます？{page}合言葉は「心の友よ！」だそうです",
-  "en": "",
+  "en": "{FA80}-san, congratulations!{page}You have granted every one of the many difficult wishes that came up here on Leion Island, and so...{page}...I hear that the Equipment Development Department of our Royal Pioneer Bureau's Amazia Survey Team is preparing a gift of thanks for you!{page}...Having said that, nobody has told me who actually belongs to the Equipment Development Department...{page}Would you mind asking around a little?{page}The password is \"Friend of my heart!\", apparently.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -66,21 +66,21 @@
  {
   "id": "204F",
   "jp": "「友情マックス！」な人を探す",
-  "en": "",
+  "en": "Find the \"Friendship to the Max!\" person",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "2050",
   "jp": "心の友よ！",
-  "en": "",
+  "en": "Friend of my heart!",
   "box": "SELECT",
   "note": "step 1, choice when talking to パーリエ先生"
  },
  {
   "id": "2051",
   "jp": "おめでとうございます！{page}{FA80}さんなら\nきっと　やりとげていただけると\n思っておりました{page}王国開拓局アメイジア調査団\n装備開発部の　わたくしパーリエが\n代表して　お礼の品をおおくりします{page}アメイジア調査団に加わった\nすべての人と　{FA80}さんの\n友情のしるしとして　おおさめください{page}それと…　装備開発部と同じく\n素材採掘部からも　お礼の品を\n用意したと聞いております{page}わたされるのが　どなたなのかは\n聞かされていないのですが…{page}合言葉は「友情マックス！」\n…だそうです",
-  "en": "",
+  "en": "Congratulations!{page}I just knew you would see it through to the end, {FA80}-san.{page}On behalf of the Equipment Development Department of the Royal Pioneer Bureau's Amazia Survey Team, I, Pearlie, present you with this gift of thanks.{page}Please accept it as a token of the friendship between you, {FA80}-san, and everyone who has joined the Amazia Survey Team.{page}Oh, and... I hear that the Materials Digging Department has prepared a gift of thanks as well, just like Equipment Development.{page}I haven't been told who will be handing it over, I'm afraid...{page}The password is \"Friendship to the Max!\" ...or so they say.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 1"
@@ -88,21 +88,21 @@
  {
   "id": "2052",
   "jp": "みんなにほめられた",
-  "en": "",
+  "en": "Got praised by everyone",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2053",
   "jp": "友情マックス！",
-  "en": "",
+  "en": "Friendship to the Max!",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "2054",
   "jp": "おめでとう　{FA80}！\nついに　やってくれたな{page}イヤ…　じつに素晴らしいぞ！\nキミほど　この調査団のために\nがんばってくれた人間はいない！{page}そこで　わしからもお礼の品を\n用意したぞッ　なんだと思うかね？\nそれは…{page}……カネじゃ！！{page}…お？\nなんでキミは　そんなに\nビミョーな顔をしとるんじゃ？{page}これから先もがんばるために\nカネは大事だろう？{page}おめでとう{FA80}！\nこれからも　よろしくたのむぞ！",
-  "en": "",
+  "en": "Congratulations, {FA80}! You've finally gone and done it!{page}My word... This is truly magnificent! Nobody has ever worked as hard for this Survey Team as you have!{page}And so I, too, have prepared a gift of thanks! What do you suppose it is? It is...{page}...MONEY!!{page}...Eh? I say, why that vaguely disgusted look?{page}Money is important if you're to keep up the good work, is it not?{page}Congratulations, {FA80}! I'm counting on you from here on, too!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -110,14 +110,14 @@
  {
   "id": "2055",
   "jp": "……心の友？",
-  "en": "",
+  "en": "...Friend of my heart?",
   "box": "SELECT",
   "note": "step 1, choice when talking to コーディエル"
  },
  {
   "id": "2056",
   "jp": "その合言葉のセンスは　おそらく\nフラダル卿だと思います{page}でも　お礼の品を手わたすのは\nフラダル卿ではなく　装備開発部の\n方だといってましたから…{page}……だれなんでしょう？",
-  "en": "",
+  "en": "Judging by the taste in passwords, I believe that would be Lord Fladal's doing.{page}But he did say that the person handing over the gift would be someone from Equipment Development, and not Lord Fladal himself...{page}...Who could it be, I wonder?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"
@@ -125,14 +125,14 @@
  {
   "id": "2057",
   "jp": "素材採掘部…？",
-  "en": "",
+  "en": "Materials Digging...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to パーリエ先生"
  },
  {
   "id": "2058",
   "jp": "装備開発部では　お礼の品に\n装備品を　えらびましたが…{page}「素材採掘部」では　なにか\n素材をおわたしするんでしょうか？{page}ですが…　わたしは　調査団に\n「素材採掘部」などというところが\nあるとは　しりませんでした{page}…まあ「装備開発部」というのも\nわたしが　半分シュミで　こっそり\nやっているようなものなんですけどね♪",
-  "en": "",
+  "en": "We at Equipment Development chose a piece of equipment as our gift of thanks, but...{page}Do you suppose the \"Materials Digging Department\" will be giving you some sort of material?{page}Although... I must say, I had no idea that the Survey Team even had a \"Materials Digging Department.\"{page}...Well, the \"Equipment Development Department\" is really just something I do in secret, half as a hobby, you know.♪",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "214D",
   "jp": "友情ナックス！",
-  "en": "",
+  "en": "Friendship to the Wax!",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこマルテン"
  },
  {
   "id": "214E",
   "jp": "「おしいッ！」{page}…って　つたえるように\nいわれたんだけど…？{page}正しい合言葉は\n「友情マックス！」だって",
-  "en": "",
+  "en": "\"So close!\"{page}...Um, that's what they told me to say...?{page}The right password is \"Friendship to the Max!\", they said.",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 2"

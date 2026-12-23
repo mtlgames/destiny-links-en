@@ -2,42 +2,42 @@
  {
   "id": "2710",
   "jp": "いらっしゃいましたよ～！",
-  "en": "",
+  "en": "Our visitor has arrived!",
   "speaker": "きまじめシェーミア",
   "box": "DEMO0793"
  },
  {
   "id": "29C4",
   "jp": "ど～も　ど～も♪",
-  "en": "",
+  "en": "Hello, hello, and thank you, thank you!♪",
   "speaker": "いんぎんリアースカ",
   "box": "DEMO0793"
  },
  {
   "id": "29C5",
   "jp": "ようこそいらっしゃいました♪",
-  "en": "",
+  "en": "How lovely of you to come!♪",
   "speaker": "しとやかビッチェニー",
   "box": "DEMO0793"
  },
  {
   "id": "29C6",
   "jp": "お待ちしておりました\nささ　こちらへ　どうぞ！",
-  "en": "",
+  "en": "We have been expecting you. Now then, this way, please!",
   "speaker": "きまじめシェーミア",
   "box": "DEMO0793"
  },
  {
   "id": "29C7",
   "jp": "……やあ　{FA80}\nずいぶんと長旅をさせてしまったようだね{page}わたしは　コーリニ\nプランタの長老とよばれている{page}キミのことは　それぞれの島にいる\nなかまたちから　聞いていたよ{page}おそろしいモンスターを\nかなりの数　へらしてくれたことも…{page}ポーチカや　プラールを助けて\nささえてくれたこともね{page}キミがしたいことも　キミがほしいものも\nキミにもとめられていることもしっている{page}大発条起動用のぞうふく石は　すぐそろうし\nエクメーネに入るための薬も　用意できるよ{page}キミが探したい人間のいる場所もわかるし\nキミに足りないものも　あたえられるだろう{page}なにもかも　すべて　カンペキだ\nまったく　ひとつも　もんだいない{page}……しかし　ダメだ\nなにも　わたさない{page}わたしは　キミをしんようしない\n人間など　これっぽっちも　しんじない",
-  "en": "",
+  "en": "...Hello, {FA80}. It seems we've put you through quite a long journey.{page}I am Korni. They call me the elder of the Planta.{page}I've been hearing about you from our own kind on each of the islands, you know.{page}How you've thinned out a considerable number of fearsome monsters...{page}And how you helped Pochka and Pral, and gave them your support.{page}I know what you want to do, what you want to have, and what is wanted of you.{page}The Amplifier Stones to start the Great Clockworks can be gathered at once. The drug to get you into Ecumene can be prepared, too.{page}I know where to find the people you're looking for, and I could give you whatever it is you lack.{page}Everything, all of it, is perfect. There's not one single problem.{page}...But no. I'll give you nothing.{page}I don't trust you. I don't believe in humans, not in the slightest.",
   "speaker": "大木長老コーリニ",
   "box": "DEMO0793"
  },
  {
   "id": "29C8",
   "jp": "……えッ？",
-  "en": "",
+  "en": "...What?",
   "speaker": "きまじめシェーミア",
   "box": "DEMO0793"
  }

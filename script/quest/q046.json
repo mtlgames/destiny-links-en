@@ -2,105 +2,105 @@
  {
   "id": "17DE",
   "jp": "クエストが追加されました！\n「ステラーと　なかよくなろう！」",
-  "en": "",
+  "en": "New quest added!\n\"Make Friends with the Steller!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17DF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17E0",
   "jp": "ステラーのみんなと　なかよくなれるように\nわたしがこれから　なかまを\nしょうかいするわね？\nじゅんばんにアイサツして　また\nこちらに　もどってきてくれる？",
-  "en": "",
+  "en": "I'm going to introduce you to my friends now, so you can get along with all the Steller. Go and say hello to each of them in turn, then come back here to me, will you?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17E1",
   "jp": "ステラー族のクーより",
-  "en": "",
+  "en": "From Coo of the Steller",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "17E2",
   "jp": "クエストクリア！\n「ステラーと　なかよくなろう！」\nほうしゅう：８００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Make Friends with the Steller!\"\nReward: 800 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A65",
   "jp": "ステラーと　なかよくなろう！",
-  "en": "",
+  "en": "Make Friends with the Steller!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1C14",
   "jp": "シュシュにアイサツする",
-  "en": "",
+  "en": "Say hello to Chouchou",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1C15",
   "jp": "クリニエにアイサツする",
-  "en": "",
+  "en": "Say hello to Criniere",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1C16",
   "jp": "ルートルにアイサツする",
-  "en": "",
+  "en": "Say hello to Lutre",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1C17",
   "jp": "イポにアイサツする",
-  "en": "",
+  "en": "Say hello to Ipo",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "1C18",
   "jp": "デファンにアイサツする",
-  "en": "",
+  "en": "Say hello to Defan",
   "box": "QUESTSTEP",
   "note": "step 5 goal"
  },
  {
   "id": "1C19",
   "jp": "フルルにアイサツする",
-  "en": "",
+  "en": "Say hello to Fururu",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
  {
   "id": "1C1A",
   "jp": "クーにほうこくする",
-  "en": "",
+  "en": "Report to Coo",
   "box": "QUESTSTEP",
   "note": "step 7 goal"
  },
  {
   "id": "1C1D",
   "jp": "みんなにアイサツ",
-  "en": "",
+  "en": "Say hello to everyone",
   "box": "SELECT",
   "note": "step 0, choice when talking to 小りこうなクー"
  },
  {
   "id": "1C1E",
   "jp": "せっかくステラーの村に来たんだから\nみんなと　なかよくなってほしいの{page}さいしょは　そうね…{page}ステラーに　ひとりずつ\nアイサツしてきてくれる？{page}ルカンは　もう会っているから\nいいとして…{page}まずは　シュシュと会ってきて！",
-  "en": "",
+  "en": "You've come all the way to Steller Village, so I want you to make friends with everybody.{page}Now, who's first? Let me see...{page}Go and say hello to the Steller, one at a time, will you?{page}You've already met Lukan, so we can skip him...{page}Start with Chouchou. Off you go!",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 0"
@@ -108,14 +108,14 @@
  {
   "id": "1C1F",
   "jp": "こんにちはシュシュ",
-  "en": "",
+  "en": "Hello, Chouchou",
   "box": "SELECT",
   "note": "step 1, choice when talking to おすましシュシュ"
  },
  {
   "id": "1C20",
   "jp": "…あら　こんにちは\nわざわざ　ごあいさつに？{page}おきづかい　いただいてすみません{page}{FA80}さんは　この島を\n調べにいらしたそうですが…{page}わたしもここに来たばかりで\nあまりくわしくないんです{page}お力には　なれないかもしれませんが\nどうぞ　よろしくおねがいします{page}……これから　みなさんのところを\n回られるんですか？{page}では　クリニエさんに\nごアイサツされては　いかがですか？",
-  "en": "",
+  "en": "...Oh, good day to you. You came all this way just to greet me?{page}How very thoughtful of you. I'm much obliged.{page}I understand you have come to study this island, {FA80}-san...{page}I have only just arrived here myself, so I'm afraid I don't know it very well.{page}I may not be of much help to you, but I'm delighted to make your acquaintance.{page}...Will you be calling on everyone else now?{page}In that case, might I suggest paying your respects to Criniere-san?",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 1"
@@ -123,14 +123,14 @@
  {
   "id": "1C23",
   "jp": "こんにちはクリニエ",
-  "en": "",
+  "en": "Hello, Criniere",
   "box": "SELECT",
   "note": "step 2, choice when talking to てんねんクリニエ"
  },
  {
   "id": "1C24",
   "jp": "あら　こんにちは{FA80}{page}もう　この島には\nなれてきたかしら？{page}まあ　そんなにスグにはムリよね？\nゼッカなんて　今でも\nサムさにプルプルしてるもの{page}そういうのは仕方がないけど\n住むと　けっこういい島なのよ\nゆっくりしていってね？{page}アイサツして回ってるんなら\nついでに　ルートルにも\n声をかけて行ってくれるかしら？",
-  "en": "",
+  "en": "Oh, hello, {FA80}!{page}Are you getting used to the island yet?{page}Well, no, I guess nobody could that fast, right? Even Zecca's still shivering with cold, after all this time.{page}There's no getting around that part, but it's quite a nice island once you live here. Stay as long as you like, okay?{page}If you're going around saying hello, could you stop and have a word with Lutre while you're at it?",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 2"
@@ -138,14 +138,14 @@
  {
   "id": "1C27",
   "jp": "こんにちはルートル",
-  "en": "",
+  "en": "Hello, Lutre",
   "box": "SELECT",
   "note": "step 3, choice when talking to ひにく屋ルートル"
  },
  {
   "id": "1C28",
   "jp": "みんなにアイサツしてるの？\nそりゃまあ　ごくろうさん{page}ここには　探検に来たんだっけ？\nなんだか　タイヘンそうだけど\nがんばってよ{page}この先には　おっかないのが\nたくさんいるから\n気をつけてな？{page}ええと…　次は　あれだ\nイポに会ってみてくれ",
-  "en": "",
+  "en": "You're saying hello to everybody? Well, well, aren't you a hard worker.{page}You came here to explore, was it? Sounds like an awful lot of trouble to me, but hey, knock yourself out.{page}There's plenty of scary stuff up ahead, so watch yourself, yeah?{page}Uhh... Who's next? Oh, right. Go see Ipo.",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 3"
@@ -153,14 +153,14 @@
  {
   "id": "1C2B",
   "jp": "こんにちはイポ",
-  "en": "",
+  "en": "Hello, Ipo",
   "box": "SELECT",
   "note": "step 4, choice when talking to リーダーのイポ"
  },
  {
   "id": "1C2C",
   "jp": "ん？　アイサツにきたのか？{page}…と　いわれても　べつに\nあらたまって話すことは\nなんにもないのだが…{page}あらためて　おぼえておくといいぞ！\nおれが　リーダーの　イポさまである！{page}リーダーとしては　こちらから\nアイサツするべきだったな\nう～む　フカク…{page}……ま　いいか{page}みんなにアイサツしてるんなら\nデファンにも声をかけてやってくれい！",
-  "en": "",
+  "en": "Hm? You came to say hello?{page}...Well, that's all very fine, but I don't have anything in particular to say to you...{page}Then hear this anew, and remember it well! I am the leader, the great Ipo!{page}As leader, I ought to have come and greeted you first. Hrmm, what a blunder...{page}...Oh, well.{page}If you're saying hello to everybody, then go and have a word with Defan too!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 4"
@@ -168,14 +168,14 @@
  {
   "id": "1C2F",
   "jp": "こんにちはデファン",
-  "en": "",
+  "en": "Hello, Defan",
   "box": "SELECT",
   "note": "step 5, choice when talking to きどり屋デファン"
  },
  {
   "id": "1C30",
   "jp": "ん？　どうしたんだい？{page}アイサツ？\nなんで　今ごろ　わざわざ\n……クーがやれって？{page}あいつがねえ……\n…うぷぷぷッ！\nそれは　アレだね　うん{page}しつれいながら　キミは\nちょっと　にぶいのかもね？{page}まあ　いいや\nアイサツは　もう\nほとんど回ったのかい？{page}…ふ～ん　そうか{page}じゃあ　今　村にいるなかまでは\nぼくが　さいごになるから\nあとはフルルだけかな？{page}この先にある\n「ハツジョー」にいるから\nフルルに会ってみてくれないか？",
-  "en": "",
+  "en": "Hm? What brings you to me?{page}To say hello? Why go to the trouble now, of all times? ...Coo told you to?{page}Did she, now... ...Pfft, heh heh heh! Well, that's, you know... Yes. Quite.{page}Forgive me for saying so, but could it be that you're a touch slow on the uptake?{page}Ah, never mind. Have you said hello to nearly everyone already?{page}...Hmm, I see.{page}Then, of the friends in the village right now, I am the grand finale. That leaves only Fururu, I suppose?{page}He's at the Klokwurk, up ahead from here. Would you go and meet him?",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 5"
@@ -183,14 +183,14 @@
  {
   "id": "1C33",
   "jp": "こんにちはフルル",
-  "en": "",
+  "en": "Hello, Fururu",
   "box": "SELECT",
   "note": "step 6, choice when talking to おとぼけフルル"
  },
  {
   "id": "1C34",
   "jp": "……あれ？　{FA80}？{page}もしかして　ルカンを\n助けてくれたっていうレイオンのひと？{page}…だよね？{page}ホントに　どうもありがとう\n村でも　よく助けてくれたって\nすご～くホメてたよ{page}なんで助けたんだって\nいってるひともいたんだけどね\n……クーとか{page}ねえ　ここまでアイサツしに来たのって\nクーに　たのまれたからなの？{page}…ふ～ん　そうなんだ\nわざわざ　こんなところまで\nきてくれて　ありがとう！{page}きっと　村のみんなとは\nもう　アイサツが\nすんでいるんだよね？{page}じゃあ　わるいけど\nクーのところにいって　アイサツが\nすんだよって　つたえてくれるかな？",
-  "en": "",
+  "en": "...Huh? {FA80}?{page}Are you maybe the one from Leion who saved Lukan?{page}...You are, aren't you?{page}Thank you sooo much! Everybody in the village was saying suuuch nice things about you for saving him!{page}Some people were saying, \"Why'd you go and save HIM?\", though. ...Like Coo.{page}Say, did you come all the way here to say hello because Coo asked you to?{page}...Ohhh, is that right? Well, thanks for coming all the way out to a place like this!{page}So I bet you're all done saying hello to everybody in the village, aren't you?{page}Then, sorry to bother you, but could you go to Coo and tell her the hellos are all done?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 6"
@@ -198,14 +198,14 @@
  {
   "id": "2964",
   "jp": "シュシュ？",
-  "en": "",
+  "en": "Chouchou?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 小りこうなクー"
  },
  {
   "id": "2965",
   "jp": "シュシュは　すぐそこにいる\nスカートはいた女の子よ{page}さいきん　この島に\nわたってきたんだけど…{page}たしか　ここに来るまでは\nあなたのいた　レイオン島のあたりに\n住んでたとかいってたわね{page}まだ　キンチョーしてるのか\nちょっと　ぎこちないから\n話しかけてあげてくれる？",
-  "en": "",
+  "en": "Chouchou's right over there. She's the girl in the skirt.{page}She came over to this island just recently...{page}Before that, I think she said she was living somewhere around Leion Island, where you were.{page}She's a bit stiff. Still nervous, I suppose. So go and talk to her, will you?",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 1"
@@ -213,14 +213,14 @@
  {
   "id": "2968",
   "jp": "ルートル？",
-  "en": "",
+  "en": "Lutre?",
   "box": "SELECT",
   "note": "step 3, choice when talking to てんねんクリニエ"
  },
  {
   "id": "2969",
   "jp": "ほら　家のそばにいるでしょ？\nクビにスカーフまいてる\nほっそりしたコよ{page}ちょっと　ひねくれたところは\nあるんだけど　あんがい\n素直で　いいコなの{page}話してみたら　きっとわかるわよ",
-  "en": "",
+  "en": "Look, over by the house, see? The slim one with a scarf around his neck.{page}He can be a bit contrary, but he's surprisingly sweet underneath. He's a good boy.{page}Talk to him and I'm sure you'll see!",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 3"
@@ -228,14 +228,14 @@
  {
   "id": "296A",
   "jp": "デファン？",
-  "en": "",
+  "en": "Defan?",
   "box": "SELECT",
   "note": "step 5, choice when talking to リーダーのイポ"
  },
  {
   "id": "296B",
   "jp": "ああ　すぐそこにいる\nミミがピロ～ンとしたヤツだ{page}すぐカッコつけるので\n「きどり屋デファン」とよばれていた{page}なんで「よばれている」じゃないかというと\nそれが　ぜんぜん　にあってないからだな{page}さいきんは　みんなで\n「きばり屋デファン」にしようかと\n話しているところなのだ",
-  "en": "",
+  "en": "Ah, he's right over there. The one with the floppy, droopy ears.{page}He's forever striking a pose, so he used to be called \"Poser Defan\".{page}Why \"used to be\", and not \"is\"? Because the pose doesn't suit him one bit.{page}Lately, we've all been discussing whether to change it to \"Try-Hard Defan\".",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 5"
@@ -243,14 +243,14 @@
  {
   "id": "2A5D",
   "jp": "クリニエ？",
-  "en": "",
+  "en": "Criniere?",
   "box": "SELECT",
   "note": "step 2, choice when talking to おすましシュシュ"
  },
  {
   "id": "2A5E",
   "jp": "わたしのおとなりにいらっしゃる\nスラッとしたじょせいです{page}とっても　アタマがよくて\nやさしくて　親切な方なんですよ？{page}きっと　{FA80}さんも\nおしりあいになっておいた方が\nいいと思いますわ",
-  "en": "",
+  "en": "She is the slender lady right next to me.{page}She's ever so clever, and gentle, and kind, you know.{page}I'm quite sure it would be well worth your while to make her acquaintance, {FA80}-san.",
   "speaker": "おすましシュシュ",
   "box": "TALK",
   "note": "step 2"
@@ -258,14 +258,14 @@
  {
   "id": "2CDC",
   "jp": "イポ？",
-  "en": "",
+  "en": "Ipo?",
   "box": "SELECT",
   "note": "step 4, choice when talking to ひにく屋ルートル"
  },
  {
   "id": "2CDD",
   "jp": "あのモッサリした　クチのデカい\nずんぐりむっくりの　どよーんというか\nぼよーんって感じのヤツだよ{page}アンタの助けた　ルカンも\nおんなじような感じだけど…{page}ほら　すぐそこにいる\nカオがとんがってない方がイポだ{page}いつもムッツリして　コワそうだけど\nホントは　なんにも考えてない{page}カラダもクチも　態度もデカいけど\nわるいヤツじゃないんで\n気にせず　アイサツしてきてくれ",
-  "en": "",
+  "en": "He's that shaggy, big-mouthed, short and stumpy fellow. Sort of all gloooom... or maybe all boinnng.{page}Granted, Lukan, the one you rescued, is much the same sort...{page}Look, they're right over there. The one with the face that ISN'T pointy is Ipo.{page}He's always got a grumpy look on him, and he seems scary, but the truth is, there's not one thought in his head.{page}Big body, big mouth, big attitude... but he's not a bad guy. So never mind all that, and go say hello.",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 4"
@@ -273,14 +273,14 @@
  {
   "id": "2CDE",
   "jp": "フルル？",
-  "en": "",
+  "en": "Fururu?",
   "box": "SELECT",
   "note": "step 6, choice when talking to きどり屋デファン"
  },
  {
   "id": "2CDF",
   "jp": "フルルってのは　ハツジョーのトコにいる\nこの島で　いちばん小さなステラー族だ{page}コロコロして　かわいいけど\nけっこう　しっかりしてるんで\n話してみたら　楽しいと思うぜ？{page}ハツジョーは…　セツメイしにくいけど\nそこの先の方を　おくにズーッと\n進んだところにあるんだ{page}そこには　ステラーじゃないけど\nこの島に住んでる　ゼッカって\nモスマンも　いるハズだからさ{page}ちょっと遠くて　もうしわけないけど\nゼヒとも行ってみてくれ",
-  "en": "",
+  "en": "Fururu's over by the Klokwurk. He's the smallest Steller on this whole island.{page}He's a cute, roly-poly little thing, but he's got his head screwed on. I think you'll enjoy a chat with him, yes?{page}The Klokwurk is... well, hard to explain. Go that way, then on and on, as far in as you can get. That's where it is.{page}There should be a Mothman there, too. He's no Steller, but he lives on this island. His name's Zecca.{page}Forgive me for sending you so far, but you simply must go and see them.",
   "speaker": "きどり屋デファン",
   "box": "TALK",
   "note": "step 6"
@@ -288,21 +288,21 @@
  {
   "id": "2CE0",
   "jp": "ステラー族にアイサツしてきた",
-  "en": "",
+  "en": "Said hello to all the Steller",
   "box": "QUESTSTEP",
   "note": "step 8 goal"
  },
  {
   "id": "2CE1",
   "jp": "アイサツしてきた",
-  "en": "",
+  "en": "Said hello to everyone",
   "box": "SELECT",
   "note": "step 7, choice when talking to 小りこうなクー"
  },
  {
   "id": "2CE2",
   "jp": "ホント？　どうもありがとう！{page}これで　みんな　あなたのことを\n「よそ者」とか「かわったヤツ」じゃなく\nちゃんとしたお客さんだと思ってくれるわ{page}そして　もう少しだけ\nなかよくなったら「ステラーのなかま」\nだと思うようになるの{page}あなたが　そうなりたいかどうかは\nわからないんだけど…{page}わたしは　ステラーのなかまに\nなってほしいと思っているわよ？",
-  "en": "",
+  "en": "Really? Oh, thank you!{page}Now nobody will think of you as \"that outsider\" or \"that oddball\". You're a proper guest!{page}And once we're all just a little bit closer, they'll start to think of you as \"a friend of the Steller\".{page}I don't know if that's what you want, of course...{page}But me, I'd like you to be a friend of the Steller, you know?",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 7"
@@ -310,14 +310,14 @@
  {
   "id": "2CE3",
   "jp": "フルル？",
-  "en": "",
+  "en": "Fururu?",
   "box": "SELECT",
   "note": "step 6, choice when talking to のほほんゼッカ"
  },
  {
   "id": "2CE4",
   "jp": "フルルは　そこにいる\nまんまるなコだよ{page}ぼくはゼッカ{page}この島では　ぼくだけが\nステラーじゃないんだ{page}モスマンていうダメ民族のひとりでね\nもとは　ずっと南の方に住んでたんだけど\nそこがイヤになって　にげてきちゃったんだ{page}今はステラー族の…\nええと…　なんだろ？\n身内じゃないし　客でもないし…{page}……いそうろう　かな？",
-  "en": "",
+  "en": "Fururu's right over there. He's the perfectly round one.{page}I'm Zecca.{page}I'm the only one on this island who's not a Steller.{page}I'm one of those good-for-nothing Mothmen. I used to live way down south, but I got sick of it and ran away.{page}Now I'm the Steller's... Umm... what am I? Not family, and not a guest, either...{page}...Their freeloader, maybe?",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 6"
@@ -325,14 +325,14 @@
  {
   "id": "2CE7",
   "jp": "キミでさいご？",
-  "en": "",
+  "en": "Are you the last one?",
   "box": "SELECT",
   "note": "step 7, choice when talking to おとぼけフルル"
  },
  {
   "id": "2CE8",
   "jp": "うん　そうだよ{page}ごめんね\nわざわざ　こんな遠くまで\nきてもらっちゃって…{page}わるいけど　クーにあったら\nアイサツが　すんだよって\nつたえておいてね",
-  "en": "",
+  "en": "Yup, that's right!{page}Sorry, though. You had to come all this long, long way for me...{page}When you see Coo, could you tell her you're all done saying hello?",
   "speaker": "おとぼけフルル",
   "box": "TALK",
   "note": "step 7"

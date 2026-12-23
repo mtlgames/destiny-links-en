@@ -2,1915 +2,1915 @@
  {
   "id": "009E",
   "jp": "緑の草原・北",
-  "en": "",
+  "en": "Green Meadow, North",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "009F",
   "jp": "緑の草原・南",
-  "en": "",
+  "en": "Green Meadow, South",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A0",
   "jp": "武器屋",
-  "en": "",
+  "en": "Weapon Shop",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A1",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A2",
   "jp": "共有エリア",
-  "en": "",
+  "en": "Common Area",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A3",
   "jp": "私有地",
-  "en": "",
+  "en": "Private Land",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A4",
   "jp": "青の高原・南",
-  "en": "",
+  "en": "Blue Plateau, South",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A5",
   "jp": "青の高原・北",
-  "en": "",
+  "en": "Blue Plateau, North",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A6",
   "jp": "白の氷原・北",
-  "en": "",
+  "en": "White Ice Field, North",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A7",
   "jp": "白の氷原・南",
-  "en": "",
+  "en": "White Ice Field, South",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A8",
   "jp": "黄金の砂漠・北",
-  "en": "",
+  "en": "Golden Desert, North",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00A9",
   "jp": "黄金の砂漠・中央",
-  "en": "",
+  "en": "Golden Desert, Center",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00AA",
   "jp": "黄金の砂漠・南",
-  "en": "",
+  "en": "Golden Desert, South",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00AB",
   "jp": "濃緑の森",
-  "en": "",
+  "en": "Deep Green Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00AC",
   "jp": "灰色の町・南",
-  "en": "",
+  "en": "Gray Town, South",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00AD",
   "jp": "つうしん施設",
-  "en": "",
+  "en": "Wireless Facility",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "00AE",
   "jp": "私有地",
-  "en": "",
+  "en": "Private Land",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0417",
   "jp": "私有地",
-  "en": "",
+  "en": "Private Land",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "04A5",
   "jp": "私有地",
-  "en": "",
+  "en": "Private Land",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "04B7",
   "jp": "調査団本部",
-  "en": "",
+  "en": "Survey Team HQ",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08ED",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08EE",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08EF",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08F0",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08F1",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08F2",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08F3",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08F4",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08F5",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "08F6",
   "jp": "緑の草原",
-  "en": "",
+  "en": "Green Meadow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09E7",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09E8",
   "jp": "ひみつの島　港",
-  "en": "",
+  "en": "Secret Isle: Port",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09E9",
   "jp": "ひみつの島",
-  "en": "",
+  "en": "Secret Isle",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09EA",
   "jp": "ひみつの島　？？",
-  "en": "",
+  "en": "Secret Isle: ??",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09EB",
   "jp": "ひみつの島　ぬま",
-  "en": "",
+  "en": "Secret Isle: Swamp",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09EC",
   "jp": "ひみつの島　おか",
-  "en": "",
+  "en": "Secret Isle: Hill",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09ED",
   "jp": "ひみつの島　森",
-  "en": "",
+  "en": "Secret Isle: Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09EE",
   "jp": "ひみつの島　林",
-  "en": "",
+  "en": "Secret Isle: Woods",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09EF",
   "jp": "ひみつの島　砂漠",
-  "en": "",
+  "en": "Secret Isle: Desert",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09F0",
   "jp": "ひみつの島　雪原",
-  "en": "",
+  "en": "Secret Isle: Snow",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09F1",
   "jp": "ひみつの島　海岸",
-  "en": "",
+  "en": "Secret Isle: Beach",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09F6",
   "jp": "開拓キャンプ地",
-  "en": "",
+  "en": "Pioneer Camp",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09F7",
   "jp": "レイオン島",
-  "en": "",
+  "en": "Leion Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09F8",
   "jp": "レイオン島",
-  "en": "",
+  "en": "Leion Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09F9",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09FA",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09FB",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09FC",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09FD",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09FE",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "09FF",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A00",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A01",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A02",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A03",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A04",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A05",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A06",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A07",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A08",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A09",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A0A",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A0B",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A0C",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A0D",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A0E",
   "jp": "モームの村",
-  "en": "",
+  "en": "Mome Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A0F",
   "jp": "モニモン島",
-  "en": "",
+  "en": "Monimon Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A10",
   "jp": "モニモン島",
-  "en": "",
+  "en": "Monimon Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A11",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A12",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A13",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A14",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A15",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A16",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A17",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A18",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A19",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A1A",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A1B",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A1C",
   "jp": "プシュクロン島",
-  "en": "",
+  "en": "Psychron Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A1D",
   "jp": "プシュクロン島",
-  "en": "",
+  "en": "Psychron Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A1E",
   "jp": "ステラーの村",
-  "en": "",
+  "en": "Steller Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A1F",
   "jp": "ステラーの村",
-  "en": "",
+  "en": "Steller Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A20",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A21",
   "jp": "クセロン島",
-  "en": "",
+  "en": "Xeron Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A22",
   "jp": "クセロン島",
-  "en": "",
+  "en": "Xeron Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A23",
   "jp": "クセロン砂漠",
-  "en": "",
+  "en": "Xeron Desert",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A24",
   "jp": "クセロン砂漠",
-  "en": "",
+  "en": "Xeron Desert",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A25",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A26",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A27",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A28",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A29",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A2A",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A2B",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A2C",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A2D",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A2E",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A2F",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A30",
   "jp": "ヘーシュコン島",
-  "en": "",
+  "en": "Hesychon Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A31",
   "jp": "ヘーシュコン島",
-  "en": "",
+  "en": "Hesychon Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A32",
   "jp": "ファフネの村",
-  "en": "",
+  "en": "Fafne Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A33",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A34",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A35",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A36",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A37",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A38",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A39",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A3A",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A3B",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A3C",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A3D",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A3E",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A3F",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A40",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A41",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A42",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A43",
   "jp": "ステノン島",
-  "en": "",
+  "en": "Stenon Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A44",
   "jp": "ステノン島",
-  "en": "",
+  "en": "Stenon Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A45",
   "jp": "モスマンの村",
-  "en": "",
+  "en": "Mothman Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A46",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A47",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A48",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A49",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A4A",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A4B",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A4C",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A4D",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A4E",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A4F",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A50",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A51",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A52",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A53",
   "jp": "アィディオン島",
-  "en": "",
+  "en": "Aidion Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A54",
   "jp": "アィディオン島",
-  "en": "",
+  "en": "Aidion Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A55",
   "jp": "プランタの村",
-  "en": "",
+  "en": "Planta Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A56",
   "jp": "アィディオン地下",
-  "en": "",
+  "en": "Aidion Underground",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A57",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A58",
   "jp": "エクメーネ島",
-  "en": "",
+  "en": "Ecumene Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A59",
   "jp": "エクメーネ島",
-  "en": "",
+  "en": "Ecumene Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A5A",
   "jp": "エクメーネの門",
-  "en": "",
+  "en": "Ecumene Gate",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A5B",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A5C",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A5D",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A5E",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A5F",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A60",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A61",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A62",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A63",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A64",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A65",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A66",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A67",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A68",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A69",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A6A",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A6B",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A6C",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A6D",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A71",
   "jp": "デバッグステージ",
-  "en": "",
+  "en": "Debug Stage",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A96",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A97",
   "jp": "自分の船",
-  "en": "",
+  "en": "My Ship",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A98",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A99",
   "jp": "フレンド１の船",
-  "en": "",
+  "en": "Friend 1's Ship",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A9A",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A9B",
   "jp": "フレンド２の船",
-  "en": "",
+  "en": "Friend 2's Ship",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A9C",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A9D",
   "jp": "フレンド３の船",
-  "en": "",
+  "en": "Friend 3's Ship",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A9E",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0A9F",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA0",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA1",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA2",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA3",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA4",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA5",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA6",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA7",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA8",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AA9",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AAA",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AAB",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AAC",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AAD",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AAE",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AAF",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB0",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB1",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB2",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB3",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB4",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB5",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB6",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB7",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB8",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AB9",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ABA",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ABB",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ABC",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ABD",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ABE",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ABF",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC0",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC1",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC2",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC3",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC4",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC5",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC6",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC7",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC8",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AC9",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ACA",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ACB",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ACC",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ACD",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ACE",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ACF",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD0",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD1",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD2",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD3",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD4",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD5",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD6",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0AD7",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0ADC",
   "jp": "フラダルの船",
-  "en": "",
+  "en": "Fladal's Ship",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C6E",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C6F",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C70",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C71",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C72",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C73",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C74",
   "jp": "アィディオン地下",
-  "en": "",
+  "en": "Aidion Underground",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0C75",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0F97",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0F98",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0F99",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0F9A",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0FB7",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0FB8",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0FB9",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0FBA",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0FBB",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0FBC",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "0FBD",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "125B",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "126F",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1270",
   "jp": "フラダルの船",
-  "en": "",
+  "en": "Fladal's Ship",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1271",
   "jp": "レイオン島",
-  "en": "",
+  "en": "Leion Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1275",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1276",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1277",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1278",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1279",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1285",
   "jp": "開拓キャンプ地",
-  "en": "",
+  "en": "Pioneer Camp",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1286",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1302",
   "jp": "レイオン島",
-  "en": "",
+  "en": "Leion Island",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1447",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1470",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1471",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1472",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1473",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "1474",
   "jp": "しつむ室",
-  "en": "",
+  "en": "Office",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "15E8",
   "jp": "フラダルの船",
-  "en": "",
+  "en": "Fladal's Ship",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "161E",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "20DA",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "212B",
   "jp": "レイオンの森",
-  "en": "",
+  "en": "Leion Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "212C",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "212D",
   "jp": "モニモンどうくつ",
-  "en": "",
+  "en": "Monimon Cavern",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "212E",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "212F",
   "jp": "プシュクロン氷穴",
-  "en": "",
+  "en": "Psychron Ice Cave",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2130",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2131",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2132",
   "jp": "ヘーシュコンの森",
-  "en": "",
+  "en": "Hesychon Forest",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2133",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2134",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2135",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "22D0",
   "jp": "アィディオン地上",
-  "en": "",
+  "en": "Aidion Surface",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2667",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2668",
   "jp": "モームの村",
-  "en": "",
+  "en": "Mome Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2669",
   "jp": "モームの村",
-  "en": "",
+  "en": "Mome Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "266C",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "266D",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "266E",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "266F",
   "jp": "クセロン砂漠",
-  "en": "",
+  "en": "Xeron Desert",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2670",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2671",
   "jp": "ファフネの村",
-  "en": "",
+  "en": "Fafne Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2672",
   "jp": "ファフネの村",
-  "en": "",
+  "en": "Fafne Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2673",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2674",
   "jp": "モスマンの村",
-  "en": "",
+  "en": "Mothman Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2675",
   "jp": "モスマンの村",
-  "en": "",
+  "en": "Mothman Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2676",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2677",
   "jp": "プランタの村",
-  "en": "",
+  "en": "Planta Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2678",
   "jp": "プランタの村",
-  "en": "",
+  "en": "Planta Village",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2679",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "267A",
   "jp": "エクメーネの門",
-  "en": "",
+  "en": "Ecumene Gate",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "26CE",
   "jp": "船内",
-  "en": "",
+  "en": "On Board",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2803",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2A89",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2A8A",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2A8B",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2A8C",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2A8D",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2A8E",
   "jp": "開拓キャンプ地",
-  "en": "",
+  "en": "Pioneer Camp",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2A93",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2AB5",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2BD9",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2BDA",
   "jp": "大発条",
-  "en": "",
+  "en": "Great Clockwork",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2C47",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2D07",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2D08",
   "jp": "ステノン荒野",
-  "en": "",
+  "en": "Stenon Wilds",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2D09",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2D0A",
   "jp": "エクメーネの砦",
-  "en": "",
+  "en": "Ecumene Fortress",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2D0B",
   "jp": "旧メガニア遺跡",
-  "en": "",
+  "en": "Old Megania Ruins",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2D64",
   "jp": "ステージ名",
-  "en": "",
+  "en": "Stage Name",
   "box": "STAGEDISPNAME"
  },
  {
   "id": "2D8A",
   "jp": "エクメーネの門",
-  "en": "",
+  "en": "Ecumene Gate",
   "box": "STAGEDISPNAME"
  }
 ]

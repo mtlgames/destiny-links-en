@@ -2,63 +2,63 @@
  {
   "id": "0051",
   "jp": "クエストが追加されました！\n「はじめてのクエスト！」",
-  "en": "",
+  "en": "New quest added!\n\"The First Quest!\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "0052",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "0053",
   "jp": "アメイジアで　さいしょのクエストだぜ！\n船を登録するための　しょるいに\nサインがひとつ足りねえんだ\n上のフロアにいる　フラダル卿から\nサインをもらってきてくれ！",
-  "en": "",
+  "en": "Here's your first quest in Amazia, pal! The papers to register your ship are one signature short. Go get it from Lord Fladal on the floor above, will ya?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "0054",
   "jp": "造船係員より",
-  "en": "",
+  "en": "From the Shipyard Clerk",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "0090",
   "jp": "クエストクリア！\n「はじめてのクエスト！」\nほうしゅう：はじめての船",
-  "en": "",
+  "en": "Quest clear!\n\"The First Quest!\"\nReward: Your first ship",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "04FA",
   "jp": "はじめてのクエスト！",
-  "en": "",
+  "en": "The First Quest!",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1324",
   "jp": "フラダルのサインを手に入れる",
-  "en": "",
+  "en": "Get Fladal's signature",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1325",
   "jp": "まずは…　船？",
-  "en": "",
+  "en": "First... a ship?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 造船係員"
  },
  {
   "id": "1326",
   "jp": "話は聞いてるし　用意もできてるし\nおれのやる気もあふれ出してんだけどよ{page}しょるいに　サインがひとつ\n足りねえんだ{page}これがないと　せっかく\n船ができても　港に入れねえぞ？{page}早いとこ上に行って　フラダル卿から\nサインを　もらってきてくれ！",
-  "en": "",
+  "en": "I've heard all about ya, everything's ready, and I'm just burstin' to get goin', but...{page}The papers are one signature short.{page}Without it, your ship can be all built and she still won't be let into port, see?{page}So hurry on upstairs and get that signature from Lord Fladal!",
   "speaker": "造船係員",
   "box": "TALK",
   "note": "step 0"
@@ -66,14 +66,14 @@
  {
   "id": "1327",
   "jp": "まずは…　船？",
-  "en": "",
+  "en": "First... a ship?",
   "box": "SELECT",
   "note": "step 0, choice when talking to エルバ"
  },
  {
   "id": "1328",
   "jp": "まずは…　船ですね！{page}{FA80}さんの船は\nすでに　ご用意しています{page}後は　造船係員に\nてつづきしてもらえば\nすぐにごりようできますよ！",
-  "en": "",
+  "en": "First of all... your ship!{page}We already have it ready for you, {FA80}-san.{page}Just complete the paperwork with the Shipyard Clerk, and you can use it right away!",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 0"
@@ -81,21 +81,21 @@
  {
   "id": "1329",
   "jp": "造船係員に話しかけて\nてつづきをすませる",
-  "en": "",
+  "en": "Talk to the Shipyard Clerk and finish the paperwork",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "132A",
   "jp": "サインがほしい",
-  "en": "",
+  "en": "Your signature, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to フラダル卿"
  },
  {
   "id": "132B",
   "jp": "サインがほしいとな？\nわしも　そこまで人気があるとは…{page}…ああ　じょうだんじゃ\nしょるいのサインだろう？{page}なんか　わすれとるような気は\nしとったんだが…　こんなことでは\nまたエルバくんに　ドヤされるわい{page}よしッ　こんどはカンペキじゃ！\nもういっぺん　造船係員のところに\n行って　船を受け取ってくれ",
-  "en": "",
+  "en": "You want my autograph? I say, I'd no idea I was as popular as all that...{page}...Ahh, I jest, I jest. You mean the signature on the papers, eh?{page}I did have a feeling I'd forgotten something... At this rate, Elba-kun will bite my head off again.{page}There! Now it's perfect! Go back to the Shipyard Clerk and collect your ship.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "132C",
   "jp": "まずは…　船？",
-  "en": "",
+  "en": "First... a ship?",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "132D",
   "jp": "まあ　それがいいだろうな\nむろん　すべて用意はしてあるぞ{page}下にいる　造船係員に\n話しかけてくれたまえ",
-  "en": "",
+  "en": "Well, yes, that would be best, I should think. Everything is ready for you, of course.{page}Do have a word with the Shipyard Clerk downstairs.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -118,14 +118,14 @@
  {
   "id": "132E",
   "jp": "サインがほしい",
-  "en": "",
+  "en": "Your signature, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to 造船係員"
  },
  {
   "id": "132F",
   "jp": "べつに　おれがニセのサインを\n書いてもいいんだけどな{page}バレたら　めんどうなことになるんで\nサインはフラダル卿にもらってくれよ",
-  "en": "",
+  "en": "I mean, I could always fake the signature myself, pal...{page}But there'd be trouble if they caught on, so go get it from Lord Fladal, will ya?",
   "speaker": "造船係員",
   "box": "TALK",
   "note": "step 1"
@@ -133,14 +133,14 @@
  {
   "id": "1330",
   "jp": "サインがほしい",
-  "en": "",
+  "en": "Your signature, please",
   "box": "SELECT",
   "note": "step 1, choice when talking to エルバ"
  },
  {
   "id": "1331",
   "jp": "わたしのサインではダメですよ\nフラダル卿でしたら　この上にある\nしつむ室にいらっしゃいます",
-  "en": "",
+  "en": "My signature won't do, I'm afraid! You'll find Lord Fladal in his Office, just upstairs from here.",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 1"
@@ -148,21 +148,21 @@
  {
   "id": "145B",
   "jp": "探検記録係員から\n「大事な話」を聞く",
-  "en": "",
+  "en": "Hear the \"important talk\" from the Records Clerk",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "145C",
   "jp": "サインをもらった！",
-  "en": "",
+  "en": "Got the signature!",
   "box": "SELECT",
   "note": "step 2, choice when talking to 造船係員"
  },
  {
   "id": "145D",
   "jp": "じゃあ　船のてつづきは　これですんだぜ\n船を港に回すようにいっとくよ{page}船が入るのは　東がわにある港だ{page}テフロって男が立ってるんで\nわかんなければ　そいつに聞いてくれ{page}ありゃあ　いい船だぞ\n楽しみにしててくれよな！{page}……ああ　そうそう\nもうひとつ　いいわすれてた{page}そこに　ばあさんがいるだろ？{page}なんだか大事な話があるらしいんで\n出かける前に聞いてやってくんねえか？{page}じゃ　たのんだぜ！",
-  "en": "",
+  "en": "Right, that's the paperwork for your ship all done. I'll tell 'em to bring her round to the port.{page}She'll be comin' in at the port on the east side.{page}There's a guy called Tephro standin' there, so if ya can't find it, just ask him.{page}She's a real beauty, that ship. You just look forward to her, pal!{page}...Oh, yeah, yeah. One more thing I forgot to tell ya.{page}See the old lady over there?{page}Sounds like she's got somethin' important to talk about, so go hear her out before ya head off, will ya?{page}Right, I'm countin' on ya!",
   "speaker": "造船係員",
   "box": "TALK",
   "note": "step 2"
@@ -170,14 +170,14 @@
  {
   "id": "145E",
   "jp": "サインをもらった！",
-  "en": "",
+  "en": "Got the signature!",
   "box": "SELECT",
   "note": "step 2, choice when talking to エルバ"
  },
  {
   "id": "145F",
   "jp": "では　造船係員と話をして\nてつづきを　すませてしまってください",
-  "en": "",
+  "en": "Now, please talk to the Shipyard Clerk and get the paperwork finished!",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 2"
@@ -185,14 +185,14 @@
  {
   "id": "1460",
   "jp": "サインをもらった！",
-  "en": "",
+  "en": "Got the signature!",
   "box": "SELECT",
   "note": "step 2, choice when talking to フラダル卿"
  },
  {
   "id": "1461",
   "jp": "そんなに　よろこばれると\nテレてしまうが…{page}おそらくエルバくんが\nヤキモキしとるかと思うのでな\n早く　てつづきを　すませてきてくれ",
-  "en": "",
+  "en": "You make me blush, being so delighted about it...{page}But I daresay Elba-kun is getting quite impatient, so do go and finish the paperwork quickly, eh?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -200,21 +200,21 @@
  {
   "id": "27E2",
   "jp": "傭兵としての\nじゅんびをすませた！",
-  "en": "",
+  "en": "Finished getting ready to be a mercenary!",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "27E3",
   "jp": "大事な話って？",
-  "en": "",
+  "en": "Something important?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 探検記録係員"
  },
  {
   "id": "27E4",
   "jp": "やあ　待ってたよ　{FA80}\nここは「探検記録所」だ{page}あんたの「探検記録ポイント」におうじて\nちょっとしたプレゼントをあげるトコさ！{page}大事な話ってのは　ここでの登録のことさ\nさあ　ここにサインしとくれ{page}……よし　これであんたの探検記録は\nあたしがキッチリ見といてあげるからね？{page}…えっ？{page}「探検記録」が　なにかって？\nフラダル卿から　なにも聞いてないかい？{page}まったく…　これだから\nあのヒゲパーマは　こまったモンだよ{page}「探検記録」は　あんたがアメイジアで\nどんだけカツヤクしたかを記録したモンさ{page}いつでも「メニュー」から確認できるよ{page}そんで　「探検記録ポイント」ってのは\nそのカツヤクによって　もらえるんだ{page}たとえば…　どれどれ\n今の探検記録は…　と{page}…ん？　なんだいあんた　もう\nたっせいした探検記録があるじゃないか{page}何をたっせいしたかは　そのつど\nイベントバーで　おしらせするからね{page}他にも探検記録は　いっぱいあるから\nたっせいして　ポイントがふえたら\nまたここに顔をだすんだよ",
-  "en": "",
+  "en": "Well now, I've been waiting for you, {FA80}. This is the Exploration Record Office.{page}It's where I hand out little presents, dearie, depending on your exploration record points!{page}The important thing is getting you registered here. Come on, sign right there for me.{page}...Good! Now I'll be keeping a proper eye on your exploration record for you, all right?{page}...Eh?{page}What's an exploration record, you ask? Didn't Lord Fladal tell you anything?{page}Honestly... That's old Permstache for you. What a nuisance he is!{page}Your exploration record is a record of all the great things you've done in Amazia, dearie.{page}You can check it any time from the Menu.{page}And exploration record points are what you get for doing those great things.{page}For instance... Let's have a look, now. Your exploration record so far is...{page}...Hm? What's this, dearie? You've got an exploration record completed already!{page}Whenever you complete one, the event bar will let you know which it was.{page}There are plenty more exploration records, so when you've completed some and your points have gone up, come and show your face here again!",
   "speaker": "探検記録係員",
   "box": "TALK",
   "note": "step 3"
@@ -222,14 +222,14 @@
  {
   "id": "27E5",
   "jp": "大事な話って？",
-  "en": "",
+  "en": "Something important?",
   "box": "SELECT",
   "note": "step 3, choice when talking to 造船係員"
  },
  {
   "id": "27E6",
   "jp": "いや…　それは\nあのばあさんに聞いてくれよ{page}でもまあ…　探検記録所の係員だからな\n探検記録の話なんじゃねえのか？",
-  "en": "",
+  "en": "Nah... That's somethin' ya gotta ask the old lady.{page}Still, well... She runs the Exploration Record Office, so I'd guess it's about exploration records, yeah?",
   "speaker": "造船係員",
   "box": "TALK",
   "note": "step 3"
@@ -237,14 +237,14 @@
  {
   "id": "27E7",
   "jp": "大事な話って？",
-  "en": "",
+  "en": "Something important?",
   "box": "SELECT",
   "note": "step 3, choice when talking to エルバ"
  },
  {
   "id": "27E8",
   "jp": "……！！{page}あの…　いちおう\n確認のためにお聞きしますが{page}今「おばあさん」と聞いて\nわたしのところにいらしたのですか？{page}ま…　まままままさか\nそんなワケないですよね～？{page}造船所のおとなりが\n探検記録所です{page}こ・ん・ど・こ・そ…！\nまちがえずに行ってくださいね？",
-  "en": "",
+  "en": "...!!{page}Um... Just to make sure, may I ask you something?{page}Did you hear the words \"old lady\" just now... and come to ME?{page}S-s-s-surely not! No, that couldn't possibly be it, could it?{page}The Exploration Record Office is right next to the shipyard.{page}And THIS... TIME... you WILL go to the right place, won't you?",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 3"

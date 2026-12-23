@@ -2,67 +2,67 @@
  {
   "id": "0004",
   "jp": "キャラクターをえらんでください",
-  "en": "",
+  "en": "Choose a character.",
   "box": "CHARAMAKE"
  },
  {
   "id": "0032",
   "jp": "カラーをえらんでください",
-  "en": "",
+  "en": "Choose a color.",
   "box": "CHARAMAKE"
  },
  {
   "id": "0033",
   "jp": "名前を入力してください",
-  "en": "",
+  "en": "Enter your name.",
   "box": "CHARAMAKE"
  },
  {
   "id": "0034",
   "jp": "決定すると　ゲームが始まります",
-  "en": "",
+  "en": "The game starts once you confirm.",
   "box": "CHARAMAKE"
  },
  {
   "id": "0035",
   "jp": "このキャラクターで決定しますか？",
-  "en": "",
+  "en": "Is this character all right?",
   "box": "CHARAMAKE"
  },
  {
   "id": "0036",
   "jp": "はい　決定します",
-  "en": "",
+  "en": "Yes, that's the one",
   "box": "CHARAMAKE"
  },
  {
   "id": "0037",
   "jp": "いいえ　もう少し考えます",
-  "en": "",
+  "en": "No, let me think some more",
   "box": "CHARAMAKE"
  },
  {
   "id": "0038",
   "jp": "ようこそ　アメイジアへ！",
-  "en": "",
+  "en": "Welcome to Amazia!",
   "box": "CHARAMAKE"
  },
  {
   "id": "0A6E",
   "jp": "キーボードのそうさについて\nせつめいします",
-  "en": "",
+  "en": "Here is how to use the keyboard.",
   "box": "CHARAMAKE"
  },
  {
   "id": "0A6F",
   "jp": "Ｌボタン　Ｒボタンをおすか\nタッチスクリーンをタッチすることで\nキーボードをきりかえることが　できます",
-  "en": "",
+  "en": "Press the L Button or R Button, or touch the Touch Screen, to switch keyboards.",
   "box": "CHARAMAKE"
  },
  {
   "id": "0A70",
   "jp": "「ひらがな」「カタカナ」で　だく点や\nはんだく点　小さい文字を入力するには\n「Ｓｈｉｆｔ」をおしてください{page}キーボードのモードが　きりかわり\n入力することができるようになります{page}もういちど「Ｓｈｉｆｔ」をおすと\nキーボードをもとにもどすことができます{page}また　このキーは\n「えいすう」タブをえらんでいるときには\n「Ｃａｐｓ」になります{page}このときに「Ｃａｐｓ」をおすことで\n小文字と大文字をきりかえることができます",
-  "en": "",
+  "en": "On the \"Hiragana\" and \"Katakana\" tabs, press \"Shift\" to enter voicing marks and small characters.{page}The keyboard changes modes and lets you enter them.{page}Press \"Shift\" again to change the keyboard back.{page}When the \"Alphanumeric\" tab is selected, this key becomes \"Caps\".{page}Press \"Caps\" then to switch between lowercase and uppercase letters.",
   "box": "CHARAMAKE"
  }
 ]

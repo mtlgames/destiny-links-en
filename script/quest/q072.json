@@ -2,77 +2,77 @@
  {
   "id": "18AE",
   "jp": "クエストが追加されました！\n「オトナになりたいか」",
-  "en": "",
+  "en": "New quest added!\n\"Do You Want to Grow Up?\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18AF",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18B0",
   "jp": "森にいる「シーピジョン」から\n「ピジョンフェザー」を３コ\n今すぐ取ってきて！\nわたしのいう通りやればマチガイないわ\nこれであなたも　オ・ト・ナ♪",
-  "en": "",
+  "en": "Get 3 Pigeon Feathers from the Sea Pigeons in the forest, right now! Just do as I say and you can't go wrong. Then you'll be all... grown... UP!♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18B1",
   "jp": "メレより",
-  "en": "",
+  "en": "From Meere",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "18B2",
   "jp": "クエストクリア！\n「オトナになりたいか」\nほうしゅう：１８００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"Do You Want to Grow Up?\"\nReward: 1800 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A7F",
   "jp": "オトナになりたいか",
-  "en": "",
+  "en": "Do You Want to Grow Up?",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1E51",
   "jp": "「ピジョンフェザー」を３コ\nメレに見せる",
-  "en": "",
+  "en": "Show 3 Pigeon Feathers to Meere",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1E52",
   "jp": "長老ビンにほうこくする",
-  "en": "",
+  "en": "Report to Elder Binn",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1E53",
   "jp": "ファフネてきな意味では\nオトナになった…？",
-  "en": "",
+  "en": "Became a grown-up... in the Fafne sense of the word...?",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1E54",
   "jp": "つめたいファフネ人…",
-  "en": "",
+  "en": "The Fafne are so cold...",
   "box": "SELECT",
   "note": "step 0, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E55",
   "jp": "ね？　みんな　そっけないでしょ？{page}ファフネの人間は　おくびょうだから\nよそ者が来ると　ああなっちゃうのよね{page}ふつうに　つきあってたら\nたぶん　ずっとこのまんまね{page}それでも　べつにいいんだけど\nとっておきのワザがあるの{page}わかいファフネ人が「真のファフネ人」に\nなるための重大なギシキ　その名も…{page}「ファフネのオトナにんていシケン」よ！{page}モンスターの「シーピジョン」をたおして\n「ピジョンフェザー」を３コ　持ってくるの{page}これをやった人間とやらない人間は\nもンのすご～く　あつかいがかわるのよ{page}あの　ヘタレでヘナチョコのシュタプだって\nそれで　オトナあつかいになったんだから！{page}…ったくジョーダンじゃないわよ\nアタマも体力もドキョウもわたしの方が…{page}……あ　いや　とにかく！\nこれさえこなせばマチガイないわ！{page}{FA80}のことだって　みんな\nユウキを認めて　なかまにしてくれる{page}…さあ　行ってきなさい！",
-  "en": "",
+  "en": "See? They're all so standoffish, aren't they?{page}Fafne people are cowards, so that's how they get whenever an outsider shows up.{page}If you just deal with them the normal way, it'll probably stay like this forever.{page}Not that I'd mind, but I do happen to have an ace up my sleeve.{page}It's the solemn ritual that turns a young Fafne into a TRUE Fafne! And it's called...{page}...\"The Fafne Grown-Up Certification Exam\"!{page}You beat the monsters called Sea Pigeons and bring back 3 Pigeon Feathers.{page}People who've done it get treated sooooo differently from people who haven't!{page}Even Stap, that spineless little wimp, gets treated like a grown-up because of it!{page}...I mean, what a joke! I've got more brains, more muscle and more guts than he'll ever...{page}...Er, no, never mind! Anyway! Pull this off and you can't go wrong!{page}They'll all see how brave you are, {FA80}, and let you be one of them.{page}...Now get going!",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1E56",
   "jp": "ピジョンフェザー入手",
-  "en": "",
+  "en": "Got Pigeon Feathers",
   "box": "SELECT",
   "note": "step 1, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E57",
   "jp": "あら？　思ったより　やるもんね\n小指の先くらいは　認めてあげてもいいわ{page}じゃあ　それ持って長老のトコに行くの！\nだいじょーぶよ　ドーンと行っちゃって！{page}ホラ　行った行った！",
-  "en": "",
+  "en": "Oh? You're better than I thought. I'll give you some credit. About a pinkie tip's worth.{page}Now take those and go see the Elder! It'll be fiiine. Just march right in there!{page}Come on, go, go!",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1E58",
   "jp": "…オトナにんてい…？",
-  "en": "",
+  "en": "...Grown-Up Exam...?",
   "box": "SELECT",
   "note": "step 1, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E59",
   "jp": "なによ　おじけづいたの？{page}ダメねえ…　レイオンの人間って\nそんなにコシぬけぞろいなの？{page}もういいわ　ずっと　そのまま\nだれにも相手にされないでいなさい",
-  "en": "",
+  "en": "What, are you scared?{page}You're hopeless... Are all the people on Leion such gutless wonders?{page}Oh, forget it. Just stay the way you are, with nobody giving you the time of day, forever.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1E5A",
   "jp": "オトナでしょ！？",
-  "en": "",
+  "en": "I'm grown up, right!?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ふきげん長老のビン"
  },
  {
   "id": "1E5B",
   "jp": "……よそ者が　なんのマネだ\n手のこんだイヤがらせか？{page}さっさと自分の島へ帰れ！",
-  "en": "",
+  "en": "...What is this supposed to be, outsider? Some elaborate way to spite us?{page}Go back to your own island. Now!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1E5C",
   "jp": "オトナにんていって…",
-  "en": "",
+  "en": "About that exam...",
   "box": "SELECT",
   "note": "step 2, choice when talking to こまっしゃくれのメレ"
  },
  {
   "id": "1E5D",
   "jp": "いいから行きなさいよ！",
-  "en": "",
+  "en": "Don't argue, just GO!",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 2"

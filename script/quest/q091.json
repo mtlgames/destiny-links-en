@@ -2,77 +2,77 @@
  {
   "id": "1946",
   "jp": "クエストが追加されました！\n「きしむ機械」",
-  "en": "",
+  "en": "New quest added!\n\"The Creaking Machine\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1947",
   "jp": "{FA80}へ",
-  "en": "",
+  "en": "To {FA80}",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1948",
   "jp": "「アレ」がなくなっちまって\n部品がキーキーいいだしてんだよ\n悪いけど　フォルミカから\n「アレ」を５コ　もらってきてくれ\nんじゃ　たのむな！",
-  "en": "",
+  "en": "We're all out of \"that stuff\" and the parts have started squeakin'! Sorry, but go get me 5 cans of \"that stuff\" from Formica, will ya? Right, I'm countin' on ya!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1949",
   "jp": "マッチョなキオチョラより",
-  "en": "",
+  "en": "From Chiocciola the Muscleman",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "194A",
   "jp": "クエストクリア！\n「きしむ機械」\nほうしゅう：３０００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Creaking Machine\"\nReward: 3000 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A92",
   "jp": "きしむ機械",
-  "en": "",
+  "en": "The Creaking Machine",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1F4B",
   "jp": "フォルミカから\n「アレ」を５コもらってくる？",
-  "en": "",
+  "en": "Get 5 cans of \"that stuff\" from Formica?",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1F4C",
   "jp": "「機械油」を５コ\nキオチョラにわたす",
-  "en": "",
+  "en": "Give 5 cans of Machine Oil to Chiocciola",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1F4D",
   "jp": "キオチョラに「機械油」をとどけた",
-  "en": "",
+  "en": "Delivered the Machine Oil to Chiocciola",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "1F4E",
   "jp": "きしむ機械",
-  "en": "",
+  "en": "The Creaking Machine",
   "box": "SELECT",
   "note": "step 0, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F4F",
   "jp": "ちくしょう！\n部品がキーキーいいだしちまった{page}悪いけど　入り口のところにいる\nフォルミカから　「アレ」を５コ\nもらってきてくれねぇか？",
-  "en": "",
+  "en": "Dammit! Now the parts have started squeakin'!{page}Sorry, but could ya go see Formica, over by the entrance, and get me 5 cans of \"that stuff\"?",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 0"
@@ -80,14 +80,14 @@
  {
   "id": "1F50",
   "jp": "アレって何？",
-  "en": "",
+  "en": "What's \"that stuff\"?",
   "box": "SELECT",
   "note": "step 1, choice when talking to どろんこフォルミカ"
  },
  {
   "id": "1F51",
   "jp": "…「アレ」？{page}部品がキーキーいいだして\nほしいものっていったら\n「機械油」のことだね{page}だけど　ぼくは１コも\n持ってないよ？{page}この前　ひろったやつは\nぜんぶ　キオチョラたちに\nあげちゃったからね{page}ほしいんだったら\n「サウンドマシーン」ってのを\nボコボコに　ぶんなぐってれば　落とすよ{page}……まあ　うんがよければね",
-  "en": "",
+  "en": "...\"That stuff\"?{page}If the parts are squeaking and he wants something for it, he means Machine Oil.{page}But I don't have any. Not even one can.{page}I gave all the ones I found the other day to Chiocciola and Maggiolino.{page}If you want some, go and beat the living daylights out of some Sound Machines. They drop it.{page}...Well, if you're lucky.",
   "speaker": "どろんこフォルミカ",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "1F52",
   "jp": "アレって何？",
-  "en": "",
+  "en": "What's \"that stuff\"?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F53",
   "jp": "「アレ」は　なんのことかって？\nそんなもん　決まってるだろう？{page}………………{page}うおおおおおおおおおおお！{page}べべべ　べつに「アレ」の名前を\nドわすれした　わけじゃねぇぞ！{page}おれがいわなくても\nフォルミカが　しっているから\nいわねぇだけだ！{page}ほら　さっさと\n「アレ」をもらってきてくれ\nたのんだぞ！",
-  "en": "",
+  "en": "What's \"that stuff\"? Ain't it obvious!?{page}.........{page}RAAAAAAAAAAAAGH!{page}I-I-I didn't go and forget what it's called, y'know!{page}Formica knows, so I don't need to say it! That's the only reason I ain't sayin' it!{page}Now quit standin' around and go get me \"that stuff\"! I'm countin' on ya!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 1"
@@ -110,14 +110,14 @@
  {
   "id": "1F54",
   "jp": "機械油入手！",
-  "en": "",
+  "en": "Got the Machine Oil!",
   "box": "SELECT",
   "note": "step 2, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F55",
   "jp": "おお　それだそれ！{page}さすがに　このくらいは\nあっさりこなしてくれるじゃねえか\nありがとよ　助かったぜ！",
-  "en": "",
+  "en": "Ohh, that's it, that's the stuff!{page}Guess a little job like this is no sweat for you! Thanks, you really saved my hide!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 2"
@@ -125,14 +125,14 @@
  {
   "id": "1F56",
   "jp": "機械油だって",
-  "en": "",
+  "en": "It's Machine Oil",
   "box": "SELECT",
   "note": "step 2, choice when talking to ネジ回しのキオチョラ"
  },
  {
   "id": "1F57",
   "jp": "そうそう　「機械油」だ！{page}アブラがねえと　キーキーうるせえから\n耳がおかしくなっちまうんだよな{page}なるべく早くたのむぜ？",
-  "en": "",
+  "en": "Yeah, yeah, Machine Oil! That's it!{page}Without oil it squeaks so damn loud, it's wreckin' my ears, y'know?{page}Make it quick, will ya?",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK",
   "note": "step 2"
@@ -140,14 +140,14 @@
  {
   "id": "1F58",
   "jp": "機械油入手！",
-  "en": "",
+  "en": "Got the Machine Oil!",
   "box": "SELECT",
   "note": "step 2, choice when talking to どろんこフォルミカ"
  },
  {
   "id": "1F59",
   "jp": "「機械油」くらい用意しとけばいいのに\nいいかげんなんだよね　モスマンってさ{page}キオチョラが待ってるから\n早く持ってってあげてよ",
-  "en": "",
+  "en": "They could at least keep some Machine Oil handy. Honestly, Mothmen are so sloppy.{page}Chiocciola's waiting, so hurry up and take it to him, okay?",
   "speaker": "どろんこフォルミカ",
   "box": "TALK",
   "note": "step 2"
@@ -155,14 +155,14 @@
  {
   "id": "2481",
   "jp": "アレって何？",
-  "en": "",
+  "en": "What's \"that stuff\"?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ネジ回しのマジョリノ"
  },
  {
   "id": "2482",
   "jp": "「アレ」？{page}あぁ　それは　きっと\n「アレ」のことだな\nまちがいない！{page}……えっと\nなんて　名前だっけ？{page}……わすれちまったぜ！\nいぇっふ～ッ♪",
-  "en": "",
+  "en": "\"That stuff\"?{page}Ahh, I bet he means... \"that stuff\"! No doubt about it!{page}...Uhh, what was it called again?{page}...I clean forgot! Yee-hoo!♪",
   "speaker": "ネジ回しのマジョリノ",
   "box": "TALK",
   "note": "step 1"

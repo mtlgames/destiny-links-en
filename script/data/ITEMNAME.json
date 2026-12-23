@@ -2,49 +2,49 @@
  {
   "id": "0746",
   "jp": "ちりょう薬１５",
-  "en": "",
+  "en": "Medicine 15",
   "box": "ITEMNAME"
  },
  {
   "id": "0749",
   "jp": "ちりょう薬２５",
-  "en": "",
+  "en": "Medicine 25",
   "box": "ITEMNAME"
  },
  {
   "id": "074B",
   "jp": "ちりょう薬５０",
-  "en": "",
+  "en": "Medicine 50",
   "box": "ITEMNAME"
  },
  {
   "id": "074F",
   "jp": "そくしんざい",
-  "en": "",
+  "en": "Stimulant",
   "box": "ITEMNAME"
  },
  {
   "id": "0751",
   "jp": "ワクチン",
-  "en": "",
+  "en": "Vaccine",
   "box": "ITEMNAME"
  },
  {
   "id": "0753",
   "jp": "スコップ",
-  "en": "",
+  "en": "Shovel",
   "box": "ITEMNAME"
  },
  {
   "id": "0755",
   "jp": "強化スコップ",
-  "en": "",
+  "en": "Strong Shovel",
   "box": "ITEMNAME"
  },
  {
   "id": "0757",
   "jp": "ちょうスコップ",
-  "en": "",
+  "en": "Super Shovel",
   "box": "ITEMNAME"
  }
 ]

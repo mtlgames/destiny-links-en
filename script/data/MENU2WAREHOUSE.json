@@ -2,67 +2,67 @@
  {
   "id": "1481",
   "jp": "見たいものを　えらんでください",
-  "en": "",
+  "en": "Choose what you want to look at.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1482",
   "jp": "持っている武器です",
-  "en": "",
+  "en": "These are the weapons you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1483",
   "jp": "持っているアクセサリです",
-  "en": "",
+  "en": "These are the accessories you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1484",
   "jp": "持っている道具です",
-  "en": "",
+  "en": "These are the tools you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1485",
   "jp": "持っているだいじなものです",
-  "en": "",
+  "en": "These are the key items you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1486",
   "jp": "持っている素材です",
-  "en": "",
+  "en": "These are the materials you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1487",
   "jp": "持っている素材を\n見ることができます",
-  "en": "",
+  "en": "Look at the materials you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1488",
   "jp": "持っている武器を\n見ることができます",
-  "en": "",
+  "en": "Look at the weapons you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "1489",
   "jp": "持っているアクセサリを\n見ることができます",
-  "en": "",
+  "en": "Look at the accessories you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "148A",
   "jp": "持っている道具を\n見ることができます",
-  "en": "",
+  "en": "Look at the tools you have.",
   "box": "MENU2WAREHOUSE"
  },
  {
   "id": "148B",
   "jp": "持っているだいじなものを\n見ることができます",
-  "en": "",
+  "en": "Look at the key items you have.",
   "box": "MENU2WAREHOUSE"
  }
 ]

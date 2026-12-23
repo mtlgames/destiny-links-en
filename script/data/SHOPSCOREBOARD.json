@@ -2,67 +2,67 @@
  {
   "id": "10F4",
   "jp": "モンスターとうばつ数",
-  "en": "",
+  "en": "Monsters Defeated",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10F5",
   "jp": "探検記録ポイント数",
-  "en": "",
+  "en": "Exploration Record Points",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10F6",
   "jp": "クエストクリア数",
-  "en": "",
+  "en": "Quests Cleared",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10F7",
   "jp": "持っている素材数",
-  "en": "",
+  "en": "Materials Held",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10F8",
   "jp": "持っているお金",
-  "en": "",
+  "en": "Money Held",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10F9",
   "jp": "プレイ時間合計",
-  "en": "",
+  "en": "Total Play Time",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10FA",
   "jp": "みてい",
-  "en": "",
+  "en": "Undecided",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10FB",
   "jp": "みてい",
-  "en": "",
+  "en": "Undecided",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "10FC",
   "jp": "みてい",
-  "en": "",
+  "en": "Undecided",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "1105",
   "jp": "みんなの合計",
-  "en": "",
+  "en": "Everyone's Total",
   "box": "SHOPSCOREBOARD"
  },
  {
   "id": "110D",
   "jp": "見たいこうもくを　えらんでください",
-  "en": "",
+  "en": "Choose the item you want to look at.",
   "box": "SHOPSCOREBOARD"
  },
  {

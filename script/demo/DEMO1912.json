@@ -2,34 +2,34 @@
  {
   "id": "127D",
   "jp": "はじめまして　{FA80}さん{page}王国開拓局　アメイジア調査団の\nサポートスタッフ　エルバと申します{page}フラダル卿から　お話があったと思いますが\nまずは　船をおわたししておきたいんです",
-  "en": "",
+  "en": "Pleased to meet you, {FA80}-san!{page}I'm Elba, support staff for the Royal Pioneer Bureau's Amazia Survey Team.{page}I believe Lord Fladal has told you about it, but first of all, I'd like to hand over your ship.",
   "speaker": "エルバ",
   "box": "DEMO1912"
  },
  {
   "id": "127E",
   "jp": "登録てつづきがありますので　あちらの\n造船係員に　話しかけてください",
-  "en": "",
+  "en": "There's some registration to take care of, so please speak to the Shipyard Clerk over there.",
   "speaker": "エルバ",
   "box": "DEMO1912"
  },
  {
   "id": "127F",
   "jp": "わたしは　ここにおりますので\n船について　わからないことがあれば\nなんでもお聞きくださいね{page}では　造船係員に話しかけて\nてつづきをおねがいします",
-  "en": "",
+  "en": "I'll be right here, so if there's anything you don't understand about ships, just ask me!{page}Now then, please talk to the Shipyard Clerk and complete the registration.",
   "speaker": "エルバ",
   "box": "DEMO1912"
  },
  {
   "id": "1323",
   "jp": "～イベントバーのせつめい～{page}今　下画面に流れてきた\n手紙のマークがひょうじしてある場所を\n「イベントバー」といいます{page}イベントバーには　アメイジアの\nさまざまな情報が送られてきますので\nうまく使って探検を進めましょう{page}気になる情報があったときには\nそのイベントのアイコンをタッチすると\nないようを確認することができます{page}またイベントアイコンを開いた状態で\n上やじるしのボタンをタッチすると\nさらに　くわしい情報を確認できます",
-  "en": "",
+  "en": "-About the Event Bar-{page}The place on the lower screen where a letter mark just scrolled in is called the \"event bar\".{page}All kinds of information about Amazia is sent to the event bar. Make good use of it as you explore.{page}When you see something that interests you, touch the icon of that event to check what it says.{page}With the event icon open, touch the up arrow button to see even more detailed information.",
   "box": "DEMO1912"
  },
  {
   "id": "135D",
   "jp": "あッ　{FA80}さん！{page}てつづきが　のこってますので\n外出は　もう少しだけお待ちください",
-  "en": "",
+  "en": "Oh! {FA80}-san!{page}There's still some registration left to do, so please wait just a little longer before you go out.",
   "speaker": "エルバ",
   "box": "DEMO1912"
  }

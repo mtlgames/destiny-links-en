@@ -2,63 +2,63 @@
  {
   "id": "16FE",
   "jp": "クエストが追加されました！\n「ヘタレな新人探検家」",
-  "en": "",
+  "en": "New quest added!\n\"The Wimpy Rookie Explorer\"",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "16FF",
   "jp": "{FA80}さんへ",
-  "en": "",
+  "en": "To {FA80}-san",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1700",
   "jp": "なにかムチャなことをしようとして\nどこかに　とび出していった\nオシュミルを探してください\n昔の　わたしを見るようで\nいたたまれないんです…！",
-  "en": "",
+  "en": "Please look for Osumil! She was going to try something reckless, and she's run off somewhere. It's like looking at my old self, and I can hardly bear it...!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1701",
   "jp": "アメイジア調査団　パーリエより",
-  "en": "",
+  "en": "From Pearlie, Amazia Survey Team",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1702",
   "jp": "クエストクリア！\n「ヘタレな新人探検家」\nほうしゅう：３００レンド",
-  "en": "",
+  "en": "Quest clear!\n\"The Wimpy Rookie Explorer\"\nReward: 300 rend",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
  {
   "id": "1A45",
   "jp": "ヘタレな新人探検家",
-  "en": "",
+  "en": "The Wimpy Rookie Explorer",
   "box": "QUESTTITLE",
   "note": "quest title"
  },
  {
   "id": "1CEE",
   "jp": "オシュミルを探す",
-  "en": "",
+  "en": "Look for Osumil",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
  {
   "id": "1CEF",
   "jp": "消えたオシュミル",
-  "en": "",
+  "en": "Osumil's disappeared",
   "box": "SELECT",
   "note": "step 0, choice when talking to パーリエ先生"
  },
  {
   "id": "1CF0",
   "jp": "{FA80}さん！\n「オシュミル」見かけませんでしたか！？{page}それ　だれ…　って あの子\nやっぱりまだ　カゲがうすいんですね…{page}オシュミルは　新人の探検家で さいきん\nここに来たばかりの女の子なんですが…{page}まだ　わかい上に　早くけっかを出そうと\nあせっていたので　気になっていたんです{page}きのうも　マルテンと\nなにか　モメてましたけど…{page}おねがいです　{FA80}さん\nあの子がどこに行ったか\n探してもらえませんか？",
-  "en": "",
+  "en": "{FA80}-san! Have you seen Osumil anywhere!?{page}Who's that, you say...? Oh dear, so people still hardly notice she's there...{page}Osumil is a rookie explorer, a girl who only came here recently...{page}She's still young, and she was so impatient to get results that I've been worried about her.{page}And yesterday she was having some sort of quarrel with Marten...{page}Please, {FA80}-san. Won't you look for her and find out where she's gone?",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 0"
@@ -66,28 +66,28 @@
  {
   "id": "1D1D",
   "jp": "「草ネズミのシッポ」を７コ\nチェメントにわたす",
-  "en": "",
+  "en": "Give Chemento 7 Grass Rat Tails",
   "box": "QUESTSTEP",
   "note": "step 2 goal"
  },
  {
   "id": "1D34",
   "jp": "パーリエと話す",
-  "en": "",
+  "en": "Talk to Pearlie",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
  {
   "id": "2066",
   "jp": "オシュミルしらない？",
-  "en": "",
+  "en": "Have you seen Osumil?",
   "box": "SELECT",
   "note": "step 1, choice when talking to チェメント村長"
  },
  {
   "id": "2067",
   "jp": "…ああ　オシュミルか\nしってるといえば　しってるかな{page}消えたんじゃなく　隠れてるんだよ\nいつものことだから　気にしなくていい{page}いちおう探検家なのに　ガキんちょの\nマルテンにまで　「ネズミより弱い」とか\nさんざんバカにされてな{page}ネズミくらい　いくらでもたおしてやる\nとかいって　出てったんだけど…{page}さんざんドツキ回されて　にげてたから…{page}たぶん　今ごろ　港のハシっことか\nソウコのスミッことか　船のヘサキとかで\nショボーンとしてるんじゃないかな？{page}なあ…　{FA80}\n悪いんだけど　「草ネズミのシッポ」を\n７コほど　取ってきてくれないかな？{page}ネズミのシッポを見せてやれば\nマルテンも　だまるだろうし\nオシュミルも　ムチャはしなくなるだろ{page}持ってきてくれたら　後で\nおれが　わたしとくからさ　たのむよ",
-  "en": "",
+  "en": "...Ah, Osumil? Well, you could say I know something about that.{page}She hasn't vanished, she's hiding. Happens all the time, so don't let it bother you.{page}She's supposed to be an explorer, but even a little squirt like Marten was making fun of her. \"Weaker than a rat\", he called her, and plenty more.{page}So off she went, sayin' she'd beat any number of rats, no sweat...{page}...and then they knocked her all over the place, and she ran for it...{page}I bet right about now she's moping in some corner of the port, or the back of a storehouse, or up in the bow of a ship.{page}Listen, {FA80}... Sorry to ask, but could you go and get me about 7 Grass Rat Tails?{page}Show Marten some rat tails and that'll shut him up, and Osumil will quit doing crazy stuff, too.{page}Bring 'em to me and I'll pass 'em on to her later. Do me this favor, will you?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 1"
@@ -95,14 +95,14 @@
  {
   "id": "2068",
   "jp": "ネズミのシッポ入手！",
-  "en": "",
+  "en": "Got the rat tails!",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "2069",
   "jp": "スマン　助かるよ{page}…オシュミル見てると\nヒトゴトじゃないんだよな{page}おれも　傭兵のマネゴトして\nイタい目にあったことあるからさ{page}パーリエ先生の方には　心配ないって\nいっといたから　おまえも話を合わせてくれ",
-  "en": "",
+  "en": "Thanks, I owe you one.{page}...When I look at Osumil, I can't act like it's got nothing to do with me.{page}I tried playing at being a mercenary once myself, see, and I got hurt pretty bad.{page}I told Pearlie-sensei there's nothing to worry about, so you play along too, got it?",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"
@@ -110,21 +110,21 @@
  {
   "id": "206A",
   "jp": "ヘタレ探検家\nオシュミルをフォローした",
-  "en": "",
+  "en": "Helped out Osumil, the wimpy explorer",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
  {
   "id": "206B",
   "jp": "オシュミルもどった？",
-  "en": "",
+  "en": "Is Osumil back?",
   "box": "SELECT",
   "note": "step 3, choice when talking to パーリエ先生"
  },
  {
   "id": "206C",
   "jp": "どうもありがとうございました\nオシュミルのために　いろいろ\n助けてくださったとか{page}もうムチャはしないように\nオシュミルにも　マルテンにも\nキツく　いい聞かせておきますね{page}それと…　ネズミたいじまで\nさせてしまって　すみませんでした{page}チェメントさんは　うまく\nごまかしたつもりみたいですけど…\nウソはヘタなんですよ　あの人{page}じつはですね　{FA80}さん\nたいへん　もうしわけないのですが…{page}オシュミルは　わたしが\n探してるときも　ずっと　後ろにある\nこの小屋に隠れてたみたいなんです",
-  "en": "",
+  "en": "Thank you so very much. I hear you did all sorts of things to help Osumil.{page}I'll give both Osumil and Marten a good talking-to, so that nobody does anything reckless again.{page}And... I'm sorry you even had to go and fight rats for us.{page}Chemento-san seems to think he covered it up nicely, but...{page}He's a terrible liar, that man.{page}Actually, {FA80}-san, I'm awfully sorry to have to tell you this, but...{page}It seems that the whole time I was looking for her, Osumil was hiding in this hut right behind me.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 3"
@@ -132,14 +132,14 @@
  {
   "id": "20DB",
   "jp": "オシュミルはどこ？",
-  "en": "",
+  "en": "Where's Osumil?",
   "box": "SELECT",
   "note": "step 2, choice when talking to チェメント村長"
  },
  {
   "id": "20DC",
   "jp": "{FA80}が探し回ったところで\n隠れちゃうから　会えないと思うよ{page}わるいけど　ここは\nおれに　まかせてくれないか？{page}「草ネズミのシッポ」を　７コばかり\nくれたら　あとは　うまくやるからさ",
-  "en": "",
+  "en": "You can run around looking all you like, {FA80}, but she'll just hide. I don't think you'll find her.{page}Sorry, but how about you leave this one to me?{page}Just get me 7 or so Grass Rat Tails, and I'll take care of the rest.",
   "speaker": "チェメント村長",
   "box": "TALK",
   "note": "step 2"
@@ -147,14 +147,14 @@
  {
   "id": "20DD",
   "jp": "オシュミルの行き先は",
-  "en": "",
+  "en": "Where did Osumil go?",
   "box": "SELECT",
   "note": "step 1, choice when talking to パーリエ先生"
  },
  {
   "id": "20DE",
   "jp": "わかりません…\n思い当たるところはないんです{page}まさかとは思うんですが　モンスターに\n立ち向かってったりしてないでしょうか…？{page}自分の力も　相手の強さも　ぜんぜん\nまったく　わかってないんです　あの子{page}なぜかチェメントさんのいうことだけは\n素直に聞いてたようですけど\nわたしがいっても　スネちゃって…",
-  "en": "",
+  "en": "I don't know... I can't think of anywhere she might be.{page}Surely she hasn't gone off to stand up to the monsters or anything like that...?{page}That girl doesn't understand her own strength, or her opponent's, not one little bit.{page}For some reason she did seem to listen to Chemento-san, and only to him. When I tell her something, she just sulks...",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 1"
