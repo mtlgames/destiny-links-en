@@ -14,9 +14,16 @@ build must write every copy.
 | `OFFSET` | `u16 offset[n]` into `MESS`; ids with equal text share an offset |
 | `MESS` | the strings back to back, no gaps |
 
-**Limit:** offsets are 16-bit, so one block holds at most 64 KB. The largest today are `Q43` (62,175 bytes, entry
-0256), `Q308` and `Q259` (62,157 each), then `Q310` and `Q299` (51,028); the English text of the big quest blocks must stay under that, or the block's reader needs a patch.
+**Limit:** offsets are 16-bit, so one block of the original holds at most 64 KB (`Q43`, `Q308`, `Q259` hold 62 KB). An
+English build has room for 256 KB: `build.py` changes `add r0, r2, r0` at `0x02066D94`, the only place that uses an offset, to
+`add r0, r2, r0, lsl #2`, and `mess.pack(unit=4)` starts every string on a 4-byte step (verified: the marker build shows
+its ids in all of the viewer's and tour's boxes).
 `LIST` order matters for the search; string order in `MESS` does not.
+
+**Memory** (verified with `tools/heapwalk.py` on RAM dumps): text files load into the fixed "files" heap, 1,276,448 bytes. The
+biggest stages leave about 580 KB of it free in the original and 430 KB when every line has twice its Japanese bytes. The
+quest menu, which loads much of the quest text, opens at twice the size too. It hung once, on a marker build with every line
+filled to its box and far beyond any real script (160 KB left): on a black screen, suspect this heap first.
 
 **Writer** (`mess.pack`, `mess.replace`; verified: all 221 blocks rebuilt from `script/` are byte-identical,
 `tests/test_extract.py`). The game's tool wrote the strings in id order and stored equal texts once. When a block changes
@@ -66,15 +73,30 @@ corrupts every macro. Write them as `{FA80}`.
 
 Used Japanese layout: dialogue up to 20 characters a line, 2 lines a page (3 in some windows).
 
-## Font (verified header and cmap; how the renderer uses widths is a guess until phase 5)
+## Font (verified on screen with torture lines, `tools/font.py`)
 One font: `font.NFTR` inside `system/common/INTEGRATE.bxi` (entry 2557) at `0x55E0`, 20,268 bytes. Cell 11x11, 1 bpp,
-911 glyphs, Shift-JIS codes. It already has ASCII `20`-`7E` at 6 px advance; everything else advances 12 px. Two
-characters of the script are missing from it (`濃`, `灰`, ids 171 and 172). The class names `WIDEFONT4`/`WIDEFONT8`
-suggest a doubled drawing mode.
+911 glyphs, Shift-JIS codes. It has ASCII `20`-`7E`, one byte per letter, at 6 px advance; everything else advances 12 px. Two
+characters of the script are missing from it (`濃`, `灰`, ids 171 and 172). `WIDEFONT8` (field `ENEMYNAME`) is a doubled
+drawing mode (guess).
 
-Text fields are `FONTINFO` records (`WIDTH`x`HEIGHT` in 8 px tiles, `ALIGN`): `TALKTEXT` 32x4 (dialogue, 256x32 px),
-`TEXTWINTEXT` 32x6/32x10/32x20, list cells 16x2 (128 px), `QUESTTITLETEXT` 24x2, `STEPnTEXT` 24x4, `NAMETEXT` 12x2 to
-16x2. They are data, so a field can be widened without code if its window allows it.
+**Proportional font without code:** the renderer obeys the left bearing and advance in the font's width table, for
+drawing and for centring. The build sets every ASCII glyph flush left with 1 px after its ink (space 3 px): about 5 px a
+letter, so a 240 px dialogue line takes about 48 letters instead of 40. Nothing wraps by itself: a longer line is cut at the
+canvas edge, on both sides when centred.
+
+**Never use ASCII `<` or `>` in text:** the game's string constructor (`0x0206672C`) ends every string at either one. The
+backslash `5C` has no use here either. Full-width `＜＞` are fine.
+
+## Boxes (`docs/boxes.tsv`, checked by `tools/width_gate.py`)
+Text fields are canvases (`FONTINFO` records or `CANVAS` lists: `WIDTH`x`HEIGHT` in 8 px tiles, `ALIGN`), one line = 16 px.
+`tools/textgroups.py` finds which field each id is drawn in (table column, or the script that loads it) and writes
+`docs/re/textgroups.tsv`; ids in several kinds of box take the smallest. Calibrated on the Japanese: of 8,924 ids only
+`2DA9` (credits, 275 px in 240) and `2243` (a trailing space) are wider than their box. The canvases are data, so a field
+can be widened without code if its window allows it. Some windows show less than their canvas: rank badges, prices and scroll
+bars cover the end of weapon, item, ship and challenge names (measured, see the notes in `docs/boxes.tsv`).
+
+To measure again: `tools/marker.py`, then `tools/tour.py build/marker.nds work/qa/boxes --routes tools/debug/boxes_routes.tsv`
+(`--only name,name`). A line that shows both its `[` and its closing `|` fits. The `shot` column names the proofs.
 
 ## Text outside those blocks (verified by scanning every Lua constant, `.bxi`, arm9 and overlays)
 The lines to translate are in `script/misc.json`; `tests/test_extract.py` fails if a `.lua` or `.bxi` holds any other.

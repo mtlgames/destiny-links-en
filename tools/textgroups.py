@@ -18,6 +18,7 @@ UNPACKED = ROOT / "work" / "unpacked"
 ITEMS = ("DBMATERIAL", "DBWEAPON", "DBACCESSORIES", "DBITEM", "DBKEYITEM")
 COLUMNS = {  # (table, column) -> group
     **{(t, "NAMENO"): "ITEMNAME" for t in ITEMS}, **{(t, "TEXTNO"): "ITEMTEXT" for t in ITEMS},
+    ("DBWEAPON", "NAMENO"): "WEAPONNAME",
     **{(t, "NAMENO"): "SKILLNAME" for t in ("DBACTIVESKILL", "DBPASSIVESKILL")},
     **{(t, c): "SKILLTEXT" for t in ("DBACTIVESKILL", "DBPASSIVESKILL") for c in ("TEXTNO", "EFFECTNO")},
     ("DBMONSTER", "NAMENO"): "MONSTERNAME", ("DBMONSTER", "PLACENO"): "MONSTERPLACE", ("DBMONSTER", "TEXTNO"): "MONSTERTEXT",
@@ -26,9 +27,9 @@ COLUMNS = {  # (table, column) -> group
     ("DBEVENTBAR", "MES4ID"): "MAILFROM",
     ("DBQUEST", "TITLE"): "QUESTTITLE", ("DBEVENTBARQUEST", "TITLE"): "QUESTTITLE",
     ("DBQUESTSTEP", "TITLE"): "QUESTSTEP", ("DBQUESTSTEP", "TALK"): "TALK", ("DBQUESTSTEP", "NPCNAME"): "PERSON",
-    ("DBMERCENARY", "NAMENO"): "MERCENARYNAME", ("DBMERCENARY", "TEXTNO"): "TALK", ("DBMERCENARY", "EXERCISENO"): "MERCENARY",
+    ("DBMERCENARY", "NAMENO"): "PERSON", ("DBMERCENARY", "TEXTNO"): "TALK", ("DBMERCENARY", "EXERCISENO"): "MERCENARY",
     ("DBMERCENARYACTION", "TEXTNO"): "MERCENARY",
-    ("DBCREW", "TEXTNO"): "WINDOW", ("DBCREW", "APPEALNO"): "TALK", ("DBCREW", "NAME"): "PERSON",
+    ("DBCREW", "TEXTNO"): "WINDOW", ("DBCREW", "APPEALNO"): "CREWTALK", ("DBCREW", "NAME"): "PERSON",
     ("DBSTAGEPARAM", "DISPNAMEID"): "STAGENAME", ("DBSHIPBUILD", "NAMENO"): "SHIPNAME", ("DBSHIPBUILD", "TEXTNO"): "WINDOW",
     **{("DBSHIPBUILD", f"SHOP{n}NAMENO"): "FACILITY" for n in range(1, 9)},
     **{("DBSHIPBUILD", f"SHOP{n}TEXTNO"): "WINDOW" for n in range(1, 9)},
@@ -96,6 +97,12 @@ def main():
                 g = {"WINDOW" if "\n" in e["jp"] else SHORT.get(e["box"], "LABEL")}
                 guessed[e["box"]].append(f"{e['id']} {g} {e['jp']!r}")
         rows = e["jp"].count("\n") + 1
+        if e["id"] == "05B1":  # "quit", which talkproc.lua adds to the choices
+            g = {"SELECT"}
+        if e["box"] == "MENU4MONSTER" and "属性" in e["jp"]:
+            g = {"ELEMENT"}
+        if e["box"] == "SHOPSCOREBOARD" and "WINDOW" in g:
+            g = {"SCORE"}  # one row of the score window, with its number on the same row
         if e["box"] == "SHOPNETWORK" and (rows > 3 or rows > 1 and "HELPLINE" in g):  # its own taller windows
             g = {"NETWINDOW" if "WINDOW" in g else "NETNOTICE"}
         lines.append(f"{e['id']}\t{' '.join(sorted(g))}\n")

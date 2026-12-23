@@ -28,6 +28,11 @@ def test_no_english(orig):
     assert build.build(orig, {}, [dict(e, en="") for e in extract.load()]) == orig
 
 
+def test_refuses_angle_brackets(orig):
+    with pytest.raises(ValueError, match="0032"):
+        build.build(orig, {}, [{"id": "0032", "jp": "", "en": "a <b"}])
+
+
 def test_english(orig):
     entries = extract.load()
     old = ndspy.rom.NintendoDSRom(orig)

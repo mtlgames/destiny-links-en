@@ -29,6 +29,8 @@ def build(orig, edits, entries=()):
     rom = ndspy.rom.NintendoDSRom(orig)
     archive = bytes(rom.getFileByName("files.brp"))
     edits = dict(edits)
+    if cut := [e["id"] for e in entries if set("<>\\") & set(e["en"])]:
+        raise ValueError(f"the game ends a string at an ASCII < or >, and \\ is not for text: {cut[:9]}")
     if any(e["en"] for e in entries):
         texts = {int(e["id"], 16): mess.encode(e["en"] or e["jp"]) for e in entries if not e["id"].startswith("misc")}
         for h, d in mess.files(archive):

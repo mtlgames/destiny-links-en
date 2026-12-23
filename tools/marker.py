@@ -67,8 +67,11 @@ def main():
                 for page in e["jp"].split("{page}"))
             continue
         pages = e["jp"].count("{page}") + 1
-        out[e["id"]] = "{page}".join("\n".join(line(f"[{e['id']}]" if n == 0 else f"{n + 1}:", px, adv)
-                                               for n in range(lines)) for _ in range(pages))
+        # Dialogue fills only its first line: with all three full, the quest list needs 2.5 times its memory and hangs.
+        full = 1 if groups[e["id"]] == ["TALK"] else lines
+        out[e["id"]] = "{page}".join("\n".join(
+            line(f"[{e['id']}]", px, adv) if n == 0 else line(f"{n + 1}:", px, adv) if n < full else f"{n + 1}:|"
+            for n in range(lines)) for _ in range(pages))
     path = (ROOT / a.out).with_suffix(".json")
     path.write_text(json.dumps(out), encoding="utf-8")
     return subprocess.run([sys.executable, "-X", "utf8", "tools/build.py", "--qa", str(path), "--out", a.out],

@@ -76,12 +76,17 @@ end
 
 -- Text windows of a stage: a talk with the player's choices after it, and a quest letter on both papers (the first
 -- argument, the icon, picks the paper: 2, 4 and 6 are brown).
-S.talk_choice = { stage = "BLOCK0190", demo = 142, runs = "lua/components/talkproc.lua", route = "60 -;6 a;60 -;6 a;60 -;6 a;60 -",
-  post = "DO('lua/components/talkproc.lua', 'NPC098', 3884, 3885, 0)" }
+S.talk_choice = { stage = "BLOCK0280", demo = 142, runs = "lua/components/talkproc.lua", route = "90 -;6 a;60 -;6 a;60 -;6 a;60 -",
+  post = "WAIT(30) DO('lua/components/talkproc.lua', 'NPC021', 1107, 3281, 0)" }  -- any villager who is not a shop
 for name, icon in pairs { letter_white = 1, letter_brown = 2 } do
   S[name] = { stage = "BLOCK0190", demo = 142, runs = "lua/components/eventview.lua",
     post = "WAIT(30) DO('lua/components/eventview.lua', 1, " .. icon .. ", 82, 83, 84)" }  -- DBEVENTBAR row 3
 end
+
+-- The list of hired fighters to call in a dungeon.
+S.crew_call = { stage = "BLOCK0101", demo = 142, runs = "lua/components/mercenarycall.lua",
+  post = "WAIT(90) for i = 1, 4 do ST('MERCENARYLOOKS' .. i, i) ST('MERCENARYARM' .. i, i) ST('MERCENARYMESS' .. i, 10114 + i) " ..
+    "ST('MERCENARYEXPLAIN' .. i, 10151 + i) end DO('lua/components/mercenarycall.lua')" }
 
 -- One town and one dungeon map per area.
 for a = 1, 8 do
