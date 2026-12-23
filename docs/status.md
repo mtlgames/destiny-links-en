@@ -8,7 +8,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Debug tool (`docs/re/debug.md`): warps to every scene in `tools/debug/scenes.tsv` from a cold boot. It patches RAM only,
     so it needs nothing in the build. `tools/tour.py` runs all scenes, or the menu routes of `tools/debug/boxes_routes.tsv`.
   - Script: 8,560 entries translated, reviewed in 91 batches and read again by chapter (21 story reviews).
-    `script/unused.json` (370 developer labels) stays Japanese on purpose.
+    `script/unused.json` (370 developer labels) stays Japanese on purpose. The phase 6 review's findings (1477, 1DDA, 1B02,
+    silent copies in `batches.py fix`) are fixed; chapters 05, 09 and 18 have new verdicts.
   - Graphics: every row of `docs/re/graphics.tsv` is drawn by `tools/gfxtext.py` from `gfx/*.tsv`.
     `gfx/menus.tsv` is generated: edit `gfx/menus_gen.py`.
   - Build: `tools/build.py` puts in text, font, graphics, one arm9 word (256 KB text blocks) and two Lua bytes (the name and

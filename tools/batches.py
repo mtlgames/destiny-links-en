@@ -6,7 +6,8 @@
                                                           a fit agent to shorten and `fix` to apply
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
     python -X utf8 tools/batches.py fix FILE [--dry] [--since PAIRS]   review fixes, id<TAB>English rows from any
-                                                          batches: check, then overwrite (--dry: check only); --since:
+                                                          batches: check, list other ids with the same JP that
+                                                          change too, then overwrite (--dry: no overwrite); --since:
                                                           skip and list rows whose English changed after that pairs file
                                                           (default: the work/review/ one FILE is named after, as
                                                           fix_b012.tsv for b012.txt; `--since none` turns it off)
@@ -51,7 +52,8 @@ FREE = {"{page}"}  # layout codes the English may place freely
 VARIABLE = r"\{FA[^}]*\}"
 PRINTF = re.compile(r"(?!)")  # no sprintf in this game
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "さま": "-sama"}
-IMPLIED = {"2199", "277A", "277C", "1053", "1F90", "1EE8"}  # choices that say "it" for a name too wide for the box
+# choices whose glossary name is too wide for the box: they say "it", or "runaways" for runaway mercenaries (1B02)
+IMPLIED = {"2199", "277A", "277C", "1053", "1F90", "1EE8", "1B02"}
 NEWLINE = "\\n"
 PADS = set()
 WIDTH_UNIT = "px"
@@ -385,11 +387,18 @@ def check_batch(batch, entries, terms):
     return bad, dict(rows)
 
 
-def merge(new, overwrite):
-    """Refuses to replace different English unless told to, before anything is written. Fills an entry's twins too."""
+def merge(new, overwrite, dry=False):
+    """Refuses to replace different English unless told to, before anything is written. Fills an entry's twins too, and
+    lists each twin that loses different English: the same JP can ask another question in another scene. dry: list only."""
     entries = index()
     same = {twin(entries[k]): en for k, en in new.items()}
-    new = {k: same[twin(e)] for k, e in entries.items() if twin(e) in same} | new
+    copies = {k: same[twin(e)] for k, e in entries.items() if twin(e) in same and k not in new}
+    for k, en in copies.items():
+        if entries[k].get("en") and entries[k]["en"] != en:
+            print(f"  same JP, also changes {k}: {entries[k]['en']!r} -> {en!r} (to keep it, give {k} its own row)")
+    if dry:
+        return
+    new = copies | new
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:
@@ -596,8 +605,8 @@ def main(argv):
         print(f"{names[0]}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if not bad and not dry:
-            merge(dict(rows), True)
+        if not bad:
+            merge(dict(rows), True, dry)
         return 1 if bad else 0
     overwrite = "--overwrite" in args
     over = opt(args, "--overflow-out")

@@ -192,7 +192,7 @@
  {
   "id": "1B02",
   "jp": "にげた傭兵へのバツは",
-  "en": "Mercenary penalties?",
+  "en": "Punish runaways?",
   "box": "SELECT",
   "note": "step 3, choice when talking to フラダル卿"
  },
