@@ -95,4 +95,4 @@ JP marker -> the English device that carries it. A line any speaker could have s
 
 Corrected example: 0514 Cordiel: お急ぎでなければ / 行ってみてあげてくださいな
 - Weak: "If you are not in a hurry, please go and see her." (anyone could say it)
-- Good: "If you're not in a rush, {FA80}-san, do look in on her, won't you?"
+- Good: "If you're not in a rush, do look in on her, won't you?"

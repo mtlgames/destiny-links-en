@@ -44,7 +44,7 @@
  {
   "id": "1F1F",
   "jp": "クリサリデの手がかりを探す",
-  "en": "Look for clues to Crisalide",
+  "en": "Look for clues about Crisalide",
   "box": "QUESTSTEP",
   "note": "step 1 goal"
  },
@@ -80,7 +80,7 @@
  {
   "id": "1F24",
   "jp": "クリサリデの手がかり",
-  "en": "A clue to Crisalide?",
+  "en": "Clues about Crisalide?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 黒服ウェトゥム"
  },
@@ -95,7 +95,7 @@
  {
   "id": "1F26",
   "jp": "クリサリデの手がかり",
-  "en": "A clue to Crisalide?",
+  "en": "Clues about Crisalide?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ファレナ"
  },
@@ -198,7 +198,7 @@
  {
   "id": "255A",
   "jp": "「モスマンのパス」を手に入れたのか\nつまり　それでいよいよ\nエクメーネに入れるということだな{page}中に入れば　ここの大発条も動かせる\nなんならモスマンだって探せる\nよかったな　{FA80}{page}よし　あんたの持ってる\n「ワールドマップ」にエクメーネの場所を\n書きこんでやる　ちょっとかしなさい{page}……{page}ほら　これでいつでもエクメーネに\n行くことができるさ　気をつけてな",
-  "en": "So you've got yourself a Mothman's Pass? Then you can finally get into Ecumene, can't you?{page}Once you're inside, you can start the Great Clockwork here. You could even look for Mothmen in there, if you like. Good for you, {FA80}.{page}Right. I'll mark Ecumene on that World Map of yours. Lend it here a moment.{page}...{page}There. Now you can go to Ecumene whenever you like. Mind how you go.",
+  "en": "So you've got yourself a Mothman's Pass? Then you can finally get into Ecumene, can't you?{page}Once you're inside, you can get this island's Great Clockwork running, too. You could even look for Mothmen in there, if you like. Good for you, {FA80}.{page}Right. I'll mark Ecumene on that World Map of yours. Lend it here a moment.{page}...{page}There. Now you can go to Ecumene whenever you like. Mind how you go.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 5"
@@ -258,7 +258,7 @@
  {
   "id": "2578",
   "jp": "ぬすまれたとしたら　持ってったのは\n村のだれかじゃないかしら？{page}あの男がたおれたとたんに　みんな\nよってたかって　身ぐるみハギ取ってたし{page}あんなシュミの悪い黒服じゃなければ\n今ごろ服やクツまで　なくなってるわね",
-  "en": "If it was stolen, wouldn't it be somebody in the village who took it?{page}The moment that man went down, they all swarmed over him and stripped him of everything he had.{page}If his blacksuit uniform weren't in such awful taste, his clothes and shoes would be gone by now, too.",
+  "en": "If it was stolen, wouldn't it be somebody in the village who took it?{page}The moment that man went down, they all swarmed over him and stripped him of everything he had.{page}If that blacksuit weren't dressed in such awful taste, his clothes and shoes would be gone by now, too.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 3"
@@ -281,7 +281,7 @@
  {
   "id": "25FC",
   "jp": "クリサリデの手がかり",
-  "en": "A clue to Crisalide?",
+  "en": "Clues about Crisalide?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ごうよくエフィメラ"
  },
@@ -362,7 +362,7 @@
  {
   "id": "28D5",
   "jp": "エクメーネのパス…\n…わざわざ手に入れてくれたの？{page}どうもありがとう　{FA80}\nモスマンを助けてくれようと\nしただけでも　本当にうれしかった{page}ねぇ…こんなこと　あなたにたのむのは\nまちがってるのはわかってるんだけど{page}あなたが　エクメーネに\nいってもらえないかしら？{page}もうクリサリデだけの話じゃないの{page}モスマンみんながあなたに期待して\nそして　かんしゃしているのよ{page}エクメーネの場所なら\nリベリューが　くわしいはずよ",
-  "en": "A pass to Ecumene... You went to all that trouble to get it for me?{page}Thank you so much, {FA80}. Just the fact that you tried to help us Mothmen made me really happy.{page}Listen... I know it's wrong of me to ask this of you, but...{page}Would you go to Ecumene for us?{page}It's not only about Crisalide any more.{page}All the Mothmen have their hopes on you. And we're all grateful to you.{page}If you want to know where Ecumene is, Libellu should know all about it.",
+  "en": "A pass to Ecumene... You went to all that trouble to get it for me?{page}Thank you so much, {FA80}. Just the fact that you tried to help us Mothmen made me really happy.{page}Listen... I know it's wrong of me to ask this of you, but...{page}Would you go to Ecumene for us?{page}It's not only about Crisalide any more.{page}All the Mothmen are pinning their hopes on you. And we're all grateful to you.{page}If you want to know where Ecumene is, Libellu should know all about it.",
   "speaker": "ファレナ",
   "box": "TALK",
   "note": "step 5"

@@ -72,7 +72,7 @@
  {
   "id": "1DD6",
   "jp": "おねがい　あるんだけど{page}ぼくの声を　ひろってくれた\nプランタのポーチカに　他のなかまが\nどこにいるのか　聞いてほしいの{page}すぐには　動けないかもしれないけど\nどこにいるのかは　おぼえておきたいから{page}おねがいできる？",
-  "en": "Can you do something for me?{page}You know Pochka, the Planta who picked up my voice? I want you to ask him where all the others are.{page}Maybe I can't move for a while yet, but I want to remember where they are.{page}Will you do it?",
+  "en": "Can you do something for me?{page}You know Pochka, the Planta who picked up my voice? I want you to ask him where all the others are.{page}Maybe I can't move for a while yet, but I want to know where they are, so I can remember it.{page}Will you do it?",
   "speaker": "ちっちゃなプラール",
   "box": "TALK",
   "note": "step 0"
@@ -95,7 +95,7 @@
  {
   "id": "1DDA",
   "jp": "アィディオンって？",
-  "en": "What does Aidion mean?",
+  "en": "Where is Aidion?",
   "box": "SELECT",
   "note": "step 2, choice when talking to 穴掘りメインゼル"
  },

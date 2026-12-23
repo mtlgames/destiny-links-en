@@ -132,7 +132,7 @@
  {
   "id": "2A37",
   "jp": "機械としては　大発条とほぼ同じだが\nはるかに小さいものだ{page}どこにあるのかは　わからないな{page}キミは　そういうことについて\nくわしい人間をしらないかね？{page}わたしに　わかっているのは…{page}大発条のないレイオン島を　ささえるには\n計算上　発条ユニットが　２コ\nひつようだということだけだ",
-  "en": "As a machine, it is almost the same as a Great Clockwork, only far smaller.{page}Where to find one, I don't know.{page}You wouldn't happen to know a human who is well versed in such things, would you?{page}All I know is this...{page}By my calculations, it will take 2 Clockwork Units to hold up Leion Island, which has no Great Clockwork.",
+  "en": "As a machine, it is almost the same as a Great Clockwork, only far smaller.{page}Where to find one, I don't know.{page}You wouldn't happen to know someone who is well versed in such things, would you?{page}All I know is this...{page}By my calculations, it will take 2 Clockwork Units to hold up Leion Island, which has no Great Clockwork.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -192,7 +192,7 @@
  {
   "id": "2C90",
   "jp": "おねがい！",
-  "en": "You wanted a favor?",
+  "en": "Please, help us!",
   "box": "SELECT",
   "note": "step 3, choice when talking to まんまるアニモーン"
  },

@@ -65,7 +65,7 @@
  {
   "id": "1D9B",
   "jp": "おめさんに　たのみたいことがあるだよ{page}大発条で　確認したいものがあるだども\n「トロピカルバット」っちゅう\nコウモリのバケモンが　じゃまでな{page}ヤツらをシバいて　少しばかり\nへらしてほしいだよ{page}そんだな…{page}ヤツらが「トロピカファング」\nっちゅうのを　落っことすから\nシバきたおして　６コ集めてくれんかね？{page}後で　持ってきてくれたら\nちゃんと　礼をわたすだでな{page}どうだ\nたのまれてくれるだか？",
-  "en": "I got somethin' to ask of ya, friend.{page}There's a thing I wanna check at the Great Clockwork, but these bat beasts called Tropical Bats keep gettin' in my way.{page}I'd like ya to wallop 'em and thin 'em out some.{page}Let's see, now...{page}They drop things called Tropical Fangs, so could ya whup the lot of 'em and gather me 6?{page}Bring 'em to me after, and I'll see ya get a proper reward.{page}Well? Will ya do it for me?",
+  "en": "I got somethin' to ask of ya, friend.{page}There's a thing I wanna check at the Great Clockwork, but these bat beasts called Tropical Bats keep gettin' in my way.{page}I'd like ya to wallop 'em and thin 'em out some.{page}Let's see, now...{page}They drop things called Tropical Fangs, so could ya beat the lot of 'em and gather me 6?{page}Bring 'em to me after, and I'll see ya get a proper reward.{page}Well? Will ya do it for me?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"
@@ -80,7 +80,7 @@
  {
   "id": "1D9D",
   "jp": "おお　今もどっただか？{page}おめさんが　がんばってくれたおかげで\nこっちは　うまくいっただよ{page}ただ…　やっぱり　なんかおかしいだな{page}大発条が　ぶっとんで　そのせいで\nアメイジアがバランバランになったって…{page}わしら　ずっと　そう聞いてただよ{page}いや　なにかが　ぶっとんだのは\nホントかも　わからねどもな{page}でも　あの大発条　バクハツしたにしちゃ\n今すぐにでも動きそうに見えただよ",
-  "en": "Oh, ya just got back?{page}Thanks to all yer hard work, things went just fine on my end.{page}Only... somethin's still not right.{page}The Great Clockwork blew sky-high, and that's what broke Amazia into itty-bitty pieces...{page}That's what we've always been told.{page}Now, it may well be true that somethin' blew up. I couldn't say.{page}But for a thing that's s'posed to have exploded, that Great Clockwork looked like it could start up any minute.",
+  "en": "Oh, ya just got back?{page}Thanks to all yer hard work, things went just fine on my end.{page}Only... it's just like I figured. Somethin' ain't right.{page}The Great Clockwork blew sky-high, and that's what broke Amazia into itty-bitty pieces...{page}That's what we've always been told.{page}Now, it may well be true that somethin' blew up. I couldn't say.{page}But for a thing that's s'posed to have exploded, that Great Clockwork looked like it could start up any minute.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

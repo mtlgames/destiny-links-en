@@ -30,7 +30,7 @@
  {
   "id": "1179",
   "jp": "たいへんじゃ　{FA80}！{page}前から話が出ていた　きょだいな\nモンスターに　調査隊がおそわれた{page}場所は　森のいちばん\nおくにある一本道の先じゃ{page}にげのびた人間によると　あれは\nキミのいう通り　虫のバケモノらしいぞ{page}人がおそわれたからには\nもう　ほうっておけん{page}{FA80}　キミにその\nモンスターを　たおしてほしいのじゃ{page}チェメントくんが　きゅうじょのために\n傭兵を集めておるところだが…{page}かれらを　モンスターたいじに\n向かわせるつもりはない{page}にわかじこみの傭兵団を送りこんでも\nキミの足を引っぱるだけなのでな{page}そのかわり　キミに　たよりになる\n傭兵を　見つけておいたぞ{page}イザとなったら　助けてくれるハズじゃ\n港におるので　ゼヒ会っておいてくれ{page}それと…\nこの「ちりょう薬１５」を\n持っていってくれ{page}あぶなくなったら　ムリせず\n体力回復じゃ！{page}では　たのんだぞ！",
-  "en": "This is dreadful, {FA80}!{page}That gigantic monster we've been hearing about has attacked a survey party!{page}It happened at the end of the single path in the very deepest part of the forest.{page}According to those who got away, it's a monstrous insect, just as you said.{page}Now that people have been attacked, we can't leave it be any longer, by my beard!{page}{FA80}, I want you to defeat that monster.{page}Chemento-kun is gathering mercenaries for the rescue as we speak...{page}But I've no intention of sending them to fight the monster.{page}A mercenary band scraped together overnight would only hold you back, you see.{page}Instead, I've found you a mercenary you can depend on.{page}They'll come to your aid when it comes to the crunch! You'll find them at the port, so do go and say hello.{page}Oh, and... Take this Medicine 15 with you.{page}If you're in danger, don't push yourself. Heal up at once!{page}I'm counting on you, then!",
+  "en": "This is dreadful, {FA80}!{page}That gigantic monster we've been hearing about has attacked a survey party!{page}It happened at the end of the single path in the very deepest part of the forest.{page}According to those who got away, it's a monstrous insect, just as you said.{page}Now that people have been attacked, we can't leave it be any longer, by my beard!{page}{FA80}, I want you to defeat that monster.{page}Chemento-kun is gathering mercenaries for the rescue as we speak...{page}But I've no intention of sending them to fight the monster.{page}A mercenary band scraped together overnight would only hold you back, you see.{page}Instead, I've found you a mercenary you can depend on.{page}They'll be there to help you when it counts! You'll find them at the port, so do go and say hello.{page}Oh, and... Take this Medicine 15 with you.{page}If you're in danger, don't push yourself. Heal up at once!{page}I'm counting on you, then!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -120,7 +120,7 @@
  {
   "id": "1281",
   "jp": "フラダル卿が　{FA80}を\n探してたよ！{page}デッカいモンスターがどうとかって\nなんだか　すごくあわててたけど…{page}今　船の方にいると思うから\n行ってあげてくれない？",
-  "en": "Lord Fladal's been looking for you, {FA80}!{page}He said something about a great big monster. He was in a really, really big hurry...{page}I think he's over by the ship now, so, um, could you go see him?",
+  "en": "Lord Fladal's been looking for you, {FA80}!{page}He said something about a great big monster. He was in a really, really big panic...{page}I think he's over by the ship now, so, um, could you go see him?",
   "speaker": "ちびっこマルテン",
   "box": "TALK",
   "note": "step 0"

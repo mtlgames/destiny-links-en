@@ -579,7 +579,7 @@
  {
   "id": "2225",
   "jp": "さいだい２４コの絵がらの中から\n５コの絵がらをあてる宝クジが買える施設\n当たると　しょう金がもらえる",
-  "en": "A shop that sells lottery tickets. Guess the 5 right pictures out of up to 24, and you win prize money.",
+  "en": "A shop that sells lottery tickets. Guess which 5 of up to 24 pictures will be drawn. Get any right, and you win prize money.",
   "box": "SHIPDATA",
   "note": "about 宝クジ屋"
  },
@@ -592,7 +592,7 @@
  {
   "id": "2227",
   "jp": "さいだい４０コの絵がらの中から\n５コの絵がらをあてる宝クジが買える施設\n当たると　かなりのしょう金がもらえる",
-  "en": "A shop that sells lottery tickets. Guess the 5 right pictures out of up to 40, and you win quite a lot of prize money.",
+  "en": "A shop that sells lottery tickets. Guess which 5 of up to 40 pictures will be drawn. Get any right, and you win quite a lot of prize money.",
   "box": "SHIPDATA",
   "note": "about 宝クジ屋"
  },
@@ -644,7 +644,7 @@
  {
   "id": "2256",
   "jp": "じょうきの力で動く　じょうき船\n本来は　波のおだやかな川や湖で使うものを\nアメイジア調査のため　かいぞうした",
-  "en": "A steamship that runs on steam power. Meant for calm rivers and lakes, it was remodeled for the Amazia survey.",
+  "en": "A ship that runs on steam power. Meant for calm rivers and lakes, it was remodeled for the Amazia survey.",
   "box": "SHIPDATA",
   "note": "about カラック"
  },

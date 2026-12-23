@@ -170,7 +170,7 @@
  {
   "id": "2234",
   "jp": "トリエルモンって…？",
-  "en": "How's Trielmon...?",
+  "en": "What about Trielmon...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to まいごのアルン"
  },
@@ -185,7 +185,7 @@
  {
   "id": "23ED",
   "jp": "トリエルモンって…？",
-  "en": "How's Trielmon...?",
+  "en": "What about Trielmon...?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこチェルモン"
  },
@@ -251,7 +251,7 @@
  {
   "id": "2B77",
   "jp": "トリエルモンって…？",
-  "en": "How's Trielmon...?",
+  "en": "What about Trielmon...?",
   "box": "SELECT",
   "note": "step 5, choice when talking to ちびっこチェルモン"
  },
@@ -266,7 +266,7 @@
  {
   "id": "2B79",
   "jp": "トリエルモンって…？",
-  "en": "How's Trielmon...?",
+  "en": "What about Trielmon...?",
   "box": "SELECT",
   "note": "step 5, choice when talking to 実直なシュメールモン"
  },

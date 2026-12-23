@@ -117,7 +117,7 @@
  {
   "id": "1FAE",
   "jp": "そうじ屋だか　なんだか\nしらないけど…{page}あいつ自身が　ここにすてられた\n…つまり　ゴミってことよね？{page}ステノンのそうじ屋が　ゴミだとすると\nそうじされるのは　なんになるワケ？{page}ねえ…　あんまり考えたくないんだけど\nそれが　ようするにモスマンなのかしら",
-  "en": "A cleaner, or whatever it is. Not that I'd know...{page}But that thing got thrown away here itself. ...So that makes it trash, right?{page}So, what? If Stenon's cleaner is trash, then what is it that's getting cleaned up?{page}Hey... I don't really want to think about it, but does that basically mean us Mothmen?",
+  "en": "A cleaner, or whatever it is. Not that I'd know...{page}But that thing's something that got dumped here, too. ...So that makes it trash, right?{page}So, what? If Stenon's cleaner is trash, then what is it that's getting cleaned up?{page}Hey... I don't really want to think about it, but does that basically mean us Mothmen?",
   "speaker": "スネたコチネラ",
   "box": "TALK",
   "note": "step 1"
@@ -162,7 +162,7 @@
  {
   "id": "1FB4",
   "jp": "……もう行けよ　よそ者{page}モスマンなんて　どうなろうと\nおまえの　しったことじゃねえだろ？{page}どこにでも　行っちまえよ！",
-  "en": "...Just go, outsider.{page}Whatever happens to the Mothmen, it's got nothing to do with you, right?{page}Get lost! Go wherever you want!",
+  "en": "...Just go, outsider.{page}Whatever happens to the Mothmen, it's got nothing to do with you, right?{page}Just go! Anywhere you want!",
   "speaker": "黒服ウェトゥム",
   "box": "TALK",
   "note": "step 1"
@@ -177,7 +177,7 @@
  {
   "id": "1FB6",
   "jp": "まさか　やっつけてくれるとは\n思ってもみなかったけどねえ{page}人は見かけによらないもんだね\nいや　まったく…{page}あたしは本当にビックリしたよ{page}…さて　そんなことは\nまあ　どうでもいいんだよ{page}終わったことは終わったことさ\nあんたが次にするべきなのは…{page}「プランタの島」探しって\nことになるわけだ{page}気ィぬくんじゃないよ！\nこっからがカンジンなんだからね！",
-  "en": "Dearie me, I never dreamed you'd actually go and beat it.{page}You really can't judge people by their looks. No, indeed...{page}You gave me quite a surprise, you did.{page}...Now then. None of that really matters.{page}What's done is done. The next thing for you to do, sweetie...{page}...is to go looking for the \"island of the Planta\".{page}And don't you go slacking off! This is where it really counts!",
+  "en": "Dearie me, I never dreamed you'd actually go and beat it.{page}You really can't judge people by their looks. No, indeed...{page}You gave me quite a surprise, you did.{page}...Now then. None of that really matters.{page}What's done is done. The next thing for you to do...{page}...is to go looking for the \"island of the Planta\".{page}And don't you go slacking off! This is where it really counts!",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"

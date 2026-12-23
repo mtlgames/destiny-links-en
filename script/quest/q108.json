@@ -73,7 +73,7 @@
  {
   "id": "2548",
   "jp": "力をかりたいんだけど",
-  "en": "Lend us your strength",
+  "en": "Lend me your strength",
   "box": "SELECT",
   "note": "step 1, choice when talking to いんぎんリアースカ"
  },
@@ -95,7 +95,7 @@
  {
   "id": "2A3B",
   "jp": "…行ってきた",
-  "en": "...I went there",
+  "en": "...I'm back",
   "box": "SELECT",
   "note": "step 2, choice when talking to 大木長老コーリニ"
  },
@@ -117,7 +117,7 @@
  {
   "id": "2A3E",
   "jp": "力をかりたいんだけど",
-  "en": "Lend us your strength",
+  "en": "Lend me your strength",
   "box": "SELECT",
   "note": "step 3, choice when talking to きまじめシェーミア"
  },
@@ -139,7 +139,7 @@
  {
   "id": "2A41",
   "jp": "…行ってきた",
-  "en": "...I went there",
+  "en": "...I'm back",
   "box": "SELECT",
   "note": "step 4, choice when talking to 大木長老コーリニ"
  },
@@ -161,7 +161,7 @@
  {
   "id": "2A44",
   "jp": "力をかりたいんだけど",
-  "en": "Lend us your strength",
+  "en": "Lend me your strength",
   "box": "SELECT",
   "note": "step 5, choice when talking to しとやかビッチェニー"
  },
@@ -287,7 +287,7 @@
  {
   "id": "2BC7",
   "jp": "発条文明が大きく発展していたころも\nそれが消えてしまった後も{page}このアメイジアには　プランタの\nいる場所がなかったんです{page}うやまわれ　とうとばれ\n神とよぶ者まで　いるのですが…{page}それは　ある意味で　モンスターと\nかわらない　あつかいでしかなかった{page}なぜか　わかりますか？{page}首都メガニアが　跡形もなく\nふきとんだとき　プランタだけが\nそこに「いなかったから」です{page}むろん　そこにいた者　とくに\nジコを起こしたとされるファフネ人たちは\nひどい　あつかいを受けてきました{page}しかし　それでも　ファフネ人は\n当事者として　そこにいることはできた\nプランタはちがうんです{page}コーリニが　なかまを　すてたのか\nなかまに　すてられたのか\nにげたのか　にがしてもらったのか…{page}いずれにせよ　そのときからプランタは\nアメイジアの「よそ者」となったのです{page}だれも　われわれを　同じ地に生きる\nなかまとは思っていない",
-  "en": "Both when the clockwork civilization was at its height, and after it had vanished...{page}...there was no place in Amazia for the Planta.{page}We are revered and venerated, and there are even those who call us gods. However...{page}In a sense, that was no different from being treated as monsters.{page}Do you know why?{page}Because when the capital, Megania, was blown away without a trace, the Planta alone \"were not there\".{page}Those who were there, of course, and above all the Fafne, who are said to have caused the accident, have been treated terribly.{page}Even so, the Fafne could at least stand there as people who had been part of it. For the Planta, it is different.{page}Did Korni abandon his friends, or did his friends abandon him? Did he run away, or did someone help him get away...?{page}Whichever it was, from that moment on, the Planta became the \"outsiders\" of Amazia.{page}Nobody thinks of us as friends who live on the same land.",
+  "en": "Both when the clockwork civilization was at its height, and after it had vanished...{page}...there was no place in Amazia for the Planta.{page}We are revered and venerated, and there are even those who call us gods. However...{page}In a sense, that is no different from being treated as monsters.{page}Do you know why?{page}Because when the capital, Megania, was blown away without a trace, the Planta alone \"were not there\".{page}Those who were there, of course, and above all the Fafne, who are said to have caused the accident, have been treated terribly.{page}Even so, the Fafne could at least stand there as people who had been part of it. For the Planta, it is different.{page}Did Korni abandon his friends, or did his friends abandon him? Did he run away, or did someone help him get away...?{page}Whichever it was, from that moment on, the Planta became the \"outsiders\" of Amazia.{page}Nobody thinks of us as their fellows, living in the same land.",
   "speaker": "きまじめシェーミア",
   "box": "TALK",
   "note": "step 4"

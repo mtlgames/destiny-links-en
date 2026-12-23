@@ -16,14 +16,14 @@
  {
   "id": "1338",
   "jp": "エコロなフラダル",
-  "en": "Eco-friendly Fladal",
+  "en": "Eco Fladal",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
  {
   "id": "1339",
   "jp": "ああ　そうそう…　ちょっとキミに\nいっておかねばならんことがある{page}前に　ワイルドだのチョイワルだの\nモテモテだの　つい　そういった\nタワゴトを　いってしまったがな{page}実は　ここだけのハナシ　わしは　そういう\nうわついたことは　にあわん男じゃ{page}どうのはへんの入れ歯は　重くて\nクチが開けられんかったとか　かむたび\nベロがチギられそうでコワかったとか…{page}そういうこととは\nまったく　かんけいないぞ？{page}わしは　もっと大人の落ち着いた\nふんいきを　ただよわせて\nおだやかにエコロに　くらしたい{page}そこで…　キミに「ポカポカの木」という\n素材を５コ　持ってきてもらいたいんじゃ{page}こんどは　だいじょうぶじゃ\nモテ…　いや　その…　あれじゃ{page}とても　いい入れ歯ができるだろう\nそれでは　たのむぞ！",
-  "en": "Ahh, yes, yes... There's something I really must tell you.{page}I may have let slip some nonsense earlier about being wild, or a bit of a rogue, or a hit with the ladies...{page}But just between you and me, that sort of frivolity doesn't suit a man like me.{page}Now, the Copper Shard dentures being so heavy I couldn't open my mouth, or my fearing for my tongue at every bite...{page}That has nothing whatsoever to do with it, eh?{page}I wish to live a calm, eco-friendly life, with a more mature and settled air about me.{page}And so... I'd like you to bring me 5 pieces of a material called Basking Wood.{page}This time it'll be all right! The ladies will... No, er... That is to say...{page}They'll make a very fine set of dentures, I'm sure. I'm counting on you, then!",
+  "en": "Ahh, yes, yes... There's something I really must tell you.{page}I may have let slip some nonsense earlier about being wild, or a bit of a rogue, or a hit with the girls...{page}But just between you and me, that sort of frivolity doesn't suit a man like me.{page}Perhaps the Copper Shard dentures were so heavy I couldn't open my mouth, and perhaps I feared for my tongue at every bite...{page}But that has nothing whatsoever to do with it, eh?{page}I wish to live a calm, eco-friendly life, with a more mature and settled air about me.{page}And so... I'd like you to bring me 5 pieces of a material called Basking Wood.{page}This time it'll be all right! The girls will... No, er... That is to say...{page}They'll make a very fine set of dentures, I'm sure. I'm counting on you, then!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"

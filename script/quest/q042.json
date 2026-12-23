@@ -65,7 +65,7 @@
  {
   "id": "1B7B",
   "jp": "なあ…　レイオンではモンスターを\nくうって　きいたけど　ホントか？{page}キタのシマにいる　ステラーってやつらも\nサカナやカニが　だいスキらしいんだよ{page}モームは　モンスターなんて\nくわないし　みるのもイヤなんだ\nあいつら　おそいかかってくるしな{page}それでな？　{FA80}には\nハツジョーのちかくにいる「マーマン」って\nモンスターを　やっつけてほしいんだよ{page}やっつけたマーマンを　くおうと\nなにしようと　スキにしていいけどな{page}「マーマンズアイ」を　３コ\nもってきてくれたら　おれいは\nするので　ぜひともたのむ！",
-  "en": "Tell me... I hear that on Leion, you eat monsters. Is that true?{page}There's a lot called the Steller on the island to the north, and they're fond of fish and crab too, or so I hear.{page}We Momes don't eat monsters. We can't even stand the sight of them. They do attack us, after all.{page}So here's the thing, {FA80}. I want you to finish off the monsters near the Klokwurk. \"Mermen\", they're called.{page}Once you've beaten them, eat them or do whatever you like with them.{page}Bring me 3 Merman's Eyes and you'll have your reward. I'm counting on you!",
+  "en": "Tell me... I hear that on Leion, you eat monsters. Is that true?{page}There's a bunch called the Steller on the island to the north, and they're fond of fish and crab too, or so I hear.{page}We Momes don't eat monsters. We can't even stand the sight of them. They do attack us, after all.{page}So here's the thing, {FA80}. I want you to finish off the monsters near the Klokwurk. \"Mermen\", they're called.{page}Once you've beaten them, eat them or do whatever you like with them.{page}Bring me 3 Merman's Eyes and you'll have your reward. I'm counting on you!",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK",
   "note": "step 0"
@@ -110,7 +110,7 @@
  {
   "id": "1B81",
   "jp": "いっつも　このちかくにいるの\nやっつけてくれるの？{page}ありがたいけど…\nけっこう　あぶないから\nきをつけたほうが　いいの",
-  "en": "They're always near here, they are. Will you beat them for us?{page}Permon is grateful, but... it's pretty dangerous, so you should be careful, you should.",
+  "en": "They're always near here, they are. Will you beat them for us, will you?{page}Permon is grateful, but... it's pretty dangerous, so you should be careful, you should.",
   "speaker": "内気なペルモン",
   "box": "TALK",
   "note": "step 1"

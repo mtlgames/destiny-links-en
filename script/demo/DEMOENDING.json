@@ -107,14 +107,14 @@
  {
   "id": "29E8",
   "jp": "では　東のハテにある\nなんだかいう国のヤツらか？\nどうやって　こんなところまで…{page}だいたい　アメイジオロスはどうしたんだ？{page}われわれでも　あれのせいで\n自由に出入りはできんというのに…",
-  "en": "Then are they from that country, whatever it's called, at the far eastern edge of the world? How'd they get all the way in here...?{page}And hang on, what happened to Amazioros?{page}Even we can't come and go as we like because of that thing...",
+  "en": "Then are they from that country, whatever it's called, at the far eastern edge of the world? How'd they get all the way in here...?{page}And hang on, what happened to the Amazioros?{page}Even we can't come and go as we like because of that thing...",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
  {
   "id": "29E9",
   "jp": "ああ　あのデカブツか？{page}道をふさいどったのでな\nハリたおしてやったわい{page}…このスゴうで傭兵がな！",
-  "en": "Ah, you mean that great lump?{page}It was blocking the way, so it got a jolly good walloping!{page}...From this ace mercenary here!",
+  "en": "Ah, you mean that great lump?{page}It was blocking the way, so I gave it a jolly good walloping!{page}...Or rather, this ace mercenary here did!",
   "speaker": "フラダル卿",
   "box": "DEMOENDING"
  },
@@ -149,7 +149,7 @@
  {
   "id": "29EE",
   "jp": "……まあ　そうだろうな",
-  "en": "...Yeah, I guess they do.",
+  "en": "...Yeah. I guess so.",
   "speaker": "ストボー研究員",
   "box": "DEMOENDING"
  },
@@ -226,7 +226,7 @@
  {
   "id": "29F9",
   "jp": "われわれは　とらわれていた\nワケではありません{page}すくなくとも　ここにのこったのは\n自分の意思なんですよ",
-  "en": "We were not being held captive here.{page}At the very least, we stayed here of our own free will.",
+  "en": "We were not being held captive here.{page}At the very least, those of us who stayed did so of our own free will.",
   "speaker": "ペルペトゥム研究員",
   "box": "DEMOENDING"
  },
@@ -457,7 +457,7 @@
  {
   "id": "2B8F",
   "jp": "いいじゃないか　村に行こうよ\nみんなメレのこと　待ってるんだよ？",
-  "en": "Oh, come on. Let's go to the village. Everyone's waiting for you, Meere, you know?",
+  "en": "Oh, come on. Let's go to the village. Everyone's waiting for you, Meere!",
   "speaker": "ひねくれのコラ",
   "box": "DEMOENDING"
  },
@@ -471,7 +471,7 @@
  {
   "id": "2B91",
   "jp": "……あら？{page}大発条　動いてる…{page}そっか…　きっと　ぶじに\nエクメーネまで着いたのね　あのヒト{page}……おめでとう　{FA80}",
-  "en": "...Huh?{page}The Great Clockwork... it's moving...{page}I see... So you made it to Ecumene, safe and sound.{page}...Congratulations, {FA80}.",
+  "en": "...Huh?{page}The Great Clockwork... it's moving...{page}I see... A certain someone must have made it to Ecumene, safe and sound.{page}...Congratulations, {FA80}.",
   "speaker": "こまっしゃくれのメレ",
   "box": "DEMOENDING"
  },
@@ -569,7 +569,7 @@
  {
   "id": "2B9F",
   "jp": "ここここっ…　コーディエルさんッ！\nアルンから　手紙が来たよ～ッ！？",
-  "en": "C-C-C-C... Cordiel-san! There's a letter! From ALUN!?",
+  "en": "C-C-C-C... Cordiel-san! A letter came! It's from ALUN!!",
   "speaker": "ちびっこマルテン",
   "box": "DEMOENDING"
  },

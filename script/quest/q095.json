@@ -65,7 +65,7 @@
  {
   "id": "1F8E",
   "jp": "大発条の動かし方",
-  "en": "The Great Clockwork",
+  "en": "Great Clockwork how-to",
   "box": "SELECT",
   "note": "step 0, choice when talking to つわものリベリュー"
  },
@@ -102,7 +102,7 @@
  {
   "id": "1F93",
   "jp": "そう　マルともよばれている{page}わしが行ければいいんだが\n前に長老とモメたんで　ファフネの\n村には　顔を出せないんだよ",
-  "en": "That's right. They also call him Mahl.{page}I'd go myself if I could, but I had a quarrel with the elder a while back, so I can't show my face in Fafne Village.",
+  "en": "That's right. They also call him Mahl.{page}I'd go myself if I could, but I had a quarrel with the Elder a while back, so I can't show my face in Fafne Village.",
   "speaker": "つわものリベリュー",
   "box": "TALK",
   "note": "step 1"
@@ -110,7 +110,7 @@
  {
   "id": "1F94",
   "jp": "大発条の動かし方",
-  "en": "The Great Clockwork",
+  "en": "Great Clockwork how-to",
   "box": "SELECT",
   "note": "step 2, choice when talking to つわものリベリュー"
  },
@@ -132,7 +132,7 @@
  {
   "id": "1F97",
   "jp": "……急に　大発条について\n話すようになったのが　ふしぎか？{page}モスマンから　たのまれたのであれば\nことわるわけにもいかんだろう{page}長老でさえ　ああ見えて\nステノンのことは気にしている{page}なにしろ　ステノンの住人は　もう\n大発条なしでは　生きていけないという\nところまできているんだからな{page}大発条が動いているエクメーネをのぞけば\nどこの島も　かなりの早さでしずんでいる{page}かなりあぶないのが\n海からの高さがないクセロン\nだが　もっとも　まずいのはステノンだ{page}あれは　もともと島ではなく　海中の岩に\nつみあげたゴミの山でしかないんだ\nいつ　くずれてもおかしくない{page}しかし　他も同じようなものだな{page}このままだと　ぶじに生きのこれるのは\nもと高山だったモニモン島くらいだろう{page}あとは　せいぜい…\n海の中でもくらせる　ステラーか",
-  "en": "...You find it strange that I've suddenly started talking about the Great Clockwork?{page}If it's a Mothman who's asking, I can hardly refuse.{page}Even the elder worries about Stenon, though he doesn't look it.{page}After all, it's come to the point where the people of Stenon can't survive without the Great Clockwork.{page}Except for Ecumene, where the Great Clockwork is running, every one of the islands is sinking fairly fast.{page}Xeron is in real danger, since it barely rises above the sea. But the worst off is Stenon.{page}It was never an island to begin with. It's nothing but a mountain of trash piled up on some rocks in the sea. It could collapse at any time.{page}Then again, the others aren't much better.{page}At this rate, the only one likely to come through in one piece is Monimon Island, which used to be a high mountain.{page}Apart from that... the Steller, I suppose. They can live in the sea.",
+  "en": "...You find it strange that I've suddenly started talking about the Great Clockwork?{page}If it's a Mothman who's asking, I can hardly refuse.{page}Even the Elder worries about Stenon, though he doesn't look it.{page}After all, it's come to the point where the people of Stenon can't survive without the Great Clockwork.{page}Except for Ecumene, where the Great Clockwork is running, every one of the islands is sinking fairly fast.{page}Xeron is in real danger, since it barely rises above the sea. But the worst off is Stenon.{page}It was never an island to begin with. It's nothing but a mountain of trash piled up on some rocks in the sea. It could collapse at any time.{page}Then again, the others aren't much better.{page}At this rate, the only one likely to come through in one piece is Monimon Island, which used to be a high mountain.{page}Apart from that... the Steller, I suppose. They can live in the sea.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 2"

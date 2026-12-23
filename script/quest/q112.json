@@ -51,7 +51,7 @@
  {
   "id": "23F0",
   "jp": "となりの島へ行きたい",
-  "en": "Off to the next island",
+  "en": "Get to the next island?",
   "box": "SELECT",
   "note": "step 0, choice when talking to ヒゲのエルウェルモン"
  },
@@ -66,7 +66,7 @@
  {
   "id": "23F2",
   "jp": "となりの島へ行きたい",
-  "en": "Off to the next island",
+  "en": "Get to the next island?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 実直なシュメールモン"
  },
@@ -88,7 +88,7 @@
  {
   "id": "23F7",
   "jp": "となりの島へ行きたい",
-  "en": "Off to the next island",
+  "en": "Get to the next island?",
   "box": "SELECT",
   "note": "step 1, choice when talking to まいごのアルン"
  },
@@ -125,7 +125,7 @@
  {
   "id": "23FC",
   "jp": "となりの島へ行きたい",
-  "en": "Off to the next island",
+  "en": "Get to the next island?",
   "box": "SELECT",
   "note": "step 2, choice when talking to ちびっこチェルモン"
  },

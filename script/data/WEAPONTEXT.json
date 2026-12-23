@@ -100,7 +100,7 @@
  {
   "id": "0695",
   "jp": "ワニレオンのキバと皮から作られた剣\n荒野で生きるワニレオンが　わずかな水分を\n集める力をりようして　冷気を宿している",
-  "en": "A sword of Gatorleon Fang and hide. The beast's knack for gathering what little water the wastes have gives it the power of cold.",
+  "en": "A sword of Gatorleon Fang and hide. The beast's knack for gathering what little water the wilds have gives it the power of cold.",
   "box": "WEAPONTEXT",
   "note": "about ワニレイピア"
  },
@@ -667,7 +667,7 @@
  {
   "id": "082C",
   "jp": "死をおそれない　ゆうかんな兵士だけが\n持つことを　ゆるされたといわれる銃\n死兵とよばれた者たちの思いが持ち主を守る",
-  "en": "A gun said to be allowed only to brave soldiers with no fear of death. The feelings of those called the undead protect its owner.",
+  "en": "A gun said to be allowed only to brave soldiers with no fear of death. The will of those once called \"undead\" protects its owner.",
   "box": "WEAPONTEXT",
   "note": "about 自動式死兵銃"
  },
@@ -688,7 +688,7 @@
  {
   "id": "0832",
   "jp": "フレイムボーンに合成甲殻を組み合わせた銃\n燃え上がるように　真っ赤な色をしており\nはなたれるたまは　あらゆる物を焼きつくす",
-  "en": "A gun of Flame Bone and synthetic carapace. It's bright red, as if ablaze, and its bullets burn anything to ashes.",
+  "en": "A gun of Flame Bone and synthetic shell. It's bright red, as if ablaze, and its bullets burn anything to ashes.",
   "box": "WEAPONTEXT",
   "note": "about くれないの銃"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "08A2",
   "jp": "ステノン島で古くからつたわる\nモスマンの　医学ちしきをまとめた本\n荒野でかかる　病気の情報がほうふ",
-  "en": "A collection of Mothman medical knowledge, long handed down on Stenon Island. Full of facts on illnesses caught in the wastes.",
+  "en": "A collection of Mothman medical knowledge, long handed down on Stenon Island. Full of facts on illnesses caught in the wilds.",
   "box": "WEAPONTEXT",
   "note": "about モスマンの医学書"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "0A7D",
   "jp": "燃えるウロコで作られたオルゴール\nとてもはげしい　業火のような\nあつい音をはなつ",
-  "en": "A music box made of Blazing Scale. It gives off a hot sound, as fierce as a raging hellfire.",
+  "en": "A music box made of Blazing Scale. It gives off a hot sound, as fierce as a raging inferno.",
   "box": "WEAPONTEXT",
   "note": "about 業火のオルゴール"
  },

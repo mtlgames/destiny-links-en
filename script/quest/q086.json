@@ -101,7 +101,7 @@
  {
   "id": "1F01",
   "jp": "おや　本当かい？\nそれは　まあ　めでたいけど…{page}ファルファラには\nかわいそうなことしたね{page}あの子　かいぶつに　ふくしゅうするって\n死にものぐるいで　体をきたえてたから…{page}わかったよ　コセキのほうは\nこっちでなんとか直しとくよ",
-  "en": "Oh my, is that so? Well, that's happy news, I suppose, but...{page}It's a cruel thing for poor Farfalla.{page}That girl was going to take revenge on the monster. She's been training like her life depended on it...{page}All right, sweetie. I'll see to it that the family register gets put right, one way or another.",
+  "en": "Oh my, is that so? Well, that's happy news, I suppose, but...{page}We've done wrong by poor Farfalla.{page}That girl was going to take revenge on the monster. She's been training like her life depended on it...{page}All right, sweetie. I'll see to it that the family register gets put right, one way or another.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 1"
@@ -206,7 +206,7 @@
  {
   "id": "25EF",
   "jp": "昔は　なかのいい兄妹だったんだけどね\n妹はマジメすぎで　兄はフマジメすぎたんだ{page}あんたはファルファラに声をかけておくれ\nあんまり　気を落としちゃダメだよって…{page}生きてると　わかってからいうのも\nヘンな話なんだけどねえ",
-  "en": "They used to be such a close brother and sister, you know. But she was far too serious, and he wasn't nearly serious enough.{page}Go and have a word with Farfalla for me, sweetie. Tell her not to let it get her down...{page}Dearie me, it's a funny thing to say now that we know he's alive, though.",
+  "en": "They used to be such a close brother and sister, you know. But she was far too serious, and he wasn't nearly serious enough.{page}Go and have a word with Farfalla for me, sweetie. Tell her not to let it get to her...{page}Dearie me, it's a funny thing to say now that we know he's alive, though.",
   "speaker": "ごうよくエフィメラ",
   "box": "TALK",
   "note": "step 2"

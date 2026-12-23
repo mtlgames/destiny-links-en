@@ -30,7 +30,7 @@
  {
   "id": "00B2",
   "jp": "ヘルハルバルトを動かす機械部品の一部で\n生成方法は一切ふめいな　高性能発条\n入手情報：アィディオン地下　モンスター",
-  "en": "A part of the Hellhalbard's machinery. Powerful clockwork, made in a way nobody knows.\nFound: Aidion Underground, monsters",
+  "en": "A part of Hellhalbard's machinery. Powerful clockwork, made in a way nobody knows.\nFound: Aidion Underground, monsters",
   "box": "MATETEXT",
   "note": "about スチールギア"
  },
@@ -331,7 +331,7 @@
  {
   "id": "0108",
   "jp": "高性能な　せいみつ機械部品でありながら\n強度も高いアメイジオロスのカメラセンサー\n入手情報：エクメーネの砦　モンスター",
-  "en": "An Amazioros's camera sensor. A fine precision part, yet very sturdy.\nFound: Ecumene Fortress, monsters",
+  "en": "The Amazioros's camera sensor. A fine precision part, yet very sturdy.\nFound: Ecumene Fortress, monsters",
   "box": "MATETEXT",
   "note": "about 高性能センサー"
  },
@@ -492,7 +492,7 @@
  {
   "id": "0136",
   "jp": "カミナリの力がぎょうしゅくされた\nとてもこい電気エキスを宿した　化学土\n入手情報：ステノン荒野　採掘",
-  "en": "Chemical soil with a very strong volt extract. The power of lightning, condensed.\nFound: Stenon Wilds, digging",
+  "en": "Chemical soil with a very strong electric extract. The power of lightning, condensed.\nFound: Stenon Wilds, digging",
   "box": "MATETEXT",
   "note": "about エレキソイル"
  },
@@ -835,7 +835,7 @@
  {
   "id": "0198",
   "jp": "金属木素材と　ギア素材を合成してできる\n強い電気の力を宿した　合成金属木\n入手情報：素材合成",
-  "en": "Synthetic metal wood with strong volt power. Made from metal wood and a gear.\nFound: Synthesis",
+  "en": "Synthetic metal wood with strong electric power. Made from metal wood and a gear.\nFound: Synthesis",
   "box": "MATETEXT",
   "note": "about エレクトロウッド"
  },
@@ -2592,7 +2592,7 @@
  {
   "id": "0398",
   "jp": "つぶれずに　元の形をたもっている\nなにかの生物の　小さな目玉\n入手情報：レイオンの森他　モンスター",
-  "en": "A small eyeball from some creature. It has kept its shape without being crushed.\nFound: Leion Forest & elsewhere, monsters",
+  "en": "Some creature's small eyeball. Not squashed, but still in its original shape.\nFound: Leion Forest & elsewhere, monsters",
   "box": "MATETEXT",
   "note": "about 小さな目玉"
  },

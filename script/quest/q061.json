@@ -58,7 +58,7 @@
  {
   "id": "1D91",
   "jp": "ナゾの石板を\nファフネの村にとどけた",
-  "en": "Delivered the Mystery Tablet to the Fafne Village",
+  "en": "Delivered the Mystery Tablet to Fafne Village",
   "box": "QUESTSTEP",
   "note": "step 3 goal"
  },
@@ -72,7 +72,7 @@
  {
   "id": "1D93",
   "jp": "わしは　ちょっと考えたんだども…{page}ヤモリのトコでめっけた　ぞうふく石は\nファフネには　見せん方がいいかもしれん{page}見せるにしても　もう少し自分で\n調べてみてからにするだよ{page}ただ　それはそれとしてな\nもうひとつベツに　ヘーシュコン島まで\n行ってもらいたい用があるだよ{page}ヘーシュコンにある　ファフネの村で\n「本の虫」を　つかまえてだな\nこの「ナゾの石板」を　わたしてほしいだ{page}せかすようで　スマンのだけんども\nけっこう　急ぎの用だでな\n気持～ち　早めで　たのむだ",
-  "en": "I've been doin' a bit o' thinkin'...{page}That Amplifier Stone we found at the gecko's place... Might be best not to show it to the Fafne.{page}Or if I do show 'em, it'll be after I've studied it some more myself.{page}But that's that, and this is this. I got another errand that needs ya to go all the way to Hesychon Island.{page}In the Fafne Village on Hesychon, I want ya to catch hold of \"the bookworm\" and give him this Mystery Tablet.{page}I hate to rush ya, but it's a fairly urgent matter. So if ya could make it just a weeee bit on the quick side, I'd be obliged.",
+  "en": "I've been doin' a bit o' thinkin'...{page}That Amplifier Stone we found at the gecko's place... Might be best not to show it to the Fafne.{page}Or if I do show 'em, it'll be after I've studied it some more myself.{page}But that's that, and this is this. I got another errand that needs ya to go all the way to Hesychon Island.{page}In Fafne Village on Hesychon, I want ya to catch hold of \"the bookworm\" and give him this Mystery Tablet.{page}I hate to rush ya, but it's a fairly urgent matter. So if ya could make it just a weeee bit on the quick side, I'd be obliged.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"

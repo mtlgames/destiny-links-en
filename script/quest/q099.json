@@ -16,7 +16,7 @@
  {
   "id": "1988",
   "jp": "ファフネの村にいる長老に\n「ぞうふく石」をわたしてほしいんだよ\nあまり楽しい使いにはならないと思うが\nたのめるかね？",
-  "en": "I would like you to take an Amplifier Stone to the elder in Fafne Village. I don't think it will be a very pleasant errand, but may I ask it of you?",
+  "en": "I would like you to take an Amplifier Stone to the Elder in Fafne Village. I don't think it will be a very pleasant errand, but may I ask it of you?",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -72,7 +72,7 @@
  {
   "id": "1FD8",
   "jp": "たしかキミは　ファフネの村を\n通って来たんだったな{page}すまないが　そこの長老に\nわたしてほしいものがあるんだよ{page}あまり楽しい使いには\nならないと思うが　たのめるかね？",
-  "en": "You came by way of Fafne Village, if I remember rightly.{page}I'm sorry to trouble you, but there is something I would like you to give to the elder there.{page}I don't think it will be a very pleasant errand, but may I ask it of you?",
+  "en": "You came by way of Fafne Village, if I remember rightly.{page}I'm sorry to trouble you, but there is something I would like you to give to the Elder there.{page}I don't think it will be a very pleasant errand, but may I ask it of you?",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 0"
@@ -87,7 +87,7 @@
  {
   "id": "1FDA",
   "jp": "……ふむ　しかたがないな\nここは　おれが　いったんあずかろう{page}プランタの長老につたえてくれ\nたしかに受け取ったが…{page}どうするかは\nわれわれ自身で決めるとな",
-  "en": "...Hm. I suppose there's no other way. I'll hold on to this for now.{page}Tell the elder of the Planta this. We have received it, but...{page}...what we do with it, we will decide for ourselves.",
+  "en": "...Hm. I suppose there's no other way. I'll hold on to this for now.{page}Tell the Elder of the Planta this. We have received it, but...{page}...what we do with it, we will decide for ourselves.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 1"
@@ -102,7 +102,7 @@
  {
   "id": "1FDC",
   "jp": "これは　いわば「のろわれた石」だ{page}かれらも　すんなりと\n受け取ってはくれないだろうな{page}それは　わかるのだが…\nもう時間がないんだよ{page}長老でなくても　だれかにわたしてくれ\nそして　かれらに　つたえてほしい{page}アメイジアの民が　生きてゆくには\n大発条を動かさなくてはいけない{page}そして　それを動かしつづけるには\nファフネ人がいなければダメなんだと",
-  "en": "This is what you might call a \"cursed stone\".{page}I don't expect they will simply take it from you.{page}I do understand that, but... we have no more time.{page}It need not be the elder. Give it to any one of them. And then I want you to tell them this.{page}For the people of Amazia to live on, the Great Clockwork must be made to run.{page}And to keep it running, we cannot do without the Fafne.",
+  "en": "This is what you might call a \"cursed stone\".{page}I don't expect they will simply take it from you.{page}I do understand that, but... we have no more time.{page}It need not be the Elder. Give it to any one of them. And then I want you to tell them this.{page}For the people of Amazia to live on, the Great Clockwork must be made to run.{page}And to keep it running, we cannot do without the Fafne.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"

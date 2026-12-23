@@ -470,7 +470,7 @@
  {
   "id": "2347",
   "jp": "古くは天からの使いと　しんじられていた\nレアモンスターだが　その正体は長く生きた\nロックバードの羽が生えかわったものらしい",
-  "en": "A rare monster once believed to be a messenger from heaven. It seems it's really a long-lived Rockbird with new feathers.",
+  "en": "A rare monster once believed to be a messenger from heaven. In truth, it seems to be just a long-lived Rockbird with new feathers.",
   "box": "MONSTERDATA",
   "note": "about ゴクラクバード"
  },
@@ -698,7 +698,7 @@
  {
   "id": "236B",
   "jp": "陸上をケモノのように走り回る陸上鳥\nファフネでは　この鳥をたおせば一人前\nとされており　羽毛を成人のギシキに使う",
-  "en": "A land bird that runs like a beast. A Fafne who beats one is a grown-up, and its feathers are used in the coming-of-age rite.",
+  "en": "A land bird that runs like a beast. A Fafne who beats one counts as a grown-up, and its feathers are used in the coming-of-age rite.",
   "box": "MONSTERDATA",
   "note": "about シーピジョン"
  },
@@ -831,7 +831,7 @@
  {
   "id": "2380",
   "jp": "ウロコが岩のようにかたい地中魚\nキケンな薬品のしみこんだ地中でも\n生活できるよう　どくじの進化をとげた",
-  "en": "An underground fish with scales as hard as rock. It evolved in its own way to live even in soil soaked with dangerous chemicals.",
+  "en": "A burrowfish with scales as hard as rock. It evolved in its own way to live even in soil soaked with dangerous chemicals.",
   "box": "MONSTERDATA",
   "note": "about イワアンコウ"
  },

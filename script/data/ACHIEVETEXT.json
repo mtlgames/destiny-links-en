@@ -704,7 +704,7 @@
  {
   "id": "13EC",
   "jp": "ヘルハルバルトをたおした",
-  "en": "Defeated the Hellhalbard",
+  "en": "Defeated Hellhalbard",
   "box": "ACHIEVETEXT"
  },
  {
@@ -752,7 +752,7 @@
  {
   "id": "13F4",
   "jp": "むきずでヘルハルバルトをたおした",
-  "en": "Defeated the Hellhalbard without a scratch",
+  "en": "Defeated Hellhalbard without a scratch",
   "box": "ACHIEVETEXT"
  },
  {
@@ -800,7 +800,7 @@
  {
   "id": "13FC",
   "jp": "ハードでヘルハルバルトをたおした",
-  "en": "Defeated the Hellhalbard on Hard",
+  "en": "Defeated Hellhalbard on Hard",
   "box": "ACHIEVETEXT"
  },
  {
@@ -1016,43 +1016,43 @@
  {
   "id": "1420",
   "jp": "小さなこうえき船がはじめて入港した",
-  "en": "A small trade ship made its first call",
+  "en": "A small trade ship made its first port call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1421",
   "jp": "大きなこうえき船がはじめて入港した",
-  "en": "A large trade ship made its first call",
+  "en": "A large trade ship made its first port call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1422",
   "jp": "しょくにん船がはじめて入港した",
-  "en": "An artisan ship made its first call",
+  "en": "An artisan ship made its first port call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1423",
   "jp": "小さな客船がはじめて入港した",
-  "en": "A small passenger ship made its first call",
+  "en": "A small passenger ship made its first port call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1424",
   "jp": "大きな客船がはじめて入港した",
-  "en": "A large passenger ship made its first call",
+  "en": "A large passenger ship made its first port call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1425",
   "jp": "かいぞく船がはじめて入港した",
-  "en": "A pirate ship made its first call",
+  "en": "A pirate ship made its first port call",
   "box": "ACHIEVETEXT"
  },
  {
   "id": "1426",
   "jp": "ごえい船がはじめて入港した",
-  "en": "An escort ship made its first call",
+  "en": "An escort ship made its first port call",
   "box": "ACHIEVETEXT"
  },
  {

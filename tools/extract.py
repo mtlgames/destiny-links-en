@@ -33,6 +33,7 @@ MISC = [
     ("lua/components/talkproc.lua", " >>>容姿変更カスタム", "looks like a debug entry"),
     ("banner", "デスティニー リンクス\nバンダイナムコゲームス", "game title and publisher in the DS menu"),
     ("arm9", "なまえ", "UTF-16, at most 7 characters; guess: the default wireless name"),
+    ("lua/menu/shopgame.lua", " " * 10, "room for the monster icon before its name; our half-width space is narrower, the full-width one is not"),
 ]
 
 

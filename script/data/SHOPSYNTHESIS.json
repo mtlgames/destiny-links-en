@@ -104,13 +104,13 @@
  {
   "id": "0075",
   "jp": "この道具を　いくつ作りますか？",
-  "en": "Make how many of this tool?",
+  "en": "How many of this tool do you want to make?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "0076",
   "jp": "この素材を　いくつ作りますか？",
-  "en": "Make how many of this material?",
+  "en": "How many of this material do you want to make?",
   "box": "SHOPSYNTHESIS"
  },
  {
@@ -146,19 +146,19 @@
  {
   "id": "135A",
   "jp": "この武器を　いくつ売りますか？",
-  "en": "Sell how many of this weapon?",
+  "en": "How many of this weapon do you want to sell?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "135B",
   "jp": "このアクセサリを　いくつ売りますか？",
-  "en": "Sell how many of this accessory?",
+  "en": "How many of this accessory do you want to sell?",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "135C",
   "jp": "この道具を　いくつ売りますか？",
-  "en": "Sell how many of this tool?",
+  "en": "How many of this tool do you want to sell?",
   "box": "SHOPSYNTHESIS"
  },
  {
@@ -194,25 +194,25 @@
  {
   "id": "1363",
   "jp": "はい　作ります",
-  "en": "Yes, make it.",
+  "en": "Yes, make it",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "1368",
   "jp": "いいえ　作りません",
-  "en": "No, don't make it.",
+  "en": "No, don't make it",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "136B",
   "jp": "はい　装備します",
-  "en": "Yes, equip it.",
+  "en": "Yes, equip it",
   "box": "SHOPSYNTHESIS"
  },
  {
   "id": "136C",
   "jp": "いいえ　装備しません",
-  "en": "No, don't equip it.",
+  "en": "No, don't equip it",
   "box": "SHOPSYNTHESIS"
  },
  {

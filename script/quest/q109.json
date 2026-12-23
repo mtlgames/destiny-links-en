@@ -124,7 +124,7 @@
  {
   "id": "280B",
   "jp": "やあ　{FA80}{page}キミが大発条を　めざめさせてくれたことで\n少なくともアィディオンは　とても\nすごしやすい場所になったよ{page}いろいろと　めんどうなことを\nさせてしまったようだが…{page}せっかくだ　もう少しだけ\nつきあってもらおう{page}ポーチカにはいっておいたが\n「今のアメイジア」は\nよく見ておいてくれたかな？{page}…よし\nそれなら　もんだいない{page}この石を持っていてくれ\n名を「大ぞうふく石」という{page}まずは手始めに　レイオン島で\n「白金のヤシの実」を取ってきてもらおう{page}見たことも聞いたこともないか？{page}それは　だれにとっても同じだよ\n「今までは」…　なかったのだからね{page}しかし　大ぞうふく石を\n持っているときなら　手に入れられる{page}行って　見てくるといい\nアメイジアが　どのように\nかわったのかをね",
-  "en": "Ah, {FA80}.{page}Since you awakened the Great Clockworks, Aidion, at least, has become a very comfortable place to live.{page}It seems I've put you to all sorts of trouble...{page}But since you're here, bear with me just a little longer.{page}I did tell Pochka to pass it on. Did you take a good look at \"Amazia as it is now\"?{page}...Good. Then there's no problem.{page}Take this stone with you. It is called the Great Amplifier.{page}To begin with, I'll have you fetch a Platinum Coconut from Leion Island.{page}You've never seen or heard of one?{page}The same goes for everyone. \"Until now\", you see... there was no such thing.{page}But while you carry the Great Amplifier, you can get one.{page}Go and see for yourself. See how Amazia has changed.",
+  "en": "Ah, {FA80}.{page}Since you awakened the Great Clockworks, Aidion, at least, has become a very comfortable place to live.{page}It seems I've put you to all sorts of trouble...{page}But since you're here, bear with me just a little longer.{page}I did tell Pochka to pass it on. Did you take a good look at \"Amazia as it is now\"?{page}...Good. Then there's no problem.{page}Take this stone with you. It is called the Great Amplifier.{page}To begin with, I'll have you fetch a Platinum Coconut from Leion Island.{page}You've never seen or heard of one?{page}Nor has anyone else. There was no such thing, you see... \"until now\".{page}But while you carry the Great Amplifier, you can get one.{page}Go and see for yourself. See how Amazia has changed.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 3"
@@ -139,7 +139,7 @@
  {
   "id": "280D",
   "jp": "…行ってきた",
-  "en": "...I went there",
+  "en": "...I'm back",
   "box": "SELECT",
   "note": "step 4, choice when talking to 大木長老コーリニ"
  },

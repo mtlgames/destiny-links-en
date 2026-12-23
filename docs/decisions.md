@@ -16,3 +16,5 @@ D1-D8 come from the owner's standing answers for unattended runs (2026-12-24), n
 | D6 | 2026-12-24 | Specs and plans | need approval, pre-approved | Pre-approved; every checkpoint too. Never create a GitHub release or change the repo's visibility |
 | D7 | 2026-12-24 | Saves the user already has | - | None; reach scenes with the debug tool |
 | D8 | 2026-12-24 | Review agent | - | `claude:claude-opus-5-6:high` through the skill's `review_agent.py` |
+| D9 | 2026-12-24 | Tiny Japanese lines on the old map behind the title screen (`menu/titlea`, `menu/titleb`) | redraw, keep | Keep (agent's call, open to the owner): letters about 5 px high, blurred into the parchment, that a Japanese player can't read either. They are texture, not text |
+| D10 | 2026-12-24 | Name keyboard | as in the original, English first | Opens on Letters instead of Hiragana (agent's call); Latin letters in names use the narrow glyphs. All four tabs stay. The codes saved are the original's |

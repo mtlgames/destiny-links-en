@@ -88,3 +88,7 @@ menu/shopscoreboard:BG_B.NSCR	スコアボード	shop header	high	done
 menu/shopscoreboard:RESULTWIN.NCER	フレンド + small labels, scrambled in the render	result window	low	done
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	モンスターとうばつ数 / 探検記録ポイント数 / クエストクリア数 / 素材所持数合計 / 所持金合計 / プレイ時間合計	score category plates	high	done
 menu/title:FIRSTMENU.NCER	Wi-Fiコネクション設定 (new game / continue are English)	title menu	high	done
+interface/menumainaonce:MENUMAINA_ONCE.NCGR	ステータス / そうこ / クエスト / モンスターずかん / 探検記録 / ワールドマップ	main menu rolls, in port	high	done
+interface/menumainbonce:MENUMAINB_ONCE.NCGR	そうこ / クエスト / モンスターずかん / 探検記録 / 港へもどる	main menu rolls, at sea	high	done
+menu/shopgame:HAVEDATAWIN.NCER	所持金	window label	high	done
+menu/title:TITLE2.NCER menu/staffroll:LOGO.NCER	tiny kana line under the English logo (erased)	title logo	high	done

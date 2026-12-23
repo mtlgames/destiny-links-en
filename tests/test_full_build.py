@@ -40,6 +40,7 @@ def test_changed_entries_are_ours(made):
     assert ea.keys() == eb.keys()
     ours = {h for h, _ in mess.files(a)} | {brp.name_hash(font.ENTRY)} | set(pictures)
     ours |= {brp.name_hash(e["box"]) for e in entries if e["id"].startswith("misc")}
+    ours |= {brp.name_hash(path) for path, *_ in build.LUA}
     assert not {f"{h:08x}" for h in ea if ea[h] != eb[h]} - {f"{h:08x}" for h in ours}
     for h, want in pictures.items():
         assert build.unpacked(b, h) == want

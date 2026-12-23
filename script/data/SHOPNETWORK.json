@@ -8,13 +8,13 @@
  {
   "id": "0F96",
   "jp": "こうもくを　えらんでください",
-  "en": "Choose an item.",
+  "en": "Choose an option.",
   "box": "SHOPNETWORK"
  },
  {
   "id": "0F9B",
   "jp": "ＤＳワイヤレスプレイで\n近くにいるフレンドと\nおたがいのレポートを交換できます",
-  "en": "Use DS Wireless Play to exchange reports with a friend nearby.",
+  "en": "Use DS wireless play to exchange reports with a friend nearby.",
   "box": "SHOPNETWORK"
  },
  {
@@ -500,7 +500,7 @@
  {
   "id": "2D5F",
   "jp": "あなたの港にいるフレンドのレポートは\nそのまま　のこりますが\nＷｉ－Ｆｉコネクションを使って\nレポートの更新をするには\nおたがいのフレンドコードを入力しなおすか\nＤＳワイヤレスプレイで更新がひつようです",
-  "en": "The reports of friends at your port will stay as they are, but to update reports over Wi-Fi Connection, you need to enter each other's friend codes again or update them by DS Wireless Play.",
+  "en": "The reports of friends at your port will stay as they are, but to update reports over Wi-Fi Connection, you need to enter each other's friend codes again or update them by DS wireless play.",
   "box": "SHOPNETWORK"
  },
  {

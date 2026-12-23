@@ -8,7 +8,7 @@ shops_money	game	11	100	3	-	-
 shops_ship	game	11	100	3	15,13	-
 shops_fee	game	11	100	4	13,9	-
 shops_challenge	game	11	100	15	2	-
-shops_rate	game	11	100	15	1	-
+shops_rate	game	11	100	1	-	-
 shops_crew_a	MPLUSRounded1c-ExtraBold.ttf	14	100	1	-	-
 shops_crew_b	MPLUSRounded1c-ExtraBold.ttf	14	100	2	-	-
 shops_message	game	11	100	2	-	-

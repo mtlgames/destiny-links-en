@@ -135,7 +135,7 @@
  {
   "id": "2588",
   "jp": "医学書なら　なんでもわかるぞ\nたよりにしたまえ！",
-  "en": "There's no medical book I don't understand. You may rely on me!",
+  "en": "Ain't a medical book I don't understand. Ya can rely on me!",
   "speaker": "お医者さん",
   "box": "CREWMESS"
  },
@@ -205,7 +205,7 @@
  {
   "id": "2592",
   "jp": "ゆうしゅうな傭兵を\n格安で　しょうかいしますよ～",
-  "en": "Top-class mercenaries at rock-bottom prices! Let me introduce you!",
+  "en": "Top-class mercenaries at rock-bottom prices! Lemme introduce yooou!",
   "speaker": "スカウトマン",
   "box": "CREWMESS"
  },
@@ -219,7 +219,7 @@
  {
   "id": "2594",
   "jp": "傭兵のことなら\nおれにまかせな！",
-  "en": "When it comes to mercenaries, leave it to me!",
+  "en": "When it comes to mercenaries, just leave it aaall to me, y'know?",
   "speaker": "スカウトマスター",
   "box": "CREWMESS"
  },
@@ -254,7 +254,7 @@
  {
   "id": "2599",
   "jp": "大ふごうのむすめ\n船に乗せると　武器・アクセサリ・道具の\n買い取り料金が　全品少し高くなる",
-  "en": "A Tycoon's Daughter. With her aboard, all weapons, accessories and tools sell for a little more.",
+  "en": "A tycoon's daughter. With her aboard, all weapons, accessories and tools sell for a little more.",
   "box": "CREWMESS",
   "note": "about 大ふごうのむすめ"
  },
@@ -275,7 +275,7 @@
  {
   "id": "259C",
   "jp": "武器・アクセサリ・道具を\n高くかいとるぞ！",
-  "en": "Weapons, accessories, tools! I'll be buyin' the lot at a handsome price!",
+  "en": "Weapons, accessories, tools! I shall buy the lot at a handsome price, oh yes, I shall!",
   "speaker": "大ふごうパパ",
   "box": "CREWMESS"
  },
@@ -359,7 +359,7 @@
  {
   "id": "25A8",
   "jp": "ちりょう薬がほしい？\nわけてあげてもいいけどね",
-  "en": "You want medicine? I suppose I could spare you some.",
+  "en": "Ya want medicine? Guess I could spare ya some.",
   "speaker": "ほきゅう隊隊長",
   "box": "CREWMESS"
  },
@@ -373,7 +373,7 @@
  {
   "id": "25AA",
   "jp": "あんた　どうのはへん\n持ってないかい？",
-  "en": "Say, you wouldn't have a Copper Shard on you, would you?",
+  "en": "Say, ya wouldn't have a Copper Shard on ya, would ya?",
   "speaker": "鉱石コレクター",
   "box": "CREWMESS"
  },
@@ -387,7 +387,7 @@
  {
   "id": "25AC",
   "jp": "鉄のはへんって石を探してるんだ\n持ってるなら　買わせてくれ",
-  "en": "I'm looking for a stone called an Iron Shard. If you've got one, let me buy it.",
+  "en": "I'm lookin' for a stone called an Iron Shard. If ya got one, let me buy it.",
   "speaker": "鉱石商人",
   "box": "CREWMESS"
  },
@@ -429,7 +429,7 @@
  {
   "id": "25B2",
   "jp": "フロストツリーって\nしってるかい？",
-  "en": "Have you ever heard of the Frost Tree?",
+  "en": "Ever heard of the Frost Tree, pal?",
   "speaker": "木コレクター",
   "box": "CREWMESS"
  },
@@ -471,7 +471,7 @@
  {
   "id": "25B8",
   "jp": "サザンフラワー下さい！\nじゃなかった…売って下さい",
-  "en": "Give me Southern Flowers! Oh, no, wait... SELL me Southern Flowers!",
+  "en": "Give me Southern Flowers! Oh, like, no, wait... SELL me Southern Flowers!",
   "speaker": "植物商人",
   "box": "CREWMESS"
  },

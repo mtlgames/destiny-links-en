@@ -93,7 +93,7 @@
  {
   "id": "04A2",
   "jp": "わたくし　ピエモントともうします{page}「つうしん」について\nわからないことが　ありましたら\nごせつめいさせていただきます",
-  "en": "My name is Piemont, if I may introduce myself.{page}Should there be anything you do not understand about \"communications\", allow me to explain it to you.",
+  "en": "My name is Piemont, if I may introduce myself.{page}Should there be anything about \"Wireless\" that you do not understand, allow me to explain it.",
   "speaker": "世話役ピエモント",
   "box": "TALK"
  },
@@ -205,7 +205,7 @@
  {
   "id": "0509",
   "jp": "わが名はアニモーン\nプランタの天使　アニモーンだ{page}……ぜんぜん　しんじてないカオだな{page}そんなことは　どうでもいい\nおまえは　ここに近づくな\nそして　だれも　ここに近づけるな{page}……死ぬことになるぞ",
-  "en": "I am Anemone. Anemone, angel of the Planta.{page}......That face says you don't believe a word of it.{page}Well, never mind that. Do not come near this place. And do not let anyone else come near it.{page}......It will be the death of you.",
+  "en": "I am Anemone. Anemone, angel of the Planta.{page}...That face says you don't believe a word of it.{page}Well, never mind that. Do not come near this place. And do not let anyone else come near it.{page}...It will be the death of you.",
   "speaker": "まんまるアニモーン",
   "box": "TALK"
  },
@@ -261,7 +261,7 @@
  {
   "id": "0C77",
   "jp": "……何もしていない\nただ　けいこくしてるだけだ\nここには近づかないほうがいい",
-  "en": "......I am not doing anything. I am only giving a warning. You had better not come near this place.",
+  "en": "...I am not doing anything. I am only giving a warning. You had better not come near this place.",
   "speaker": "まんまるアニモーン",
   "box": "TALK"
  },
@@ -275,7 +275,7 @@
  {
   "id": "0C79",
   "jp": "わが名はアニモーン\nたしかに　プランタの天使ではある{page}が…　天使だから　なんでもできる\nとでも思っているのか？{page}生きる者は　生きるべきだから生き\n死ぬ者は　死ぬべきだから死ぬのだ{page}それは　天使が手出しや口出しを\nするようなことではない{page}教えてやろう　天使というのは……{page}……まあ　整理役みたいなモンだ",
-  "en": "I am Anemone. And it is true, I am an angel of the Planta.{page}But... do you suppose an angel can do anything at all, just because he's an angel?{page}Those who live do so because they ought to live. Those who die do so because they ought to die.{page}It is not a thing for angels to stick their hands or their noses into.{page}Let me tell you what an angel is......{page}......Eh, I'm basically the guy who keeps things sorted.",
+  "en": "I am Anemone. And it is true, I am an angel of the Planta.{page}But... do you suppose an angel can do anything at all, just because he's an angel?{page}Those who live do so because they ought to live. Those who die do so because they ought to die.{page}It is not a thing for angels to stick their hands or their noses into.{page}Let me tell you what an angel is...{page}...Eh, I'm basically the guy who keeps things sorted.",
   "speaker": "まんまるアニモーン",
   "box": "TALK"
  },
@@ -583,7 +583,7 @@
  {
   "id": "0CA8",
   "jp": "……ヒマそうね　あんた",
-  "en": "......Got nothing better to do, have you?",
+  "en": "...Got nothing better to do, have you?",
   "speaker": "スネたコチネラ",
   "box": "TALK"
  },
@@ -618,7 +618,7 @@
  {
   "id": "0CAD",
   "jp": "……なんでえ　おまえ？",
-  "en": "......Who the heck're you?",
+  "en": "...Who the heck're you?",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK"
  },
@@ -674,14 +674,14 @@
  {
   "id": "0CB5",
   "jp": "……あ？",
-  "en": "......Huh?",
+  "en": "...Huh?",
   "speaker": "ネジ回しのマジョリノ",
   "box": "TALK"
  },
  {
   "id": "0CB6",
   "jp": "……またおまえか",
-  "en": "......You again?",
+  "en": "...You again?",
   "speaker": "ネジ回しのマジョリノ",
   "box": "TALK"
  },
@@ -758,7 +758,7 @@
  {
   "id": "0CC1",
   "jp": "……やあ",
-  "en": "......Hi.",
+  "en": "...Hi.",
   "speaker": "なきむしクリサリデ",
   "box": "TALK"
  },
@@ -849,7 +849,7 @@
  {
   "id": "0CCE",
   "jp": "……また　きたの？",
-  "en": "......You came back?",
+  "en": "...You came back?",
   "speaker": "ファレナ",
   "box": "TALK"
  },
@@ -926,14 +926,14 @@
  {
   "id": "0CD9",
   "jp": "……なによ　アンタ",
-  "en": "......What do YOU want?",
+  "en": "...What do YOU want?",
   "speaker": "いかりのファルファラ",
   "box": "TALK"
  },
  {
   "id": "0CDA",
   "jp": "……なに？",
-  "en": "......What?",
+  "en": "...What?",
   "speaker": "いかりのファルファラ",
   "box": "TALK"
  },
@@ -2270,7 +2270,7 @@
  {
   "id": "0E9C",
   "jp": "……やあ",
-  "en": "......Good day.",
+  "en": "...Good day.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK"
  },
@@ -2354,21 +2354,21 @@
  {
   "id": "0EAB",
   "jp": "……ちッ",
-  "en": "......Tch.",
+  "en": "...Tch.",
   "speaker": "ひねくれのコラ",
   "box": "TALK"
  },
  {
   "id": "0EAC",
   "jp": "……ん～？",
-  "en": "......Hmmm?",
+  "en": "...Hmmm?",
   "speaker": "ひねくれのコラ",
   "box": "TALK"
  },
  {
   "id": "0EAD",
   "jp": "……やあ",
-  "en": "......Hello.",
+  "en": "...Hello.",
   "speaker": "ひねくれのコラ",
   "box": "TALK"
  },
@@ -2382,14 +2382,14 @@
  {
   "id": "0EB0",
   "jp": "……ん？",
-  "en": "......Hm?",
+  "en": "...Hm?",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK"
  },
  {
   "id": "0EB1",
   "jp": "……なに？",
-  "en": "......What?",
+  "en": "...What?",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK"
  },
@@ -2410,7 +2410,7 @@
  {
   "id": "0EB5",
   "jp": "……ふんッ",
-  "en": "......Hmph!",
+  "en": "...Hmph!",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK"
  },
@@ -2424,7 +2424,7 @@
  {
   "id": "0EB7",
   "jp": "……なにか？",
-  "en": "......What is it?",
+  "en": "...What is it?",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK"
  },
@@ -2438,21 +2438,21 @@
  {
   "id": "0EBA",
   "jp": "……出て行け！",
-  "en": "......Get out!",
+  "en": "...Get out!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK"
  },
  {
   "id": "0EBB",
   "jp": "……なにか用か？",
-  "en": "......What do you want?",
+  "en": "...What do you want?",
   "speaker": "ふきげん長老のビン",
   "box": "TALK"
  },
  {
   "id": "0EBC",
   "jp": "……なんだ　{FA80}か",
-  "en": "......Oh. Just you, {FA80}.",
+  "en": "...Oh. Just you, {FA80}.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK"
  },
@@ -3194,28 +3194,28 @@
  {
   "id": "0F41",
   "jp": "……しっ！　大きな声ださないで！\nわかってる！わかってるって！\n見た目……　かえてみたいんでしょ？",
-  "en": "......Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
+  "en": "...Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
   "speaker": "？？？",
   "box": "TALK"
  },
  {
   "id": "0F42",
   "jp": "……しっ！　大きな声ださないで！\nわかってる！わかってるって！\n見た目……　かえてみたいんでしょ？",
-  "en": "......Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
+  "en": "...Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
   "speaker": "？？？",
   "box": "TALK"
  },
  {
   "id": "0F43",
   "jp": "……しっ！　大きな声ださないで！\nわかってる！わかってるって！\n見た目……　かえてみたいんでしょ？",
-  "en": "......Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
+  "en": "...Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
   "speaker": "？？？",
   "box": "TALK"
  },
  {
   "id": "0F44",
   "jp": "……しっ！　大きな声ださないで！\nわかってる！わかってるって！\n見た目……　かえてみたいんでしょ？",
-  "en": "......Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
+  "en": "...Shh! Keep your voice down! I know! I know, already! You want to try... changing your looks, right?",
   "speaker": "？？？",
   "box": "TALK"
  },
@@ -3530,28 +3530,28 @@
  {
   "id": "0F7D",
   "jp": "シケてんな　まったく\n……いや　こっちの話",
-  "en": "Tacky, real tacky. Sheesh. ......Nah, just talkin' to myself.",
+  "en": "Tacky, real tacky. Sheesh. ...Nah, just talkin' to myself.",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK"
  },
  {
   "id": "0F7E",
   "jp": "ススけてんな　まったく\n……いや　こっちの話",
-  "en": "Mucky, real mucky. Sheesh. ......Nah, just talkin' to myself.",
+  "en": "Mucky, real mucky. Sheesh. ...Nah, just talkin' to myself.",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK"
  },
  {
   "id": "0F7F",
   "jp": "ネボケてんのか　まったく\n……いや　こっちの話",
-  "en": "Flaky, real flaky. Sheesh. ......Nah, just talkin' to myself.",
+  "en": "Flaky, real flaky. Sheesh. ...Nah, just talkin' to myself.",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK"
  },
  {
   "id": "0F80",
   "jp": "スットボケてんな　まったく\n……いや　こっちの話",
-  "en": "Sneaky, real sneaky. Sheesh. ......Nah, just talkin' to myself.",
+  "en": "Sneaky, real sneaky. Sheesh. ...Nah, just talkin' to myself.",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK"
  },
@@ -3579,7 +3579,7 @@
  {
   "id": "0FCA",
   "jp": "フォルミカだよ　…おぼえてない？{page}大人になったら　この大発条を\n動かしたいって思ってたんだけどさ{page}……アッサリ　動いちゃった{page}さ～て　これから\nどんな大人になろうかな…",
-  "en": "I'm Formica. ...Don't you remember me?{page}You know, I used to say I wanted to run this Great Clockwork when I grew up...{page}......And now it's running. Just like that.{page}Sooo, what kind of grown-up should I be now...?",
+  "en": "I'm Formica. ...Don't you remember me?{page}You know, I used to say I wanted to run this Great Clockwork when I grew up...{page}...And now it's running. Just like that.{page}Sooo, what kind of grown-up should I be now...?",
   "speaker": "どろんこフォルミカ",
   "box": "TALK"
  },
@@ -3593,7 +3593,7 @@
  {
   "id": "0FCC",
   "jp": "どういう仕組みなのかは　しらないけど\n力をためて　はき出すものなんだって{page}そして　いちど回り出したら　その後は\nず～っと勝手に回ってるものらしいよ{page}エクメーネの大発条は動きつづけてるのに\nモスマンは　それを　ず～っと\nヒトの力で回そうとしてきたんだ{page}……バカみたいだろ？",
-  "en": "I don't know how it works, but they say it stores up power and then lets it out.{page}And once it starts turning, it just keeps going by itself, like, forever.{page}Ecumene's Great Clockwork never stopped, but us Mothmen have been trying to turn ours by hand this whole time.{page}......Pretty dumb, huh?",
+  "en": "I don't know how it works, but they say it stores up power and then lets it out.{page}And once it starts turning, it just keeps going by itself, like, forever.{page}Ecumene's Great Clockwork never stopped, but us Mothmen have been trying to turn ours by hand this whole time.{page}...Pretty dumb, huh?",
   "speaker": "どろんこフォルミカ",
   "box": "TALK"
  },
@@ -3677,7 +3677,7 @@
  {
   "id": "0FDA",
   "jp": "なにって　おめぇ…\nこれで大発条を回そうとしてんだよ{page}おれらが　こいつを回すだろ？\nで…　この力が大発条の力になって\nその力が　村まで　つたわってな{page}水くみやらコナひきやら明かりやら\n機械の力やらってモンになるんだよ！{page}……たぶんな{page}それって　おれらが村で　水くんで\nランプに油入れて　機械の仕事を\n手でやった方がハナシ早くねえかって？{page}い…　いや　そんなことねえ！{page}大発条があれば　みんな幸せになれるって\nアニキもいってたしな！",
-  "en": "Whaddya mean, what... We're tryin' to turn the Great Clockwork with this thing!{page}See, we crank this, right? And then... our power turns into the Great Clockwork's power, and that goes all the way to the village.{page}And there it turns into drawin' water and grindin' flour and lights and power for machines and all that!{page}......Prob'ly.{page}Wouldn't it be quicker if we just drew the water, filled the lamps and did the machines' work by hand in the village, ya say?{page}N-no... No, it ain't like that, dammit!{page}With the Great Clockwork, everybody can be happy! My big brother said so too, y'know!",
+  "en": "Whaddya mean, what... We're tryin' to turn the Great Clockwork with this thing!{page}See, we crank this, right? And then... our power turns into the Great Clockwork's power, and that goes all the way to the village.{page}And there it turns into drawin' water and grindin' flour and lights and power for machines and all that!{page}...Prob'ly.{page}Wouldn't it be quicker if we just drew the water, filled the lamps and did the machines' work by hand in the village, ya say?{page}N-no... No, it ain't like that, dammit!{page}With the Great Clockwork, everybody can be happy! My big brother said so too, y'know!",
   "speaker": "ネジ回しのキオチョラ",
   "box": "TALK"
  },
@@ -3789,7 +3789,7 @@
  {
   "id": "0FF5",
   "jp": "モスマンが　何者かってこと…？{page}そんな話　なにもこんなときに\nしなくてもいいじゃない{page}……できそこないよ{page}何千年だか何万年だか前…\nアメイジアが楽園だったころから\nゴミタメでくらしてた落ちこぼれよ{page}ずっとエクメーネ人にコキ使われて\nバカにされて　そして死ぬの\nそういうふうに　できてるのよ",
-  "en": "What the Mothmen really are...?{page}Do you have to bring that up at a time like this, of all times?{page}......We're rejects.{page}Thousands of years ago, tens of thousands, whatever... Even when Amazia was a paradise, we were the dropouts living in the garbage dump.{page}The Ecumeneans work us to the bone and laugh at us, and then we die. That's how we're made.",
+  "en": "What the Mothmen really are...?{page}Do you have to bring that up at a time like this, of all times?{page}...We're rejects.{page}Thousands of years ago, tens of thousands, whatever... Even when Amazia was a paradise, we were the dropouts living in the garbage dump.{page}The Ecumeneans work us to the bone and laugh at us, and then we die. That's how we're made.",
   "speaker": "ファレナ",
   "box": "TALK"
  },
@@ -3803,7 +3803,7 @@
  {
   "id": "0FF9",
   "jp": "ぼくは　ア…　アルアルモンだよ\nきみは　レイオン島のひと？{page}……{page}…へえ　そうなんだ",
-  "en": "I'm A... Alalmon. Are you from Leion Island?{page}......{page}...Oh. I see...",
+  "en": "I'm A... Alalmon. Are you from Leion Island?{page}...{page}...Oh. I see...",
   "speaker": "まいごのアルン",
   "box": "TALK"
  },
@@ -3859,7 +3859,7 @@
  {
   "id": "1012",
   "jp": "……ファルファラよ{page}「ふあるふあら」じゃないわ\nバカにしてると　はりたおすわよ",
-  "en": "......I'm Farfalla!{page}Not \"FalFalfa\"! Make fun of me and I'll slap you silly!",
+  "en": "...I'm Farfalla!{page}Not \"FalFalfa\"! Make fun of me and I'll slap you silly!",
   "speaker": "いかりのファルファラ",
   "box": "TALK"
  },
@@ -3901,7 +3901,7 @@
  {
   "id": "101F",
   "jp": "なんでって　ステラー族に助けてもらって\nその後　他に行くところがなかったから{page}ぼく　寒さに強い方だったんだけど\nここまで冷えるとさすがにキビシイね{page}でもステラーのみんなは　ぼくに\n泳ぎに行こうとか　いうんだよ{page}……死んじゃうよね？",
-  "en": "Why? Well, the Steller saved me, and after that I had nowhere else to go.{page}I've always been pretty good with the cold, but when it gets THIS chilly, even I have a rough time of it.{page}And the Steller still go and ask me to come swimming with them.{page}......I'd die, wouldn't I?",
+  "en": "Why? Well, the Steller saved me, and after that I had nowhere else to go.{page}I've always been pretty good with the cold, but when it gets THIS chilly, even I have a rough time of it.{page}And the Steller still go and ask me to come swimming with them.{page}...I'd die, wouldn't I?",
   "speaker": "のほほんゼッカ",
   "box": "TALK"
  },
@@ -3999,7 +3999,7 @@
  {
   "id": "103C",
   "jp": "うるせえよ！\nおれは客としゃべるんじゃねえ\n客のカネと　しゃべってんだ！{page}だから　カネもねえヤツと\nしゃべるクチは　持っちゃいねえ！{page}……とか思ってたんだけどな{page}そうすると　モスマンはだれも\nカネ持ってないから　おれは\nだれともしゃべれなくなっちまうんだよ",
-  "en": "Shaddup! I don't talk to customers! I talk to customers' MONEY!{page}So if ya got no money, I got no mouth to talk to ya with!{page}......Or that's what I used to think, anyway.{page}But, see, no Mothman's got any money. So that leaves me with nobody to talk to at all.",
+  "en": "Shaddup! I don't talk to customers! I talk to customers' MONEY!{page}So if ya got no money, I got no mouth to talk to ya with!{page}...Or that's what I used to think, anyway.{page}But, see, no Mothman's got any money. So that leaves me with nobody to talk to at all.",
   "speaker": "店番ラニョ",
   "box": "TALK"
  },
@@ -4048,14 +4048,14 @@
  {
   "id": "104A",
   "jp": "……え？",
-  "en": "......Huh?",
+  "en": "...Huh?",
   "box": "SELECT",
   "note": "choice when talking to ？？？"
  },
  {
   "id": "104B",
   "jp": "「イカヅチのオシュミル」\nまたの名を「血まみれクジラ」です{page}サーベルで　スブリしてたら\nなんでかアタマにささって\n血がブワ～ッて　ふき出したんです{page}……もしかして　わたし\n傭兵に向いてませんか？",
-  "en": "I'm \"Osumil the Thunderbolt\", also known as the \"Blood-Soaked Whale\"!{page}I was practicing my saber swings, and somehow it got stuck in my head, and the blood just went WHOOSH!{page}......Um, could it be that I'm not cut out to be a mercenary?",
+  "en": "I'm \"Osumil the Thunderbolt\", also known as the \"Blood-Soaked Whale\"!{page}I was practicing my saber swings, and somehow it got stuck in my head, and the blood just went WHOOSH!{page}...Um, could it be that I'm not cut out to be a mercenary?",
   "speaker": "？？？",
   "box": "TALK"
  },
@@ -4069,7 +4069,7 @@
  {
   "id": "104D",
   "jp": "……も　もうムリですッ！\nネズミにまで　食べられそうに\nなったんですよッ！？{page}これいじょう　こんなトコで\n傭兵なんてやってたら\nホントに食べられちゃいますッ！{page}……でも　王国に帰る船は\nしばらく来ないんですよね…",
-  "en": "......I-I can't take it anymore! Even the RATS tried to eat me!{page}If I go on being a mercenary in a place like this, I really WILL get eaten!{page}......But there won't be a ship back to the Kingdom for a while, will there...?",
+  "en": "...I-I can't take it anymore! Even the RATS tried to eat me!{page}If I go on being a mercenary in a place like this, I really WILL get eaten!{page}...But there won't be a ship back to the Kingdom for a while, will there...?",
   "speaker": "？？？",
   "box": "TALK"
  },
@@ -4111,7 +4111,7 @@
  {
   "id": "1057",
   "jp": "ウルティムムと申します\nせんもんは　生体と発条の\nせつごうです{page}あなたも　自分の体に\n発条をつないでみませんか？{page}モンスターなみの　力と\nじょうぶさと　速さと　回復力と\nじゅみょうが手に入りますよ{page}……というよりも　そうなったら\nすでに「モンスターなみ」ではなく\nモンスターそのもの　なんですけれども",
-  "en": "My name is Ultimum! My specialty is the joining of living bodies and clockwork.{page}Wouldn't you like to try hooking some clockwork up to your own body?{page}You'd get the strength, the toughness, the speed, the healing and the lifespan of a monster!{page}......Or rather, by that point you'd no longer be \"like a monster\". You would simply BE a monster, you see.",
+  "en": "My name is Ultimum! My specialty is the joining of living bodies and clockwork.{page}Wouldn't you like to try hooking some clockwork up to your own body?{page}You'd get the strength, the toughness, the speed, the healing and the lifespan of a monster!{page}...Or rather, by that point you'd no longer be \"like a monster\". You would simply BE a monster, you see.",
   "speaker": "ウルティムム研究員",
   "box": "TALK"
  },
@@ -4139,7 +4139,7 @@
  {
   "id": "105D",
   "jp": "……ぼく？{page}レイオンで　{FA80}に\nたすけてもらった　チェルモンだよ\nおぼえてる…　よね？",
-  "en": "......Me?{page}I'm Chermon! You saved me on Leion, {FA80}!{page}You remember me... You do, you do, right?",
+  "en": "...Me?{page}I'm Chermon! You saved me on Leion, {FA80}!{page}You remember me... You do, you do, right?",
   "speaker": "ちびっこチェルモン",
   "box": "TALK"
  },
@@ -4153,7 +4153,7 @@
  {
   "id": "1065",
   "jp": "……ペルモン　なの",
-  "en": "......This is Permon, it is.",
+  "en": "...This is Permon, it is.",
   "speaker": "内気なペルモン",
   "box": "TALK"
  },
@@ -4209,7 +4209,7 @@
  {
   "id": "1086",
   "jp": "ぼく　シュメールモン{page}……きみ　せが　たかいねえ\nレイオンのひとって　みんな\nそんなに　おおきいの？",
-  "en": "I'm Shumermon.{page}......You're very tall, you know. Are all the people from Leion that big, I wonder?",
+  "en": "I'm Shumermon.{page}...You're very tall, you know. Are all the people from Leion that big, I wonder?",
   "speaker": "実直なシュメールモン",
   "box": "TALK"
  },
@@ -4363,7 +4363,7 @@
  {
   "id": "10AE",
   "jp": "みんな　ノホホンと\n気楽にくらしてるように見えるけど\nいろいろ　ツラいことがあったの{page}あまり思い出さないように\nしてるだけなのよ　たとえば……{page}……あれ　なんだっけ？",
-  "en": "We all look like we're just taking it easy without a care, but we've been through plenty of hard times.{page}We simply try not to think about it too much, that's all. For example......{page}......Huh. What was it again?",
+  "en": "We all look like we're just taking it easy without a care, but we've been through plenty of hard times.{page}We simply try not to think about it too much, that's all. For example...{page}...Huh. What was it again?",
   "speaker": "小りこうなクー",
   "box": "TALK"
  },
@@ -4433,7 +4433,7 @@
  {
   "id": "10C3",
   "jp": "う～ん　そうかい？{page}寒いと思うから寒い…　というか\nむしろキミ自身がサムいんじゃないか？{page}ぼくは　気持ちがあったかいから\n体だって　あったかいのさ{page}……へっくしッ！{page}い…　今のは　ちがうんだ！\nハナがムズムズしただけで……{page}…っくし！　ぷしゅんッ！{page}……うわ　ハナでた",
-  "en": "Hmm, do you think so?{page}It's cold because you think it's cold... Or rather, isn't it YOU who's being cold?{page}My heart is warm, and so my body is warm as well...{page}......Ah-CHOO!{page}N-no... That's not what it was! My nose just tickled a little, that's all......{page}...A-choo! Pshooo!{page}......Ugh, my nose is running.",
+  "en": "Hmm, do you think so?{page}It's cold because you think it's cold... Or rather, isn't it YOU who's being cold?{page}My heart is warm, and so my body is warm as well...{page}...Ah-CHOO!{page}N-no... That's not what it was! My nose just tickled a little, that's all...{page}...A-choo! Pshooo!{page}...Ugh, my nose is running.",
   "speaker": "きどり屋デファン",
   "box": "TALK"
  },
@@ -4461,7 +4461,7 @@
  {
   "id": "10C8",
   "jp": "おれ　ルカンって生き物がせんぞだから\nルカンって名前なんだよな{page}ルカンがどんな生き物かって？{page}……しるかよ　そんなの",
-  "en": "I've got a creature called a lukan for an ancestor, so my name's Lukan!{page}What kind of creature is a lukan, you ask?{page}......How should I know!?",
+  "en": "I've got a creature called a lukan for an ancestor, so my name's Lukan!{page}What kind of creature is a lukan, you ask?{page}...How should I know!?",
   "speaker": "やんちゃなルカン",
   "box": "TALK"
  },
@@ -4517,7 +4517,7 @@
  {
   "id": "10D9",
   "jp": "おれはプシケってんだ\n見かけない顔だな　どっから来たんだよ{page}……レイオン？{page}かわってんなあ　なんで\nわざわざ　あんなトコに住んでんだ？",
-  "en": "Name's Psiche. Haven't seen yer face before. Where'd ya come from?{page}......Leion?{page}Yer an odd one, huh? Why'd anybody go and live in a place like that?",
+  "en": "Name's Psiche. Haven't seen yer face before. Where'd ya come from?{page}...Leion?{page}Yer an odd one, huh? Why'd anybody go and live in a place like that?",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK"
  },
@@ -4531,7 +4531,7 @@
  {
   "id": "10DB",
   "jp": "なにを聞きたいのか　しらんけどな\nあんまりコソコソ調べようとすんなよ{page}ある日　とつぜん\nいなくなっちまうぞ？{page}大発条も砦の中身も　そんなの\nべつに　どうだっていいじゃねえか\nおれたちには　かんけいねえって{page}……それでも気になるか？{page}しりあいが　何人も　いきなり消えて\nにどと　帰ってこなくなったら\nあんたも考えが　かわると思うけどな",
-  "en": "Dunno what it is ya wanna ask, but don't go snoopin' around too much.{page}One day, outta nowhere, you'll just be gone, ya know?{page}The Great Clockwork, what's inside the fortress, who cares about any of it? Got nothin' to do with the likes of us.{page}......Still wanna know?{page}Well, if a whole bunch o' people ya knew up and vanished and never came back, I bet you'd change yer tune too.",
+  "en": "Dunno what it is ya wanna ask, but don't go snoopin' around too much.{page}One day, outta nowhere, you'll just be gone, ya know?{page}The Great Clockwork, what's inside the fortress, who cares about any of it? Got nothin' to do with the likes of us.{page}...Still wanna know?{page}Well, if a whole bunch o' people ya knew up and vanished and never came back, I bet you'd change yer tune too.",
   "speaker": "ボヤキ屋プシケ",
   "box": "TALK"
  },
@@ -4545,7 +4545,7 @@
  {
   "id": "10DE",
   "jp": "わしは　ルッチョラ\nこの砦に食料をおさめとる{page}あんたは　いったい\nなにを　あきなっているのかね？{page}……傭兵？\nああ　ウデじまんか{page}わしも昔は　そういう生き方に\nひどく　あこがれたもんだ{page}友人のひとりが　モンスターに\nふみつぶされるまではな",
-  "en": "I'm Lucciola. I deliver food to this fortress.{page}And what might you be dealing in?{page}......A mercenary? Ah, so it's your strength you're selling.{page}Long ago, I used to yearn for that kind of life something terrible myself.{page}Until a friend of mine got trampled flat by a monster, that is.",
+  "en": "I'm Lucciola. I deliver food to this fortress.{page}And what might you be dealing in?{page}...A mercenary? Ah, so it's your strength you're selling.{page}Long ago, I used to yearn for that kind of life something terrible myself.{page}Until a friend of mine got trampled flat by a monster, that is.",
   "speaker": "かつぎ屋ルッチョラ",
   "box": "TALK"
  },
@@ -4601,7 +4601,7 @@
  {
   "id": "10EB",
   "jp": "……か{page}かえ……　れ…\nこちら…　へ…　くる…　な……！\nく……　く…{page}くるなぁああああああ……！",
-  "en": "......G{page}Go...... ba...ck... Don't... come... this... way......!{page}St...... st...{page}Stay awaaaaaaaay......!",
+  "en": "...G{page}Go... ba...ck... Don't... come... this... way...!{page}St... st...{page}Stay awaaaaaaaay...!",
   "speaker": "ぼんやりトリエルモン",
   "box": "TALK"
  },
@@ -4671,7 +4671,7 @@
  {
   "id": "1118",
   "jp": "わしは　ビン…　ビンネンメーアとも\nよばれるが　正確には…{page}……まあ　その話はよかろう",
-  "en": "I am Binn... Some call me Binnenmeer. To be exact, however...{page}......Bah. Enough of that.",
+  "en": "I am Binn... Some call me Binnenmeer. To be exact, however...{page}...Bah. Enough of that.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK"
  },
@@ -4727,7 +4727,7 @@
  {
   "id": "11B0",
   "jp": "コラレンバンクですよ\nコラとよばれています{page}…あなたは　ふしぎな人ですね\nファフネの村に　ここまで\n受け入れられるなんて",
-  "en": "I'm Korallenbank. They call me Kora.{page}...You're a strange person, aren't you? Imagine the Fafne Village accepting someone like you to this extent.",
+  "en": "I'm Korallenbank. They call me Kora.{page}...You're a strange person, aren't you? Imagine Fafne Village accepting someone like you to this extent.",
   "speaker": "ひねくれのコラ",
   "box": "TALK"
  },
@@ -4825,7 +4825,7 @@
  {
   "id": "11D3",
   "jp": "ファフネ人が　かがやいてた時代だよ\n今のファフネ人は　ヌケガラだけどね{page}いつかこんな村　出てやるんだ\nぼくは大発条について　勉強して\nメガニアに行って　そして……{page}こわれてしまったアメイジア文明を\nもういちど作り直してみせるんだ！{page}……でもメインゼルさんに話したら\nやめとけって　いわれちゃったんだよね",
-  "en": "It's the age when the Fafne used to shine. The Fafne today are just empty shells, though.{page}I'm getting out of this village someday. I'll study the Great Clockwork, and go to Megania, and then......{page}I'll build the broken Amazian civilization all over again!{page}......But when I told Meinsel-san about it, he went and told me to give it up...",
+  "en": "It's the age when the Fafne used to shine. The Fafne today are just empty shells, though.{page}I'm getting out of this village someday. I'll study the Great Clockwork, and go to Megania, and then...{page}I'll build the broken Amazian civilization all over again!{page}...But when I told Meinsel-san about it, he went and told me to give it up...",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK"
  },
@@ -5014,7 +5014,7 @@
  {
   "id": "12BF",
   "jp": "長老って…",
-  "en": "About the elder...",
+  "en": "About the Elder...",
   "box": "SELECT",
   "note": "choice when talking to ストボー研究員"
  },
@@ -5434,7 +5434,7 @@
  {
   "id": "1477",
   "jp": "アィディオンって？",
-  "en": "What does Aidion mean?",
+  "en": "Where is Aidion?",
   "box": "SELECT",
   "note": "choice when talking to しとやかビッチェニー"
  },
@@ -6687,7 +6687,7 @@
  {
   "id": "15B6",
   "jp": "さらなる医学はってんのため\n医学書研究の旅に出たのだ{page}この船で「医学書」を作るなら\nワシが　てつだう分\n料金が他よりも　かなり安くなるはずだぞ",
-  "en": "I set out on a journey to study medical books, all for the further progress of medicine.{page}If yer gettin' a medical book made on this ship, I'll be helpin' out, so it oughta be much cheaper than elsewhere.",
+  "en": "I hit the road to study medical books, all to push medicine that bit further, ya see.{page}If yer gettin' a medical book made on this ship, I'll be helpin' out, so it oughta be much cheaper than elsewhere.",
   "speaker": "お医者さん",
   "box": "TALK"
  },
@@ -6757,7 +6757,7 @@
  {
   "id": "15C5",
   "jp": "おぉ　{FA80}\n骨素材の「ワニレオンのキバ」を\n持ってないかな？{page}売ってくれるなら　「１コ」２５０レンド\n「１０コ」まとめてなら\n２７５０レンドで　買い取るぞ",
-  "en": "Ooh, {FA80}. You wouldn't have any Gatorleon Fangs, would you? They're a bone material.{page}If you'll sell, I'll pay 250 rend for one, or 2750 rend for ten in one go!",
+  "en": "Ooh, {FA80}. Might you have any Gatorleon Fangs, my friend? They're a bone material.{page}If you will sell, I shall pay 250 rend for one, or 2750 rend for ten in one go!",
   "speaker": "骨商人",
   "box": "TALK"
  },
@@ -7079,7 +7079,7 @@
  {
   "id": "20A5",
   "jp": "このモニモンには…　ええと…\nまあ　モームだけかな？{page}でも　となりのシマには\n「ステラーぞく」ってのがすんでるぞ{page}カラダが　ヌルっとした\nサカナみたいな　にんげんだよ{page}チカラがつよくて　およぎがうまくて\nいつも　ヘンなこえをだしながら\nかけまわってる　ふしぎなれんちゅうさ{page}とくに　わるいヤツらじゃないけどね\nまえに　コオリのうかんだ　うみで\nたのしそうに　はしゃいでるのをみたよ",
-  "en": "Here on Monimon, there are... let me see... well, just Momes, I suppose.{page}But on the next island over live the ones they call the Steller.{page}They have slippery bodies. They're people, but like fish.{page}They're strong, and they swim well, and they're always running around making funny noises. A strange lot, they are.{page}Not a bad bunch, mind you. I once saw them having a fine old time splashing about in a sea with ice floating in it.",
+  "en": "Here on Monimon, there are... let me see... well, just Momes, I suppose.{page}But on the next island over live the ones they call the Steller.{page}They have slippery bodies. They're people, but like fish.{page}They're strong, and they swim well, and they're always running around making funny noises. A strange lot indeed.{page}Not a bad bunch, mind you. I once saw them having a fine old time splashing about in a sea with ice floating in it.",
   "speaker": "ヒゲのエルウェルモン",
   "box": "TALK"
  },
@@ -7541,7 +7541,7 @@
  {
   "id": "21B8",
   "jp": "……そんなこと　教える\nひつようは　ないと思うけどね{page}いつ出て行くの？{page}われわれは　よそ者がこの村に来ることも\nとどまることも　のぞんでないんだけど",
-  "en": "...I don't think I need to tell you that.{page}So when are you leaving?{page}We don't want outsiders coming to this village, and we don't want them hanging around here, either, okay?",
+  "en": "...I don't think I need to tell you that.{page}So when are you leaving?{page}We don't want outsiders coming to this village. And we don't want them staying, either.",
   "speaker": "ふてくされのシュタプ",
   "box": "TALK"
  },
@@ -7653,7 +7653,7 @@
  {
   "id": "245B",
   "jp": "発条の中にある　大事な石でな\n機械の動きをなめらかにしてくれるだ{page}ぞうふく石は　もうダレにも\n作れないといわれとるだよ\n大昔の石を掘り出して使うだけだでな{page}アメイジアに人間がやってくるより前\nここにあった古代文明が\n作り上げたっちゅう話だなや{page}発条もぞうふく石も　すぐれた発明だども\nどっちかだけでは意味がないだよ{page}ぞうふく石も力をためて　はき出すだが\n石だけでは　力が弱すぎるだ{page}ぎゃくに　アメイジア文明が作った\n発条の力は　強力だども　石なしでは\n鉄と鉄がこすれあって長く持たないだよ{page}大発条は　ふたつが　おぎないあって\nようやくマトモに動くようになるだな",
-  "en": "They're mighty important stones that sit inside a clockwork. Keep the machine runnin' nice an' smooth, they do.{page}Folks say there ain't nobody left who can make an Amplifier Stone. All we can do is dig up the ones from way back when.{page}The story goes they were made by the ancient civilization that was here afore humans ever came to Amazia.{page}Now, clockworks an' Amplifier Stones are both mighty fine inventions, but one's no use without the other.{page}An Amplifier Stone stores up power an' lets it out again, but on its own, that power's too weak.{page}An' the other way round, the clockworks the Amazians built are plenty strong, but without the stones, it's iron grindin' on iron. They don't last long.{page}It takes the two of 'em, each makin' up for what the other lacks, afore a Great Clockwork'll run proper, I reckon.",
+  "en": "They're mighty important stones that sit inside a clockwork. Keep the machine runnin' nice and smooth, they do.{page}Folks say there ain't nobody left who can make an Amplifier Stone. All we can do is dig up the ones from way back when.{page}The story goes they were made by the ancient civilization that was here before humans ever came to Amazia.{page}Now, clockworks and Amplifier Stones are both mighty fine inventions, but one's no use without the other.{page}An Amplifier Stone stores up power and lets it out again, but on its own, that power's too weak.{page}And the other way round, the clockworks the Amazians built are plenty strong, but without the stones, it's iron grindin' on iron. They don't last long.{page}It takes the two of 'em, each makin' up for what the other lacks, before a Great Clockwork'll run proper, I reckon.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK"
  },
@@ -7744,7 +7744,7 @@
  {
   "id": "2632",
   "jp": "長老って…",
-  "en": "About the elder...",
+  "en": "About the Elder...",
   "box": "SELECT",
   "note": "choice when talking to いんぎんリアースカ"
  },
@@ -7758,7 +7758,7 @@
  {
   "id": "2634",
   "jp": "長老って…",
-  "en": "About the elder...",
+  "en": "About the Elder...",
   "box": "SELECT",
   "note": "choice when talking to きまじめシェーミア"
  },
@@ -7772,7 +7772,7 @@
  {
   "id": "2636",
   "jp": "長老って…",
-  "en": "About the elder...",
+  "en": "About the Elder...",
   "box": "SELECT",
   "note": "choice when talking to しとやかビッチェニー"
  },
@@ -8017,7 +8017,7 @@
  {
   "id": "2841",
   "jp": "おいおい　「鉄のはへん」を\n持ってないじゃないか…\n手に入れたら　またきてくれよ",
-  "en": "Hey, hey, you don't have a single Iron Shard on you... Come back when you've got hold of one.",
+  "en": "Hey, hey, ya don't have a single Iron Shard on ya... Come back when ya got hold of one.",
   "speaker": "鉱石商人",
   "box": "TALK"
  },
@@ -8031,7 +8031,7 @@
  {
   "id": "2844",
   "jp": "「鉄のはへん」１コ\n９０レンドで　買い取らせてもらうぜ\nまいどあり！",
-  "en": "One Iron Shard. I'll take that off you for 90 rend. Thanks for your business!",
+  "en": "One Iron Shard. I'll take that off ya for 90 rend. Thanks for the business!",
   "speaker": "鉱石商人",
   "box": "TALK"
  },
@@ -8045,7 +8045,7 @@
  {
   "id": "2846",
   "jp": "悪いけど　まとめての買い取りは\n「１０コ」って決めてるんだ\n数がそろったら　またきてくれよ",
-  "en": "Sorry, but when I buy in bulk, it's always ten at a time. Come back when you've got enough.",
+  "en": "Sorry, but when I buy in bulk, it's always ten at a time. Come back when ya got enough.",
   "speaker": "鉱石商人",
   "box": "TALK"
  },
@@ -8059,7 +8059,7 @@
  {
   "id": "2848",
   "jp": "「鉄のはへん」１０コ\n９９０レンドで　買い取らせてもらうぜ\nまいどあり！",
-  "en": "Ten Iron Shards. I'll take those off you for 990 rend. Thanks for your business!",
+  "en": "Ten Iron Shards. I'll take those off ya for 990 rend. Thanks for the business!",
   "speaker": "鉱石商人",
   "box": "TALK"
  },
@@ -8073,7 +8073,7 @@
  {
   "id": "284A",
   "jp": "なんじゃ　「ケイブクレイ」を\n持ってないじゃないか…\n手に入れたら　またきてくだされ",
-  "en": "What's this? You haven't any Cave Clay at all... Do come and see me again when you find some, eh?",
+  "en": "What's this? Ya ain't got any Cave Clay at all... Come see ol' me again when ya find some, eh?",
   "speaker": "土コレクター",
   "box": "TALK"
  },
@@ -8087,7 +8087,7 @@
  {
   "id": "284C",
   "jp": "「ケイブクレイ」１コ\n１２０レンドで　買い取るぞ\nありがとうな",
-  "en": "One Cave Clay. I'll buy it for 120 rend. Much obliged to you.",
+  "en": "One Cave Clay. I'll take it off yer hands for 120 rend. Much obliged to ya.",
   "speaker": "土コレクター",
   "box": "TALK"
  },
@@ -8101,7 +8101,7 @@
  {
   "id": "284E",
   "jp": "悪いが　まとめての買い取りは\n「１０コ」にしておるんじゃ\n数がそろったら　またきてくれな",
-  "en": "Sorry, but I only buy in bulk by the ten, you see. Come again when you have enough, eh?",
+  "en": "Sorry, but I only buy in bulk by the ten, ya see. Come again when ya got enough, eh?",
   "speaker": "土コレクター",
   "box": "TALK"
  },
@@ -8115,7 +8115,7 @@
  {
   "id": "2850",
   "jp": "「ケイブクレイ」１０コ\n１３２０レンドで　買い取らせてもらうよ\nありがとうな",
-  "en": "Ten Cave Clay. I'll buy the lot for 1320 rend. Much obliged to you.",
+  "en": "Ten Cave Clay. I'll buy the lot off ya for 1320 rend. Much obliged to ya.",
   "speaker": "土コレクター",
   "box": "TALK"
  },
@@ -8353,7 +8353,7 @@
  {
   "id": "2872",
   "jp": "あら　「サザンフラワー」を\n持ってないのね…\n手に入れたら　またきてください",
-  "en": "Oh, you don't have any Southern Flowers, do you... Do come again when you get some.",
+  "en": "Oh, you, like, don't have any Southern Flowers, do you... Come again when you get some, okay?",
   "speaker": "植物商人",
   "box": "TALK"
  },
@@ -8381,7 +8381,7 @@
  {
   "id": "2876",
   "jp": "すみません…　まとめての買い取りは\n「１０コ」にしているんです\n数がそろったら　またきてください",
-  "en": "I'm sorry... I only buy in bulk by the ten, you see. Do come again when you have enough.",
+  "en": "I'm sorry... I, like, only buy in bulk by the ten. Come again when you have enough, okay?",
   "speaker": "植物商人",
   "box": "TALK"
  },
@@ -8829,7 +8829,7 @@
  {
   "id": "28B6",
   "jp": "悪いけど　まとめての買い取りは\n「１０コ」って決まりなんだよ\n数がそろったら　またきてくれ",
-  "en": "Sorry, but buying in bulk means ten at a time. Them's the rules. Come on back when you've got enough.",
+  "en": "Sorry, but buying in bulk means ten at a time. That's the rule. Come on back when you've got enough.",
   "speaker": "組織商人",
   "box": "TALK"
  },
@@ -10187,7 +10187,7 @@
  {
   "id": "2CB7",
   "jp": "そうね　それなりに…\n元気かな{page}でも　あなたが出てってから\nみんな　村に来いってうるさいの\nもう　イヤんなっちゃう{page}それで　にげまわってたらね…？{page}シュタプとコラが　いきなり\n「じゃあぼくらも大発条の下でくらす」\nなんていいだしたのよ{page}「じゃあ」じゃないわよね？\nぜんッぜん　ワケわかんないってば！{page}おまけに　あの長老まで\n「大発条あってのファフネ人ではないか」\nとか　いいだしちゃってるらしいの{page}わたしの前だと　今でも\nムスッとした顔で\n大発条ギライのフリしてるけどね{page}まあ…　そんなこんなで\nタイヘンだけど　元気よ{page}また来てくれてうれしいわ\n{FA80}{page}ありがとうね　いろいろと",
-  "en": "Let's see. I'm doing... all right, I guess.{page}But ever since you left, they all keep nagging me to come to the village. I'm so sick of it!{page}So there I was, running away from them, and guess what?{page}Out of nowhere, Stap and Kora go, \"Well then, we'll live under the Great Clockwork, too\"!{page}What do they mean, \"well then\"? It doesn't make ANY sense!{page}And on top of that, even that Elder of ours has started saying, \"Without the Great Clockwork, what are the Fafne?\" Or so I hear.{page}In front of me, mind you, he still puts on a sour face and pretends that he hates the Great Clockwork.{page}Anyway... With one thing and another, it's a lot of trouble, but I'm fine.{page}I'm glad you came to see me again, {FA80}.{page}Thank you, you know. For everything.",
+  "en": "Let's see. I'm doing... all right, I guess.{page}But ever since you left, they all keep nagging me to come to the village. I'm so sick of it!{page}So there I was, running away from them, and guess what?{page}Out of nowhere, Stap and Kora go, \"Well then, we'll live under the Great Clockwork, too\"!{page}What do they mean, \"well then\"? It doesn't make ANY sense!{page}And on top of that, even that elder of ours has started saying, \"Without the Great Clockwork, what are the Fafne?\" Or so I hear.{page}In front of me, mind you, he still puts on a sour face and pretends that he hates the Great Clockwork.{page}Anyway... With one thing and another, it's a lot of trouble, but I'm fine.{page}I'm glad you came to see me again, {FA80}.{page}Thank you, you know. For everything.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK"
  },
@@ -10201,7 +10201,7 @@
  {
   "id": "2CB9",
   "jp": "どうもしないさ{page}そして　どうしようもない{page}どうしたらいいのかも　わからない{page}……弱ったな　まったく",
-  "en": "Nothing is the matter.{page}And nothing can be done about it.{page}I don't even know what I ought to do.{page}...Dear me. What a predicament.",
+  "en": "Nothing is the matter.{page}And nothing can be done about it.{page}I don't even know what I ought to do.{page}...Oh dear. I truly am at a loss.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK"
  },
@@ -10257,7 +10257,7 @@
  {
   "id": "2CC1",
   "jp": "……そうらしいな{page}{FA80}には　まったく\nおどろかされるばかりだな{page}たしかに　それは\n大したもんなんだが\n正直　いまだに　しんじられん{page}こんなのは　オイボレの\nタワゴトでしかないんだがな{page}カラダには　気をつけろよ？",
-  "en": "...So I hear.{page}You never cease to amaze me, {FA80}.{page}It's a mighty fine feat, no doubt of it, but to be honest with you, I still can't quite believe it.{page}Well, that's only an old fossil rambling on.{page}You look after yourself, hear?",
+  "en": "...So I hear.{page}You never cease to amaze me, {FA80}.{page}It's a remarkable feat, no doubt of it, but to be honest with you, I still can't quite believe it.{page}Well, that's only an old fossil rambling on.{page}Look after yourself, will you?",
   "speaker": "つわものリベリュー",
   "box": "TALK"
  },

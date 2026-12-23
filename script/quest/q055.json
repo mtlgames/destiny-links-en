@@ -72,7 +72,7 @@
  {
   "id": "1CD8",
   "jp": "なあ…　{FA80}{page}どうくつの向こうハシに　ダラーンと\n長い通路があるのは　しってるか？{page}ホラ…　カニがいっぱいいるあたりを\nさらに　ず～っと行ったところだ{page}その先に進んで帰ってきたヤツはいないから\nそこは「片道通路」と　よばれていてな{page}クリニエによると…　なにやら　さいきん\nあそこからヘンな気配がするらしいのだ{page}なにが起こっているのかは　わからんが\nイヤなヨカンがして　しょうがない{page}わるいんだが　クリニエから\n話を聞いてきてもらえんか？",
-  "en": "Say... {FA80}.{page}Do you know of the long passage that drags on and on, at the far end of the cave?{page}You know... past the place with all the crabs, and then waaay further on.{page}No one who went down it has ever come back. And so it is known as the \"One-Way Passage\"!{page}According to Criniere... it seems there's been something strange about that place lately.{page}What is going on, I do not know. But I've got a bad feeling about it, and it won't go away!{page}Sorry to ask, but would you go and hear what Criniere has to say?",
+  "en": "Say... {FA80}.{page}Do you know of the long passage that drags on and on, at the far end of the cave?{page}You know... past the place with all the crabs, and then waaay further on.{page}No one who went down it has ever come back. And so it is known as the \"One-Way Passage\"!{page}According to Criniere... there's been some strange presence in that place lately.{page}What is going on, I do not know. But I've got a bad feeling about it, and it won't go away!{page}Sorry to ask, but would you go and hear what Criniere has to say?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 0"
@@ -80,7 +80,7 @@
  {
   "id": "1CD9",
   "jp": "ヘンな気配って？",
-  "en": "What's strange there?",
+  "en": "A strange presence?",
   "box": "SELECT",
   "note": "step 1, choice when talking to てんねんクリニエ"
  },
@@ -154,7 +154,7 @@
  {
   "id": "241E",
   "jp": "通路をず～っと進むと\nけっこう大きく開けててな{page}昔　そこにはステラーが神様を\nおむかえする小さなシンデンがあったのだ{page}そんな大事な場所に　いつからか\nわるいモノが　とりつくようになって\nいろいろイヤなことが起こりはじめたのだ{page}おまいりしてた　わかいステラー族が\nコオッて死んでたり　神様やサイダンが\nズタズタにされてたりな{page}そして　おれの　じいさんの\nじいさんの　じいさん　くらいのころ…{page}ギセイ者が　７人目になったところで\nあそこは「開かずの間」になったのだ{page}…というわけで　とりあえず\nクリニエから話を聞いてきてくれんか？",
-  "en": "If you go all the way down the passage, it opens up into quite a big space.{page}Long ago, there was a small shrine there, where we Steller would welcome our god.{page}But at some point, something evil began to haunt that precious place, and all sorts of nasty things started to happen!{page}Young Steller who went there to pray were found frozen to death. Our god and the altar were torn to shreds.{page}And then, around the time of my grandpa's grandpa's grandpa...{page}When the number of victims reached seven, that place became the \"Sealed Chamber\".{page}...And so, for now, would you go and hear what Criniere has to say?",
+  "en": "If you go all the way down the passage, it opens up into quite a big space.{page}Long ago, there was a small shrine there, where we Steller would welcome our god.{page}But at some point, something evil began to haunt that precious place, and all sorts of nasty things started to happen!{page}Young Steller who went there to pray were found frozen to death. The altar and the image of our god were torn to shreds.{page}And then, around the time of my grandpa's grandpa's grandpa...{page}When the number of victims reached seven, that place became the \"Sealed Chamber\".{page}...And so, for now, would you go and hear what Criniere has to say?",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 1"
@@ -169,7 +169,7 @@
  {
   "id": "2420",
   "jp": "あそこ　ニオイがしたのよね\nスッパいような生グサいような…{page}…植物の　クサッたようなニオイ{page}わたしたちが　ふあんなのは\nもしかして　あそこにいるのが…{page}かわりはてた　すがたで　もどってきた\n神様…　「のろい神」\nなんじゃないかってことなの",
-  "en": "There was a smell in there, you know. Kind of sour, kind of fishy...{page}...Like plants that have gone rotten.{page}What worries us is that maybe the thing in there is...{page}...our god, come back to us in a horribly changed form... A \"god of curses\".",
+  "en": "There was a smell around there, you know. Kind of sour, kind of fishy...{page}...Like plants that have gone rotten.{page}What worries us is that maybe the thing in there is...{page}...our god, come back to us in a horribly changed form... A \"god of curses\".",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 2"

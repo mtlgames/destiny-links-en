@@ -95,14 +95,14 @@
  {
   "id": "1FCE",
   "jp": "こまってない？",
-  "en": "Are you in trouble?",
+  "en": "Are you doing all right?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふるえるポーチカ"
  },
  {
   "id": "1FCF",
   "jp": "ええ　よくしていただいてます\nこちらは　ステラーさんたちも\n親切ですし　なかなかいい島ですよ{page}もう少しあったかければ\nもっといいんですけどね",
-  "en": "Yes, they're very good to me here. The Steller-san are kind, too, and it's quite a nice island.{page}If it were only a little warmer, it would be even nicer.",
+  "en": "Yes, they're very good to me here. The Steller are such kind people, too, and it's quite a nice island.{page}If it were only a little warmer, it would be even nicer.",
   "speaker": "ふるえるポーチカ",
   "box": "TALK",
   "note": "step 1"

@@ -102,6 +102,7 @@ translated in `script/`; `batches.py` adds them to each batch's terms and checks
 |---|---|---|---|---|
 | モーム | Mome | | one Mome, two Momes; small, gentle, live on Monimon | Moum, Maum, Moam |
 | ステラー | Steller | | same in the plural; sea-mammal people, as in Steller's sea lion | Stellar |
+| ステラーさん | Steller | | the people as a whole: no honorific | |
 | ファフネ | Fafne | | same in the plural; forest engineers and librarians | Fafner, Fafnir |
 | モスマン | Mothman / Mothmen | | insects by name, human in looks: never mention wings | Mossman, Moth Man |
 | プランタ | Planta | | same in the plural; thinking plants that live for millennia | Plantas |
@@ -198,6 +199,8 @@ translated in `script/`; `batches.py` adds them to each batch's terms and checks
 - Numbers: 4 digits without a comma (1320 rend), 5 or more with one (10,000 rend). 時計じかけの夢の島 Clockwork Dream Islands;
   エクメーネ計画 Ecumene Project; 大発条のバクハツじこ Great Clockwork Explosion; メッセージ登録所 Message Registry;
   フラダル号 the Fladal; 装備開発部 Equipment Development Department; おばさん (Records Clerk) Auntie.
+- Articles: ファフネの村 Fafne Village, ヘルハルバルト Hellhalbard (neither takes "the"); アメイジオロス the Amazioros. 機能向上計画
+  performance upgrade. チェメント is a mayor with no village (never "town").
 - 「マイ船」 and similar: "your own ship" in speech, "My Ship" only as the menu's name.
 
 ## Decisions from earlier batches

@@ -446,7 +446,7 @@
  {
   "id": "1660",
   "jp": "やったぜ！！\n旧メガニア遺跡で　黒いぼうしをかぶった\nチャンプガイコツを見つけたぜ！\nはなれたところからの攻撃に\n注意しろ！",
-  "en": "I did it!! I've spotted a Champ Skeleton in a black hat in the Old Megania Ruins! It attacks from a distance, so be careful!",
+  "en": "Heck yeah!! I've spotted a Champ Skeleton in a black hat in the Old Megania Ruins! It'll getcha from a distance, so be careful!",
   "box": "EVENTBAR"
  },
  {
@@ -1034,7 +1034,7 @@
  {
   "id": "2CC6",
   "jp": "下画面の全体マップは　セレクトボタンで\nかくだいして見ることもできます\nもういちど　セレクトボタンをおすと\n全体マップにもどります",
-  "en": "Press SELECT to enlarge the full map on the lower screen. Press SELECT again to go back to the full map.",
+  "en": "Press SELECT to zoom in on the full map on the lower screen. Press it again to zoom back out.",
   "box": "EVENTBAR"
  },
  {

@@ -30,6 +30,11 @@ def proportional(d):
     for c, g in chars.items():
         _, ink, _ = struct.unpack_from("<bBb", d, table + 3 * g)
         struct.pack_into("<bBb", d, table + 3 * g, 0, ink, ink + 1 if ink else SPACE)
+    # The name keyboard types full-width letters: draw them with the ASCII glyphs, so a name looks like the text around it.
+    at = d.index(struct.pack("<HHI", 0x824F, 0x829A, 1)) + 12  # the character map from full-width 0 to z
+    for full, half in ((0x8260, "A"), (0x8281, "a")):
+        for i in range(26):
+            struct.pack_into("<H", d, at + 2 * (full + i - 0x824F), chars[chr(ord(half) + i)])
     return bytes(d)
 
 

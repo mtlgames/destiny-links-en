@@ -27,7 +27,7 @@ menu/shopnetwork:STATUSWIN.NCER	4	64	8	128	17	row	network_white	c Choose a host
 menu/shopnetwork:STATUSWIN.NCER	5	64	8	128	17	row	network_white	c Waiting for the host's OK
 menu/shopnetwork:SHIPWIN.NCER	1,2,3	36	26	9	12	5	-	l
 menu/shopnetwork:SHIPWIN.NCER	1,2,3	38	38	7	1	5	-	l
-menu/shopnetwork:SHIPWIN.NCER	1,2,3	45	26	87	14	right	network_report	l Report Updated
+menu/shopnetwork:SHIPWIN.NCER	1,2,3	45	26	87	14	right	network_report	r-24,0 Updated
 menu/shopnetwork:MYSHIPWIN.NCER	0	30	8	112	15	7	network_code	l+2,0 Your Friend Code
 menu/shopnetwork:TOPMENU.NCER	0	16	5	162	22	row	network_button	c DS Wireless Play
 menu/shopnetwork:TOPMENU.NCER	1	22	5	164	22	row	network_button	c Wi-Fi Connection

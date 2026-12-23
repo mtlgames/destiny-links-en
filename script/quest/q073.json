@@ -87,7 +87,7 @@
  {
   "id": "1E64",
   "jp": "ああ　メーレスシュトレムングに\nなんか　いわれただな？{page}ドクロは　地面を掘ればゴロゴロ出るだよ\nファフネ人はウラナイやマジナイに使うだ{page}あの子は　今どうしてるだ？{page}…大発条でひとりぼっち！？{page}なんというバカなことを…　長老や\nマールシュトロームは　なにをしとるだ？{page}だれも　しゃべってもくれんて…\nあの能ナシども　まだわからんだか！？{page}……なさけない……{page}なあ　{FA80}\nおめさんに　おねがいするだよ{page}あの子を…　メーレスシュトレムングを\nどうか　助けてやってくれんだかね？",
-  "en": "Ah. Meeresstromung put ya up to somethin', did she?{page}Dig in the ground and ya'll turn up skulls by the bucketful. The Fafne use 'em for fortune-tellin' and charms.{page}How's that girl doin' these days?{page}...All by her lonesome in the Great Clockwork!?{page}Of all the fool things... What are the Elder and Mahlstrom playin' at?{page}Nobody'll even talk to her, ya say... Them good-for-nothin's! Ain't they learned a thing yet!?{page}...It's a cryin' shame...{page}Listen, {FA80}. I'm beggin' ya, friend.{page}That girl... Meeresstromung... Won't ya please help her?",
+  "en": "Ah. Meeresstromung put ya up to somethin', did she?{page}Dig in the ground and ya'll turn up skulls by the bucketful. The Fafne use 'em for fortune-tellin' and charms.{page}How's that girl doin' these days?{page}...All by her lonesome at the Great Clockwork!?{page}Of all the fool things... What are the Elder and Mahlstrom playin' at?{page}Nobody'll even talk to her, ya say... Them good-for-nothin's! Ain't they learned a thing yet!?{page}...It's a cryin' shame...{page}Listen, {FA80}. I'm beggin' ya, friend.{page}That girl... Meeresstromung... Won't ya please help her?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -162,7 +162,7 @@
  {
   "id": "249B",
   "jp": "……{page}いいかげんにしておけ\nこの　きたならしい　よそ者が！{page}ファフネの村を　これいじょう\nカギ回ると　タダではおかんぞ！{page}うせろ！",
-  "en": "...{page}That is enough, you filthy outsider!{page}Go on sniffing around the Fafne Village, and you will pay for it!{page}Get out!",
+  "en": "...{page}That is enough, you filthy outsider!{page}Go on sniffing around Fafne Village, and you will pay for it!{page}Get out!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"

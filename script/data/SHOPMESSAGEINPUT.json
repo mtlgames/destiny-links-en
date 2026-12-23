@@ -38,13 +38,13 @@
  {
   "id": "15F3",
   "jp": "はい　登録します",
-  "en": "Yes, register them",
+  "en": "Yes, register it",
   "box": "SHOPMESSAGEINPUT"
  },
  {
   "id": "15F4",
   "jp": "いいえ　登録しません",
-  "en": "No, don't register them",
+  "en": "No, don't register it",
   "box": "SHOPMESSAGEINPUT"
  },
  {

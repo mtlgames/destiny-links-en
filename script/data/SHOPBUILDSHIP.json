@@ -110,7 +110,7 @@
  {
   "id": "2402",
   "jp": "船には　グレードがあり\nこのグレードの数字が大きいほど\n船のせいのうが　よくなっていきます{page}グレードは　１から４まであり\nグレード１が　もっともひくく\nグレード４が　もっとも高いグレードです{page}所有している船のげんざいのグレードより\n高いグレードの船に　かいぞうするには\nたくさんの　お金がひつようとなります{page}しかし　所有している船と同じグレードの\n船へと　かいぞうする場合には\nひつようなお金が　すこし安くなります{page}グレードの高い船に　かいぞうすると\n元のグレードに　もどせなくなりますが\n船は大きくなり　施設もふえていきます{page}新しい船は　じょじょにふえていくので\nときどき造船所を　のぞいてみてください",
-  "en": "Ships have grades. The bigger the number of the grade, the better the ship performs.{page}Grades go from 1 to 4. Grade 1 is the lowest, and Grade 4 is the highest.{page}To remodel your ship into one with a higher grade than it has now, you need a lot of money.{page}But if you remodel it into a ship of the same grade as the one you own, you need a little less money.{page}Once you remodel into a higher-grade ship, you can't go back to the old grade, but your ship gets bigger and has more facilities.{page}New ships will be added little by little, so drop by the shipyard now and then.",
+  "en": "Ships have grades. The higher the grade number, the better the ship performs.{page}Grades go from 1 to 4. Grade 1 is the lowest, and Grade 4 is the highest.{page}To remodel your ship into one with a higher grade than it has now, you need a lot of money.{page}But if you remodel it into a ship of the same grade as the one you own, you need a little less money.{page}Once you remodel into a higher-grade ship, you can't go back to the old grade, but your ship gets bigger and has more facilities.{page}New ships will be added little by little, so drop by the shipyard now and then.",
   "box": "SHOPBUILDSHIP"
  },
  {

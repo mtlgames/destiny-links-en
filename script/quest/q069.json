@@ -16,7 +16,7 @@
  {
   "id": "1898",
   "jp": "おめさんをスゴうでと見こんで　たのむだ！\n遺跡のおく深くにいる　バカデカい\nヤモリを　やっつけてもらえんだか？\nアレさえ　どうにかなれば　きっと\nわしの調査や研究も　どうにかなるだよ！",
-  "en": "I'm askin' ya 'cause I know how good ya are! Could ya whup the great big gecko deep down in the ruins? Once that critter's taken care of, I'm sure my research'll take care of itself, too!",
+  "en": "I'm askin' ya 'cause I know how good ya are! Could ya beat the great big gecko deep down in the ruins? Once that critter's taken care of, I'm sure my research'll take care of itself, too!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -65,7 +65,7 @@
  {
   "id": "1E06",
   "jp": "おめさんに　さいごのたのみがあるだ！{page}…いや　べつに　これっきりで\nわしが死ぬとかいうわけではないだよ{page}まあ　おめさんが助けてくれんと\n死ぬかもしれんだどもな{page}じつは　遺跡のいっちばん深いところに\nバカデカいヤモリが　待ちかまえてるだよ{page}あそこだけは　どうにも生きて帰れる気が\nしないだで調べに行ってなかっただども…{page}…もう　行くしかないだ！{page}ぞうふく石があるとしたら\nどう見ても　あそこしかないだでな！{page}わしは　もう行かねばならねだよ！\n助けてほしいだが…　たのめるだか？{page}おめさんがヤモリをやっつけてくれたら\nわしの　スゴいヒミツを教えてやるだ{page}楽しみにしとくとイイだよ\nなんでって　それはきっとな…{page}おめさんの　しりたがっとる話だで！",
-  "en": "Friend, I got one last thing to ask of ya!{page}...Now, I don't mean I'm about to up and die after this or nothin'.{page}Well, if ya don't help me out, I just might, mind.{page}Truth is, there's a great big whopper of a gecko lyin' in wait in the veeery deepest part o' the ruins.{page}I never could see myself comin' back alive from there, so it's the one place I ain't looked into...{page}...But now there's nothin' for it but to go!{page}If there's an Amplifier Stone anywhere, that's the only place it could be!{page}I gotta get goin'! I'd sure like yer help... Can I count on ya?{page}If ya whup that gecko for me, I'll tell ya my big, amazin' secret.{page}Ya can look forward to it! And why's that? Well, I'm bettin'...{page}...it's the very thing ya been wantin' to know!",
+  "en": "Friend, I got one last thing to ask of ya!{page}...Now, I don't mean I'm about to up and die after this or nothin'.{page}Well, if ya don't help me out, I just might, mind.{page}Truth is, there's a great big whopper of a gecko lyin' in wait in the veeery deepest part o' the ruins.{page}I never could see myself comin' back alive from there, so it's the one place I ain't looked into...{page}...But now there's nothin' for it but to go!{page}If there's an Amplifier Stone anywhere, that's the only place it could be!{page}I gotta get goin'! I'd sure like yer help... Can I count on ya?{page}If ya beat that gecko for me, I'll tell ya my big, amazin' secret.{page}Ya can look forward to it! And why's that? Well, I'm bettin'...{page}...it's the very thing ya been wantin' to know!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"

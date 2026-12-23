@@ -2,7 +2,7 @@
  {
   "id": "0ADE",
   "jp": "パーリエ先生の　銀のスズ\n大事な　父親の形見だったが\nモニモン島の調査中になくしていた",
-  "en": "Pearlie-sensei's silver bell. A precious memento of her father that she lost while surveying Monimon Island.",
+  "en": "Pearlie-sensei's silver bell. A precious keepsake from her late father that she lost while surveying Monimon Island.",
   "box": "KEYITEMTEXT",
   "note": "about パーリエのスズ"
  },
@@ -51,7 +51,7 @@
  {
   "id": "0AEC",
   "jp": "船でレイオン島に立ちよった少女セリスから\nこの島にいる「アイスクリームの人」へ\nわたすようにと　たのまれた手紙",
-  "en": "A letter from Celis, a girl whose ship called at Leion Island. She asked you to give it to the \"ice cream lady\" here.",
+  "en": "A letter from Celis, a girl whose ship called at Leion Island. It's meant for the \"ice cream lady\" here.",
   "box": "KEYITEMTEXT",
   "note": "about セリスの手紙"
  },
@@ -198,7 +198,7 @@
  {
   "id": "0B1A",
   "jp": "クセロン島の探検家メインゼルから\n「ファフネの小ボウズ」に　わたすよう\nたのまれた手紙で　かなりのボリューム",
-  "en": "A letter from Meinsel, the explorer on Xeron Island, for the \"li'l Fafne squirt\". It's quite a thick one.",
+  "en": "A letter from Meinsel, the explorer on Xeron Island, for \"the Fafne squirt\". It's quite a thick one.",
   "box": "KEYITEMTEXT",
   "note": "about メインゼルの手紙"
  },
@@ -219,7 +219,7 @@
  {
   "id": "0B20",
   "jp": "モスマンが　エクメーネに入るためのパス\n「商人・研究者・その他」のちがいはあるが\nこれを持っているのはモスマンか元モスマン",
-  "en": "Lets a Mothman into Ecumene. Marked \"merchant\", \"researcher\" or \"other\", but only held by Mothmen or ex-Mothmen.",
+  "en": "Lets a Mothman into Ecumene. Marked \"trader\", \"researcher\" or \"other\", but only held by Mothmen or ex-Mothmen.",
   "box": "KEYITEMTEXT",
   "note": "about モスマンのパス"
  },

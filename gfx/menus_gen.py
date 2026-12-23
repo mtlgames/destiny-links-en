@@ -68,13 +68,14 @@ sil(M + 'menu3quest:STEPWIN.NCER', '*', 22, 5, 44, 16, [('menus_step1', 'Step'),
 r(M + 'menu4monster:KILLNUMWIN.NCER', 0, 14, 2, 56, 15, 'right', 'menus_frame', 'l Defeated')
 
 p = M + 'menu4monster:MATELISTWIN.NCER'
-r(p, '0,1', 8, 4, 72, 16, 'right', 'menus_frame', 'l Item Drops')
+# A label object has its own palette row: a frame index copied into it shows pale in the game, so these are sils too.
+sil(p, '0,1', 8, 3, 64, 13, [('menus_frame1', 'Item Drops')])
 sil(p, 1, 120, 4, 64, 16, [(f, 'Hard Mode') for f in ('menus_frame1', 'menus_hard10', 'menus_hard9')]
     + [('menus_frame1', 'Hard'), ('menus_hard10', 'Hard')])
 
 p = M + 'menu4monster:PARAMWIN.NCER'
-r(p, 0, 8, 13, 70, 19, 'right', 'menus_frame', 'l Attack Type')
-r(p, 0, 8, 61, 70, 19, 'right', 'menus_frame', 'l Weakness')
+sil(p, 0, 7, 10, 57, 15, [('menus_frame', 'Atk. Type')])  # "Attack Type" is 3 px too wide for the label object
+sil(p, 0, 7, 58, 57, 15, [('menus_frame', 'Weakness')])
 
 p = M + 'menu5achieve:ACHIEVETITLEWIN.NCER'
 r(p, 5, 154, 25, 42, 14, 'right', 'menus_point', 'c Points')

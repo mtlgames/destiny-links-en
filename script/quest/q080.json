@@ -109,7 +109,7 @@
  {
   "id": "27FA",
   "jp": "あら？\nどうしたの　これ？{page}……ビンからたのまれた？　へえ…\n自分からだってことはだまってろって？{page}なんでいっちゃうのよ　それを…\nまあ　いいけどね{page}それにしても…　これだけの\nネクタルシードがあれば　ウツワに\nいっぱいの　ミツが取れるわね～♪{page}これのミツって　しぼっても\nホンのチョッとしか出ないんだけど\nす～っごく美味しいのよ{page}だから　ファフネ人のコドモなら\nだれでも　みんな夢見るの{page}いちどは　このミツをたっぷり\nグビグビ飲んでみたいってね{page}けど　いったいどうしたのかしら\nこんなもの　おくってくるなんて？{page}…まあ　いいや\n長老に　ありがとうって\nいっておいて",
-  "en": "Huh? What's all this?{page}...Binn asked you to? Well, well...{page}He told you not to say they were from him? Then why'd you go and tell me!?{page}Oh, never mind.{page}But still... With this many Nectar Seeds, you could get a whole bowlful of honey!♪{page}You can squeeze and squeeze these and only get a teeny little drop of honey, but it's sooo delicious.{page}So every Fafne kid has the same dream.{page}Just once, they want to gulp down as much of this honey as they can drink.{page}But what's come over him, sending me something like this?{page}...Oh, who cares. Tell the Elder I said thank you.",
+  "en": "Huh? What's all this?{page}...Binn asked you to? Well, well...{page}He told you not to say they were from him? Then why'd you go and tell me!?{page}Oh, never mind.{page}But still... With this many Nectar Seeds, you could get a whole bowlful of nectar!♪{page}You can squeeze and squeeze these and only get a teeny little drop of nectar, but it's sooo delicious.{page}So every Fafne kid has the same dream.{page}Just once, they want to gulp down as much of this nectar as they can drink.{page}But what's come over him, sending me something like this?{page}...Oh, who cares. Tell the Elder I said thank you.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 2"
@@ -169,7 +169,7 @@
  {
   "id": "2802",
   "jp": "よけいなことは\n気にせんでいい！{page}いいか？　ぜったいに\nわしからの　おくりものだと\nいわんでいいからな{page}なにを　ニヤニヤしている？{page}…おくりもの？{page}…………{page}な　なにをいうか！\nおくりものなどと\nいったおぼえはない！{page}いいから　たのんだぞ！",
-  "en": "Never you mind about that!{page}Listen. There is absolutely no need to tell her it's a present from me.{page}What are you smirking at?{page}...A present?{page}...{page}Wh-What are you saying!? I don't remember saying anything about a present!{page}Enough! Just get it done!",
+  "en": "Never you mind about that!{page}Listen. You are absolutely NOT to tell her it's a present from me.{page}What are you smirking at?{page}...A present?{page}......{page}Wh-What are you saying!? I don't remember saying anything about a present!{page}Enough! Just get it done!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 2"

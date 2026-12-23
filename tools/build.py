@@ -22,6 +22,11 @@ ARM9 = [  # (address, original word, new word)
     # Text lookup: add r0, r2, r0 -> add r0, r2, r0, lsl #2. Text offsets count 4-byte steps, so a block holds 256 KB.
     (0x02066D94, 0xE0820000, 0xE0820100),
 ]
+LUA = [  # (script, file offset, original instruction, new one)
+    # keybrdmode = 1 -> 3: the name and message keyboards open on Letters instead of Hiragana
+    ("lua/menu/charamake.lua", 0xCA4, 0x00004001, 0x000DC001),
+    ("lua/menu/shopmessageinput.lua", 0x14EC, 0x00004001, 0x002D8001),
+]
 
 
 def build(orig, edits, entries=()):
@@ -43,6 +48,13 @@ def build(orig, edits, entries=()):
                 raise ValueError(f"arm9 {addr:#x} is not the word the patch expects")
             struct.pack_into("<I", arm9, addr - 0x02000000, new)
         rom.arm9 = bytes(arm9)
+        for path, off, old, new in LUA:
+            h = brp.name_hash(path)
+            d = bytearray(edits.get(h) or unpacked(archive, h))
+            if struct.unpack_from("<I", d, off)[0] != old:
+                raise ValueError(f"{path} {off:#x} is not the instruction the patch expects")
+            struct.pack_into("<I", d, off, new)
+            edits[h] = bytes(d)
         h = brp.name_hash(font.ENTRY)
         edits[h] = font.proportional(edits.get(h) or unpacked(archive, h))
         for e in entries:

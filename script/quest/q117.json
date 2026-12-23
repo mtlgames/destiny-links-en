@@ -65,7 +65,7 @@
  {
   "id": "24BE",
   "jp": "ここだけの話じゃ　{FA80}{page}この前　エクメーネの港で\nモスマンの商人に会ったじゃろ？{page}かれらから聞いたんだがな…\nエクメーネのなかは　採掘すると\n金銀が　ザクザクらしいんじゃ♪{page}そこで　たのみなのだが…\nエクメーネに入ることがあったら{page}「銀のかけら」を１０コほど\n手に入れては　もらえんか？{page}いちおう　いっておくが…　わしの\nフトコロに入れるためではないぞ？",
-  "en": "This is strictly between you and me, my dear {FA80}.{page}You remember those Mothman merchants we met at the port of Ecumene the other day, eh?{page}Well, I heard it from them... They say that if you dig inside Ecumene, you'll find gold and silver by the bucketful!♪{page}And so, I was wondering if you might do me a favor... Should you happen to go into Ecumene...{page}...could you get hold of, oh, ten Silver Nuggets or so for me?{page}Let me just make one thing clear... They are NOT going to line my own pockets, you hear?",
+  "en": "This is strictly between you and me, my dear {FA80}.{page}You remember those Mothman traders we met at the port of Ecumene the other day, eh?{page}Well, I heard it from them... They say that if you dig inside Ecumene, you'll find gold and silver by the bucketful!♪{page}And so, I was wondering if you might do me a favor... Should you happen to go into Ecumene...{page}...could you get hold of, oh, ten Silver Nuggets or so for me?{page}Let me just make one thing clear... They are NOT going to line my own pockets, you hear?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -117,7 +117,7 @@
  {
   "id": "2C04",
   "jp": "おお…！　さすが{FA80}\nなんというテギワのよさじゃ{page}こんなに早く　手に入れてもらえるとは\n思ってもみんかったわい{page}これだけあれば　武器屋と道具屋で\nアレとコレとアレをアレして…{page}……ふむ　イケそうじゃな{page}これで　だれもケガをせずに\nくらせるようになるのではないか{page}いや…　見とってくれ{FA80}\nわしが　きっと　そうしてみせるわい",
-  "en": "Ohh...! That's my {FA80}! I say, what splendidly quick work!{page}I never dreamed you'd get hold of them as soon as this!{page}Now, with this much, I go to the Weapon Shop and the Tool Shop, take this and that and the other, do the thing with the whatsit...{page}...Hmm, yes. I do believe it'll work.{page}With this, perhaps we can all live here without anyone getting hurt.{page}No... Just you watch, {FA80}. I'll make certain of it, by my beard!",
+  "en": "Ohh...! That's my {FA80}! I say, what splendidly quick work!{page}I never dreamed you'd get hold of them as soon as this!{page}Now, with this much, I go to the Weapon Shop and the Tool Shop, take this and that and the other, do the thing with the whatsit...{page}...Hmm, yes. I do believe it'll work.{page}With this, perhaps we can all live here without anyone getting hurt.{page}No... Just you watch, {FA80}. I shall make certain of it myself.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"

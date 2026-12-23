@@ -33,5 +33,12 @@
   "en": "Name",
   "box": "arm9",
   "note": "UTF-16, at most 7 characters; guess: the default wireless name"
+ },
+ {
+  "id": "misc6",
+  "jp": "          ",
+  "en": "　　　　　",
+  "box": "lua/menu/shopgame.lua",
+  "note": "room for the monster icon before its name; our half-width space is narrower, the full-width one is not"
  }
 ]

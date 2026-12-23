@@ -65,7 +65,7 @@
  {
   "id": "24D3",
   "jp": "レイオン島の「ジュエルカミキリ」を\nたおしたようだな…{page}どうだ？\nさすがのキミも\nてこずったのではないかね？{page}「大ぞうふく石」が　発条の力を高め\n前にキミが　たおしたときとは\nケタちがいの強さにしているのだ…{page}…だが　キミは\nその「ジュエルカミキリ」を\nたおすことができた{page}キミならば　アメイジアにつたわる\nでんせつの話をしてもいいだろう{page}それは…\nさいきょう　さいあく　さいごの\n剣士のでんせつだ…{page}すべてのモンスターに打ち勝つ\n「もっとも強い者」が　あらわれたとき…{page}「さいごの剣士」があらわれる{page}…どうだ？\nこのでんせつに　きょうみはあるか？{page}もし　このでんせつを確かめたいのなら\nアメイジアにいる\nすべてのモンスターをたおすのだ{page}すでに\n「ジュエルカミキリ」はたおした{page}次は　モニモン島にいる\n「ジョオウコウモリ」だ{page}ただし　「大ぞうふく石」を\n持っていくのを　わすれずにな{page}なぜなら　「さいごの剣士」を\nめざめさせるためには…{page}キミが　アメイジアで\n「もっとも強い者」で　あることを\nしょうめいしなければならないからだ{page}そして　もし　キミが\n「さいごの剣士」を\nたおすことができたのなら…{page}この地につたわる　アメイジアの宝を\nキミに　あたえよう",
-  "en": "So you have defeated the Jewel Longhorn of Leion Island, it seems...{page}Well?{page}I dare say even you had your hands full with it, did you not?{page}The Great Amplifier heightens the power of the clockwork, and makes it far, far stronger than when you defeated it before...{page}...And yet you were able to defeat that Jewel Longhorn.{page}You, I think, may be told of a legend that has been handed down in Amazia.{page}It is the legend...{page}...of the strongest, the deadliest, the last of all swordsmen...{page}When the Strongest One appears, the one who has triumphed over every monster...{page}...then the Last Swordsman, too, will appear.{page}...Well? Does this legend interest you?{page}If you wish to find out whether it is true, then defeat every monster in Amazia.{page}The Jewel Longhorn you have already beaten.{page}Next is the Queen Bat, on Monimon Island.{page}But take care not to forget to bring the Great Amplifier with you.{page}For in order to awaken the Last Swordsman...{page}...you must prove that you are the Strongest One in all of Amazia.{page}And if you should manage to defeat the Last Swordsman...{page}...I shall give you the treasure of Amazia that has been passed down in this land.",
+  "en": "So you've defeated the Jewel Longhorn of Leion Island, it seems...{page}Well? I dare say even you had your hands full with it, didn't you?{page}The Great Amplifier heightens the power of the clockwork, and makes it far, far stronger than when you defeated it before...{page}...And yet you were able to defeat that Jewel Longhorn.{page}I think I may tell you, of all people, about a legend handed down in Amazia.{page}It is the legend...{page}...of the strongest, the deadliest, the last of all swordsmen...{page}When the Strongest One appears, the one who has triumphed over every monster...{page}...then the Last Swordsman, too, will appear.{page}...Well? Does this legend interest you?{page}If you want to find out whether it's true, then defeat every monster in Amazia.{page}The Jewel Longhorn you've already beaten.{page}Next is the Queen Bat, on Monimon Island.{page}But don't forget to take the Great Amplifier with you.{page}For in order to awaken the Last Swordsman...{page}...you must prove that you are the Strongest One in all of Amazia.{page}And if you should manage to defeat the Last Swordsman...{page}...I'll give you the treasure of Amazia that has been passed down in this land.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 0"
@@ -80,7 +80,7 @@
  {
   "id": "24D5",
   "jp": "さすがに　これぐらいは\nカンタンなようだな{page}では　次はプシュクロニア…\nプシュクロン島の「ヒョウザンカリ」だ{page}おそろしくガンジョウな殻に\n守られたモンスターだが…{page}今のキミなら　あんがいアッサリと\nたおせるのではないかな？{page}むろん…　「大ぞうふく石」は\nわすれずに持っていくことだな",
-  "en": "As I expected, this much is easy for you, it seems.{page}Next, then, is the Iceberg Hermit of Psychronia... of Psychron Island, I should say.{page}It is a monster protected by a fearfully sturdy shell...{page}...but as you are now, you may find it falls more easily than you think, hm?{page}Needless to say... do not forget to take the Great Amplifier with you.",
+  "en": "As I expected, this much is easy for you, it seems.{page}Next, then, is the Iceberg Hermit of Psychronia... of Psychron Island, I should say.{page}It's a monster protected by a fearfully sturdy shell...{page}...but as you are now, you may find it falls more easily than you think, hm?{page}Needless to say... don't forget to take the Great Amplifier with you.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -95,7 +95,7 @@
  {
   "id": "299D",
   "jp": "いや　もちろん　やりたくなければ\nやらなくてもいい{page}…だが　もしキミに\nでんせつを確かめたいと\n思う気持ちがあるのなら…{page}キミのやるべきことは\n「ジョオウコウモリ」とたいけつし\nヤツに　打ち勝つことだ{page}がんばりたまえ",
-  "en": "No, no. If you do not care to do it, then of course you need not.{page}...But if there is some part of you that wishes to find out whether the legend is true...{page}...then what you must do is face the Queen Bat, and triumph over it.{page}I wish you well.",
+  "en": "No, no. If you don't want to do it, then of course you needn't.{page}...But if there's some part of you that wants to find out whether the legend is true...{page}...then what you must do is face the Queen Bat, and triumph over it.{page}I wish you well.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 1"
@@ -117,7 +117,7 @@
  {
   "id": "29A0",
   "jp": "なかなか　じゅんちょうに\n進めているようだな{page}さすがに　このくらいの相手では\nまったく動じないと見える{page}メガニアも大発条が動いて\nずいぶん様子が　かわったようだが{page}あの「メガレプテリアン」も\n少しは強くなっているんだろうか{page}きっと　強いヤツが来るのを\n遺跡のなかで待っていることだろうな{page}キミの実力に期待するよ",
-  "en": "You are coming along rather smoothly, I see.{page}An opponent of this order does not ruffle you in the least, it would seem.{page}Megania, too, has changed a good deal, now that the Great Clockwork is running...{page}I wonder whether that Mega Lepterian has grown a little stronger as well.{page}No doubt it is waiting there in the ruins for someone strong to come along.{page}I expect great things of you.",
+  "en": "You're coming along rather smoothly, I see.{page}An opponent like this doesn't ruffle you in the least, it would seem.{page}Megania, too, has changed a good deal, now that the Great Clockwork is running...{page}I wonder whether that Mega Lepterian has grown a little stronger as well.{page}No doubt it's waiting there in the ruins for someone strong to come along.{page}I expect great things of you.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -132,7 +132,7 @@
  {
   "id": "29A2",
   "jp": "まさか　今さら\nコワくなったのかね？{page}ここまで来たら　さいごまで\nつっ走るしかないではないか{page}それで　たおされて\nアメイジアの土になったとしても…{page}それはそれで　傭兵らしい生き方\nというものではないか{page}たしかに「ヒョウザンカリ」は\nきょうてきだ{page}だが　キミならできる…\nきっと　やれると\nしんじているよ",
-  "en": "Don't tell me you have taken fright, now of all times?{page}You have come this far. There is nothing for it but to charge on to the end, is there?{page}And even if you should be struck down, and become part of the soil of Amazia...{page}...well, that too is a way of life that befits a mercenary, is it not?{page}The Iceberg Hermit is a formidable foe, to be sure.{page}But you can do it... I believe that you will.",
+  "en": "Don't tell me you've lost your nerve, after all this?{page}You've come this far. There's nothing for it but to charge on to the end, is there?{page}And even if you're struck down, and become part of the soil of Amazia...{page}...well, that too is a way of life that befits a mercenary, isn't it?{page}The Iceberg Hermit is a formidable foe, to be sure.{page}But you can do it... I believe you will.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 2"
@@ -154,7 +154,7 @@
  {
   "id": "29A5",
   "jp": "大ぞうふく石を持ったまま\nアメイジオロスをたおす",
-  "en": "Defeat Amazioros while carrying the Great Amplifier",
+  "en": "Defeat the Amazioros while carrying the Great Amplifier",
   "box": "QUESTSTEP",
   "note": "step 6 goal"
  },
@@ -175,7 +175,7 @@
  {
   "id": "29AC",
   "jp": "クセロン島のプラールから\nキミのがんばりは　聞いていたよ{page}{FA80}は　おそろしく\n強くなったと　いっていたが…{page}「なった」のではなく\nキミは　自分の本当の強さに\n目ざめたのではないかな{page}キミは　やはり\nタダモノではないようだな{page}ファフネの村には　また\n新しい「ギガントフラワー」が\nやってきているそうだ{page}キミを待っているぞ\n早く行ってやりたまえ",
-  "en": "I have been hearing of your efforts from Pral, on Xeron Island.{page}He said that {FA80} had become terribly strong...{page}...but I wonder if it is not so much that you \"became\" strong, as that you have awakened to the strength you truly had.{page}You are no ordinary person, it seems. I thought as much.{page}I am told that a new Gigant Flower has come to the Fafne Village.{page}It is waiting for you. Do hurry along and see to it.",
+  "en": "I've been hearing of your efforts from Pral, on Xeron Island.{page}He said that {FA80} had become terribly strong...{page}...but I wonder if it's not so much that you \"became\" strong, as that you've awakened to the strength you truly had.{page}You're no ordinary person, it seems. I thought as much.{page}I'm told that a new Gigant Flower has come to Fafne Village.{page}It's waiting for you. Do hurry along and see to it.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 3"
@@ -190,7 +190,7 @@
  {
   "id": "29AE",
   "jp": "イヤなのか？\nう～む…　よくわからないのだが{page}ムシと　コウモリと　ヤドカリは\nたおせて　ヤモリがダメだというのは\n見た目のもんだいなのかね？{page}まあ　わたしがムリヤリに\nやらせるような話ではないので\nイヤならやめたまえ{page}もしかして　後でもういちど…\nなどと　いうつもりではなかったか？{page}ここだけの話だがな　{FA80}{page}「強くなって出直す」といった者が\n本当に出直した　ためしはない{page}それをいい出した時点で\nその人間は　もう勝つ気を\nうしなっているのだよ{page}そんな　弱気では\nとうてい「メガレプテリアン」に\n勝つことはできないだろう",
-  "en": "You don't want to? Hmm... I am not sure I follow.{page}You can defeat an insect, a bat and a hermit crab, but a gecko is out of the question? Is it a matter of looks?{page}Well, it is hardly something I would force you to do. If you don't want to, then don't.{page}You weren't, by any chance, about to tell me you would try again later...?{page}Just between you and me, {FA80}...{page}...of those who say \"I'll come back when I'm stronger\", not one has ever truly come back.{page}The moment humans say such a thing, they have already lost the will to win.{page}With so faint a heart, you could not possibly triumph over the Mega Lepterian.",
+  "en": "You don't want to? Hmm... I'm not sure I follow.{page}You can defeat an insect, a bat and a hermit crab, but a gecko is out of the question? Is it a matter of looks?{page}Well, it's hardly something I'd force you to do. If you don't want to, then don't.{page}You weren't, by any chance, about to tell me you would try again later...?{page}Just between you and me, {FA80}...{page}...of those who say \"I'll come back when I'm stronger\", not one has ever truly come back.{page}The moment humans say such a thing, they have already lost the will to win.{page}With so faint a heart, you couldn't possibly triumph over the Mega Lepterian.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 3"
@@ -205,7 +205,7 @@
  {
   "id": "29B0",
   "jp": "う～む…　さすがだな{page}ファフネ人が　おそれてふるえあがる\n「ギガントフラワー」も　キミには\nただの　ただよう花でしかないようだ{page}早くも　のこりは　ステノンと\nエクメーネだけになってしまったな{page}そして　その後で「さいごの剣士」が\nすがたをあらわすわけなのだが{page}まあ　そんなことは\nそのときに考えればいい{page}モスマンの住む島　ステノンで\n「テラーアサシン」をたおしてきたまえ",
-  "en": "Hmm... Impressive.{page}The Gigant Flower that has the Fafne quaking in terror is, to you, no more than a flower adrift on the wind, it seems.{page}Already there is nothing left but Stenon and Ecumene.{page}And after that, the Last Swordsman is supposed to show himself...{page}...but, well, we can think about that when the time comes.{page}Go to Stenon, the island where the Mothmen live, and defeat the Terror Assassin.",
+  "en": "Hmm... Impressive.{page}The Gigant Flower that has the Fafne quaking in terror is, to you, merely a meandering flower, it seems.{page}Already there is nothing left but Stenon and Ecumene.{page}And after that, the Last Swordsman is supposed to show himself...{page}...but, well, we can think about that when the time comes.{page}Go to Stenon, the island where the Mothmen live, and defeat the Terror Assassin.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 4"
@@ -220,7 +220,7 @@
  {
   "id": "29B2",
   "jp": "……ん？{page}ファフネ人が　あの花に\nおびえるのは　まあ\nわからんではないのだが…{page}キミが「ギガントフラワー」を\nイヤがるのはどうしてかね？{page}他のモンスターよりも　気持ちとして\nラクなのではないかと思うんだがな{page}つまり…{page}われわれプランタはともかく\nキミら人間は　動物や虫をころすより\n植物をころす方が　カンタンだろう？{page}そういうもんだいではないのか\nでは　スキにしたまえ{page}ココロザシなかばで投げ出すのだとしたら\nキミは　そのていどの人間　ということだ",
-  "en": "...Hm?{page}That the Fafne should be frightened of that flower is, well, understandable enough...{page}...but why would YOU not want to face the Gigant Flower?{page}I should have thought it would sit easier with you than the other monsters do.{page}What I mean to say is...{page}We Planta aside, you humans find it easier to kill a plant than to kill an animal or an insect, do you not?{page}Or is that not what this is about? Then do as you please.{page}If you throw it all in halfway to your goal, then that is simply the sort of human you are.",
+  "en": "...Hm?{page}That the Fafne should be frightened of that flower is, well, understandable enough...{page}...but why would YOU not want to face the Gigant Flower?{page}I'd have thought it would sit easier with you than the other monsters do.{page}What I mean to say is...{page}We Planta aside, you humans find it easier to kill a plant than to kill an animal or an insect, don't you?{page}Or is that not what this is about? Then do as you please.{page}If you throw it all in halfway to your goal, then that's simply the sort of human you are.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 4"
@@ -235,7 +235,7 @@
  {
   "id": "29B4",
   "jp": "……ふむ{page}ここまで来ると　たおしたこと\nそのものには　あまりおどろかないが…\n戦う時間が　短くなったようだな{page}大きなケガも少なくなってきているし\nようするに　戦い方が　あぶなげなく\nなってきているということか{page}わたしの見たところ　キミは\nさらに強くなってきているようだ{page}次は　アメイジアさいきょうをほこる\nエクメーネの門番…　いや\nそれも　キミの前ではカコの話か{page}「アメイジオロス」だ\nさあ　行ってきたまえ",
-  "en": "...Hmm.{page}By now, the fact that you won does not much surprise me in itself... but your battles have grown shorter, I see.{page}You come back with fewer serious wounds as well. In short, you fight with a surer and surer hand.{page}As far as I can tell, you are growing stronger still.{page}Next is Ecumene's gatekeeper, who boasts of being the strongest in all Amazia... No. Before you, that too may be a thing of the past.{page}Amazioros. Now, off you go.",
+  "en": "...Hmm.{page}By now, the fact that you won doesn't much surprise me in itself... but your battles have grown shorter, I see.{page}You come back with fewer serious wounds as well. In short, you fight with a surer and surer hand.{page}As far as I can tell, you're growing stronger still.{page}Next is Ecumene's gatekeeper, who boasts of being the strongest in all Amazia... No. Before you, that too may be a thing of the past.{page}The Amazioros. Now, off you go.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 5"
@@ -250,7 +250,7 @@
  {
   "id": "29B6",
   "jp": "むろん　たおすのだよ{page}ここまで　たおしてきておきながら\nなにを　まよっている？{page}けっかに　大した意味などない\nせいぜい　生きるか死ぬか\nそのていどの　ちがいだ{page}もんだいは　キミがどこまでやったか\nどこまでできる人間なのか\nということなのだ{page}…キミは　でんせつを\nその目で見たくはないのか？{page}ならば　まようことはない\n「テラーアサシン」と\nたいけつするのだ",
-  "en": "But of course you are to defeat it.{page}You have defeated so many to get here. What are you wavering for?{page}The outcome means very little. At most, you live or you die. The difference amounts to no more than that.{page}What matters is how far you went, and how far you are capable of going.{page}...Do you not want to see the legend with your own eyes?{page}Then there is nothing to waver about. Go and face the Terror Assassin.",
+  "en": "But of course you're to defeat it.{page}You've defeated so many to get here. What are you wavering for?{page}The outcome means very little. At most, you live or you die. The difference amounts to no more than that.{page}What matters is how far you went, and how far you are capable of going.{page}...Don't you want to see the legend with your own eyes?{page}Then there's nothing to waver about. Go and face the Terror Assassin.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 5"
@@ -265,7 +265,7 @@
  {
   "id": "29B8",
   "jp": "わかっている{page}キミが　やりとげたことは\nすぐにわかったよ{page}どこかで見ていたわけではないし\nだれかに聞いたわけでもない{page}だが　ハッキリと感じたんだ{page}このアィディオン島にある\n大発条のところで　たしかに\nなにかが目ざめたようだ{page}…そう\nついに　あらわれたんだよ{page}さいごの剣士\n「ヘルハルバルト」{page}……よけいなお世話かもしれんが\nこんどばかりは　「大ぞうふく石」を\nあずけていった方がいいのではないか？{page}いや　あずけたまえ{page}この相手にかぎっていえば　石を持って\nいどむことはなんの意味もない\nただの　ジサツこういだ",
-  "en": "I know.{page}I knew at once what you had accomplished.{page}I was not watching from somewhere, nor did I hear it from anyone.{page}But I felt it, quite clearly.{page}By the Great Clockwork here on Aidion Island, something has awakened. Of that I am certain.{page}...Yes. He has appeared at last.{page}The Last Swordsman, Hellhalbard.{page}...It may be none of my business, but this once, would it not be better to leave the Great Amplifier with me before you go?{page}No. Do leave it with me.{page}Against this opponent, and this one only, there is no point whatsoever in carrying the stone into battle. It would simply be suicide.",
+  "en": "I know.{page}I knew at once what you had accomplished.{page}I wasn't watching from somewhere, nor did I hear it from anyone.{page}But I felt it, quite clearly.{page}By the Great Clockwork here on Aidion Island, something has awakened. Of that I'm certain.{page}...Yes. He has appeared at last.{page}The Last Swordsman, Hellhalbard.{page}...It may be none of my business, but this once, wouldn't it be better to leave the Great Amplifier with me before you go?{page}No. You will leave it with me.{page}Against this opponent, and this one only, there's no point whatsoever in carrying the stone into battle. It would simply be suicide.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 6"
@@ -280,7 +280,7 @@
  {
   "id": "29BA",
   "jp": "ここで　いちどだけ　考え直す時間を\nあたえようじゃないか{page}今までは　たんなる\nウデだめしで　すむ話だったんだがな{page}キミが「アメイジオロス」を\nたおそうと　たおすまいと\nそれは自由だ{page}しかし　もし　たおしてしまったら\nもう　もどれないかもしれん{page}コワいのであれば　やめておいた方が\nいいのかもしれないな{page}ふふふふ…",
-  "en": "Let me give you time to think again, here and now, and just this once.{page}Until now, this has been no more than a test of your skill...{page}Whether you defeat Amazioros or not, you are free to choose.{page}But if you do defeat it, there may be no turning back.{page}If you are afraid, it might be better to leave it at that.{page}Heh, heh, heh...",
+  "en": "Let me give you time to think again, here and now, and just this once.{page}Until now, this has been no more than a test of your skill...{page}Whether you defeat the Amazioros or not, you're free to choose.{page}But if you do defeat it, there may be no turning back.{page}If you're afraid, it might be better to leave it at that.{page}Heh, heh, heh...",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 6"
@@ -295,7 +295,7 @@
  {
   "id": "2D56",
   "jp": "とつぜんだが　{FA80}{page}「大ぞうふく石」を持ったまま\nレイオン島にいき　「ジュエルカミキリ」と\nたいけつしてみないか？{page}…りゆうをしりたい？{page}ざんねんだが　今のキミに\nそれを　いうわけにはいかないのだ{page}だが　キミが「ジュエルカミキリ」を\nたおせるほどの　じつりょくがあると\nしょうめいしてくれたのなら…{page}そのときは　すべてを話そう",
-  "en": "This is rather sudden, {FA80}, but...{page}...would you care to go to Leion Island with the Great Amplifier, and face the Jewel Longhorn?{page}...You wish to know why?{page}I'm afraid that is something I cannot tell you as you are now.{page}But if you prove to me that you have the ability to defeat the Jewel Longhorn...{page}...then I shall tell you everything.",
+  "en": "This is rather sudden, {FA80}, but...{page}...would you care to go to Leion Island with the Great Amplifier, and face the Jewel Longhorn?{page}...You want to know why?{page}I'm afraid that's something I can't tell you as you are now.{page}But if you prove to me that you have what it takes to defeat the Jewel Longhorn...{page}...then I'll tell you everything.",
   "speaker": "大木長老コーリニ",
   "box": "TALK",
   "note": "step 0"
