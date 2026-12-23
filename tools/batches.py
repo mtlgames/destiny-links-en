@@ -51,6 +51,7 @@ FREE = {"{page}"}  # layout codes the English may place freely
 VARIABLE = r"\{FA[^}]*\}"
 PRINTF = re.compile(r"(?!)")  # no sprintf in this game
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "さま": "-sama"}
+IMPLIED = {"2199", "277A", "277C", "1053", "1F90", "1EE8"}  # choices that say "it" for a name too wide for the box
 NEWLINE = "\\n"
 PADS = set()
 WIDTH_UNIT = "px"
@@ -249,7 +250,7 @@ def problems(entry, en, terms):
         if avoid == () and jp in jps:  # the entry the name comes from: it may be renamed
             continue
         hit =any(has_term(jp_plain, j) for j in jps)
-        if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
+        if hit and entry["id"] not in IMPLIED and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
         if not jps:  # a Phrasing rule from play: any case, phrases that start or end in punctuation too

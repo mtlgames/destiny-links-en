@@ -72,7 +72,7 @@
  {
   "id": "1E1A",
   "jp": "また　たのみがある{page}古い友人の名前を　ようやく\nひとりだけ思い出したんだ{page}探してほしいのは「ヘーシュコニア」にいる\n「オッフェネスメーア」というファフネ人だ{page}どういう人なのかは　おぼえてないが\nかれは　たしか「石」を　かかえてたな{page}大きくて重くて　とってもキレイな石だ\nあれは　なんだったんだろう…？{page}そして…　どうも　なにか\nかれには　悲しいことがあったらしい{page}その名前を聞くと　少しだけ　くやしくて\n切なくて　なきそうになるんだ{page}……おねがいだ　かれを探してほしい\nすごく　会いたいんだよ",
-  "en": "There is something I'd like to ask of you again.{page}I have finally remembered the name of an old friend. Just the one.{page}The person I want you to find is a Fafne in Hesychonia, by the name of Offenesmeer.{page}I don't remember what sort of person he is, but I do know he was holding a stone in his arms.{page}A big, heavy, very beautiful stone. What could it have been, I wonder...?{page}And... it seems that something sad happened to him.{page}When I hear that name, I feel a little bitter, and my heart aches, and I come close to tears.{page}...Please. I want you to find him. I want to see him, so very much.",
+  "en": "There is something I'd like to ask of you again.{page}I have finally remembered the name of an old friend. Just the one.{page}The person I want you to find is a Fafne in Hesychonia, by the name of Offenesmeer.{page}I don't remember what sort of person he is, but I believe he was holding a stone in his arms.{page}A big, heavy, very beautiful stone. What could it have been, I wonder...?{page}And... it seems that something sad happened to him.{page}When I hear that name, I feel a little bitter, and my heart aches, and I come close to tears.{page}...Please. I want you to find him. I want to see him, so very much.",
   "speaker": "ナゾの遊牧民",
   "box": "TALK",
   "note": "step 0"
@@ -147,7 +147,7 @@
  {
   "id": "248C",
   "jp": "……ん？\nその名前は　どっかで聞いただな{page}くわしいことは　ファフネの村で\n聞かんと　わからんかもしれんだども{page}オッフェネスメーアっちゅうたら\n「発条整備の神様」でなかっただか…？",
-  "en": "...Hm? I've heard that name someplace before.{page}Ya might have to ask in the Fafne Village if ya want the particulars...{page}But Offenesmeer... Wasn't he the one they called \"the god of clockwork maintenance\"...?",
+  "en": "...Hm? I've heard that name someplace before.{page}Ya might have to ask in the Fafne Village if ya want the particulars...{page}But Offenesmeer... Weren't he the fella they called \"the god of clockwork maintenance\"...?",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -162,7 +162,7 @@
  {
   "id": "2D99",
   "jp": "…キサマ\nその名前をどこで？{page}…消えうせろ！\n今のキサマに　教えることなど\nなにもない！",
-  "en": "...You. Where did you hear that name?{page}...Get out of my sight! I have nothing to tell the likes of you. Not now!",
+  "en": "...You. Where did you hear that name?{page}...Get out of my sight! I have nothing to tell you. Not as you are now!",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 1"

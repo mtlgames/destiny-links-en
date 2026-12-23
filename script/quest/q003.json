@@ -132,7 +132,7 @@
  {
   "id": "27C6",
   "jp": "ああ…　森のモンスターでしょ？\nリネアからいわれて調べてたトコよ{page}いろいろ聞き回って\nようやくわかってきたわ{page}あれね　どうやら虫みたいなの\nもちろん　ただの虫じゃないけど{page}大きさは　小さめの船くらいあるし\n早さは馬くらいで　かしこさは犬くらい{page}殻のカタさは…　鉄とまでいわないけど\nそれに近いくらいの強さはあるわね{page}おこらせると　足をふみならしながら\nおそってくるんだって{page}{FA80}　やっつけに　行くの？\nやめた方がいいと思うけど…",
-  "en": "Ahh... The monster in the forest, right? Linnea told me about it, and I've been looking into it.{page}I asked all over the place, and I'm finally getting the picture.{page}That thing? Turns out it's some kind of bug. Not just any old bug, of course!{page}It's as big as a smallish ship, as fast as a horse and about as smart as a dog.{page}And its shell... Well, I won't say it's as hard as iron, but it comes pretty close.{page}They say if you make it mad, it stomps its feet and comes right at you.{page}{FA80}, are you going to go fight it? I really don't think you should...",
+  "en": "Ahh... The monster in the forest, right? Linnea asked me to look into it, so I've been on the case.{page}I asked all over the place, and I'm finally getting the picture.{page}That thing? Turns out it's some kind of bug. Not just any old bug, of course!{page}It's as big as a smallish ship, as fast as a horse and about as smart as a dog.{page}And its shell... Well, I won't say it's as hard as iron, but it comes pretty close.{page}They say if you make it mad, it stomps its feet and comes right at you.{page}{FA80}, are you going to go fight it? I really don't think you should...",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 2"
@@ -169,7 +169,7 @@
  {
   "id": "27CB",
   "jp": "コーディエルさんがね\nアンタに用があるんだって{page}話を聞けばわかると思うわ\nわたしがうれしそうな顔してる理由{page}その用を受けたってことは　アンタが\nようやくしんらいされたってこと{page}そう…　それがたぶん\n「とくべつにんむ」ってヤツよ",
-  "en": "Cordiel-san's got a job for you, you know.{page}Hear her out and I bet you'll see why I'm looking so happy.{page}If you're getting that job, it means they finally trust you!{page}That's right... I'm pretty sure it's the \"Special Mission\" everyone talks about.",
+  "en": "Cordiel-san's got a job for you, you know.{page}Hear her out and I bet you'll see why I'm looking so happy.{page}If you're getting that job, it means they finally trust you!{page}That's right... I'm pretty sure it's that \"Special Mission\" thing.",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"

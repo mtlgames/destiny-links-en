@@ -9,7 +9,7 @@
  {
   "id": "0095",
   "jp": "{FA80}～♪",
-  "en": "",
+  "en": "{FA80}♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -51,7 +51,7 @@
  {
   "id": "0469",
   "jp": "ねえ　{FA80}\nひとつ　たのまれてほしいの{page}わたしのために　じゃないわよ\nじゃあ　だれのためかというと…\nそれを　アンタが調べるの！{page}実は　わたしたち研究チームが　ついに\n生クリームのケーキを作り上げたのよ！{page}この　かんきょうでケーキ\nそれも生クリームだなんて\nすごいでしょ？　カンドーでしょ？{page}上には　アンタが取ってきてくれた\nあまい実まで　のってるの♪{page}それはいいんだけど　コレ\nすぐ食べないと　いたんじゃうのよ{page}……それでね？\nたんじょうびの近い人が\nだれなのか探してほしいの{page}ただし　ちょくせつ聞くのはダメ\nおどろかせてあげたいからね\nケーキだから　女の子がいいわ{page}コーディエルさんに聞けば\nすぐ　わかるかもしれないけど\nそれもダメよ{page}あの人も　女の子の\nひとりなんだから{page}コレは　アンタにしか　たのめない\nとても大事なことなの\nおねがいね？",
-  "en": "Hey, {FA80}. There's something I need you to do.{page}And no, it's not for me! So who IS it for, you ask? That's what YOU'RE going to find out!{page}You see, my research team has finally done it. We've made a real cream cake!{page}A cake, out here! And with fresh cream, too! Amazing, right? Aren't you moved?{page}It's even got the sweet fruit you brought us on top!♪{page}That's all well and good, but if it doesn't get eaten right away, it'll spoil.{page}...So, you know what?{page}I want you to find out who's got a birthday coming up.{page}But NO asking them directly! I want it to be a surprise. And it's a cake, so it should be a girl.{page}Cordiel-san could probably tell you in a second, but that's not allowed either!{page}She's one of the girls too, after all.{page}You're the only one I can ask, and it's really important. So I'm counting on you, okay?",
+  "en": "Hey, {FA80}. There's something I need you to do.{page}And no, it's not for me! So who IS it for, you ask? That's what YOU'RE going to find out!{page}You see, WE, the research team, have finally done it! We've made a real cream cake!{page}A cake, out here! And with fresh cream, too! Amazing, right? Aren't you moved?{page}It's even got the sweet fruit you brought us on top!♪{page}That's all well and good, but if it doesn't get eaten right away, it'll spoil.{page}...So, you know what?{page}I want you to find out who's got a birthday coming up.{page}But NO asking them directly! I want it to be a surprise. And it's a cake, so it should be a girl.{page}Cordiel-san could probably tell you in a second, but that's not allowed either!{page}She's one of the girls too, after all.{page}You're the only one I can ask, and it's really important. So I'm counting on you, okay?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 0"
@@ -154,7 +154,7 @@
  {
   "id": "0526",
   "jp": "わかったの？　ホントに？{page}チェメントさんが　しってたんだ\nああ　なるほど　村長だもんね{page}……村　ないけど{page}じゃあ　このスペシャルケーキを\n本人に　とどけてきてちょうだい{page}レイオン島のみんなを代表して\nおたんじょうび　おめでとうって\nちゃんと　いってくるのよ！",
-  "en": "You found out? For real?{page}So Chemento-san knew! Well, that figures. He's the mayor, after all.{page}...Not that there's a town.{page}Okay, now take this special cake and deliver it to the birthday girl in person!{page}And make sure you say \"happy birthday\" properly, on behalf of everyone on Leion Island!",
+  "en": "You found out? For real?{page}So Chemento-san knew! Well, that figures. He's the mayor, after all.{page}...Not that there's a village.{page}Okay, now take this special cake and deliver it to the birthday girl in person!{page}And make sure you say \"happy birthday\" properly, on behalf of everyone on Leion Island!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"

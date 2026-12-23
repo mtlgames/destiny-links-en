@@ -16,7 +16,7 @@
  {
   "id": "1708",
   "jp": "ヒジョーにキチョーな\n「発条の部品」を　どこかから\n手に入れてきてくれたまえ\nそれがないと　アメイジア調査団は\n追加予算が出ないのじゃ…！",
-  "en": "I must ask you to go and get me an EXCEEDINGLY precious Clockwork Part from somewhere or other! Without it, the Amazia Survey Team won't get its additional budget, I say...!",
+  "en": "I must ask you to go and get me an EXCEEDINGLY precious Clockwork Part from somewhere or other! Without it, the Amazia Survey Team won't get a single rend of its additional budget...!",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -58,7 +58,7 @@
  {
   "id": "1D41",
   "jp": "ま…　マズいぞ　{FA80}！\nこれは　さすがに　ヒジョーにマズい！{page}…ようやく見つけた　ものすごく\n大事なものを　ぶっこわしてしまったのだ！{page}「発条の部品」という\n発条機械の一部なのだが…{page}あれがないと　いろんな意味で\nわしは　おしまいじゃ！{page}いっしょに探してくれた調査隊のみなに\n顔向けできんというのもあるが…{page}それよりなにより　その部品を本国に送って\n追加予算を出させようと思っとったんでな{page}あれがないと　アメイジア調査団の\n予算が　足りなくなりそうなんじゃ{page}あれは　レイオン島にいた\nきょだいなモンスターが落とすと聞いておる{page}とうぜん　キケンなことを\nたのんどるのは　わかっとるが…{page}そこをなんとか　おねがいしたいんじゃ\n「発条の部品」を探してきてくれんか！",
-  "en": "Th-This is bad, {FA80}! Even for me, this is EXCEEDINGLY bad!{page}...We'd finally found a terribly important object, and I've gone and smashed it to bits!{page}It's called a Clockwork Part, a piece of a clockwork machine...{page}Without it I'm finished, I say, in more ways than one!{page}For one thing, I can't look the survey party in the eye, after they all helped me search for it...{page}But above all, I was going to send that part back home and make them cough up an additional budget, you see.{page}Without it, it looks as though the Amazia Survey Team will run short of funds.{page}I'm told it's the gigantic monster we had here on Leion Island that drops them.{page}Naturally, I'm well aware that I'm asking you to do something dangerous...{page}But I beg of you, all the same! Won't you go and find me a Clockwork Part!?",
+  "en": "Th-This is bad, {FA80}! Even for me, this is EXCEEDINGLY bad!{page}...We'd finally found a terribly important object, and I've gone and smashed it to bits!{page}It's called a Clockwork Part, a piece of a clockwork machine...{page}Without it I'm finished, in more ways than one!{page}For one thing, I can't look the survey party in the eye, after they all helped me search for it...{page}But above all, I was going to send that part back home and make them cough up an additional budget, you see.{page}Without it, it looks as though the Amazia Survey Team will run short of funds.{page}I'm told it's the gigantic monster we had here on Leion Island that drops them.{page}Naturally, I'm well aware that I'm asking you to do something dangerous...{page}But I beg of you, all the same! Won't you go and find me a Clockwork Part!?",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 0"
@@ -80,7 +80,7 @@
  {
   "id": "1D44",
   "jp": "おお…　よくやってくれた！{page}これで本国をつつけば　わが調査団の\nキビしい状態が少しは楽になるかもしれん{page}ちょっとやそっとの追加予算で\nどうにかなるような話でもないのだがな{page}それでも　ちょっとした夢くらいは\n見られるようになるだろう{page}助かったぞ　{FA80}！{page}こんどこそ　まちがいが起こらんように\nサッサと送ってしまうからな！",
-  "en": "Ohh... Splendid work, I say!{page}If I give them a poke back home with this, our Survey Team's dire straits may become a little easier to bear.{page}Not that a mere scrap of additional budget will put everything right, mind you.{page}Still, it should at least allow us to dream a little dream or two.{page}You've saved me, {FA80}!{page}This time I'll send it off at once, before anything else can go wrong!",
+  "en": "Ohh... I say, splendid work!{page}If I give them a poke back home with this, our Survey Team's dire straits may become a little easier to bear.{page}Not that a mere scrap of additional budget will put everything right, mind you.{page}Still, it should at least allow us to dream a little dream or two.{page}You've saved me, {FA80}!{page}This time I'll send it off at once, before anything else can go wrong!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"

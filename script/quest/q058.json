@@ -65,7 +65,7 @@
  {
   "id": "1D79",
   "jp": "おめさん　わしのヒジョーにキチョーな\nガクジュツ研究に協力してくれんかね？{page}遺跡の中に　ワシャワシャわいとる\nホネのバケモンなんだがね{page}剣を持ったのから　銃を持ったのから\nいくつか　なかまがおるだがな{page}そんなかの「ガイコツじゅうし」っちゅう\nテッポウ持ったヤツが落とすタマがほしいだ{page}それは　テッポウのタマでなく\nヤツの左むねに　取りつけられている\n「ガンズコア」っていうタマなんだが{page}それを３コ　ゼヒともほしいだが…\nおめさん　だいじょうぶだか？{page}ほんなら　たのむだよ！",
-  "en": "Say, friend, would ya lend a hand with my powerful precious scholarly research?{page}It's 'bout them bone beasts that come crawlin' out all over the ruins.{page}There's a few kinds of 'em, y'see. Some's got swords, and some's got guns.{page}Now, there's one with a gun, called a Skeleton Gunman, and I'm after the round it drops.{page}Not a round fer its gun, mind. It's a round thing that's fitted in the left side o' its chest. A Gun Core, it's called.{page}I'd dearly like 3 of 'em... Reckon you'll be all right, friend?{page}Well then, I'm countin' on ya!",
+  "en": "Say, friend, would ya lend a hand with my powerful precious scholarly research?{page}It's 'bout them bone beasts that come crawlin' out all over the ruins.{page}There's a few kinds of 'em, y'see. Some's got swords, and some's got guns.{page}Now, there's one with a gun, called a Skeleton Gunman, and I'm after the round it drops.{page}Not a round for its gun, mind. It's a round thing that's fitted in the left side o' its chest. A Gun Core, it's called.{page}I'd dearly like 3 of 'em... Reckon you'll be all right, friend?{page}Well then, I'm countin' on ya!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 0"
@@ -80,7 +80,7 @@
  {
   "id": "1D7B",
   "jp": "お～ッ　よくやってくれただな！{page}おめさんのおかげで\n大発見ができるかもしれんだよ{page}これから調べんことには\nハッキリと　いえんのだけんども{page}「ぞうふく石」のナゾがひとつ…\nときあかされるかも　しれんだよ！{page}ほんなら　また　たのむだ！",
-  "en": "Ohh, ya done a fine job!{page}Thanks to you, friend, I might just make a great discovery!{page}'Course, I can't say nothin' fer certain till I've had a proper look at 'em.{page}But one o' the riddles of the Amplifier Stones... might just get solved!{page}Well then, I'll be countin' on ya again!",
+  "en": "Ohh, ya done a fine job!{page}Thanks to you, friend, I might just make a great discovery!{page}'Course, I can't say nothin' for certain till I've had a proper look at 'em.{page}But one o' the riddles of the Amplifier Stones... might just get solved!{page}Well then, I'll be countin' on ya again!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -95,7 +95,7 @@
  {
   "id": "1D7D",
   "jp": "骨のバケモンは　いくつか\nちがうのも　おるんだけんどもな{page}「ガンズコア」は　「ガイコツじゅうし」\nっちゅう　テッポウ持ったのが落とすだよ{page}カンだけでいうだが　わしは　そいつが\n大発条に使う　アメイジアのふしぎな石…{page}「ぞうふく石」と同じモン\nなんじゃないかと思ってるだ{page}たぶん　おめさんには　わからん話かも\nしれんだども　「ガンズコア」を３コ\nよろしく　たのむだよ！",
-  "en": "There's a few different kinds o' bone beasts, y'see.{page}The Gun Cores get dropped by the ones with guns, the Skeleton Gunmen.{page}Now, this is only a hunch, but there's them strange stones of Amazia, the ones they use in the Great Clockwork...{page}The Amplifier Stones. And I reckon these here might be the very same thing.{page}Might be this don't make much sense to ya, friend, but I'm countin' on ya fer them 3 Gun Cores!",
+  "en": "There's a few different kinds o' bone beasts, y'see.{page}The Gun Cores get dropped by the ones with guns, the Skeleton Gunmen.{page}Now, this is only a hunch, but there's them strange stones of Amazia, the ones they use in the Great Clockwork...{page}The Amplifier Stones. And I reckon these here might be the very same thing.{page}Might be this don't make much sense to ya, friend, but I'm countin' on ya for them 3 Gun Cores!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "244E",
   "jp": "またガイコツたいじ？",
-  "en": "More skeletons again?",
+  "en": "Skeletons again?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "244F",
   "jp": "イヤイヤ　たしかに　おめさんには\n前にも　やってもらっただども\nこんどはガイコツでも　ちがうヤツだでな{page}いっしょに　たのんどけば　いっぺんで\nすんだで　そこはスマンだども…{page}テッポウで撃ってくるコイツはコイツで\nナンギする相手でなあ{page}それに　「ガンズコア」を\n調べるのにも理由があるだよ{page}カンだけでいうだが　わしは　そいつが\n大発条に使う　アメイジアのふしぎな石…{page}「ぞうふく石」と同じモン\nなんじゃないかと思ってるだ{page}おめさんには　よくわからん話かも\nしれんだども…　「ガンズコア」を\n３コ　よろしく　たのむだ！",
-  "en": "Now, now, it's true ya already done this fer me once, friend. But these skeletons ain't the same kind, see?{page}If I'd asked ya fer both together, you'd have been done in one go. I'm right sorry 'bout that...{page}But these ones shoot at ya with guns, and that makes 'em a heap o' trouble in their own way.{page}And I got my reasons fer studyin' them Gun Cores, too.{page}Now, this is only a hunch, but there's them strange stones of Amazia, the ones they use in the Great Clockwork...{page}The Amplifier Stones. And I reckon these here might be the very same thing.{page}Might be this don't make much sense to ya, friend... but I'm countin' on ya fer them 3 Gun Cores!",
+  "en": "Now, now, it's true ya already done this for me once, friend. But these skeletons ain't the same kind, see?{page}If I'd asked ya for both together, you'd have been done in one go. I'm right sorry 'bout that...{page}But these ones shoot at ya with guns, and that makes 'em a heap o' trouble in their own way.{page}And I got my reasons for studyin' them Gun Cores, too.{page}Now, this is only a hunch, but there's them strange stones of Amazia, the ones they use in the Great Clockwork...{page}The Amplifier Stones. And I reckon these here might be the very same thing.{page}Might be this don't make much sense to ya, friend... but I'm countin' on ya for them 3 Gun Cores!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

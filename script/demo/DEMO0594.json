@@ -2,7 +2,7 @@
  {
   "id": "270A",
   "jp": "……たおしたか？\nそうか　よくやってくれた{page}あの花におそわれた　村の者も\nなんとか　持ちこたえたぞ{page}どくもぬけて　ネツも引いた\nもうだいじょうぶだ{page}みんな　おまえに　助けられたようだ\nまったく　一時は\nどうなることかと思ったがな",
-  "en": "...You beat it? I see. Well done.{page}The villagers that flower attacked have managed to pull through.{page}The poison has left them, and their fevers are down. They'll be all right now.{page}It seems you saved every one of them. Hmph. For a while there, I didn't know what would become of us.",
+  "en": "...You beat it? I see. Well done.{page}The villager that flower attacked has managed to pull through, too.{page}The poison is gone, and the fever is down. There's nothing more to fear.{page}It seems you've saved us all. Hmph. For a while there, I didn't know what would become of us.",
   "speaker": "ふきげん長老のビン",
   "box": "DEMO0594"
  },
@@ -37,7 +37,7 @@
  {
   "id": "2740",
   "jp": "ええ　わかっていたようですね\nついさっき　手紙がきたんですが{page}ギガントフラワーが　ファフネの\n村だけを　おそう理由は…{page}……キセツ風なんです",
-  "en": "Yeah. Looks like he did. A letter came from him just now...{page}The reason the Gigant Flowers only ever attack the Fafne village is...{page}...the seasonal wind.",
+  "en": "Yes, it seems he did. A letter came from him just now...{page}The reason the Gigant Flowers only ever attack the Fafne village is...{page}...the seasonal wind.",
   "speaker": "ふてくされのシュタプ",
   "box": "DEMO0594"
  },

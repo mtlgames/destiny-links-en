@@ -100,7 +100,7 @@
  {
   "id": "1C1E",
   "jp": "せっかくステラーの村に来たんだから\nみんなと　なかよくなってほしいの{page}さいしょは　そうね…{page}ステラーに　ひとりずつ\nアイサツしてきてくれる？{page}ルカンは　もう会っているから\nいいとして…{page}まずは　シュシュと会ってきて！",
-  "en": "You've come all the way to Steller Village, so I want you to make friends with everybody.{page}Now, who's first? Let me see...{page}Go and say hello to the Steller, one at a time, will you?{page}You've already met Lukan, so we can skip him...{page}Start with Chouchou. Off you go!",
+  "en": "You've come all the way to Steller Village, so I want you to make friends with everybody.{page}To begin with... let me see...{page}Go and say hello to the Steller, one at a time, will you?{page}You've already met Lukan, so we can skip him...{page}Start with Chouchou. Off you go!",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 0"
@@ -302,7 +302,7 @@
  {
   "id": "2CE2",
   "jp": "ホント？　どうもありがとう！{page}これで　みんな　あなたのことを\n「よそ者」とか「かわったヤツ」じゃなく\nちゃんとしたお客さんだと思ってくれるわ{page}そして　もう少しだけ\nなかよくなったら「ステラーのなかま」\nだと思うようになるの{page}あなたが　そうなりたいかどうかは\nわからないんだけど…{page}わたしは　ステラーのなかまに\nなってほしいと思っているわよ？",
-  "en": "Really? Oh, thank you!{page}Now nobody will think of you as \"that outsider\" or \"that oddball\". You're a proper guest!{page}And once we're all just a little bit closer, they'll start to think of you as \"a friend of the Steller\".{page}I don't know if that's what you want, of course...{page}But me, I'd like you to be a friend of the Steller, you know?",
+  "en": "Really? Oh, thank you!{page}Now nobody will think of you as \"that outsider\" or \"that oddball\". You're a proper guest!{page}And once we're all just a little bit closer, they'll start to think of you as \"one of the Steller\".{page}I don't know if that's what you want, of course...{page}But me, I'd like you to be one of the Steller, you know?",
   "speaker": "小りこうなクー",
   "box": "TALK",
   "note": "step 7"

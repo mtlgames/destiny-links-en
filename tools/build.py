@@ -57,6 +57,18 @@ def unpacked(archive, h):
     return brp.unpack_one((h, archive[off:end], kind, size))[1]
 
 
+def graphics(orig):
+    """The redrawn pictures of gfx/, as edits for build()."""
+    import gfxtext
+    archive = bytes(ndspy.rom.NintendoDSRom(orig).getFileByName("files.brp"))
+    known = {x[0] for x in brp.entries(archive)}
+
+    def read(path):
+        h = brp.name_hash(path)
+        return unpacked(archive, h) if h in known else None
+    return {brp.name_hash(p): d for p, d in gfxtext.edits(read).items()}
+
+
 def misc(rom, archive, edits, where, jp, en):
     """One line of script/misc.json."""
     if where == "banner":
@@ -102,7 +114,8 @@ def main():
         if a.out == OUT:
             sys.exit("--qa needs --out: it must not replace the real build")
         entries = [e | {"en": qa.get(e["id"], e["en"])} for e in entries]
-    out = build(ROM.read_bytes(), {}, entries)
+    orig = ROM.read_bytes()
+    out = build(orig, graphics(orig), entries)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_bytes(out)
     print(a.out, len(out), "bytes, sha1", hashlib.sha1(out).hexdigest())

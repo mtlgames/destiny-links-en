@@ -139,7 +139,7 @@
  {
   "id": "1D6E",
   "jp": "いなかったの？　だれも？{page}気配もなかったって…\nそんなはず　ないんだけど…{page}じゃあ　イポに　つたえてもらえる？",
-  "en": "Nobody there? Nobody at all?{page}And you didn't feel anything, either...? But that can't be right...{page}Well then, could you let Ipo know?",
+  "en": "Nobody there? Nobody at all?{page}Not even a sign of anything...? But that can't be right...{page}Well then, could you let Ipo know?",
   "speaker": "てんねんクリニエ",
   "box": "TALK",
   "note": "step 3"
@@ -184,7 +184,7 @@
  {
   "id": "2422",
   "jp": "なんでって…　フルルが\n悲しそうな顔してたからだよ{page}神様が来なくなったのが…　そして今\nヘンなモノが来たのも　自分たちがなにか\n悪いことをしたせいじゃないかってさ{page}ステラーは　根がマジメなだけに\nいろんなことに気を回しすぎるんだ{page}村に行ったら　イポにつたえといてよ\nなにもいなかったって",
-  "en": "Why? Well... because Fururu looked so sad.{page}He was wondering if it's all because they did something bad. That their god stopped coming... and now, that this weird thing showed up.{page}The Steller are such an earnest bunch deep down, they go and fret about all sorts of things.{page}When you get to the village, tell Ipo, okay? Tell him there was nothing there.",
+  "en": "Why? Well... because Fururu looked so sad.{page}Their god stopped coming... and now this weird thing's shown up. He was wondering if it's all because they did something bad.{page}The Steller are such an earnest bunch deep down, they go and fret about all sorts of things.{page}When you get to the village, tell Ipo, okay? Tell him there was nothing there.",
   "speaker": "のほほんゼッカ",
   "box": "TALK",
   "note": "step 3"

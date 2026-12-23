@@ -1,0 +1,19 @@
+# name	font	size	xscale	fill	outlines	shadow
+menus_frame	game	11	100	3	15,12	-
+menus_frame1	game	11	100	3	15	-
+menus_list1	game	11	100	2	15	-
+menus_step1	game	11	100	10	1	-
+menus_stepm	MPLUSRounded1c-ExtraBold.ttf	11	90	10	1	-
+menus_frameb	game	11	100	3	15,11	-
+menus_list	game	11	100	2	15,10	-
+menus_step	game	11	100	10	1,1	-
+menus_score	game	11	100	13	2,3	-
+menus_point	game	11	100	12	1,14	-
+menus_kills	game	11	100	9	15,14	-
+menus_switch	game	11	100	12	4	-
+menus_friend	game	11	100	9	-	-
+menus_title	MPLUSRounded1c-ExtraBold.ttf	15	85	11,11,11,9	1,1	-
+menus_plate	LilitaOne-Regular.ttf	22	100	5	1,6,6	-
+menus_tab	MPLUSRounded1c-ExtraBold.ttf	9	100	1	-	-
+menus_hard9	MPLUSRounded1c-ExtraBold.ttf	9	90	3	15	-
+menus_hard10	MPLUSRounded1c-ExtraBold.ttf	10	90	3	15	-

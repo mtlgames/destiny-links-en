@@ -80,7 +80,7 @@
  {
   "id": "1D84",
   "jp": "お～ッ　スマンかっただな！{page}おめさんのおかげで\n新発見ができるかもしれんだよ{page}これから調べんことには\nハッキリと　いえんのだけんども{page}「ファフネ人」のナゾがひとつ…\n見えてくるかもしれんだよ！{page}ほんなら　また　たのむだ！",
-  "en": "Ohh, much obliged to ya!{page}Thanks to you, friend, I might just make a new discovery!{page}'Course, I can't say nothin' fer certain till I've had a proper look at 'em.{page}But one o' the riddles of the Fafne... might just start comin' clear!{page}Well then, I'll be countin' on ya again!",
+  "en": "Ohh, much obliged to ya!{page}Thanks to you, friend, I might just make a new discovery!{page}'Course, I can't say nothin' for certain till I've had a proper look at 'em.{page}But one o' the riddles of the Fafne... might just start comin' clear!{page}Well then, I'll be countin' on ya again!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -95,7 +95,7 @@
  {
   "id": "1D86",
   "jp": "骨のバケモンは　いくつか\nちがうのも　おるんだけんどもな{page}「剣士の戦骨」は　「ガイコツけんし」\nっちゅう　剣を持ったヤツが落とすだよ{page}ここだけの話　わしは　ヤツらが\nアメイジアの　みじめなヒキコモリ民族…{page}「ファフネ人」と　なにか　かんけいが\nあるんでないかと思ってるだ{page}おめさんには　かんけいない話だども\n「剣士の戦骨」を　３コ\nよろしく　たのむだよ！",
-  "en": "There's a few different kinds o' bone beasts, y'see.{page}The Fencer's War Bones get dropped by the ones with swords, the Skeleton Fencers.{page}Now, this is just between you and me, but there's this miserable bunch o' shut-ins here in Amazia...{page}The Fafne. And I reckon them skeletons might have somethin' to do with 'em.{page}It's got nothin' to do with you, friend, but I'm countin' on ya fer them 3 Fencer's War Bones!",
+  "en": "There's a few different kinds o' bone beasts, y'see.{page}The Fencer's War Bones get dropped by the ones with swords, the Skeleton Fencers.{page}Now, this is just between you and me, but there's this miserable bunch o' shut-ins here in Amazia...{page}The Fafne. And I reckon them skeletons might have somethin' to do with 'em.{page}It's got nothin' to do with you, friend, but I'm countin' on ya for them 3 Fencer's War Bones!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -103,14 +103,14 @@
  {
   "id": "244C",
   "jp": "またガイコツたいじ？",
-  "en": "More skeletons again?",
+  "en": "Skeletons again?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "244D",
   "jp": "イヤイヤ　たしかに　おめさんには\n前にも　やってもらっただども\nこんどはガイコツでも　ちがうヤツだでな{page}いっしょに　たのんどけば　いっぺんで\nすんだで　そこはスマンだども…{page}サーベルふり回すコイツはコイツで\nナンギする相手でなあ{page}それに　ヤツらの骨を\n調べるのにも理由があるだよ{page}ここだけの話　わしは　ヤツらが\nアメイジアの　みじめなヒキコモリ民族…{page}「ファフネ人」と　なにか　かんけいが\nあるんでないかと思ってるだ{page}おめさんには　かんけいないって話\nかもしれんだども…{page}「剣士の戦骨」を　３コ\nよろしく　たのむだ！",
-  "en": "Now, now, it's true ya already done this fer me once, friend. But these skeletons ain't the same kind, see?{page}If I'd asked ya fer both together, you'd have been done in one go. I'm right sorry 'bout that...{page}But these ones go swingin' sabers at ya, and that makes 'em a heap o' trouble in their own way.{page}And I got my reasons fer studyin' them bones, too.{page}Now, this is just between you and me, but there's this miserable bunch o' shut-ins here in Amazia...{page}The Fafne. And I reckon them skeletons might have somethin' to do with 'em.{page}Might be you'll say it's got nothin' to do with you, friend...{page}But I'm countin' on ya fer them 3 Fencer's War Bones!",
+  "en": "Now, now, it's true ya already done this for me once, friend. But these skeletons ain't the same kind, see?{page}If I'd asked ya for both together, you'd have been done in one go. I'm right sorry 'bout that...{page}But these ones go swingin' sabers at ya, and that makes 'em a heap o' trouble in their own way.{page}And I got my reasons for studyin' them bones, too.{page}Now, this is just between you and me, but there's this miserable bunch o' shut-ins here in Amazia...{page}The Fafne. And I reckon them skeletons might have somethin' to do with 'em.{page}Might be you'll say it's got nothin' to do with you, friend...{page}But I'm countin' on ya for them 3 Fencer's War Bones!",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"

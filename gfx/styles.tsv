@@ -1,0 +1,10 @@
+# name	font	size	xscale	fill	outlines	shadow
+area_big	LilitaOne-Regular.ttf	27	100	5,5,5,3,3,2,2	15,11,1	-
+area_small	LilitaOne-Regular.ttf	14	100	5,5,3,2	15,1	-
+boss_big	LilitaOne-Regular.ttf	28	100	4	13,1,1	-
+boss_small	LilitaOne-Regular.ttf	20	100	4	13,1,1	-
+menu_button	MPLUSRounded1c-ExtraBold.ttf	18	88	1	15,14,8	-
+hint	game	11	100	12	3	-
+hint_low	game	11	100	12	-	-
+label	game	11	100	1	15,15	-
+label_bold	MPLUSRounded1c-ExtraBold.ttf	12	85	1	15	-

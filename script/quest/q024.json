@@ -9,7 +9,7 @@
  {
   "id": "172F",
   "jp": "{FA80}～♪",
-  "en": "",
+  "en": "{FA80}♪",
   "box": "EVENTBAR",
   "note": "event bar message"
  },
@@ -154,7 +154,7 @@
  {
   "id": "1E11",
   "jp": "……も　もう一回いってくれる？\nデンデン虫を　どうするって？{page}食用って…　食べるの？\n…うぇええ　やっぱり\n聞きまちがいじゃなかったんだ～ッ{page}ちょっと待ってよ　だって\nあれ虫よ？　ムシ！？{page}わたし　虫は　にがてなの\n食べるどころか　さわるのもイヤ\nどこにいるかも　しらないわ{page}…ねえ　その虫を食べるのって\nチェメント村長がいってたんでしょ？\nじゃあ　あの人がしってるわよ",
-  "en": "...C-Could you say that one more time? You want to do WHAT with a snail?{page}Edible...? As in, people EAT them? ...Eeeew, so I DID hear you right!{page}Wait, hold on! Those are creepy-crawlies! BUGS!{page}I can't stand bugs! I don't even want to touch one, never mind eat it! And I have no idea where you'd find any.{page}...Hey, it was Mayor Chemento who said people eat those things, wasn't it? Then he's the one who'd know.",
+  "en": "...C-Could you say that one more time? You want to do WHAT with a snail?{page}Snails you can EAT...? As in, people eat them? ...Eeeew, so I DID hear you right!{page}Wait, hold on! Those are creepy-crawlies! BUGS!{page}I can't stand bugs! I don't even want to touch one, never mind eat it! And I have no idea where you'd find any.{page}...Hey, it was Mayor Chemento who said people eat those things, wasn't it? Then he's the one who'd know.",
   "speaker": "動物ずきのルチル",
   "box": "TALK",
   "note": "step 1"

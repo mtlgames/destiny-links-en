@@ -73,7 +73,7 @@
  {
   "id": "1EE8",
   "jp": "人食い花をたおした",
-  "en": "The man-eating flower!",
+  "en": "I beat the flower.",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },
@@ -110,7 +110,7 @@
  {
   "id": "2568",
   "jp": "……もう　あの花が\nやってくるキセツになったのね{page}アメイジア文明の首都メガニアがふきとんで\n何百何千もの建物と　何万もの人が消えて…{page}今はクセロンという砂漠になっているけど\nギガントフラワーは　そこで生まれるのよ{page}そして　毎年このキセツになると　かならず\nこの島にやってきて　ファフネ人をおそうの{page}古いファフネの文化では　人が死んだら\n花になると思われていたんだけど…{page}そんな古い考えのせいで　あの花は\nファフネ人を　ふるえ上がらせているの",
-  "en": "...So it's that season again. The season when that flower comes.{page}Megania, the capital of the Amazian civilization, was blown away. Hundreds, thousands of buildings and tens of thousands of people, gone...{page}It's a desert called Xeron now, and that's where the Gigant Flower is born.{page}And every single year, when this season comes around, it turns up on this island and attacks the Fafne.{page}In the old Fafne culture, they used to think that people turned into flowers when they died...{page}It's because of old ideas like that that the flower has the Fafne shaking in their boots.",
+  "en": "...So it's that season again. The season when that flower comes.{page}Megania, the capital of the Amazian civilization, was blown away. Hundreds, thousands of buildings and tens of thousands of people, gone...{page}It's a desert called Xeron now, and that's where the Gigant Flower is born.{page}And every single year, when this season comes around, it turns up on this island and attacks the Fafne.{page}In the old Fafne culture, they used to think that people turned into flowers when they died...{page}And thanks to old ideas like that, the flower's got the Fafne shaking in their boots.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 1"

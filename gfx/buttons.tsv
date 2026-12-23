@@ -1,0 +1,16 @@
+# The button hints. Their tiles are copied into one slot; the layout is a cell of the shared BUTTON_A (A B Y) or BUTTON_B
+# (SELECT START) picture: cell 2 of it shows a whole button.
+interface/interfacebutton:BTNABACK.NCGR@interface/interfacecommon:BUTTON_A.NCER interface/interfacebutton:BTNBBACK.NCGR@interface/interfacecommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Cancel
+menu/menubutton:BTNABACK.NCGR@menu/menucommon:BUTTON_A.NCER menu/menubutton:BTNBBACK.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Cancel
+interface/interfacebutton:BTNAOK.NCGR@interface/interfacecommon:BUTTON_A.NCER menu/menubutton:BTNAOK.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c OK
+interface/interfacebutton:BTNANEXT.NCGR@interface/interfacecommon:BUTTON_A.NCER menu/menubutton:BTNANEXT.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Next
+menu/menubutton:BTNYCHANGE.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Switch
+menu/menubutton:BTNYFRIENDDEL.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Delete
+interface/interfacebutton:BTNSLCHANGE.NCGR@interface/interfacecommon:BUTTON_B.NCER menu/menubutton:BTNSLCHANGE.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Switch
+interface/interfacebutton:BTNSTMENU.NCGR@interface/interfacecommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Menu
+interface/interfacebutton:BTNSTPAUSE.NCGR@interface/interfacecommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Pause
+menu/menubutton:BTNSLCURSOR.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Cursor
+menu/menubutton:BTNSLFAC.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c View Shops
+menu/menubutton:BTNSLHELP.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Help
+menu/menubutton:BTNSLMATE.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Materials
+menu/menubutton:BTNSLSKILL.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c View Skills

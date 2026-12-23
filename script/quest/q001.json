@@ -112,7 +112,7 @@
  {
   "id": "115D",
   "jp": "どうでしたか？{page}{FA80}さんは\nスゴうでの傭兵だと聞いてますから\nこのくらいのことは楽だったでしょう？{page}それでは　次に「皮のきれはし」を\n同じく１コ　手に入れてきてください{page}「骨クズ」を取ったときのように\n「ソウゲンネズミ」から　入手できますよ",
-  "en": "How did it go?{page}I hear you're a highly skilled mercenary, {FA80}-san, so this much must have been easy for you.{page}Next, please go and get a Hide Scrap. Again, just one will do.{page}You can get it from a Meadow Rat, the same way you got the Bone Scraps.",
+  "en": "How did it go?{page}I hear you're an ace mercenary, {FA80}-san, so this much must have been easy for you.{page}Next, please go and get a Hide Scrap. Again, just one will do.{page}You can get it from a Meadow Rat, the same way you got the Bone Scraps.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 1"

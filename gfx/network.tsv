@@ -1,0 +1,54 @@
+# network group: see work/gfx/network.txt
+menu/shopnetwork:BG_B.NSCR	0	4	24	120	16	9	network_gear	c Wireless Station
+menu/shopnetwork:BG_B.NSCR	0	132	24	120	16	9	network_gear	c Wireless Station
+menu/shopnetwork:BG_B.NSCR	0	260	24	120	16	9	network_gear	c+0,2 DS Wireless Play
+menu/shopnetwork:BG_B.NSCR	0	388	24	120	16	9	network_gear	c+0,2 DS Wireless Play
+menu/shopnetwork:BG_B.NSCR	0	4	280	120	16	9	network_gear	c Wi-Fi Connection
+menu/shopnetwork:BG_B.NSCR	0	132	280	120	16	9	network_gear	c Wi-Fi Connection
+menu/shopnetwork:BG_B.NSCR	0	260	280	120	16	9	network_gear	c Delete Friend
+menu/shopnetwork:BG_B.NSCR	0	388	280	120	16	9	network_gear	c Delete Friend
+menu/shopnetwork:BG_B.NSCR	0	-	-	-	-	shared	-	-
+menu/shopnetwork:MINIMENU.NCER	0	11	8	137	16	14	network_plate	l Connect as Host
+menu/shopnetwork:MINIMENU.NCER	0	11	32	137	16	14	network_plate	l Connect as Guest
+menu/shopnetwork:MINIMENU.NCER	1	11	8	137	16	14	network_plate	l Connect to Wi-Fi
+menu/shopnetwork:MINIMENU.NCER	1	11	32	137	16	14	network_plate	l Check Friend Code
+menu/shopnetwork:MINIMENU.NCER	1	11	56	137	16	14	network_plate	l Enter Friend Code
+menu/shopnetwork:MINIMENU.NCER	3	11	8	137	16	14	network_plate	l Connect as Host
+menu/shopnetwork:MINIMENU.NCER	4	11	8	137	16	14	network_plate	l Connect as Guest
+menu/shopnetwork:MINIMENU.NCER	6	11	8	137	16	14	network_plate	l Connect to Wi-Fi
+menu/shopnetwork:MINIMENU.NCER	7	11	8	137	16	14	network_plate	l Check Friend Code
+menu/shopnetwork:MINIMENU.NCER	8	11	8	137	16	14	network_plate	l Enter Friend Code
+menu/shopnetwork:MODEWIN.NCER	0	64	4	128	24	3	network_mode	c Connecting as Host
+menu/shopnetwork:MODEWIN.NCER	1	64	4	128	24	3	network_mode	c Connecting as Guest
+menu/shopnetwork:STATUSWIN.NCER	1	64	8	128	17	row	network_white	c Waiting for a guest
+menu/shopnetwork:STATUSWIN.NCER	2	64	8	128	17	row	network_white	c A guest was found
+menu/shopnetwork:STATUSWIN.NCER	3	64	8	128	17	row	network_white	c Starting communication
+menu/shopnetwork:STATUSWIN.NCER	4	64	8	128	17	row	network_white	c Choose a host
+menu/shopnetwork:STATUSWIN.NCER	5	64	8	128	17	row	network_white	c Waiting for the host's OK
+menu/shopnetwork:SHIPWIN.NCER	1,2,3	36	26	9	12	5	-	l
+menu/shopnetwork:SHIPWIN.NCER	1,2,3	38	38	7	1	5	-	l
+menu/shopnetwork:SHIPWIN.NCER	1,2,3	45	26	87	14	right	network_report	l Report Updated
+menu/shopnetwork:MYSHIPWIN.NCER	0	30	8	112	15	7	network_code	l+2,0 Your Friend Code
+menu/shopnetwork:TOPMENU.NCER	0	16	5	162	22	row	network_button	c DS Wireless Play
+menu/shopnetwork:TOPMENU.NCER	1	22	5	164	22	row	network_button	c Wi-Fi Connection
+menu/shopnetwork:WIFISTATUS.NCER	0	5	3	83	11	6	network_ok	c Wi-Fi Connection OK
+menu/shopscoreboard:RESULTWIN.NCER	1	17	0	40	14	right	network_who	l You
+menu/shopscoreboard:RESULTWIN.NCER	1	17	48	56	13	right	network_who	l Friends
+menu/shopscoreboard:RESULTWIN.NCER	1	20	47	35	1	1	-	l
+menu/shopscoreboard:RESULTWIN.NCER	1	58	47	15	1	1	-	l
+menu/shopscoreboard:RESULTWIN.NCER	1	55	47	3	1	keep	-	l
+menu/shopscoreboard:RESULTWIN.NCER	1	16	43	53	1	keep	-	l
+menu/shopscoreboard:RESULTWIN.NCER	2	18	4	62	4	right	-	l
+menu/shopscoreboard:RESULTWIN.NCER	2	18	8	100	16	right	network_who	l+1,0 Everyone's Total
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	0	12	6	168	20	7	network_score	c Monsters Defeated
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	1	12	6	168	20	7	network_score	c Exploration Record Points
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	2	12	6	168	20	7	network_score	c Quests Cleared
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	3	12	6	168	20	7	network_score	c Total Materials
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	4	12	6	168	20	7	network_score	c Total Money
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	5	12	6	168	20	7	network_score	c Total Play Time
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	6	30	6	134	20	5^1	network_score_off	c Quests Cleared
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	7	30	6	134	20	5^1	network_score_off	c Total Materials
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	8	30	6	134	20	5^1	network_score_off	c Total Money
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	9	30	6	134	20	5^1	network_score_off	c Total Play Time
+menu/title:FIRSTMENU.NCER	5	8	4	160	22	0	network_title	r Wi-Fi Connection Settings
+menu/title:FIRSTMENU.NCER	0	-	-	-	-	shared	-	-

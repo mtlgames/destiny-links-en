@@ -1,0 +1,90 @@
+# group shops (generated once, edit by hand)
+menu/shopbuildship:EXTRAWIN.NCER	0,3	1	2	44	13	row	shops_tag	r Discount
+menu/shopbuildship:EXTRAWIN.NCER	0,3	45	3	10	11	x-9	-	r 
+menu/shopbuildship:EXTRAWIN.NCER	1,4	1	2	44	13	row	shops_tag	r Discount
+menu/shopbuildship:EXTRAWIN.NCER	1,4	45	3	18	11	x-9	-	r 
+menu/shopbuildship:EXTRAWIN.NCER	2,5	1	2	44	13	row	shops_tag	r Discount
+menu/shopbuildship:EXTRAWIN.NCER	2,5	45	3	27	11	x-9	-	r 
+interface/interfacecommon:EXTRAWIN.NCER	0,3	9	2	32	13	row	shops_tag	c Sale
+interface/interfacecommon:EXTRAWIN.NCER	1,4	48	3	5	3	keep	-	r 
+interface/interfacecommon:EXTRAWIN.NCER	1,4	9	2	32	13	row	shops_tag	c Sale
+interface/interfacecommon:EXTRAWIN.NCER	2,5	9	2	32	13	row	shops_tag	c Sale
+menu/shoplistmenu:EXTRAWIN.NCER	0,6	1	2	44	13	row	shops_tag	r Discount
+menu/shoplistmenu:EXTRAWIN.NCER	0,6	45	3	10	11	x-9	-	r 
+menu/shoplistmenu:EXTRAWIN.NCER	1,7	1	2	44	13	row	shops_tag	r Discount
+menu/shoplistmenu:EXTRAWIN.NCER	1,7	45	3	18	11	x-9	-	r 
+menu/shoplistmenu:EXTRAWIN.NCER	2,8	1	2	44	13	row	shops_tag	r Discount
+menu/shoplistmenu:EXTRAWIN.NCER	2,8	45	3	27	11	x-9	-	r 
+menu/shoplistmenu:EXTRAWIN.NCER	3,9	1	2	44	13	row	shops_tag	r Markup
+menu/shoplistmenu:EXTRAWIN.NCER	3,9	45	3	10	11	x-9	-	r 
+menu/shoplistmenu:EXTRAWIN.NCER	4,10	1	2	44	13	row	shops_tag	r Markup
+menu/shoplistmenu:EXTRAWIN.NCER	4,10	45	3	18	11	x-9	-	r 
+menu/shoplistmenu:EXTRAWIN.NCER	5,11	1	2	44	13	row	shops_tag	r Markup
+menu/shoplistmenu:EXTRAWIN.NCER	5,11	45	3	27	11	x-9	-	r 
+menu/shopinfomation:EXTRAWIN.NCER	0,3	26	2	88	13	row	shops_tag	r Better Odds
+menu/shopinfomation:EXTRAWIN.NCER	1,4	17	2	88	13	row	shops_tag	r Better Odds
+menu/shopinfomation:EXTRAWIN.NCER	2,5	8	2	87	13	row	shops_tag	r Better Odds
+menu/shopbuildship:HAVEDATAWIN.NCER menu/shopcrewcontract:HAVEDATAWIN.NCER menu/shopinfomation:HAVEDATAWIN.NCER menu/shoplottery:HAVEDATAWIN.NCER	0	36	5	3	11	x-3	-	r 
+menu/shopbuildship:HAVEDATAWIN.NCER menu/shopcrewcontract:HAVEDATAWIN.NCER menu/shopinfomation:HAVEDATAWIN.NCER menu/shoplottery:HAVEDATAWIN.NCER	0	6	5	30	11	15	shops_money	l+1,0 Money
+menu/shoplistmenu:HAVEDATAWIN.NCER	0	5	5	30	11	15	shops_money	c Owned
+menu/shoplistmenu:HAVEDATAWIN.NCER	0	70	5	33	11	15	shops_money	c Money
+menu/shopcrewcontract:SHIPDATAWIN.NCER	0	15	18	70	15	row	shops_ship	l Your Ship
+menu/shopcrewcontract:SHIPDATAWIN.NCER	1	8	18	40	15	row	shops_ship	l Crew
+menu/shopcrewcontract:TALKWIN.NCER	0	168	12	72	7	row	-	r 
+menu/shopcrewcontract:TALKWIN.NCER	0	168	19	72	15	row	shops_fee	r Contract Fee
+menu/shopgame:MISSIONWIN.NCER	*	16	3	52	13	row	shops_challenge	l Challenge
+menu/shopgame:MISSIONWIN.NCER	0	166	3	24	13	row	shops_challenge	c Fee
+menu/shopgame:REWARDWIN.NCER	0	24	1	56	14	row	shops_challenge	l Reward
+menu/shoplottery:RATEWIN.NCER	0	23	11	42	13	row	shops_rate	l 5 Hits
+menu/shoplottery:RATEWIN.NCER	0	23	27	42	13	row	shops_rate	l 4 Hits
+menu/shoplottery:RATEWIN.NCER	0	23	43	42	13	row	shops_rate	l 3 Hits
+menu/shoplottery:RATEWIN.NCER	0	137	11	42	13	row	shops_rate	l 2 Hits
+menu/shoplottery:RATEWIN.NCER	0	137	27	42	13	row	shops_rate	l 1 Hit
+menu/shopmessageinput:INPUTWIN_A.NCER menu/shopmessageinput:INPUTWIN_B.NCER	0	24	10	200	13	row	shops_message	l Message for entering a friend's port
+menu/shopmessageinput:INPUTWIN_A.NCER menu/shopmessageinput:INPUTWIN_B.NCER	1	10	13	200	13	row	shops_message	l Message for talks in a friend's port
+menu/shopmessageinput:INPUTWIN_A.NCER menu/shopmessageinput:INPUTWIN_B.NCER	2	24	10	200	13	row	shops_message	l Catchphrase for helping a friend
+menu/shopcrewcontract:BG_A.NSCR	0	3	33	108	15	row	shops_crew_a	l+1,0 Current Crew
+menu/shopcrewcontract:BG_A.NSCR	0	3	225	108	15	x+112	shops_crew_b	l+1,0 New Arrivals
+menu/shopbuildship:TOPMENU.NCER	0	12	3	168	26	row	menu_button	c Remodel Your Ship
+menu/shopgame:TOPMENU.NCER	0	12	19	168	26	row	menu_button	c Take a Challenge
+menu/shopinfomation:TOPMENU.NCER	0	12	3	168	26	row	menu_button	c Request a Search
+menu/shoplottery:TOPMENU.NCER	0	12	19	168	26	row	menu_button	c Buy a Ticket
+menu/shoplottery:TOPMENU.NCER	1	12	19	168	26	row	menu_button	c See the Results
+menu/shopmessageinput:TOPMENU.NCER	0	12	3	168	26	row	menu_button	c Port Greeting
+menu/shopmessageinput:TOPMENU.NCER	0	12	51	168	26	row	menu_button	c Small Talk
+menu/shopmessageinput:TOPMENU.NCER	0	12	99	168	26	row	menu_button	c Catchphrase
+menu/shoplistmenu:TOPMENU.NCER	0	16	3	160	26	row	shops_button	c Make Weapons
+menu/shoplistmenu:TOPMENU.NCER	1	16	3	160	26	row	shops_button	c One-Handed Weapons
+menu/shoplistmenu:TOPMENU.NCER	2	16	3	160	26	row	shops_button	c Two-Handed Weapons
+menu/shoplistmenu:TOPMENU.NCER	3	16	3	160	26	row	shops_button	c Make Guns
+menu/shoplistmenu:TOPMENU.NCER	4	16	3	160	26	row	shops_button	c Make Chemistry Books
+menu/shoplistmenu:TOPMENU.NCER	5	16	3	160	26	row	shops_button	c Make Medical Books
+menu/shoplistmenu:TOPMENU.NCER	6	16	3	160	26	row	shops_button	c Make Instruments
+menu/shoplistmenu:TOPMENU.NCER	8	16	3	160	26	row	shops_button	c Make Accessories
+menu/shoplistmenu:TOPMENU.NCER	9	16	3	160	26	row	shops_button	c Make Collars
+menu/shoplistmenu:TOPMENU.NCER	10	16	3	160	26	row	shops_button	c Make Bangles
+menu/shoplistmenu:TOPMENU.NCER	11	16	3	160	26	row	shops_button	c Make Rings
+menu/shoplistmenu:TOPMENU.NCER	13	16	3	160	26	row	shops_button	c Make Tools
+menu/shoplistmenu:TOPMENU.NCER	0,1,2,3,4,5,6	16	67	160	26	row	shops_button	c Sell Weapons
+menu/shoplistmenu:TOPMENU.NCER	8,9,10,11	16	67	160	26	row	shops_button	c Sell Accessories
+menu/shoplistmenu:TOPMENU.NCER	13	16	67	160	26	row	shops_button	c Sell Tools
+menu/shoplistmenu:TOPMENU.NCER	15	16	3	160	26	row	shops_button	c Synthesize Materials
+menu/shopbuildship:BG_B.NSCR	0	152	17	80	30	row	shops_sign_s	r Shipyard
+menu/shopinfomation:BG_B.NSCR	0	152	17	80	30	row	shops_sign_s	r Info Shop
+menu/shopcrewcontract:BG_B.NSCR	0	128	17	120	30	row	shops_sign_s	r Crew Contracts
+menu/shoplistmenu:BG_B1.NSCR	0	128	17	124	30	row	shops_sign	r Weapon Shop
+menu/shoplistmenu:BG_B1.NSCR	0	384	17	124	30	row	shops_sign2	r One-Handed/Weapons
+menu/shoplistmenu:BG_B1.NSCR	0	128	273	124	30	row	shops_sign2	r Two-Handed/Weapons
+menu/shoplistmenu:BG_B1.NSCR	0	384	273	124	30	row	shops_sign	r Gun Shop
+menu/shoplistmenu:BG_B2.NSCR	0	128	17	124	30	row	shops_sign	r Chemistry Books
+menu/shoplistmenu:BG_B2.NSCR	0	384	17	124	30	row	shops_sign	r Medical Books
+menu/shoplistmenu:BG_B2.NSCR	0	128	273	124	30	row	shops_sign_s	r Instrument Shop
+menu/shoplistmenu:BG_B2.NSCR	0	384	273	124	30	row	shops_sign	r Accessory Shop
+menu/shoplistmenu:BG_B3.NSCR	0	128	17	124	30	row	shops_sign	r Collar Shop
+menu/shoplistmenu:BG_B3.NSCR	0	384	17	124	30	row	shops_sign	r Bangle Shop
+menu/shoplistmenu:BG_B3.NSCR	0	128	273	124	30	row	shops_sign	r Ring Shop
+menu/shoplistmenu:BG_B3.NSCR	0	384	273	124	30	row	shops_sign	r Tool Shop
+menu/shoplistmenu:BG_B4.NSCR	0	128	17	124	30	row	shops_sign	r Synthesis Shop
+menu/shopscoreboard:BG_B.NSCR	0	100	17	152	30	row	shops_sign	r Scoreboard
+menu/shopcrewcontract:FONTAREA_A.NSCR	0	-	-	-	-	shared	-	-
+menu/shopcrewcontract:FONTAREA_B.NSCR	0	-	-	-	-	shared	-	-

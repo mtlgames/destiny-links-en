@@ -71,7 +71,7 @@ JP marker -> the English device that carries it. A line any speaker could have s
 `{page}` = page break. Lines are wrapped by the build.
 
 - 0526 Mimet: わかったの？　ホントに？{page}チェメントさんが　しってたんだ / ああ　なるほど　村長だもんね{page}……村　ないけど
-  -> "You found out? For real?{page}So Chemento-san knew! Well, that figures. He's the mayor, after all.{page}...Not that there's a town."
+  -> "You found out? For real?{page}So Chemento-san knew! Well, that figures. He's the mayor, after all.{page}...Not that there's a village."
 - 0518 Mimet: …わたしに聞いてどうするのよ？ / わからないから　アンタに / たのんでるんじゃないの
   -> "...What are you asking ME for? I'm asking you BECAUSE I don't know!"
 - 2189 Permon: …アルン　ずっと / ごめんなさいって　いってたの

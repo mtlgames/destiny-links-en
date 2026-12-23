@@ -1,0 +1,13 @@
+# name	font	size	xscale	fill	outlines	shadow
+network_gear	MPLUSRounded1c-ExtraBold.ttf	13	100	2	-	-
+network_plate	MPLUSRounded1c-ExtraBold.ttf	13	95	2	-	-
+network_mode	MPLUSRounded1c-ExtraBold.ttf	14	85	15	1,1	-
+network_white	MPLUSRounded1c-ExtraBold.ttf	12	80	15	1	-
+network_report	MPLUSRounded1c-ExtraBold.ttf	12	90	15	1	-
+network_code	MPLUSRounded1c-ExtraBold.ttf	13	95	15	3	-
+network_button	MPLUSRounded1c-ExtraBold.ttf	17	92	1	15,9	-
+network_ok	MPLUSRounded1c-ExtraBold.ttf	10	80	14	2	-
+network_who	MPLUSRounded1c-ExtraBold.ttf	12	90	2	15,10	-
+network_score	MPLUSRounded1c-ExtraBold.ttf	14	90	2	14,9	-
+network_score_off	MPLUSRounded1c-ExtraBold.ttf	14	85	2	12,6	-
+network_title	MPLUSRounded1c-ExtraBold.ttf	13	85	1	13,14,15	-

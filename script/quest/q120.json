@@ -100,7 +100,7 @@
  {
   "id": "2646",
   "jp": "調査団ってお金ある？",
-  "en": "Survey Team broke?",
+  "en": "Survey Team got money?",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },
@@ -167,7 +167,7 @@
  {
   "id": "264F",
   "jp": "おお　キミこそわが調査団のホコリ\nわが心の友じゃ！{page}キミには　わしから新たに\nステキなメダルを出そうではないか{page}さっそく　エルバくんから\n受け取ってくれたまえ！",
-  "en": "Ohh, you are the pride of my Survey Team! My bosom friend!{page}I shall see to it that you get another lovely medal, a brand-new one!{page}Off you go to Elba-kun, and collect it right away!",
+  "en": "Ohh, you are the pride of my Survey Team! The friend of my heart!{page}I shall see to it that you get another lovely medal, a brand-new one!{page}Off you go to Elba-kun, and collect it right away!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 2"
@@ -190,7 +190,7 @@
  {
   "id": "2652",
   "jp": "……まだ赤字？",
-  "en": "...Still broke?",
+  "en": "......Still broke?",
   "box": "SELECT",
   "note": "step 4, choice when talking to フラダル卿"
  },
@@ -235,7 +235,7 @@
  {
   "id": "2658",
   "jp": "………まだ赤字？",
-  "en": "...Still broke?",
+  "en": ".........Still broke?",
   "box": "SELECT",
   "note": "step 6, choice when talking to フラダル卿"
  },
@@ -272,7 +272,7 @@
  {
   "id": "265E",
   "jp": "いつもいつも　キフばかり\nしていただいて　もうしわけありません{page}しかも　聞いた話では　金ガクが\nどんどん大きくなっているとか…{page}すみませんが　キフは今回で\nさいごということにさせてください{page}こちらで調べたところ　いくつか\nあやしいお金の流れが見つかったので\nいまから　フラダル卿をつるし上げます{page}キフ金がどこに入ったのかは\nまだ見えていないんですけれども…{page}お金が出て行く方は　わたしのところで\nキッチリと　おさえていますからね{page}フラダル卿は　どうやら少しばかり\nゴカイされてるみたいなんです{page}ひとつは　調査団のお金が\n自分の自由に使えると思っていること\nそして　もうひとつは…{page}わたしが　本当におこったとき\nどうなるかっていうことをです{page}ご安心ください　{FA80}さんや\nみなさんに　いただいたキフ金は\nわたしが　せきにん持って取りもどします{page}フラダル卿の持ち物を　すべて\n売りはらってでも　全ガクをキッチリと\n調査団の予算に入れさせますから！",
-  "en": "I'm so sorry that you're always, always the one making donations.{page}And from what I hear, the amounts have been getting bigger and bigger...{page}I'm sorry, but please let this donation be the last.{page}We looked into it on our end and found several suspicious movements of money, so I am now going to go and rake Lord Fladal over the coals.{page}We can't see yet where the donations ended up...{page}...but the money going out has to pass through me, and I have every last bit of that on record.{page}Lord Fladal seems to be under one or two little misunderstandings, you see.{page}The first is that the Survey Team's money is his to spend as he likes. And the second...{page}...is what happens when I get REALLY angry.{page}Please don't worry. I'll take personal responsibility for getting back all the money that you, {FA80}-san, and everyone else donated.{page}Even if I have to sell off every single thing Lord Fladal owns, I WILL see the full amount put back in the Survey Team's budget, down to the last rend!",
+  "en": "I'm so sorry that you're always, always the one making donations.{page}And from what I hear, the amounts have been getting bigger and bigger...{page}I'm sorry, but please let this donation be the last.{page}We looked into it on our end and found several suspicious movements of money. I am therefore about to rake Lord Fladal over the coals.{page}We can't see yet where the donations ended up...{page}...but the money going out has to pass through me, and I have every last bit of that on record.{page}Lord Fladal seems to be under one or two little misunderstandings, you see.{page}The first is that the Survey Team's money is his to spend as he likes. And the second...{page}...is what happens when I get REALLY angry.{page}Please don't worry. I'll take personal responsibility for getting back all the money that you, {FA80}-san, and everyone else donated.{page}Even if I have to sell off every single thing Lord Fladal owns, I WILL see the full amount put back in the Survey Team's budget, down to the last rend!",
   "speaker": "エルバ",
   "box": "TALK",
   "note": "step 7"

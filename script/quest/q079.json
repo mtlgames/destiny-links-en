@@ -168,7 +168,7 @@
  {
   "id": "27DD",
   "jp": "……手紙？　なんの話だ{page}今さら　どういうつもりで\nこんなところにいる？{page}なんの　かちもない　よそ者を\nとらえ　さばき　つぐないをさせる\nその手間も　ヒマも　おしい{page}うせろ！{page}…にどと　もどってくるな",
-  "en": "...Letter? What are you talking about?{page}What do you mean by showing your face here now?{page}Catch a worthless outsider, judge you, make you atone... I grudge the trouble. I grudge the time.{page}Get out!{page}...And never come back.",
+  "en": "...Letter? What are you talking about?{page}What do you mean by showing your face here now?{page}Catch a worthless outsider, judge them, make them atone... I grudge the trouble. I grudge the time.{page}Get out!{page}...And never come back.",
   "speaker": "ふきげん長老のビン",
   "box": "TALK",
   "note": "step 2"
@@ -258,7 +258,7 @@
  {
   "id": "27F2",
   "jp": "見たことも聞いたこともない人ね{page}それに　人がすぐ死ぬような\nどくも　この島にはないわ{page}どういうことかは　わかんないけど…\nねえ　でも　なんで　にげなかったの？{page}なにも　してないから…　って\nそんなことは　みんなわかってるわよ{page}しってたって　しょうこがないの\nよそ者には　この島で　ムジツを\nショウメイする方法なんてなにもないのよ{page}なんで　もどってきたの？\nもしかして　わたしがいるから？{page}……だとしたら　そうとうのバカね\nあなたを　にがしたのは　わたしなのに{page}長老が　なにか　おかしなことを\nたくらんでるみたいだったから\nマルにいって　手紙をとどけさせたの{page}ここまで　いわなきゃわかんない？\nこの島で「よそ者」はね{page}どんな手を使ってでも\n取りのぞかなければいけない異物なの",
-  "en": "I've never seen him or even heard of him.{page}Besides, there's no poison on this island that kills a person right away.{page}I don't know what's behind it, but... Hey, why didn't you run away?{page}\"Because I didn't do anything\"...? Oh, everybody knows THAT.{page}Knowing it doesn't help when there's no proof. An outsider has no way at all to prove they're innocent on this island.{page}Why did you come back? Don't tell me it's because I'm here?{page}...If it is, you're a first-class idiot. I'm the one who let you get away.{page}The Elder looked like he was plotting something funny, so I told Mahl to have you deliver a letter.{page}Do I have to spell it all out for you? On this island, an outsider...{page}...is a foreign object that has to be removed, no matter what it takes.",
+  "en": "I've never seen him or even heard of him.{page}Besides, there's no poison on this island that kills a person right away.{page}I don't know what's behind it, but... Hey, why didn't you run away?{page}\"Because I didn't do anything\"...? Oh, everybody knows THAT.{page}Knowing it doesn't help when there's no proof. An outsider has no way at all to prove they're innocent on this island.{page}Why did you come back? Don't tell me it's because I'm here?{page}...If it is, you're a first-class idiot. I'm the one who helped you get away.{page}The Elder looked like he was plotting something fishy, so I told Mahl to have you deliver a letter.{page}Do I have to spell it all out for you? On this island, an outsider...{page}...is a foreign object that has to be removed, no matter what it takes.",
   "speaker": "こまっしゃくれのメレ",
   "box": "TALK",
   "note": "step 4"

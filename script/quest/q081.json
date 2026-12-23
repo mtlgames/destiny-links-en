@@ -65,7 +65,7 @@
  {
   "id": "1EC0",
   "jp": "王の犬を探したが\nさらわれてしまっていた",
-  "en": "Searched for the King's Dog, but it had already been carried off",
+  "en": "Searched for the King's Dog, but he had already been kidnapped",
   "box": "QUESTSTEP",
   "note": "step 4 goal"
  },
@@ -87,7 +87,7 @@
  {
   "id": "1EC3",
   "jp": "王の犬はどこ？",
-  "en": "Where's King's Dog?",
+  "en": "Where's the King's Dog?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
@@ -102,7 +102,7 @@
  {
   "id": "1EC5",
   "jp": "王の犬はどこ？",
-  "en": "Where's King's Dog?",
+  "en": "Where's the King's Dog?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
@@ -147,14 +147,14 @@
  {
   "id": "1ECB",
   "jp": "王の犬はさらわれた",
-  "en": "King's Dog was taken",
+  "en": "King's Dog kidnapped",
   "box": "SELECT",
   "note": "step 3, choice when talking to 図書館長のマル"
  },
  {
   "id": "1ECC",
   "jp": "そうか　間に合わなかったか{page}ということは…\n今ごろエクメーネだろうな{page}…なに？\n「王の犬」とはなにかだと？{page}あの穴ほりから\nなにも聞いてないのか？{page}ちっ…　石板をわたしておいて\nヤツは　なにも\nせつめいしていないのか…{page}「王の犬」とは　王室の血を\nたやさないようにするための\n女王の「ひかえ」のことだ{page}女王が　子を生めなかったとき\n「ひかえ」が子を生む……{page}はるか昔　アメイジアが\nまだ大陸だったころの話だ{page}そのころ　ここには王室があって\n王は何代も　犬を大切にしていた{page}だが　民の力が強くなって\n王室はつぶされた{page}それから何千年も　その血を\nうけつぐものは　いないと思われていたが…{page}あの石板…\nあれは　アメイジアの家系図でな\n王家のしるしが　きざんであった{page}ステノンに落ちた　ムスキオ家の\n血の流れが書いてあった{page}つまり　今　アメイジアで王を立てる話が\n出たとしても　王のシカクがあるのは…{page}「王の犬」の血をつぐクリサリデと\nいう名前のものだけということだ",
-  "en": "I see. We were too late.{page}Which means... it'll be in Ecumene by now.{page}...What? What is the King's Dog, you ask?{page}That hole-digger didn't tell you anything?{page}Tch... He hands me the stone tablet, and he hasn't explained a thing to you...{page}The King's Dog is the queen's \"spare\", kept so that the royal blood would never die out.{page}If the queen could not bear a child, the \"spare\" would bear one...{page}This was long, long ago, when Amazia was still one continent.{page}There was a royal family here in those days, and for generations the kings took good care of their dogs.{page}But the people grew strong, and the royal family was brought down.{page}For thousands of years since, everyone believed that no one was left to carry on that blood...{page}That stone tablet... It's a family tree of Amazia. The crest of the royal house was carved on it.{page}It showed the bloodline of the Muschio family, who had come down in the world and ended up on Stenon.{page}In other words, if there were ever talk of putting a king on the throne of Amazia now...{page}...only one person would have the right to it. The one who carries on the blood of the King's Dog, by the name of Crisalide.",
+  "en": "I see. We were too late.{page}Which means... he'll be in Ecumene by now.{page}...What? What is the King's Dog, you ask?{page}That hole-digger didn't tell you anything?{page}Tch... He hands me the stone tablet, and he hasn't explained a thing to you...{page}The King's Dog is the queen's \"spare\", kept so that the royal blood would never die out.{page}If the queen could not bear a child, the \"spare\" would bear one...{page}This was long, long ago, when Amazia was still one continent.{page}There was a royal family here in those days, and for generations the kings took good care of their dogs.{page}But the people grew strong, and the royal family was brought down.{page}For thousands of years since, everyone believed that no one was left to carry on that blood...{page}That stone tablet... It's a family tree of Amazia. The crest of the royal house was carved on it.{page}It showed the bloodline of the Muschio family, who had come down in the world and ended up on Stenon.{page}In other words, if there were ever talk of putting a king on the throne of Amazia now...{page}...only one person would have the right to it. The one who carries on the blood of the King's Dog, by the name of Crisalide.",
   "speaker": "図書館長のマル",
   "box": "TALK",
   "note": "step 3"

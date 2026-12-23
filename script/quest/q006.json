@@ -45,7 +45,7 @@
  {
   "id": "1247",
   "jp": "スパイが　わしを調べとるだと？\nバカなことをいわんでくれ\nわしは調べられてこまるようなことは…{page}……あるな{page}いやあ…　あるある\nけっこういっぱいあるわい\nこれはマズいぞ　{FA80}{page}ここで本国にタレこまれて\n調査が中止にでもなったら\nつぎこんだもんが　まるゾンじゃ{page}よし！　消そうじゃないか\nキレイさっぱり消してしまえば\nなにもかもマルくおさまる！{page}ではキミは　そのスパイとやらを\nしばらく足止めしといてくれ！{page}わしはその間に　いろいろと\n消すじゅんびをしとくからな",
-  "en": "A spy, investigating me? Don't talk such rot! I've nothing whatsoever that I'd mind being investi...{page}...Oh. I have.{page}Ohhh dear... I have, I have. Quite a lot of it, in fact! This is bad, {FA80}!{page}If somebody tattles to them back home and the survey is called off, everything I've sunk into it goes down the drain!{page}Right! Then we erase! Wipe it all out, nice and clean, and our troubles are over!{page}Now, my dear friend, you keep this spy fellow busy for a while!{page}Meanwhile, I'll be getting everything ready for the erasing.",
+  "en": "A spy, investigating me? Don't talk such rot! I've nothing whatsoever that I'd mind being investi...{page}...Oh. I have.{page}Ohhh dear... I have, I have. Quite a lot of it, in fact! This is bad, {FA80}!{page}If somebody tattles to them back home and the survey is called off, everything I've sunk into it goes down the drain!{page}Right! Then we erase! One good clean wipe, and all our troubles are over!{page}Now, my dear friend, you keep this spy fellow busy for a while!{page}Meanwhile, I'll be getting everything ready for the erasing.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 1"
@@ -119,7 +119,7 @@
  {
   "id": "1257",
   "jp": "なに？　スパイを消すのはやめてほしい？\nなにを言っておるんじゃ{page}わしが消したのは　見られちゃマズい\nいろんな　しょうこ品のほうじゃわい\nさっき　やっと消したとこだが…{page}紙クズの山をひっくりかえしとったら\nそこからチェメントくんの\n手書きカードが出てきたぞ？{page}「あなたのヒミツをにぎっている！」\nかなんか書いとったが\n本人の字　そのまんまでなあ…{page}チェメントくんも\nそうとうヒマなんじゃな{page}こんど　他の島に調査隊を\n向かわせるときにでも　かれも\n傭兵に　もどってもらうとするかな",
-  "en": "What? You don't want me to erase the spy? What on earth are you talking about?{page}What I erased was all sorts of evidence that mustn't be seen! I only just finished erasing it...{page}But when I turned over the mountain of waste paper, out came a card in Chemento-kun's own handwriting, eh?{page}\"I know your secret!\" or something of the sort, it said, and he hadn't even disguised his writing...{page}Chemento-kun must have a dreadful amount of time on his hands.{page}Next time I send a survey party to another island, perhaps I'll have him go back to being a mercenary, too.",
+  "en": "What? You don't want me to erase the spy? What on earth are you talking about?{page}What I erased was all sorts of evidence that mustn't be seen! I only just finished erasing it...{page}But when I turned over the mountain of waste paper, out came a card in Chemento-kun's own handwriting, eh?{page}\"I know your secret!\" or something of the sort, it said, and he hadn't even disguised his writing...{page}Chemento-kun must have a dreadful amount of time on his hands.{page}Next time I send a survey party to another island, perhaps I'll have him go along as a mercenary again.",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 3"
@@ -221,7 +221,7 @@
  {
   "id": "1301",
   "jp": "チェメントくんは　もと傭兵じゃ\nしらんかったか？{page}ここに来てすぐ　ネズミにカジられて\nなきながら　インタイしたんだが…{page}今は人手がないんで　ヒマそうなら\nもういちど　きたえてやろうではないか{page}ちなみに　パーリエ先生も\n傭兵をやっとったが　あの人は\nビックリするくらい　強かったぞ？",
-  "en": "Chemento-kun used to be a mercenary. Didn't you know, eh?{page}Right after he got here, he was bitten by a rat and retired in tears...{page}We're short of hands at the moment, so if he's idle, let's whip him back into shape, I say!{page}Incidentally, Pearlie-sensei was a mercenary as well, and SHE was astonishingly strong, by my beard!",
+  "en": "Chemento-kun used to be a mercenary. Didn't you know, eh?{page}Right after he got here, he was bitten by a rat and retired in tears...{page}We're short of hands at the moment, so if he's idle, let's whip him back into shape!{page}Incidentally, Pearlie-sensei was a mercenary as well, and SHE was astonishingly strong, by my beard!",
   "speaker": "フラダル卿",
   "box": "TALK",
   "note": "step 4"
@@ -266,7 +266,7 @@
  {
   "id": "2D97",
   "jp": "しらないけど　あやしくて　ヒマそうで\nコソコソしてる人っていったら…{page}まちがいなく　チェメント村長よね？{page}だって　村ないのに村長って\nそれだけで　あやしすぎだし",
-  "en": "I don't know, but if you mean somebody shady who's got time to kill and is always sneaking around...{page}It's got to be Mayor Chemento, right?{page}I mean, he's a mayor and there's no town! That alone is way too shady!",
+  "en": "I don't know, but if you mean somebody shady who's got time to kill and is always sneaking around...{page}It's got to be Mayor Chemento, right?{page}I mean, he's a mayor and there's no village! That alone is way too shady!",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 2"

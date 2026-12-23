@@ -177,7 +177,7 @@
  {
   "id": "1D2D",
   "jp": "本当か　{FA80}！\nやっぱりおまえは　スゴいヤツだ！{page}それにしても　ヤドカリかあ…\nそれって　たしか「カニのニセモノ」\nみたいなヤツだろ？{page}そんなのが　なんで\nあんなところにいたんだろうな？\nずいぶん　めずらしいモンがいたもんだ{page}……ん？{page}なあ　ちょっと気になったんだが\nゼッカとフルル…　あいつら\nどうしてんだろうな？{page}あいつら　かわった生き物がいると\nよくフラフラ見に行ったりするんだよ{page}つかれてるトコ　わるいんだけど\nゼッカのヤツにでも\nこの武器をわたしてきてくれんか？{page}おそろしいヤツがふえてるから\nあいつらにも　自分の身は\n自分で守るようにしてもらわんとな",
-  "en": "Is that true, {FA80}!? I knew it! You really are amazing!{page}But a hermit crab, huh... Isn't that one of those, you know, \"fake crabs\"?{page}What was one of those doing in a place like that? That's a mighty rare thing to run into.{page}...Hm?{page}Say, something's been on my mind. Zecca and Fururu... How are those two getting on?{page}Whenever there's some odd creature around, they tend to wander off and take a look at it.{page}I'm sorry to ask when you're tired, but would you take this weapon to Zecca for me?{page}There are more and more scary things about, so those two had better learn to protect themselves!",
+  "en": "Is that true, {FA80}!? I knew it! You really are amazing!{page}But a hermit crab, huh... Isn't that one of those, you know, \"fake crabs\"?{page}What was one of those doing in a place like that? That's a most unusual thing to run into!{page}...Hm?{page}Say, something's been on my mind. Zecca and Fururu... What are those two up to, I wonder?{page}Whenever there's some odd creature around, they tend to wander off and take a look at it.{page}I'm sorry to ask when you're tired, but would you take this weapon to Zecca for me?{page}There are more and more scary things about, so those two had better learn to protect themselves!",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 2"
@@ -266,7 +266,7 @@
  {
   "id": "2A76",
   "jp": "ぜんぜん　だいじょうぶじゃないよ…{page}片道通路の先にいたのは\nそりゃあ　ものすごいヤツだった{page}にげるのに夢中で　どんなヤツかも\nよくわかんなかったけどな{page}たのむ…　{FA80}\nあいつを　やっつけてくれ……",
-  "en": "Oh, no, I'm NOT all right...{page}That thing beyond the One-Way Passage was really something else.{page}Mind you, I was so busy running away that I never got a good look at it.{page}Please... {FA80}... Go and beat that thing for us...",
+  "en": "Oh, I'm anything BUT all right...{page}That thing beyond the One-Way Passage was really something else.{page}Mind you, I was so busy running away that I never got a good look at it.{page}Please... {FA80}... Go and beat that thing for us...",
   "speaker": "ひにく屋ルートル",
   "box": "TALK",
   "note": "step 2"

@@ -4,7 +4,7 @@
                                                     palette index statistics, and which tile sheet it is drawn from
     python -X utf8 tools/gfxtext.py draw GROUP [--zoom N]    gfx/GROUP.tsv: draw, check, and write JP beside EN sheets to
                                                     work/gfx/out/GROUP/; exit 1 on any problem
-    python -X utf8 tools/gfxtext.py index GROUP PACK:PICTURE CELL x y w h     palette indices of a part, as text
+    python -X utf8 tools/gfxtext.py index PACK:PICTURE CELL x y w h     palette indices of a part, as text
 
 gfx/GROUP.tsv, one label a row (# starts a comment):
     pictures    PACK:PICTURE, several copies separated by spaces (PACK = directory, PICTURE = entry.NCER / .NSCR / .NCGR)
@@ -13,6 +13,7 @@ gfx/GROUP.tsv, one label a row (# starts a comment):
     x y w h     the part of the cell to clear and draw in
     back        how to clear it: an index | row, right (each row takes the pixel left, or right, of the part) | col (each column takes the
                 pixel above it) | keep | x+N / x-N / y+N / y-N (copy the pixels N to that side)
+                BACK^N: the original's pixels of index N (a strike-through) stay on top of the words
                 shared: draws nothing; says that these cells are cut from a picture drawn in another row (the letters of a
                 banner, which fly in one by one), so their change is expected. x y w h, style and text are then -
     style       a row of gfx/styles.tsv
@@ -399,12 +400,15 @@ def draw(packs, group):
                 if x < 0 or y < 0 or x + w > pos.shape[1] or y + h > pos.shape[0]:
                     bad.append(f"{at}: the part leaves {pic} cell {c}, {pos.shape[1]}x{pos.shape[0]}")
                     continue
-                new = background(pixels(orig, pos) if back != "keep" else pixels(b, pos), x, y, w, h, back)
+                fill, _, top = back.partition("^")  # 5^1: index 1 of the original stays on top of the words
+                new = background(pixels(orig, pos) if fill != "keep" else pixels(b, pos), x, y, w, h, fill)
                 if text:
                     ink, big = lettering(text, style, w, h, align)
                     if big:
                         bad.append(f"{at}: {text!r} is bigger than {w}x{h}")
                     new = np.where(ink >= 0, ink, new)
+                if top:
+                    new[pixels(orig, pos)[y:y + h, x:x + w] == int(top)] = int(top)
                 if new.max() >= 1 << bpp:
                     bad.append(f"{at}: palette index {new.max()} in a {bpp}-bit sheet")
                 part = pos[y:y + h, x:x + w]
@@ -436,7 +440,10 @@ def spill(packs, touched):
             sheet = pack.sheet_of(nm)
             if sheet is None or not (pack.sheets[sheet][0] != pack.first[sheet]).any():
                 continue
-            _, _, cl = packs.layout(pic)
+            try:
+                _, _, cl = packs.layout(pic)
+            except IndexError:  # tile numbers past the sheet: the digits (NUMBER_*.NCER) use another pack's sheet
+                continue
             for c, lay in enumerate(cl):
                 if lay is None:
                     continue
