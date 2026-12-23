@@ -20,6 +20,10 @@ Little-endian, NITRO-style header `BNRP`, BOM, size, header size 0x10, 2 blocks.
 
 - `info`: low byte = compression (0 stored, 0x11 LZ11), upper 24 bits = unpacked size. The data itself has **no** LZ
   header word. Entries start on 0x200 boundaries.
+- **Packer rules** (verified: repacking all 4,413 entries gives the original bytes, `tests/test_identity.py`). LZ11 is greedy:
+  the longest match in the last 0x1000 bytes, the farthest one on a tie, never at distance 1. A compressed slot is
+  sized with the dropped 4-byte header word still counted, so a body that nearly fills its last 0x200 gets one more.
+  All padding is zero.
 - **Hash:** CRC-32 of the path as written (case-sensitive), polynomial `0x04C11DB7` MSB first, initial value 0,
   result inverted. All 2,985 paths named inside the data match. The routine is at `0x0201748C`, its table is built at
   `0x02017404`. `HASHCODE` values inside ASQINFO records use another, unidentified hash.
@@ -29,7 +33,8 @@ Little-endian, NITRO-style header `BNRP`, BOM, size, header size 0x10, 2 blocks.
 
 ## .nrp packs (verified: 2,491 pictures render, `tools/gfx.py`)
 The same container with names instead of hashes: `RBNL` holds `count` NUL-ended names, and `RBAC` offsets count from
-the `RBAC` magic, followed by one size word per entry. Contents are standard NCGR/NCLR/NSCR/NCER/NANR files. Tiles often sit in the sibling
+the `RBAC` magic, followed by one plain size word per entry (never compressed). Files start on 0x20 boundaries; `brp.nrp_pack`
+rebuilds all 1,816 packs byte for byte. Contents are standard NCGR/NCLR/NSCR/NCER/NANR files. Tiles often sit in the sibling
 `_once.nrp`; stage maps take theirs from `stagechrgroup/<CHRGROUP>` (named in the stage's DBSTAGEPARAM).
 
 ## .bxi files (verified for the text blocks, guess for the rest)

@@ -1,4 +1,5 @@
-"""brp.py: reader for files.brp, the game's one big archive (magic BNRP). Format notes: docs/re/archive.md.
+"""brp.py: reads and rebuilds files.brp, the game's one big archive (magic BNRP), and the .nrp packs in it. Format notes:
+docs/re/archive.md.
 
     python -X utf8 tools/brp.py [OUTDIR]    unpack every entry, decompressed, to OUTDIR (default work/unpacked/brp)
 """
@@ -64,6 +65,106 @@ def unlz(d, kind, size):
     if len(out) != size:
         raise ValueError(f"got {len(out)} bytes, expected {size}")
     return bytes(out), p
+
+
+def lz11(b):
+    """LZ11 body (no header word), byte for byte what the game's own packer wrote: greedy, longest match, the farthest one
+    on a tie, never at distance 1."""
+    out, i, n = bytearray(), 0, len(b)
+    while i < n:
+        flag_at = len(out)
+        out.append(0)
+        for bit in range(7, -1, -1):
+            if i >= n:
+                break
+            size, disp, j = 0, 0, max(0, i - 0x1000)
+            most = min(0x10110, n - i)
+            want = 3
+            while want <= most and (j := b.find(b[i:i + want], j, i - 2 + want)) >= 0:
+                size, disp = want, i - j - 1
+                while size < most and b[j + size] == b[i + size]:
+                    size += 1
+                want = size + 1
+            if not size:
+                out.append(b[i])
+                i += 1
+                continue
+            out[flag_at] |= 1 << bit
+            if size <= 0x10:
+                out += ((size - 1) << 12 | disp).to_bytes(2, "big")
+            elif size <= 0x110:
+                out += ((size - 0x11) << 12 | disp).to_bytes(3, "big")
+            else:
+                out += (1 << 28 | (size - 0x111) << 12 | disp).to_bytes(4, "big")
+            i += size
+    return bytes(out)
+
+
+def _align(b, step):
+    return b + bytes(-len(b) % step)
+
+
+def _container(names, blobs, infos, step, from_start):
+    """BNRP file: names block, then offsets, infos and blobs, each blob on a `step` boundary."""
+    nl = struct.pack("<I", len(infos)) + names
+    nl_size = (0x10 + 8 + len(nl) + 0x2F & ~0x1F) - 0x10
+    ac = 0x10 + nl_size
+    base = 0 if from_start else ac
+    pos = -(-(ac + 12 + 8 * len(infos)) // step) * step
+    offs, body = [], []
+    for x in blobs:
+        x = _align(x, step)
+        offs.append(pos - base)
+        body.append(x)
+        pos += len(x)
+    head = b"BNRP" + struct.pack("<HHIHH", 0xFEFF, 0x100, pos, 0x10, 2)
+    head += (b"RBNL" + struct.pack("<I", nl_size) + nl).ljust(nl_size, b"\0")
+    head += b"RBAC" + struct.pack(f"<2I{2 * len(infos)}I", pos - ac, len(infos), *offs, *infos)
+    return b"".join([_align(head, step), *body])
+
+
+def rebuild(d, edits):
+    """files.brp `d` with the unpacked contents in edits = {hash: bytes} replaced; the other entries are copied as they are."""
+    es = entries(d)
+    if unknown := edits.keys() - {e[0] for e in es}:
+        raise KeyError(f"not in the archive: {[hex(h) for h in unknown]}")
+    # Biggest first, so no worker is left with a long entry at the end.
+    todo = sorted((e[0] for e in es if e[0] in edits and e[3]), key=lambda h: -len(edits[h]))
+    packed = {}
+    if todo:
+        with ProcessPoolExecutor(6) as ex:
+            packed = dict(zip(todo, ex.map(lz11, (edits[h] for h in todo), chunksize=4)))
+    blobs, infos = [], []
+    for h, o, e, kind, size in es:
+        blob = d[o:e]
+        if h in edits:
+            blob, size = edits[h], len(edits[h])
+            if kind:
+                assert kind == 0x11, f"no packer for type {kind:#x}"
+                blob = packed[h]
+                # The original slots were sized with the 4-byte header word still on: a body that nearly fills its last
+                # 0x200 gets one more.
+                blob += bytes((len(blob) + 4 + 3 & ~3) - len(blob))
+        blobs.append(blob)
+        infos.append(size << 8 | kind)
+    return _container(struct.pack(f"<{len(es)}I", *(e[0] for e in es)), blobs, infos, 0x200, True)
+
+
+def nrp_entries(d):
+    """[(name, bytes)] of a nested, named .nrp pack. Its files are never compressed: the info word is the plain size."""
+    assert d[:4] == b"BNRP"
+    nl_size, n = struct.unpack_from("<2I", d, 0x14)
+    names = d[0x1C:].split(b"\0", n)[:n]
+    ac = 0x10 + nl_size
+    offs = struct.unpack_from(f"<{n}I", d, ac + 12)
+    sizes = struct.unpack_from(f"<{n}I", d, ac + 12 + 4 * n)
+    return [(nm.decode("ascii"), d[ac + o:ac + o + s]) for nm, o, s in zip(names, offs, sizes)]
+
+
+def nrp_pack(files):
+    """The inverse of nrp_entries."""
+    names = b"".join(nm.encode("ascii") + b"\0" for nm, _ in files)
+    return _container(names, [f for _, f in files], [len(f) for _, f in files], 0x20, False)
 
 
 def unpack_one(job):

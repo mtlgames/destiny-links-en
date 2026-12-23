@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Phases 0 (setup), 1 (recon) and 2 (debug tool) are done. No build yet.
+- **Phase:** 4. Extract, not started. Phases 0 (setup), 1 (recon), 2 (debug tool) and 3 (identity build) are done.
 - **Done:**
   - Archive, text blocks, control codes, font and field sizes are documented in `docs/re/`; the script is 8,924 ids,
     6,996 distinct strings, about 282,000 Japanese characters.
@@ -11,9 +11,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     voyage, town, error screen, title and credits), states and proof shots in `work/states/`. It patches RAM only, so it
     needs nothing in the build.
   - String viewer: `tools/debug/strings.py` shows any id in the game's dialogue box.
+  - Identity build: `tools/build.py` rebuilds the whole cart byte for byte, with every archive entry unpacked and packed
+    again (`tests/test_identity.py`). `build(orig, {path hash: new bytes})` is where edits go in; `brp.nrp_pack` does the
+    same for graphics packs.
 - **Next:**
-  - Phase 3: rebuild `files.brp` and the ROM unchanged with `tools/build.py`, byte-identical where possible, and prove it
-    with a test. `tools/brp.py` reads the archive; the writer (LZ, offsets, sizes) is still to be written.
+  - Phase 4: extract the text blocks to `script/`. `tools/mess.py` reads the blocks; still to write: the text format with
+    raw codes kept, the block writer, and a test that `encode(decode())` gives every block's and `.bxi`'s bytes back.
   - Graphics rows still marked `low` (9) need a screen the scene list does not stop on yet: monster details, item
     details, ship and quest lists, Wi-Fi status, score results. Add a `route` to the scene in `tools/debug/scenes.lua`.
 - **Watch out for:** text blocks `Q43`, `Q308` and `Q259` hold 62 KB of a 64 KB limit (docs/re/text.md), so English may not fit

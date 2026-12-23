@@ -17,23 +17,13 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+from brp import nrp_entries
+
 ROOT = Path(__file__).resolve().parents[1]
 ONLY = sys.argv[2] if len(sys.argv) > 2 else ""  # directory prefix, e.g. stageinfo/
 SHAPES = {(0, 0): (8, 8), (0, 1): (16, 16), (0, 2): (32, 32), (0, 3): (64, 64),
           (1, 0): (16, 8), (1, 1): (32, 8), (1, 2): (32, 16), (1, 3): (64, 32),
           (2, 0): (8, 16), (2, 1): (8, 32), (2, 2): (16, 32), (2, 3): (32, 64)}
-
-
-def pack_entries(d):
-    """[(name, bytes)] of a nested, named BNRP pack."""
-    n = struct.unpack_from("<I", d, 0x18)[0]
-    names = d[0x1C:].split(b"\0", n)[:n]
-    ac = 0x10 + struct.unpack_from("<I", d, 0x14)[0]
-    offs = struct.unpack_from(f"<{n}I", d, ac + 12)
-    sizes = struct.unpack_from(f"<{n}I", d, ac + 12 + 4 * n)
-    # offsets count from the RBAC block
-    return [(nm.decode("ascii"), d[ac + o:ac + o + (s >> 8 if s & 0xFF in (0x10, 0x11) else s)])
-            for nm, o, s in zip(names, offs, sizes)]
 
 
 def section(f, tag):
@@ -185,7 +175,7 @@ def render(group):
     idx, paths = group
     kind = collections.defaultdict(dict)
     for path in paths:
-        for nm, f in pack_entries(path.read_bytes()):
+        for nm, f in nrp_entries(path.read_bytes()):
             kind[f[:4]][nm] = f
     out = []
     grey = np.stack([np.arange(256) * 17 % 256] * 3, -1).astype(np.uint8)
