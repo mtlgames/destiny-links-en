@@ -1,0 +1,83 @@
+-- Scene table for warp.lua. Fields: stage (DBGAMECORELIST name), demo (story step DEMOCHECKID, default 60), pos (spawn
+-- point = trigger zone number), looks (class 1-8), pre / post (in-game Lua before the jump / once the stage is up),
+-- runs (the scene counts as reached only while this game script runs), route (buttons once there), mash (press A
+-- every N frames). A new scene also needs a line in scenes.tsv.
+local S = {}
+
+-- Story demos: script, stage, trigger zone, story step it expects.
+for _, d in ipairs {
+  { "1911demo", "1911", 636, 0 }, { "1912demo", "1912", 649, 5 }, { "0990demo", "0990", 648, 10 },
+  { "0991demo", "0991", 661, 0 }, { "0193demo", "0193", 657, 22 },
+  { "actionmenuexplain", "0112", 677, 25 }, { "0190demo", "0190", 158, 40, "QUEST(4, 1)" }, { "1913demo", "1913", 691, 45 },
+  { "0293demo", "0293", 979, 50 }, { "0281demo", "0281", 976, 60 }, { "0294demo", "0294", 982, 62 },
+  { "0393demo", "0393", 995, 65 }, { "0381demo", "0381", 985, 75 }, { "0383demo", "0383", 998, 77 },
+  { "0493demo", "0493", 1002, 80 }, { "0494demo", "0494", 1005, 90 }, { "0593demo", "0593", 990, 95 },
+  { "0594demo", "0594", 993, 105 }, { "0693demo", "0693", 1011, 110 }, { "0681demo", "0681", 1008, 120 },
+  { "0893demo", "0893", 1030, 122 }, { "0694demo", "0694", 1014, 125 }, { "0793demo", "0793", 1021, 130 },
+  { "0897demo", "0897", 1106, 140 }, { "0881demo", "0896", 1027, 143 }, { "0883demo", "0883", 1060, 143 },
+  { "0794demo", "0794", 1024, 143 }, { "0795demo", "0795", 1058, 143 }, { "0894demo", "0894", 1057, 143 },
+  { "0695demo", "0695", 1053, 143 }, { "0595demo", "0595", 1052, 143 }, { "0495demo", "0495", 1051, 143 },
+  { "0394demo", "0394", 1050, 143 }, { "0295demo", "0295", 1049, 143 }, { "0194demo", "0194", 1056, 143 },
+  { "0895demo", "0895", 1059, 143 },
+} do
+  S["demo_" .. d[1]:gsub("demo$", "")] = { stage = "BLOCK" .. d[2], pos = d[3], demo = d[4],
+    pre = d[5], runs = "lua/demo/" .. d[1] .. ".lua", mash = 24 }
+end
+
+-- Notices on the event bar: ship finished, gathering, enemies, hired crew.
+for name, id in pairs { bar_ship = 6, bar_search = 10, bar_enemy = 11, bar_crew = 24 } do
+  S[name] = { stage = "BLOCK0112", pos = 677, post = "WAIT(60) C('LINKS', 'EVENTBAR', 'ENTRY', " .. id .. ")" }
+end
+
+-- Boss fights: the entrance with its name card, then the fight. Some want a quest at a given step.
+for _, b in ipairs {
+  { "01", "0108", 581, 60, 4, 1 }, { "02", "0208", 1032, 75, 44, 2 }, { "03", "0308", 1033, 90, 56, 2 },
+  { "14", "0407", 1034, 105, 69, 1 }, { "04", "0415", 1092, 105 }, { "05", "0508", 1035, 120, 84, 1 },
+  { "26", "0611", 1038, 135, 97, 2 }, { "16", "0616", 1084, 135 }, { "06", "0617", 1085, 135 },
+  { "07", "0701", 1036, 142, 119, 7 }, { "28", "0816", 1037, 143, 108, 99 }, { "18", "0821", 773, 143 },
+  { "08", "0822", 775, 143 },
+} do
+  S["boss_" .. b[1]] = { stage = "BLOCK" .. b[2], pos = b[3], demo = b[4], runs = "lua/demo/boss" .. b[1] .. "in.lua",
+    pre = "ST('ISBOSSPOP', true) " .. (b[5] and "QUEST(" .. b[5] .. "," .. b[6] .. ")" or "") }
+end
+
+-- Shops, counters and other screens that are stages of their own.
+for name, stage in pairs {
+  shop_weapon = "SHOPWEAPON", shop_weapon1h = "SHOPWEAPON1H", shop_weapon2h = "SHOPWEAPON2H",
+  shop_weapongun = "SHOPWEAPONGUN", shop_weaponche = "SHOPWEAPONCHE", shop_weaponmed = "SHOPWEAPONMED",
+  shop_weaponsco = "SHOPWEAPONSCO", shop_accessory = "SHOPACCESSORY", shop_accessory1 = "SHOPACCESSORY1",
+  shop_accessory2 = "SHOPACCESSORY2", shop_accessory3 = "SHOPACCESSORY3", shop_useitem = "SHOPUSEITEM",
+  shop_material = "SHOPMATERIAL", shop_buildship = "SHOPBUILDSHIP", shop_information = "SHOPINFOMATION",
+  shop_crew = "SHOPCREWCONTRACT", shop_game = "SHOPGAME", shop_lottery = "SHOPLOTTERY",
+  shop_network = "SHOPNETWORK", shop_message = "SHOPMESSAGEINPUT", shop_scoreboard = "SHOPSCOREBOARD",
+  shop_looks = "SHOPLOOKSCHANGE", incoming_ship = "INCOMINGSHIPDEMO", title = "TITLE", movie = "MOVIE",
+  charamake = "CHARACTERMAKE", staffroll = "STAFFROLL", error_backup = "ERRORBACKUP",
+  error_wireless = "ERRORWIRELESS", error_wifi = "ERRORWIFI", wifi_setup = "WIFICONNECTION",
+} do
+  S[name] = { stage = stage, demo = 142, pre = "FILL() ST('STAGENO_OLD', 'BLOCK0190')" }
+end
+
+S.error_wifi.serve = "errorwifi.lua"  -- game/errorwifi.lua stands in for the menu script of that name
+
+-- Sea voyages: maps that are one cutscene script and never start daemon.lua (own).
+S.voyage_first = { stage = "BLOCK0198 ", demo = 0, own = true }  -- the trailing space is in the game's stage list
+for a = 1, 8 do 
+  S["voyage" .. a] = { stage = "BLOCK0" .. a .. "99", demo = 142, own = true, pre = "SHIP() GAME('NOWAREA', " .. a .. ")" }
+end
+for a, step in pairs { [2] = 55, [3] = 70, [4] = 85, [5] = 100, [6] = 115, [7] = 135, [8] = 70 } do
+  S["landing" .. a] = { stage = "BLOCK0" .. a .. "82", demo = step, own = true }
+end
+
+-- The pause menu's pages, from a town.
+for i, page in ipairs { "menu1status", "menu2warehouse", "menu3quest", "menu4monster", "menu5achieve", "menu6worldmap" } do
+  S[page] = { stage = "BLOCK0190", demo = 142, pre = "FILL()", runs = "lua/menu/" .. page .. ".lua",
+    route = "60 -;6 start;90 -;" .. ("6 down;24 -;"):rep(i - 1) .. "6 a;150 -" }
+end
+
+-- One town and one dungeon map per area.
+for a = 1, 8 do
+  S["town" .. a] = { stage = "BLOCK0" .. a .. "90", demo = 142 }
+  S["field" .. a] = { stage = "BLOCK0" .. a .. "01", demo = 142 }
+end
+
+return S

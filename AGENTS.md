@@ -8,6 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py`  (cold boot of the build, or of the dump while there is no build)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/destiny-links_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (from phase 2; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Strings:  `python -X utf8 tools/debug/strings.py 0x26D2 | Q43 | block1911 | all [--rom ROM]` shows text ids in the game's own box (docs/re/debug.md)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 

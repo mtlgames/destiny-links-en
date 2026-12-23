@@ -19,14 +19,14 @@ demo/daihatu2:UPOBJ1.NCER demo/daihatu3:UPOBJ1.NCER demo/daihatu4:UPOBJ1.NCER de
 interface/interfacebutton:BTNABACK.NCGR interface/interfacebutton:BTNBBACK.NCGR menu/menubutton:BTNBBACK.NCGR	やめる	button hint	high	todo
 interface/interfacebutton:BTNAOK.NCGR menu/menubutton:BTNAOK.NCGR	決定	button hint	high	todo
 interface/interfacebutton:BTNANEXT.NCGR menu/menubutton:BTNANEXT.NCGR	次へ	button hint	high	todo
-menu/menubutton:BTNABACK.NCGR	やめる	button hint	low	todo
+menu/menubutton:BTNABACK.NCGR	やめる	button hint	high	todo
 interface/interfacebutton:BTNSLCHANGE.NCGR menu/menubutton:BTNSLCHANGE.NCGR	きりかえ	button hint (SELECT)	high	todo
 menu/menubutton:BTNYCHANGE.NCGR menu/menuitemparam:ACCYWIN.NCER	きりかえ	button hint, scroll tab	high	todo
 interface/interfacebutton:BTNSTPAUSE.NCGR	ポーズ	button hint (START)	high	todo
-interface/interfacebutton:BTNSTMENU.NCGR	メニュー	button hint (START)	low	todo
+interface/interfacebutton:BTNSTMENU.NCGR	メニュー	button hint (START)	high	todo
 menu/menubutton:BTNSLCURSOR.NCGR	カーソルいどう	button hint	high	todo
 menu/menubutton:BTNSLFAC.NCGR	施設を見る	button hint	high	todo
-menu/menubutton:BTNSLHELP.NCGR	ヘルプ	button hint (SELECT)	low	todo
+menu/menubutton:BTNSLHELP.NCGR	ヘルプ	button hint (SELECT)	high	todo
 menu/menubutton:BTNSLMATE.NCGR	素材を見る	button hint	high	todo
 menu/menubutton:BTNSLSKILL.NCGR	スキルを見る	button hint	high	todo
 menu/menubutton:BTNYFRIENDDEL.NCGR	フレンドを消す	button hint	high	todo
@@ -36,17 +36,17 @@ menu/charamake:TITLEWIN_B.NCER	キャラクターせんたく / カラーせん�
 menu/charamake:VISUALLIST_A.NCER	船長 / 探検家 / 兵士 / 少年 / かじや / 医者 / 化学者 / 音楽家	class plates	high	todo
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	ひらがな / カタカナ / えいすう / 記号 (tabs) + kana keys	name-entry keyboard	high	todo
 menu/menu1status:HAVEDATAWIN.NCER menu/menu2warehouse:HAVEDATAWIN.NCER	所持数 / 所持金	window labels	high	todo
-menu/menu1status:PARAMWIN.NCER	攻撃力 / 防御力	window labels	low	todo
-menu/menu2warehouse:TOPMENU.NCER	素材を見る / 武器を見る / アクセサリを見る / 道具を見る / ほりだしものを見る	menu buttons	high, last low	todo
+menu/menu1status:PARAMWIN.NCER	攻撃力 / 防御力	window labels	high	todo
+menu/menu2warehouse:TOPMENU.NCER	素材を見る / 武器を見る / アクセサリを見る / 道具を見る / だいじなものを見る	menu buttons	high	todo
 menu/menu3quest:STEPWIN.NCER	ステップ	quest step header	high	todo
 menu/menu4monster:KILLNUMWIN.NCER	たおした数	window label	low	todo
 menu/menu4monster:MATELISTWIN.NCER	落とすアイテム / ハードモード	list headers	high	todo
 menu/menu4monster:PARAMWIN.NCER	two headers, unsure (~属性 or ~順位)	window headers	low	todo
 menu/menu5achieve:ACHIEVETITLEWIN.NCER	ポイント	gauge label	high	todo
-menu/menu5achieve:PLAYERLISTWIN.NCER	scrambled in the render	list tab	low	todo
+menu/menu5achieve:PLAYERLISTWIN.NCER	自分 / フレンド	list tabs	high	todo
 menu/menu5achieve:SCOREWIN.NCER	ポイント合計	window label	high	todo
 menu/menuitemparam:FONTAREA1_B.NSCR menu/menuitemparam:FONTAREA2_B.NSCR	scrambled in the render (has きり / かえ)	scroll tab tiles	low	todo
-menu/menuitemparam:EQUIPDATAWIN.NCER	げんざいの装備	window header	low	todo
+menu/menuitemparam:EQUIPDATAWIN.NCER	げんざいの装備	window header	high	todo
 menu/menuitemparam:HAVEMATEWIN.NCER	所持数	window label	high	todo
 menu/menuitemparam:ICONAREA_B.NCER	scrambled in the render	tabs	low	todo
 menu/menuitemparam:TEXTWIN.NCER	モンスターとうばつ数	window header	high	todo
@@ -55,11 +55,11 @@ menu/shopbuildship:FONTAREA_A.NSCR menu/shopbuildship:FONTAREA_B.NSCR	scrambled 
 menu/shopbuildship:EXTRAWIN.NCER menu/shoplistmenu:EXTRAWIN.NCER interface/interfacecommon:EXTRAWIN.NCER	クリア済☆ / ☆☆ / ☆☆☆ (0819 also クリアなし)	quest rank tags	low	todo
 menu/shopinfomation:EXTRAWIN.NCER	発見かくりつアップ★ / ★★ / ★★★	effect tags	low	todo
 menu/shopbuildship:HAVEDATAWIN.NCER menu/shopcrewcontract:HAVEDATAWIN.NCER menu/shopinfomation:HAVEDATAWIN.NCER menu/shoplottery:HAVEDATAWIN.NCER	所持金	window label	high	todo
-menu/shopbuildship:TOPMENU.NCER	船をかいそうする	menu button	high	todo
+menu/shopbuildship:TOPMENU.NCER	船をかいぞうする	menu button	high	todo
 menu/shopcrewcontract:BG_A.NSCR menu/shopcrewcontract:FONTAREA_A.NSCR menu/shopcrewcontract:FONTAREA_B.NSCR	げんざいの船員 / やってきた船員	headers	high	todo
 menu/shopcrewcontract:BG_B.NSCR	船員けいやく	shop header	high	todo
 menu/shopcrewcontract:SHIPDATAWIN.NCER	持っている船 / 船員数	window labels	high	todo
-menu/shopcrewcontract:TALKWIN.NCER	けいやく金	window label	low	todo
+menu/shopcrewcontract:TALKWIN.NCER	けいやく金	window label	high	todo
 menu/shopgame:MISSIONWIN.NCER	チャレンジ / 報酬	table headers	high / low	todo
 menu/shopgame:REWARDWIN.NCER	ほうしゅう	reward header	high	todo
 menu/shopgame:TOPMENU.NCER	チャレンジをする	menu button	high	todo

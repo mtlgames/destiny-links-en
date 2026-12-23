@@ -7,4 +7,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-nds.md: LZ11 entries can lack the 4-byte header word; type and size then sit in the archive's index.
 - graphics.md: stage maps drawn without their tileset look like noise, and reviewers rightly refuse to call them text-free; find the tileset name in the stage's own parameters and assemble the maps before dispatching reviewers.
 - graphics.md: hash and PNG-encode in the worker processes when rendering thousands of pictures; with it in the parent one run needed 148 s and still crashed, in the workers the same set took 7 s.
+- emulator-qa.md: when a game runs Lua, a small ARM stub in `luaL_loadbuffer` that swaps in our own source by script name makes the whole debug tool: warps, flags and the string viewer are then a few lines of the game's own API, with no exec hooks.
 - emulator-qa.md: with other projects running, `emu.py` waits for a free slot, so a 20-second route can outlast a 2-minute foreground limit; run it in the background.

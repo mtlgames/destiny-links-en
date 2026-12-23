@@ -18,5 +18,5 @@ as a second pass and added nothing new.
 - **Sprites have no Japanese.** One doubtful spot: a tiny mark on a treasure ship's sail in `ship/`, possibly 宝, too small
   to read in the game.
 - **Not covered:** 191 screens and cells whose tiles come from a shared pack (minimaps `maparea/`, message windows
-  `interface/messwin`, some bullets and motions). Their tile sheets were looked at on their own; confirm the message
-  windows on screen. The opening movie was only sampled at a few frames, and no text was seen.
+  `interface/messwin`, some bullets and motions). Their tile sheets were looked at on their own; the talk
+  window and event bar were since seen on screen (phase 2) and hold no writing. The opening movie was only sampled at a few frames, and no text was seen.
