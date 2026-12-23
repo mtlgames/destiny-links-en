@@ -1,6 +1,7 @@
 """mess.py: reads and writes the MESSDATAINFO text blocks inside <INF (.bxi) files. Format notes: docs/re/text.md."""
 import re
 import struct
+from concurrent.futures import ProcessPoolExecutor
 from typing import NamedTuple
 
 import brp
@@ -48,15 +49,17 @@ def string_at(body, off):
     return body[off:p]
 
 
-def strings(block):
-    return [(i, string_at(block.body, o)) for i, o in zip(block.ids, block.offsets)]
+def strings(block, unit=1):
+    """[(id, raw text)]; unit as in pack()."""
+    return [(i, string_at(block.body, o * unit)) for i, o in zip(block.ids, block.offsets)]
 
 
 def files(archive):
     """(path hash, unpacked data) of every .bxi entry in files.brp that holds text blocks."""
-    for h, off, end, kind, size in brp.entries(archive):
-        if b"<INF" in archive[off:off + 9]:  # both LZ and stored entries show their first 4 bytes literally
-            data = brp.unpack_one((h, archive[off:end], kind, size))[1]
+    jobs = [(h, archive[off:end], kind, size) for h, off, end, kind, size in brp.entries(archive)
+            if b"<INF" in archive[off:off + 9]]  # both LZ and stored entries show their first 4 bytes literally
+    with ProcessPoolExecutor(6) as ex:
+        for h, data, _ in ex.map(brp.unpack_one, jobs, chunksize=32):
             if data[:4] == b"<INF" and BLOCK.search(data):
                 yield h, data
 
@@ -102,25 +105,27 @@ def encode(s):
     return b"".join(out) + plain(s[p:])
 
 
-def pack(name, ids, texts):
-    """The OFFSET and MESS payloads as the game's own tool laid them out: in id order, equal texts stored once."""
+def pack(name, ids, texts, unit=1):
+    """The OFFSET and MESS payloads as the game's own tool laid them out: in id order, equal texts stored once.
+    unit=4 is for the game with its lookup patched to count offsets in 4-byte steps (build.py), so a block holds 256 KB."""
     seen, offsets, body = {}, [], bytearray()
     for i in ids:
         raw = texts[i]
         if raw not in seen:
-            seen[raw] = len(body)
+            body += b"\0" * (-len(body) % unit)
+            seen[raw] = len(body) // unit
             body += raw + END
         offsets.append(seen[raw])
     if max(offsets, default=0) > 0xFFFF:
-        raise ValueError(f"block {name}: {len(body)} bytes of text, an offset passes 64 KB")
+        raise ValueError(f"block {name}: {len(body)} bytes of text, an offset passes {64 * unit} KB")
     return struct.pack(f"<{len(offsets)}H", *offsets), bytes(body)
 
 
-def replace(d, texts):
+def replace(d, texts, unit=1):
     """The .bxi `d` with every text block rebuilt from texts = {id: raw bytes}."""
     out, done = [], 0
     for b in blocks(d):
-        offsets, body = pack(b.name, b.ids, texts)
+        offsets, body = pack(b.name, b.ids, texts, unit)
         o, _ = b.spans["OFFSET"]
         start, size = b.spans["MESS"]
         out += [d[done:o], offsets]

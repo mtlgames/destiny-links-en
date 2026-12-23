@@ -1,0 +1,22 @@
+# name<TAB>scene<TAB>frames<TAB>route once the scene is up. Reaches the text boxes a plain warp does not open (tools/tour.py --routes).
+talk_choice	talk_choice	700	60 -
+letter_white	letter_white	500	60 -
+letter_brown	letter_brown	500	60 -
+quest_detail	menu3quest	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 select;60 -
+status_item	menu1status	1300	30 -;6 select;60 -;6 a;60 -;6 a;60 -;6 select;60 -;6 a;60 -
+warehouse_item	menu2warehouse	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 select;60 -;6 a;60 -
+monster_detail	menu4monster	1300	30 -;6 a;60 -;6 a;60 -;6 select;60 -;6 a;60 -
+achieve_list	menu5achieve	1300	30 -;6 a;60 -;6 down;60 -;6 a;60 -;6 select;60 -
+weapon_buy	shop_weapon	1300	30 -;6 a;60 -;6 a;60 -;6 select;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+crew_list	shop_crew	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+ship_list	shop_buildship	1300	30 -;6 a;60 -;6 a;60 -;6 select;60 -;6 a;60 -;6 a;60 -
+mission_list	shop_game	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+info_list	shop_information	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+lottery_buy	shop_lottery	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+network_menu	shop_network	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+message_menu	shop_message	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+score_list	shop_scoreboard	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+worldmap_help	menu6worldmap	1100	30 -;6 a;60 -;6 right;60 -;6 a;60 -;6 select;60 -
+title_new	title	1100	30 -;6 start;60 -;6 a;60 -;6 a;60 -;6 down;60 -;6 a;60 -
+name_entry	charamake	1300	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -
+looks_change	shop_looks	1100	30 -;6 a;60 -;6 a;60 -;6 a;60 -;6 a;60 -

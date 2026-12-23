@@ -74,6 +74,15 @@ for i, page in ipairs { "menu1status", "menu2warehouse", "menu3quest", "menu4mon
     route = "60 -;6 start;90 -;" .. ("6 down;24 -;"):rep(i - 1) .. "6 a;150 -" }
 end
 
+-- Text windows of a stage: a talk with the player's choices after it, and a quest letter on both papers (the first
+-- argument, the icon, picks the paper: 2, 4 and 6 are brown).
+S.talk_choice = { stage = "BLOCK0190", demo = 142, runs = "lua/components/talkproc.lua", route = "60 -;6 a;60 -;6 a;60 -;6 a;60 -",
+  post = "DO('lua/components/talkproc.lua', 'NPC098', 3884, 3885, 0)" }
+for name, icon in pairs { letter_white = 1, letter_brown = 2 } do
+  S[name] = { stage = "BLOCK0190", demo = 142, runs = "lua/components/eventview.lua",
+    post = "WAIT(30) DO('lua/components/eventview.lua', 1, " .. icon .. ", 82, 83, 84)" }  -- DBEVENTBAR row 3
+end
+
 -- One town and one dungeon map per area.
 for a = 1, 8 do
   S["town" .. a] = { stage = "BLOCK0" .. a .. "90", demo = 142 }

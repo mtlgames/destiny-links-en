@@ -6,6 +6,7 @@
 --   --var DEMO=25   story step (DEMOCHECKID)      --var LOOKS=1..8   the player's class
 --   --var "RUN=[[lua source]]"  extra source run once the stage is up (helpers: game/lib.lua)
 --   --var MASHA=20  press A every 20 frames once there (plays a demo through)
+--   --var "THEN='6 a;30 -'"  more buttons once there, after the scene's own route
 -- FLAG holds 1 while the scene is on screen; scene_states.py regen proves scenes by it.
 
 local DIR = ROOT .. "tools/debug/"
@@ -78,7 +79,7 @@ local function find_game()  -- the save data is on the heap, so find it by boot.
 end
 
 local function route()
-  for step in (scene.route or ""):gmatch("[^;]+") do
+  for step in ((scene.route or "") .. ";" .. (THEN or "")):gmatch("[^;]+") do
     local n, spec = step:match("^%s*(%d+)%s+(%S+)%s*$")
     if not n then error("warp.lua: bad route step " .. step) end
     L.press(spec, tonumber(n))

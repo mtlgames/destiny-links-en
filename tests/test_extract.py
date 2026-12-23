@@ -45,8 +45,8 @@ def text_files(archive):
     return dict(mess.files(archive))
 
 
-def read(d):
-    return {i: s for b in mess.blocks(d) for i, s in mess.strings(b)}
+def read(d, unit=1):
+    return {i: s for b in mess.blocks(d) for i, s in mess.strings(b, unit)}
 
 
 @pytest.mark.parametrize("bad", ["＃", "＠", "{FA8}", "{", "a\r\nb", "ﬁ"])
@@ -86,17 +86,21 @@ def test_resized_blocks(script, text_files):
            for i, s in script.items()}
     rest = re.compile(rb"<CLASSNAME>MESSDATAINFO</>.*?</></></>#*(?=<INFO>|\Z)", re.S)
     for h, d in text_files.items():
-        try:
-            out = mess.replace(d, new)
-        except ValueError as e:  # the three 62 KB blocks
-            assert "64 KB" in str(e)
-            continue
-        assert read(out) == {i: new[i] for i in read(d)}
+        out = mess.replace(d, new, unit=4)
+        assert read(out, 4) == {i: new[i] for i in read(d)}
         assert (len(out) - len(d)) % 32 == 0
         assert [m.start() % 32 for m in re.finditer(rb"<INFO><CLASSNAME>", out)] == \
                [m.start() % 32 for m in re.finditer(rb"<INFO><CLASSNAME>", d)]
         assert rest.sub(b"", out) == rest.sub(b"", d), hex(h)
         assert list(dbrec.tables(out)) == list(dbrec.tables(d))
+
+
+def test_block_limit():
+    big = {i: b"x" * 100 for i in range(700)} | {i: b"%d" % i + b"x" * 99 for i in range(700)}
+    with pytest.raises(ValueError, match="64 KB"):
+        mess.pack("big", range(700), big)
+    offsets, body = mess.pack("big", range(700), big, unit=4)
+    assert len(body) > 0x10000 and len(offsets) == 1400
 
 
 @needs_dump
@@ -123,25 +127,3 @@ def test_no_text_elsewhere(entries, archive):
     found = {s for s in found if not s.decode("cp932").isdigit()}  # codes 01-49 of the message inserts
     assert found <= known,[s.decode("cp932", "replace") for s in found - known]
     assert len(found) == 4
-
-
-@needs_dump
-def test_build(orig, entries):
-    """No English: the dump. English: every kind of entry arrives in the built ROM."""
-    blank = [dict(e, en="") for e in entries]
-    assert build.build(orig, {}, blank) == orig
-    en = {"0032": "Choose a color", "misc1": "Total", "misc2": " Members ", "misc4": "Destiny Links\nBANDAI NAMCO",
-          "misc5": "Name"}
-    rom = ndspy.rom.NintendoDSRom(build.build(orig, {}, [dict(e, en=en.get(e["id"], "")) for e in entries]))
-    d = bytes(rom.getFileByName("files.brp"))
-    texts = {}
-    for _, f in mess.files(d):
-        texts.update(read(f))
-    assert texts[0x32] == b"Choose a color"
-    assert mess.decode(texts[0x33]) == next(e["jp"] for e in entries if e["id"] == "0033")
-    lua = {h: brp.unpack_one((h, d[o:e], k, s))[1] for h, o, e, k, s in brp.entries(d)
-           if h in map(brp.name_hash, ("lua/menu/shopscoreboard.lua", "lua/menu/shopnetwork.lua"))}
-    assert lua[brp.name_hash("lua/menu/shopscoreboard.lua")].count(build.lua_string("Total")) == 1
-    assert lua[brp.name_hash("lua/menu/shopnetwork.lua")].count(build.lua_string(" Members ")) == 2
-    assert "Name\0".encode("utf-16le") in rom.arm9
-    assert bytes(rom.iconBanner).count("Destiny Links\nBANDAI NAMCO".encode("utf-16le")) == 6

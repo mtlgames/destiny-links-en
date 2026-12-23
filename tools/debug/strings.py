@@ -22,10 +22,11 @@ UNPACKED = ROOT / "work" / "unpacked"
 def files():
     """{entry: (.bxi name, [block])} of every file with text in it."""
     out = {}
+    paths = {int(p.name[:4]): p for p in (UNPACKED / "brp").iterdir()}  # one listing: a glob per entry took 18 s
     for row in (UNPACKED / "brp.tsv").read_text(encoding="utf-8").splitlines()[1:]:
         col = row.split("\t")
         if col[7] == "3c494e46":
-            d = next((UNPACKED / "brp").glob(f"{int(col[0]):04d}_*")).read_bytes()
+            d = paths[int(col[0])].read_bytes()
             if b"MESSDATAINFO" in d:
                 out[int(col[0])] = (col[8], list(mess.blocks(d)))
     return out
