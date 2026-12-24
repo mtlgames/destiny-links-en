@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done, v1.0 is built and waits to be published. All phases are done.
+- **Phase:** 9. Release: done. v1.0 was published on 2026-12-25 (public repo, GitHub release `v1.0`). All phases are done.
 - **Done:**
   - Archive, text blocks, control codes, font and field sizes are documented in `docs/re/`.
   - Debug tool (`docs/re/debug.md`): warps to every scene in `tools/debug/scenes.tsv` from a cold boot. It patches RAM only,
@@ -20,12 +20,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 9: two playtest waves by agents (rc1 all chapters, rc2 with quests open through `tools/debug/queststates.py`), every
     finding fixed or ruled in `docs/bugs.md`; every line changed since the story pass read again (`tools/story_recheck.py`).
     `release/Destiny_Links_EN_v1.0.zip` built and verified by `tools/release.py --version 1.0` (`release/` is gitignored).
-    The v1.0 build (sha1 c5fd6c60) differs from rc2 in wording only; it was toured, not playtested again.
-- **Next:** the user publishes v1.0. After that: player bug reports (GitHub issues).
+    The v1.0 build (sha1 c5fd6c60) differs from rc2 in wording only; it was toured, and the user played it for about 8 minutes
+    without filing a report (save and text log: `work/qa/human/`; start a session: `humanqa.py serve --orca --rom build/destiny-links_en.nds
+    --play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/debug/textlog.lua`).
+- **Next:** player bug reports (GitHub issues).
   A change to the build needs a new QA round (`docs/re/debug.md` §QA round) and a new version.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking. Publish the release: look at `release/`, then run `gh release create v1.0` with the zip.
-  Not reached by any playtester: the fight of quest 97 and the rewards of quests 79, 80, 92 and 97. For information: keyboard input in the emulator window was not tried by hand
-  (scripted input works); `dwc/utility.bin`, Nintendo's own Wi-Fi setup program, stays Japanese; D9 to D11 in
-  `docs/decisions.md` are the agent's calls. In the repo folder, `--help/` and `brp.tsv` are strays of an earlier session (a copy of
-  `work/unpacked/brp`, untracked): they can be deleted, and must not be committed.
+- **Waiting on the user:** nothing blocking. `docs/screenshots/` has no project-page images yet (up to 4).
+  Not reached by any playtester: the fight of quest 97 and the rewards of quests 79, 80, 92 and 97. For information:
+  `dwc/utility.bin`, Nintendo's own Wi-Fi setup program, stays Japanese; D9 to D11 in `docs/decisions.md` are the agent's calls.
