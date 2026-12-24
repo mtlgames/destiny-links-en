@@ -110,6 +110,7 @@ def main():
             for line in (a.like / "index.tsv").read_text().splitlines() if a.like else ():
                 n, frames = line.split("\t")
                 like.setdefault(owner(n), []).extend(frames.split())
+            like = {n: sorted(frames) for n, frames in like.items()}  # the index lists town1_10 before town1_2
             jobs = [(a.frames / n, a.out, like.get(n)) for n in sorted(names) if not a.like or n in like]
         for n in stale:
             (a.out / f"{n}.png").unlink(missing_ok=True)

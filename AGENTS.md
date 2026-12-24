@@ -10,6 +10,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/destiny-links_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (from phase 2; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - Strings:  `python -X utf8 tools/debug/strings.py 0x26D2 | Q43 | block1911 | all [--rom ROM]` shows text ids in the game's own box (docs/re/debug.md)
 - Widths:   `python -X utf8 tools/width_gate.py` (every English line against its box, `docs/boxes.tsv`); `tools/marker.py` + `tools/tour.py` measure the boxes (docs/re/text.md)
+- QA gate:  `python -X utf8 tools/qa_check.py` (all of phase 8; how to do a round: docs/re/debug.md §QA round)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 

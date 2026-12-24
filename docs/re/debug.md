@@ -50,3 +50,14 @@ shots in `work/states/`) unless a line says otherwise.
 - Two loaded `.bxi` files with the same layout name hang the game. Menus share names such as `BG_B` with
   `interface/interfacecommon.bxi`, so the viewer unloads that file first. In Lua a folder's merged `INTEGRATE.bxi` goes
   by the folder's name (`menu/error.bxi`). The game's Lua has no `string` library.
+
+## QA round
+After any change to the build, in this order (about 40 minutes, most of it emulators and reviewers):
+1. `tools/tour.py build/destiny-links_en.nds work/qa/frames/en`, then again with `--routes` for each of `boxes_`, `flow_` and
+   `stress_routes.tsv`; `tools/debug/strings.py all --rom build/destiny-links_en.nds --out work/qa/strings_en --jobs 6`.
+   Not more than two of these at once: with four, Windows refused to start more emulators (0xC0000142).
+2. Copy `work/qa/tour` and `work/qa/text` aside, then `tools/qa_sheets.py` for the scenes (English, then the original's with
+   `--like`) and with `--strings` for the texts. It stops when a text page has no box to read it in.
+3. `tools/qa_carry.py` writes "ok" for sheets whose every picture passed before.
+4. The skill's `qa_gate.py init .. --new-round` and `todo` for both manifests (`work/qa/manifest.tsv`, `work/qa/text_gate/manifest.tsv`),
+   the carried verdicts into their `verdicts/`, `tools/vqa_fast.py` on the chunks, then `tools/qa_check.py`.
