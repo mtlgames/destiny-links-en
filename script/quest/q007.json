@@ -51,7 +51,7 @@
  {
   "id": "1325",
   "jp": "まずは…　船？",
-  "en": "First... a ship?",
+  "en": "A ship first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to 造船係員"
  },
@@ -66,7 +66,7 @@
  {
   "id": "1327",
   "jp": "まずは…　船？",
-  "en": "First... a ship?",
+  "en": "A ship first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to エルバ"
  },
@@ -103,7 +103,7 @@
  {
   "id": "132C",
   "jp": "まずは…　船？",
-  "en": "First... a ship?",
+  "en": "A ship first?",
   "box": "SELECT",
   "note": "step 0, choice when talking to フラダル卿"
  },

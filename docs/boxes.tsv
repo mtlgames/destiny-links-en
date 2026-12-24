@@ -3,6 +3,7 @@
 # loses its first column; 236 also leaves 2 px to the frame.
 # group	wrap	widest line px	shot	note (lines=N first)
 TALK	px	236	work/qa/shots/boxes/TALK.png	lines=3 dialogue, demos, system messages; canvas 240
+SAVING	px	174	work/qa/shots/boxes/SAVING.png	lines=3 save message, centred; the gears start at x 217
 SELECT	px	120	work/qa/shots/boxes/SELECT.png	lines=1 the player's choices in dialogue; canvas 120
 PERSON	px	120	work/qa/shots/boxes/PERSON.png	lines=1 name plate; canvas 120
 EVENT	px	236	work/qa/shots/boxes/EVENT.png	lines=3 event bar; canvas 256

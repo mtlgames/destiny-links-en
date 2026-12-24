@@ -50,19 +50,19 @@
  {
   "id": "05BC",
   "jp": "調査団の人が待ってるよ！\n～キャンプ地に行ってみましょう～",
-  "en": "The Survey Team is waiting for you!\n-Let's go to the campsite-",
+  "en": "The Survey Team is waiting for you!\n-Let's go to the Pioneer Camp-",
   "box": "EVENTBAR"
  },
  {
   "id": "05BD",
   "jp": "～キャンプ地に行ってみましょう～",
-  "en": "-Let's go to the campsite-",
+  "en": "-Let's go to the Pioneer Camp-",
   "box": "EVENTBAR"
  },
  {
   "id": "05BE",
   "jp": "アメイジアには　さまざまな人たちが\n調査や研究のためにやってきています\n港の北からキャンプ地に向かってみましょう",
-  "en": "All sorts of people have come to Amazia for surveys and research. Head for the campsite from the north side of the port.",
+  "en": "All sorts of people have come to Amazia for surveys and research. Head for the Pioneer Camp from the north side of the port.",
   "box": "EVENTBAR"
  },
  {

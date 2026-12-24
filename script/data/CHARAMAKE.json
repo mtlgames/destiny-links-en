@@ -62,7 +62,7 @@
  {
   "id": "0A70",
   "jp": "「ひらがな」「カタカナ」で　だく点や\nはんだく点　小さい文字を入力するには\n「Ｓｈｉｆｔ」をおしてください{page}キーボードのモードが　きりかわり\n入力することができるようになります{page}もういちど「Ｓｈｉｆｔ」をおすと\nキーボードをもとにもどすことができます{page}また　このキーは\n「えいすう」タブをえらんでいるときには\n「Ｃａｐｓ」になります{page}このときに「Ｃａｐｓ」をおすことで\n小文字と大文字をきりかえることができます",
-  "en": "On the \"Hiragana\" and \"Katakana\" tabs, press \"Shift\" to enter voicing marks and small characters.{page}The keyboard changes modes and lets you enter them.{page}Press \"Shift\" again to change the keyboard back.{page}When the \"Alphanumeric\" tab is selected, this key becomes \"Caps\".{page}Press \"Caps\" then to switch between lowercase and uppercase letters.",
+  "en": "On the \"Hiragana\" and \"Katakana\" tabs, press \"Shift\" to enter voicing marks and small characters.{page}The keyboard changes modes and lets you enter them.{page}Press \"Shift\" again to change the keyboard back.{page}When the \"Letters\" tab is selected, this key becomes \"Caps\".{page}Press \"Caps\" then to switch between lowercase and uppercase letters.",
   "box": "CHARAMAKE"
  }
 ]

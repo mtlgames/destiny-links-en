@@ -3761,7 +3761,7 @@
  {
   "id": "0FF1",
   "jp": "わたし　ファレナ\nあなたは？{page}{FA80}…\n…やっぱりモスマンじゃないのね",
-  "en": "I'm Falena. And you are?{page}{FA80}... ...So you're not a Mothman after all.",
+  "en": "I'm Falena. And you are?{page}{FA80}... So you're not a Mothman after all.",
   "speaker": "ファレナ",
   "box": "TALK"
  },
@@ -4377,7 +4377,7 @@
  {
   "id": "10B3",
   "jp": "おれは　イポ\nイポという生き物を\nせんぞに持つからイポなのだ{page}理由がカンタンすぎるような\n気もしないでもないな{page}…だいいち　イポというのが\nどんな生き物か　しらんしな{page}ステラー族というのは\nあんがい　このような感じで\n名前を　つけてしまうことが多いのだ",
-  "en": "I am Ipo! I have a creature called an ipo for an ancestor, and therefore, I am Ipo.{page}It's not as if I don't feel that the reason is a little TOO simple...{page}...And in the first place, I have no idea what kind of creature an ipo is.{page}As a matter of fact, we Steller get our names in just this sort of way more often than you'd think.",
+  "en": "I am Ipo! I have a creature called an ipo for an ancestor, and therefore, I am Ipo.{page}It does strike me that the reason may be a little TOO simple...{page}...And in the first place, I have no idea what kind of creature an ipo is.{page}As a matter of fact, we Steller get our names in just this sort of way more often than you'd think.",
   "speaker": "リーダーのイポ",
   "box": "TALK"
  },
@@ -5000,7 +5000,7 @@
  {
   "id": "1265",
   "jp": "ここがモニモン島？",
-  "en": "This Monimon Island?",
+  "en": "Is this Monimon Island?",
   "box": "SELECT",
   "note": "choice when talking to ちびっこチェルモン"
  },
@@ -5077,7 +5077,7 @@
  {
   "id": "12D7",
   "jp": "そのために　ひつようなのは……{page}…お金です！{page}この島で　くらしてゆくのに\nお金を使う機会は少ないんですが{page}船を手に入れるときだけは　いるんです\nそれも　ものすご～く　たくさん！{page}ですが　お金さえたまれば　こちらの\n「造船所」で　船はカンタンに造れますよ",
-  "en": "For that, what you need is...{page}...money!{page}There aren't many chances to spend money in your life on this island...{page}But when you get a ship, and only then, you do need it. And lots and looots of it!{page}Still, once you've saved up enough, having a ship built at the shipyard here is easy.",
+  "en": "For that, what you need is...{page}...money!{page}There aren't many chances to spend money in your life on this island...{page}The one time you do need it is when you get a ship. And lots and looots of it!{page}Still, once you've saved up enough, having a ship built at the shipyard here is easy.",
   "speaker": "エルバ",
   "box": "TALK"
  },
@@ -6953,7 +6953,7 @@
  {
   "id": "206E",
   "jp": "王国では　だれでもしっている\n「時計じかけの夢の島」ですね{page}…あくまでも「作り話として」ですが{page}今回　ぐうぜんに発見された　この\nアメイジアも　王国の船乗りには\n１００年ほど前から　しられていたようです{page}ただ　このあたりの海は荒くてキケンなため\n船を近づけたがらなかったと聞いています",
-  "en": "Those would be the \"Clockwork Dream Islands\", which everyone in the Kingdom knows about.{page}...Strictly as a made-up story, mind you.{page}Amazia has now been discovered by pure chance, but it seems the Kingdom's sailors have known about it for about a hundred years.{page}Only, the seas around here are so rough and dangerous that they didn't care to bring their ships close, or so I've heard.",
+  "en": "The \"Clockwork Dream Islands\", as everyone in the Kingdom knows.{page}...Strictly as a made-up story, mind you.{page}Amazia has now been discovered by pure chance, but it seems the Kingdom's sailors have known about it for about a hundred years.{page}Only, the seas around here are so rough and dangerous that they didn't care to bring their ships close, or so I've heard.",
   "speaker": "コーディエル",
   "box": "TALK"
  },
@@ -7135,7 +7135,7 @@
  {
   "id": "20AD",
   "jp": "おおきなヤマが　しずんでできた\nこのシマのことですね～？{page}むかしは　こんなトコ\nだ～れも　こなかったんですが～{page}さいきんは　いろんなひとが\nくるようになりましたね～？\nにぎやかなのは　いいのですけど～{page}なんとなく　このシマ…\nというか　アメイジアじたいが\nかわりはじめた　きがしています～",
-  "en": "You mean this island, that was made when a biiig mountain sank, don't you?{page}Long ago, nobody aaat all ever came to a place like this...{page}But lately, all kinds of people have started coming, haven't theyyy? It's nice that it's lively, but...{page}Somehow, I get the feeling that this island... or rather, Amazia itself, has started to chaaange.",
+  "en": "You mean this island, which was made when a biiig mountain sank, don't you?{page}Long ago, nobody aaat all ever came to a place like this...{page}But lately, all kinds of people have started coming, haven't theyyy? It's nice that it's lively, but...{page}Somehow, I get the feeling that this island... or rather, Amazia itself, has started to chaaange.",
   "speaker": "おっとりアンセルモン",
   "box": "TALK"
  },
@@ -7919,7 +7919,7 @@
  {
   "id": "2826",
   "jp": "港の西がわには　王国からの\n定期船が入港してくるんだ{page}いろんなヤツが乗ってくるから\n役に立ってくれそうなのがいたら\n声をかけてみるんだな{page}自分の船の「船員」としてやとえば\nイザってときには　たよりになるぜ？{page}素材を買い取ってくれるヤツ\n仕事を助けてくれるヤツ　武器や道具の\n加工を安くしてくれるヤツなんかもいる{page}定期船が入るときは調査団の方から\n「おしらせ」があるだろうから\nまあ　いっぺん港へ行ってみろよ",
-  "en": "The regular ship from the Kingdom puts in on the west side of the port.{page}It carries all sorts, so if you spot somebody who looks useful, go on and have a word with 'em.{page}Hire 'em as a crew member on your own ship, and they'll be there for you in a pinch, I'm tellin' ya.{page}There's folks who'll buy up your materials, folks who'll help with your work, folks who'll get you a discount on weapon and tool work, you name it.{page}The Survey Team oughta let you know whenever the regular ship comes in. So listen, just get yourself down to the port and have a look.",
+  "en": "The regular ship from the Kingdom puts in on the west side of the port.{page}It carries all sorts, so if you spot somebody who looks useful, go on and have a word with 'em.{page}Hire 'em as a crew member on your own ship, and they'll be there for you in a pinch, I'm tellin' ya.{page}There's folks who'll buy up your materials, and folks who'll help with your work.{page}Some'll even get you a discount on weapon and tool work.{page}The Survey Team oughta let you know whenever the regular ship comes in. So listen, just get yourself down to the port and have a look.",
   "speaker": "チェメント村長",
   "box": "TALK"
  },

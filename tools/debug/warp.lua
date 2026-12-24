@@ -4,6 +4,7 @@
 -- game/*.lua as source text in place of the named scripts. Scenes: tools/debug/scenes.lua, listed in scenes.tsv.
 --   --var "STAGE='BLOCK0101'"  any stage, no scene entry needed (names: tools/dbrec.py DBGAMECORELIST 2557)
 --   --var DEMO=25   story step (DEMOCHECKID)      --var LOOKS=1..8   the player's class
+--   --var "SETUP=[[FILL() QUEST(79, 1)]]"  extra source run before the jump: items, open quests
 --   --var "RUN=[[lua source]]"  extra source run once the stage is up (helpers: game/lib.lua)
 --   --var MASHA=20  press A every 20 frames once there (plays a demo through)
 --   --var "THEN='6 a;30 -'"  more buttons once there, after the scene's own route
@@ -61,7 +62,7 @@ local function plant()
   local lib = source("lib.lua")
   serve("lua/menu/license.lua", lib .. string.format("STAGE=%s DEMO=%s POS=%s LOOKS=%s ", q(scene.stage),
     q(DEMO or scene.demo or 60), q(scene.pos or 1), q(LOOKS or scene.looks or 1)) ..
-    "function PRE() " .. (scene.pre or "") .. "\nend " .. source("boot.lua"))
+    "function PRE() " .. (scene.pre or "") .. "\n" .. (SETUP or "") .. "\nend " .. source("boot.lua"))
   serve("lua/stage/initkey.lua", source("initkey.lua"))
   serve("lua/eventbar/event290.lua", readfile(ROOT .. "work/unpacked/brp/3336_c189e274.bin"))  -- the real initkey.lua
   serve("lua/eventbar/event299.lua", lib .. "RUNS=" .. q(scene.runs) .. " function POST() " .. (scene.post or "") ..

@@ -99,6 +99,8 @@ def main():
         rows = e["jp"].count("\n") + 1
         if e["id"] == "05B1":  # "quit", which talkproc.lua adds to the choices
             g = {"SELECT"}
+        if e["id"] == "22DE":  # "Saving", with the turning gears over the right end of the window
+            g = {"SAVING"}
         if e["box"] == "MENU4MONSTER" and "属性" in e["jp"]:
             g = {"ELEMENT"}
         if e["box"] == "SHOPSCOREBOARD" and "WINDOW" in g:

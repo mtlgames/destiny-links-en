@@ -46,7 +46,7 @@ menu/shoplottery:RATEWIN.NCER	0	23	42	42	14	row	shops_rate	l 3 Hits
 menu/shoplottery:RATEWIN.NCER	0	137	10	42	14	row	shops_rate	l 2 Hits
 menu/shoplottery:RATEWIN.NCER	0	137	26	42	14	row	shops_rate	l 1 Hit
 menu/shopmessageinput:INPUTWIN_A.NCER menu/shopmessageinput:INPUTWIN_B.NCER	0	24	10	200	13	row	shops_message	l Message for entering a friend's port
-menu/shopmessageinput:INPUTWIN_A.NCER menu/shopmessageinput:INPUTWIN_B.NCER	1	10	13	200	13	row	shops_message	l Message for talks in a friend's port
+menu/shopmessageinput:INPUTWIN_A.NCER menu/shopmessageinput:INPUTWIN_B.NCER	1	10	13	200	13	row	shops_message	l Message for friends who talk to you
 menu/shopmessageinput:INPUTWIN_A.NCER menu/shopmessageinput:INPUTWIN_B.NCER	2	24	10	200	13	row	shops_message	l Catchphrase for helping a friend
 menu/shopcrewcontract:BG_A.NSCR	0	3	33	108	15	row	shops_crew_a	l+1,0 Current Crew
 menu/shopcrewcontract:BG_A.NSCR	0	3	225	108	15	x+112	shops_crew_b	l+1,0 New Arrivals
