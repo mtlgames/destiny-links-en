@@ -21,3 +21,48 @@ item_get	item_get	700	60 -
 pause	pause	700	60 -
 go_home	go_home	900	60 -
 defeat	defeat	900	60 -
+crew1	flow_crew1	400	30 -;6 a;60 -
+crew2	flow_crew2	400	30 -;6 a;60 -
+crew3	flow_crew3	400	30 -;6 a;60 -
+crew4	flow_crew4	400	30 -;6 a;60 -
+crew5	flow_crew5	400	30 -;6 a;60 -
+crew6	flow_crew6	400	30 -;6 a;60 -
+crew7	flow_crew7	400	30 -;6 a;60 -
+crew8	flow_crew8	400	30 -;6 a;60 -
+crew9	flow_crew9	400	30 -;6 a;60 -
+crew10	flow_crew10	400	30 -;6 a;60 -
+crew11	flow_crew11	400	30 -;6 a;60 -
+crew12	flow_crew12	400	30 -;6 a;60 -
+crew13	flow_crew13	400	30 -;6 a;60 -
+crew14	flow_crew14	400	30 -;6 a;60 -
+crew15	flow_crew15	400	30 -;6 a;60 -
+crew16	flow_crew16	400	30 -;6 a;60 -
+crew17	flow_crew17	400	30 -;6 a;60 -
+crew18	flow_crew18	400	30 -;6 a;60 -
+crew19	flow_crew19	400	30 -;6 a;60 -
+crew20	flow_crew20	400	30 -;6 a;60 -
+crew21	flow_crew21	400	30 -;6 a;60 -
+crew22	flow_crew22	400	30 -;6 a;60 -
+crew23	flow_crew23	400	30 -;6 a;60 -
+crew24	flow_crew24	400	30 -;6 a;60 -
+crew25	flow_crew25	400	30 -;6 a;60 -
+crew26	flow_crew26	400	30 -;6 a;60 -
+crew27	flow_crew27	400	30 -;6 a;60 -
+crew28	flow_crew28	400	30 -;6 a;60 -
+crew29	flow_crew29	400	30 -;6 a;60 -
+crew30	flow_crew30	400	30 -;6 a;60 -
+crew31	flow_crew31	400	30 -;6 a;60 -
+crew32	flow_crew32	400	30 -;6 a;60 -
+crew33	flow_crew33	400	30 -;6 a;60 -
+crew34	flow_crew34	400	30 -;6 a;60 -
+crew35	flow_crew35	400	30 -;6 a;60 -
+crew36	flow_crew36	400	30 -;6 a;60 -
+crew37	flow_crew37	400	30 -;6 a;60 -
+crew38	flow_crew38	400	30 -;6 a;60 -
+crew39	flow_crew39	400	30 -;6 a;60 -
+crew40	flow_crew40	400	30 -;6 a;60 -
+crew41	flow_crew41	400	30 -;6 a;60 -
+crew42	flow_crew42	400	30 -;6 a;60 -
+talk_info	flow_talk_info	500	60 -;6 a;60 -;6 a;60 -
+talk_lottery	flow_talk_lottery	500	60 -;6 a;60 -;6 a;60 -
+talk_common	flow_talk_common	500	60 -;6 a;60 -;6 a;60 -

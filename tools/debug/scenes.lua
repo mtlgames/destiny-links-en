@@ -118,6 +118,20 @@ for name, v in pairs {
   S[name] = s
 end
 
+-- Every crew member for hire: the string viewer draws their lines in a broken box.
+for i = 1, 42 do
+  local s = {}
+  for k, w in pairs(S.shop_crew) do s[k] = w end
+  s.pre = s.pre .. " GAME('CREWCOMING', " .. i .. ")"
+  S["flow_crew" .. i] = s
+end
+
+-- What the shopkeepers in town say while a request or a lottery is running (TALKCOMMON), in the talk window: the string viewer's stays shut.
+for name, id in pairs { flow_talk_info = 0x2A5C, flow_talk_lottery = 0x2BB8, flow_talk_common = 0x2D81 } do
+  S[name] = { stage = "BLOCK0280", demo = 142, runs = "lua/components/talkproc.lua",
+    post = "WAIT(30) DO('lua/components/talkproc.lua', 'NPC021', 1107, " .. id .. ", 0)" }
+end
+
 -- What happens between menus in a dungeon: an item picked up (kind 0-3, record), the pause sign, going home, a defeat.
 S.item_get = { stage = "BLOCK0101", demo = 142,
   post = "WAIT(90) LOAD('database/dbitemdata.bxi') DO('lua/components/itemget.lua', 'PLAYER1', 1, 71)" }

@@ -71,11 +71,14 @@ def show(a, emu, entry, name, ids, texts):
     view = out / "view.lua"
     # A stage's text shows on that stage, which has it loaded: two big stage files at once hang the game.
     stage = re.fullmatch(r"stageinfo/(block\d{4})/INTEGRATE\.bxi", name)
+    host = stage and stage[1].upper()
+    if host and re.fullmatch(r"BLOCK0[1-8]93", host):  # the arrival events' stages never open the box: a small stage does
+        stage, host = None, "BLOCK1080"
     load = "nil" if stage else repr(name.rpartition("/")[0] + ".bxi")  # the game's name for a folder's merged file
     view.write_text(f"FILE={load} MENU={str(name.startswith('menu/')).lower()} IDS={{{','.join(map(str, ranges(ids)))}}}", encoding="ascii")
     r =subprocess.run([sys.executable, "-X", "utf8", emu, a.rom, "--out", str(out), "--script", "tools/debug/warp.lua",
                         "--var", f"VIEW='{view.relative_to(ROOT).as_posix()}'", "--var", f"HOLD={a.hold}",
-                        *(["--var", f"STAGE='{stage[1].upper()}'"] if stage else []),
+                        *(["--var", f"STAGE='{host}'"] if host else []),
                         "--frames", str(1000 + 60 * len(ids))],
                        cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     log = out / "log.txt"

@@ -44,6 +44,9 @@ shots in `work/states/`) unless a line says otherwise.
 - Any text: `python -X utf8 tools/debug/strings.py 0x26D2 | Q43 | block1911 | all [--rom BUILD]` shows ids through the
   game's own lookup and dialogue box, one shot per page, and fails if an id with text never appears. A stage's text is
   shown on that stage: loading a second big stage file on top of another hung the game (block0192, 98 KB).
+  "Shown" means looked up: on the arrival stages (block0193 to block0893) the box never opened although every id was
+  logged, so their text goes on the small stage BLOCK1080. The crew's lines (scenes `crew1` to `crew42`) and three shopkeeper
+  lines (`talk_*`) are only drawn right in their own windows: `tools/debug/flow_routes.tsv`.
 - Two loaded `.bxi` files with the same layout name hang the game. Menus share names such as `BG_B` with
   `interface/interfacecommon.bxi`, so the viewer unloads that file first. In Lua a folder's merged `INTEGRATE.bxi` goes
   by the folder's name (`menu/error.bxi`). The game's Lua has no `string` library.
