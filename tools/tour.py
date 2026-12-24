@@ -47,7 +47,9 @@ def main():
         cmd = [sys.executable, "-X", "utf8", f"{SKILL}/scripts/emu.py", a.rom, "--out", str(out), "--frames", frames,
                "--shot-every", str(a.every), "--script", "tools/debug/warp.lua", "--script", "tools/debug/textlog.lua",
                "--var", f"SCENE='{scene}'", *(["--var", f"THEN='{route}'"] if route else [])]
-        return run_cmd(cmd, out / "run.log", 3600)  # counts the wait for a shared slot; emu.py times the run itself
+        result = run_cmd(cmd, out / "run.log", 3600)  # counts the wait for a shared slot; emu.py times the run itself
+        reached = "\nWARP " in (out / "log.txt").read_text(encoding="utf-8", errors="replace") if result == 0 else True
+        return result if reached else "never left the boot screens: an error in the scene's Lua"
     results = run_pool(list(jobs), run, workers=8)
     bad = {n: r for n, r in results.items() if r != "ok"}
     print(len(results), "runs,", len(bad), "failed", bad or "")

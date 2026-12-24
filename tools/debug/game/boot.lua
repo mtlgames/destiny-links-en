@@ -35,6 +35,32 @@ function FILL()
   for i = 0, 199 do RAM("ACHIEVEMENTS", i, 1) end
 end
 
+-- Stress case: the longest player name, the most money, and of each kind only the items with the widest English names, so
+-- that they are what the lists show. Class 6 can hold weapon 173.
+function WIDE()
+  SHIP()
+  GAME("MONEY", 9999999)
+  local function own(ram, n, list)  -- the game's Lua has no ipairs
+    for i = 1, #list do
+      RAM(ram, list[i] - 1, n)
+      if ram ~= "KEYITEM" and ram ~= "MONSTER" then RAM("MAKE" .. ram, list[i] - 1, true) end
+    end
+    WAIT()
+  end
+  own("WEAPON", 9, { 6, 18, 63, 47, 105, 96, 130, 123, 173, 175, 198, 206 })
+  own("ACCESSORY", 9, { 72, 76, 85, 30, 60, 53, 12, 17, 15 })
+  own("USEITEM", 9, { 1, 2, 3, 4, 5, 6, 7, 8 })
+  own("MATERIAL", 99, { 24, 37, 13, 73, 79, 102, 117, 159, 158, 164, 181, 288, 282, 324, 308, 146, 380 })
+  own("KEYITEM", true, { 13, 35, 2, 37 })
+  own("MONSTER", 999, { 53, 46, 54, 43 })
+  RUNWAIT("lua/components/equipweaponproc.lua", 173)
+  RUNWAIT("lua/components/equipaccessoryproc.lua", 72, 1)
+  RUNWAIT("lua/components/equipaccessoryproc.lua", 30, 2)
+  RUNWAIT("lua/components/equipaccessoryproc.lua", 12, 3)
+  C("GAMECORE", "SETREPLACE", 1, 0, "\130\118\130\118\130\118\130\118\130\118\130\118\130\118\130\118")  -- 8 x W
+  RUNWAIT("lua/components/setreplacemessage.lua")
+end
+
 GAME("LOOKS", LOOKS)
 GAME("COLOR", 1)
 GAME("MONEY", 1234567)

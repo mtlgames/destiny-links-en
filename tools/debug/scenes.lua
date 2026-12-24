@@ -88,6 +88,46 @@ S.crew_call = { stage = "BLOCK0101", demo = 142, runs = "lua/components/mercenar
   post = "WAIT(90) for i = 1, 4 do ST('MERCENARYLOOKS' .. i, i) ST('MERCENARYARM' .. i, i) ST('MERCENARYMESS' .. i, 10114 + i) " ..
     "ST('MERCENARYEXPLAIN' .. i, 10151 + i) end DO('lua/components/mercenarycall.lua')" }
 
+-- Stress cases: the same screens with the widest names and the largest numbers (WIDE in boot.lua). tools/debug/stress_routes.tsv
+-- walks through them.
+-- demo_1913 has the line that is full to the pixel with an 8-letter name (text 1283).
+for _, name in ipairs { "menu1status", "menu2warehouse", "menu3quest", "menu4monster", "shop_weapon", "shop_accessory", "shop_material", "shop_useitem", "demo_1913" } do
+  local s = {}
+  for k, v in pairs(S[name]) do s[k] = v end
+  s.pre, s.looks = "WIDE() ST('STAGENO_OLD', 'BLOCK0190')", 6
+  S["stress_" .. name] = s
+end
+
+-- Shop screens that need something to have happened: a winning lottery ticket (five numbers, six bits each), a cleared
+-- challenge, crew members who lower prices or raise the odds (one, two and three stars).
+for name, v in pairs {
+  flow_lottery_win = { "shop_lottery", "GAME('LOTTERYBUYNO', 1) GAME('LOTTERYCHOICE', 17314053) GAME('LOTTERYHIT', 17314053)" },
+  flow_lottery_two = { "shop_lottery", "GAME('LOTTERYBUYNO', 1) GAME('LOTTERYCHOICE', 17314053) GAME('LOTTERYHIT', 17318154)" },
+  flow_challenge_won = { "shop_game", "GAME('GAMEID', 1) GAME('GAMECLEAR', 1)" },
+  flow_odds1 = { "shop_information", "GAME('CREW1', 21)" },
+  flow_odds2 = { "shop_information", "GAME('CREW1', 22)" },
+  flow_odds3 = { "shop_information", "GAME('CREW1', 21) GAME('CREW2', 22) GAME('CREW3', 22)" },
+  flow_sale1 = { "shop_accessory", "GAME('CREW1', 23)" },
+  flow_sale2 = { "shop_accessory", "GAME('CREW1', 24)" },
+  flow_sale3 = { "shop_accessory", "GAME('CREW1', 23) GAME('CREW2', 24) GAME('CREW3', 24) GAME('CREW4', 19) GAME('CREW5', 20)" },
+  flow_shipsale = { "shop_buildship", "GAME('CREW1', 13) GAME('CREW2', 14) GAME('CREW3', 14)" },
+} do
+  local s = {}
+  for k, w in pairs(S[v[1]]) do s[k] = w end
+  s.pre = s.pre .. " " .. v[2]
+  S[name] = s
+end
+
+-- What happens between menus in a dungeon: an item picked up (kind 0-3, record), the pause sign, going home, a defeat.
+S.item_get = { stage = "BLOCK0101", demo = 142,
+  post = "WAIT(90) LOAD('database/dbitemdata.bxi') DO('lua/components/itemget.lua', 'PLAYER1', 1, 71)" }
+S.pause = { stage = "BLOCK0101", demo = 142, runs = "lua/menu/menupause.lua",
+  post = "WAIT(60) DO('lua/menu/menupause.lua')" }  -- START there opens the main menu; no script we have starts this one
+S.go_home = { stage = "BLOCK0101", demo = 142, pre = "FILL()", runs = "lua/menu/menu7backtohome.lua",
+  route = "90 -;6 start;90 -;" .. ("6 down;24 -;"):rep(4) .. "6 a;90 -" }
+S.defeat = { stage = "BLOCK0101", demo = 142, mash = 40,
+  post = "WAIT(90) C('LINKS', 'CHARACTER', 'STATUS', 'SET', 'PLAYER1', 'NOWHP', 0) C('LINKS', 'CHARACTER', 'DAMAGE', 'PLAYER1', 'DEAD', 0)" }
+
 -- One town and one dungeon map per area.
 for a = 1, 8 do
   S["town" .. a] = { stage = "BLOCK0" .. a .. "90", demo = 142 }

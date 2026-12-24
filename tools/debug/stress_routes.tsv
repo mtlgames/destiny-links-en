@@ -1,0 +1,15 @@
+# name<TAB>scene<TAB>frames<TAB>route once the scene is up. Widest names and largest numbers on every list, detail and shop screen (tools/tour.py --routes).
+stress_status	stress_menu1status	1500	30 -;6 select;60 -;6 select;60 -;6 a;60 -;6 down;60 -;6 b;60 -;6 down;60 -;6 a;60 -;6 down;60 -;6 select;60 -
+stress_weapons	stress_menu2warehouse	1500	30 -;6 down;60 -;6 a;80 -;6 down;60 -;6 a;60 -;6 select;60 -
+stress_materials	stress_menu2warehouse	1500	30 -;6 a;80 -;6 r;60 -;6 r;60 -;6 r;60 -;6 r;60 -;6 a;60 -
+stress_accessories	stress_menu2warehouse	1500	30 -;6 down;30 -;6 down;60 -;6 a;80 -;6 r;60 -;6 a;60 -;6 select;60 -
+stress_items	stress_menu2warehouse	1500	30 -;6 down;30 -;6 down;30 -;6 down;60 -;6 a;80 -;6 down;60 -;6 r;60 -;6 a;60 -
+stress_keyitems	stress_menu2warehouse	1500	30 -;6 down;30 -;6 down;30 -;6 down;30 -;6 down;60 -;6 a;80 -;6 down;60 -;6 r;60 -;6 a;60 -
+stress_monsters	stress_menu4monster	1500	30 -;6 right;60 -;6 a;60 -;6 select;60 -;6 r;60 -
+stress_shop_weapon	stress_shop_weapon	1500	30 -;6 a;80 -;6 down;60 -;6 a;80 -;6 select;60 -;6 a;60 -;6 a;60 -
+stress_sell_weapon	stress_shop_weapon	1500	30 -;6 down;60 -;6 a;80 -;6 down;60 -;6 a;80 -;6 up;60 -;6 a;60 -
+stress_shop_accessory	stress_shop_accessory	1500	30 -;6 a;80 -;6 down;60 -;6 a;80 -;6 select;60 -;6 a;60 -;6 a;60 -
+stress_sell_accessory	stress_shop_accessory	1500	30 -;6 down;60 -;6 a;80 -;6 down;60 -;6 a;80 -;6 up;60 -;6 a;60 -
+stress_shop_material	stress_shop_material	1500	30 -;6 a;80 -;6 down;60 -;6 a;80 -;6 select;60 -;6 a;60 -;6 a;60 -
+stress_shop_useitem	stress_shop_useitem	1500	30 -;6 a;80 -;6 down;60 -;6 a;80 -;6 select;60 -;6 a;60 -;6 a;60 -
+stress_name	stress_demo_1913	1800	60 -

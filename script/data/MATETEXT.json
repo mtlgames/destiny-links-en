@@ -121,7 +121,7 @@
  {
   "id": "00CC",
   "jp": "太古の木のじゅしが　地中で長い年月をかけ\n化石化して生まれた黄色がかった茶色の宝石\n入手情報：へーシュコンの森　採掘",
-  "en": "A yellowish-brown gem. The resin of ancient trees, fossilized underground over many years.\nFound: Hesychon Forest, digging",
+  "en": "A yellowish-brown gem. Ancient tree resin, fossilized underground over many years.\nFound: Hesychon Forest, digging",
   "box": "MATETEXT",
   "note": "about コハク"
  },
@@ -646,7 +646,7 @@
  {
   "id": "0162",
   "jp": "ふしぎな成分でできており　ナゾが多く\nひじょうに　かちの高いエキス\n入手情報：プシュクロン氷穴他　モンスター",
-  "en": "A very valuable extract made of strange substances. Much about it is a mystery.\nFound: Psychron Ice Cave & elsewhere, monsters",
+  "en": "A very valuable extract made of strange substances. Much about it is a mystery.\nFound: Psychron Ice Cave & more, monsters",
   "box": "MATETEXT",
   "note": "about ミステリエキス"
  },
@@ -870,7 +870,7 @@
  {
   "id": "01A2",
   "jp": "こわれた部品を元に組み上げられた機械部品\n高速式発条の合成素材となる\n入手情報：エクメーネの砦他　モンスター",
-  "en": "A machine part built from Broken Parts. Used to synthesize Fast Clockwork.\nFound: Ecumene Fortress & elsewhere, monsters",
+  "en": "A machine part built from Broken Parts. Used to synthesize Fast Clockwork.\nFound: Ecumene Fortress & more, monsters",
   "box": "MATETEXT",
   "note": "about マシーンユニット"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "0206",
   "jp": "ヒビわれや　かけのない\n軽くじょうぶな　なにかの生物の骨\n入手情報：プシュクロン氷穴他　モンスター",
-  "en": "Some creature's bone, light and sturdy. No cracks or chips.\nFound: Psychron Ice Cave & elsewhere, monsters",
+  "en": "Some creature's bone, light and sturdy. No cracks or chips.\nFound: Psychron Ice Cave & more, monsters",
   "box": "MATETEXT",
   "note": "about 骨"
  },
@@ -1584,7 +1584,7 @@
  {
   "id": "0278",
   "jp": "高い防御力で　せなかの発条を守っている\n角のような形の　テラーアサシンの装甲骨\n入手情報：ステノン荒野　モンスター",
-  "en": "A Terror Assassin's horn-shaped armor bone. Its high defense guards the clockwork on its back.\nFound: Stenon Wilds, monsters",
+  "en": "A Terror Assassin's horn-shaped armor bone. Tough enough to guard its back clockwork.\nFound: Stenon Wilds, monsters",
   "box": "MATETEXT",
   "note": "about テラーホーン"
  },
@@ -1668,7 +1668,7 @@
  {
   "id": "0290",
   "jp": "ダメージを受け　ヒビわれてしまった\nなにかの生物の貝殻\n入手情報：プシュクロン氷穴他　モンスター",
-  "en": "Some creature's seashell. Damaged and cracked.\nFound: Psychron Ice Cave & elsewhere, monsters",
+  "en": "Some creature's seashell. Damaged and cracked.\nFound: Psychron Ice Cave & more, monsters",
   "box": "MATETEXT",
   "note": "about われた貝殻"
  },

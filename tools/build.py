@@ -130,6 +130,9 @@ def main():
     out = build(orig, graphics(orig), entries)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_bytes(out)
+    # For textcover.py: the viewer logs text ids, so an id is its own address. misc lines are not in the id table.
+    ids = sorted({e["id"] for e in entries if e["jp"] and not e["id"].startswith("misc")})
+    (a.out.parent / "strings.tsv").write_text("".join(f"{i}\t{i}\n" for i in ids), encoding="ascii", newline="\n")
     print(a.out, len(out), "bytes, sha1", hashlib.sha1(out).hexdigest())
 
 

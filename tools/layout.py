@@ -14,6 +14,7 @@ import textgroups
 import width_gate
 
 PAGED = {"TALK"}  # boxes that can take a page more than the Japanese has
+WORD = re.compile(r"(?:＜[^＞\n]{1,20}＞|Medicine \d+|\S)+")  # what a line break must not split
 SENTENCE = re.compile(r"(?<=[.!?~\"')])\s+(?=[\"'(A-Z0-9{])")
 
 
@@ -38,7 +39,7 @@ def width(line):
 
 def wrap(text, px):
     """`text` in as few lines of px pixels as it needs, the lines as even as they can be. A word wider than px stays."""
-    words = text.split()
+    words = WORD.findall(text)
     n = len(words)
     best = [(0, 0, 0)] + [None] * n  # per word count: (lines, sum of squared gaps, start of the last line)
     for end in range(1, n + 1):
@@ -47,7 +48,9 @@ def wrap(text, px):
             if w > px and start < end - 1:
                 break
             lines, cost, _ = best[start]
-            option = lines + 1, cost + max(0, px - w) ** 2, start
+            # a sentence's first "A" alone at the end of a line reads badly
+            loose = (px // 4) ** 2 if end < n and end - start > 1 and words[end - 1] == "A" else 0
+            option = lines + 1, cost + max(0, px - w) ** 2 + loose, start
             if best[end] is None or option < best[end]:
                 best[end] = option
     out, end = [], n
@@ -86,7 +89,11 @@ def fit(entry, en=None):
     """The English of an entry as the build writes it."""
     en = entry["en"] if en is None else en
     size = box(entry)
-    if not en or not size or size[1] == 1:
+    if not en or not size:
+        return en
+    if measures()[2][entry["id"]] == ["FACILITY"]:
+        return " " + en  # the list's cursor covers the first 2 px
+    if size[1] == 1:
         return en
     px, lines, paged = size
     if paged:

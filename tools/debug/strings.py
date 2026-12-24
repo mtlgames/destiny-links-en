@@ -39,7 +39,7 @@ def pick(all_files, what):
         hits = {e: {i} for e, (_, bs) in all_files.items() if any(i in b.ids for b in bs)}
         return dict(list(hits.items())[:1])
     if what == "all":
-        seen, out = set(), {}
+        seen, out = {0x270F, 0x2DA9}, {}  # the credits: 192 pages for the staff roll's own fields (scene credits_all)
         for e, (_, bs) in all_files.items():
             ids = {i for b in bs for i in b.ids} - seen
             seen |= ids

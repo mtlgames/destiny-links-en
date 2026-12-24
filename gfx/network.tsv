@@ -37,7 +37,7 @@ menu/shopscoreboard:RESULTWIN.NCER	1	17	47	56	14	right	network_who	l Friends
 menu/shopscoreboard:RESULTWIN.NCER	2	18	4	62	4	right	-	l
 menu/shopscoreboard:RESULTWIN.NCER	2	18	8	100	16	right	network_who	l+1,0 Everyone's Total
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	0	12	6	168	20	7	network_score	c Monsters Defeated
-menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	1	12	6	168	20	7	network_score	c Exploration Record Points
+menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	1	12	6	168	20	7	network_score_n	c Exploration Record Points
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	2	12	6	168	20	7	network_score	c Quests Cleared
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	3	12	6	168	20	7	network_score	c Total Materials
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	4	12	6	168	20	7	network_score	c Total Money

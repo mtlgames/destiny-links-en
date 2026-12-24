@@ -57,38 +57,38 @@ menu/shoplottery:TOPMENU.NCER	1	12	19	168	26	row	menu_button	c See the Results
 menu/shopmessageinput:TOPMENU.NCER	0	12	3	168	26	row	menu_button	c Port Greeting
 menu/shopmessageinput:TOPMENU.NCER	0	12	51	168	26	row	menu_button	c Small Talk
 menu/shopmessageinput:TOPMENU.NCER	0	12	99	168	26	row	menu_button	c Catchphrase
-menu/shoplistmenu:TOPMENU.NCER	0	16	3	160	26	row	shops_button	c Make Weapons
-menu/shoplistmenu:TOPMENU.NCER	1	16	3	160	26	row	shops_button	c One-Handed Weapons
-menu/shoplistmenu:TOPMENU.NCER	2	16	3	160	26	row	shops_button	c Two-Handed Weapons
+menu/shoplistmenu:TOPMENU.NCER	0	16	3	160	26	row	shops_button	c+0,1 Make Weapons
+menu/shoplistmenu:TOPMENU.NCER	1	16	3	160	26	row	shops_button	c+0,1 One-Handed Weapons
+menu/shoplistmenu:TOPMENU.NCER	2	16	3	160	26	row	shops_button	c+0,1 Two-Handed Weapons
 menu/shoplistmenu:TOPMENU.NCER	3	16	3	160	26	row	shops_button	c Make Guns
 menu/shoplistmenu:TOPMENU.NCER	4	16	3	160	26	row	shops_button	c Make Chemistry Books
 menu/shoplistmenu:TOPMENU.NCER	5	16	3	160	26	row	shops_button	c Make Medical Books
 menu/shoplistmenu:TOPMENU.NCER	6	16	3	160	26	row	shops_button	c Make Instruments
 menu/shoplistmenu:TOPMENU.NCER	8	16	3	160	26	row	shops_button	c Make Accessories
 menu/shoplistmenu:TOPMENU.NCER	9	16	3	160	26	row	shops_button	c Make Collars
-menu/shoplistmenu:TOPMENU.NCER	10	16	3	160	26	row	shops_button	c Make Bangles
-menu/shoplistmenu:TOPMENU.NCER	11	16	3	160	26	row	shops_button	c Make Rings
+menu/shoplistmenu:TOPMENU.NCER	10	16	3	160	26	row	shops_button	c+0,1 Make Bangles
+menu/shoplistmenu:TOPMENU.NCER	11	16	3	160	26	row	shops_button	c+0,1 Make Rings
 menu/shoplistmenu:TOPMENU.NCER	13	16	3	160	26	row	shops_button	c Make Tools
-menu/shoplistmenu:TOPMENU.NCER	0,1,2,3,4,5,6	16	67	160	26	row	shops_button	c Sell Weapons
+menu/shoplistmenu:TOPMENU.NCER	0,1,2,3,4,5,6	16	67	160	26	row	shops_button	c+0,1 Sell Weapons
 menu/shoplistmenu:TOPMENU.NCER	8,9,10,11	16	67	160	26	row	shops_button	c Sell Accessories
 menu/shoplistmenu:TOPMENU.NCER	13	16	67	160	26	row	shops_button	c Sell Tools
-menu/shoplistmenu:TOPMENU.NCER	15	16	3	160	26	row	shops_button	c Synthesize Materials
+menu/shoplistmenu:TOPMENU.NCER	15	16	3	160	26	row	shops_button	c+0,1 Synthesize Materials
 menu/shopbuildship:BG_B.NSCR	0	152	17	80	30	row	shops_sign_s	r Shipyard
 menu/shopinfomation:BG_B.NSCR	0	152	17	80	30	row	shops_sign_s	r Info Shop
 menu/shopcrewcontract:BG_B.NSCR	0	128	17	120	30	row	shops_sign_s	r Crew Contracts
-menu/shoplistmenu:BG_B1.NSCR	0	128	17	124	30	row	shops_sign	r Weapon Shop
-menu/shoplistmenu:BG_B1.NSCR	0	384	17	124	30	row	shops_sign	r One-Hand Shop
-menu/shoplistmenu:BG_B1.NSCR	0	128	273	124	30	row	shops_sign	r Two-Hand Shop
-menu/shoplistmenu:BG_B1.NSCR	0	384	273	124	30	row	shops_sign	r Gun Shop
-menu/shoplistmenu:BG_B2.NSCR	0	128	17	124	30	row	shops_sign	r Chemistry Shop
-menu/shoplistmenu:BG_B2.NSCR	0	384	17	124	30	row	shops_sign	r Medical Shop
-menu/shoplistmenu:BG_B2.NSCR	0	128	273	124	30	row	shops_sign	r Music Shop
-menu/shoplistmenu:BG_B2.NSCR	0	384	273	124	30	row	shops_sign	r Accessory Shop
-menu/shoplistmenu:BG_B3.NSCR	0	128	17	124	30	row	shops_sign	r Collar Shop
-menu/shoplistmenu:BG_B3.NSCR	0	384	17	124	30	row	shops_sign	r Bangle Shop
-menu/shoplistmenu:BG_B3.NSCR	0	128	273	124	30	row	shops_sign	r Ring Shop
-menu/shoplistmenu:BG_B3.NSCR	0	384	273	124	30	row	shops_sign	r Tool Shop
-menu/shoplistmenu:BG_B4.NSCR	0	128	17	124	30	row	shops_sign	r Synthesis Shop
-menu/shopscoreboard:BG_B.NSCR	0	100	17	152	30	row	shops_sign	r Scoreboard
+menu/shoplistmenu:BG_B1.NSCR	0	128	17	124	30	row	shops_sign	r-16,0 Weapon Shop
+menu/shoplistmenu:BG_B1.NSCR	0	384	17	124	30	row	shops_sign	r-5,0 One-Hand Shop
+menu/shoplistmenu:BG_B1.NSCR	0	128	273	124	30	row	shops_sign	r-3,0 Two-Hand Shop
+menu/shoplistmenu:BG_B1.NSCR	0	384	273	124	30	row	shops_sign	r-16,0 Gun Shop
+menu/shoplistmenu:BG_B2.NSCR	0	128	17	124	30	row	shops_sign	r-8,0 Chemistry Shop
+menu/shoplistmenu:BG_B2.NSCR	0	384	17	124	30	row	shops_sign	r-16,0 Medical Shop
+menu/shoplistmenu:BG_B2.NSCR	0	128	273	124	30	row	shops_sign	r-16,0 Music Shop
+menu/shoplistmenu:BG_B2.NSCR	0	384	273	124	30	row	shops_sign	r-8,0 Accessory Shop
+menu/shoplistmenu:BG_B3.NSCR	0	128	17	124	30	row	shops_sign	r-16,0 Collar Shop
+menu/shoplistmenu:BG_B3.NSCR	0	384	17	124	30	row	shops_sign	r-16,0 Bangle Shop
+menu/shoplistmenu:BG_B3.NSCR	0	128	273	124	30	row	shops_sign	r-16,0 Ring Shop
+menu/shoplistmenu:BG_B3.NSCR	0	384	273	124	30	row	shops_sign	r-16,0 Tool Shop
+menu/shoplistmenu:BG_B4.NSCR	0	128	17	124	30	row	shops_sign	r-12,0 Synthesis Shop
+menu/shopscoreboard:BG_B.NSCR	0	100	17	152	30	row	shops_sign	r-16,0 Scoreboard
 menu/shopcrewcontract:FONTAREA_A.NSCR	0	-	-	-	-	shared	-	-
 menu/shopcrewcontract:FONTAREA_B.NSCR	0	-	-	-	-	shared	-	-

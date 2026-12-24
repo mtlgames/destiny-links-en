@@ -1,7 +1,8 @@
 # The button hints. Their tiles are copied into one slot; the layout is a cell of the shared BUTTON_A (A B Y) or BUTTON_B
 # (SELECT START) picture: cell 2 of it shows a whole button.
-interface/interfacebutton:BTNABACK.NCGR@interface/interfacecommon:BUTTON_A.NCER interface/interfacebutton:BTNBBACK.NCGR@interface/interfacecommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Cancel
-menu/menubutton:BTNABACK.NCGR@menu/menucommon:BUTTON_A.NCER menu/menubutton:BTNBBACK.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Cancel
+# A leaves a page that has nothing to choose (a letter, a skill's text): "Close" there, "Cancel" on B.
+interface/interfacebutton:BTNABACK.NCGR@interface/interfacecommon:BUTTON_A.NCER menu/menubutton:BTNABACK.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Close
+interface/interfacebutton:BTNBBACK.NCGR@interface/interfacecommon:BUTTON_A.NCER menu/menubutton:BTNBBACK.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Cancel
 interface/interfacebutton:BTNAOK.NCGR@interface/interfacecommon:BUTTON_A.NCER menu/menubutton:BTNAOK.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c OK
 interface/interfacebutton:BTNANEXT.NCGR@interface/interfacecommon:BUTTON_A.NCER menu/menubutton:BTNANEXT.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Next
 menu/menubutton:BTNYCHANGE.NCGR@menu/menucommon:BUTTON_A.NCER	2	19	2	52	12	right	hint	c Switch

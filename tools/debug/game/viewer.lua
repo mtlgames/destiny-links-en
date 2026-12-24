@@ -13,15 +13,19 @@ C("FONT", "CLEARNCGSET", "TALKTEXT", "TALKWINMESSCLS")
 C("FONT", "CLEARNCGSET", "TALKNAMETEXT", "TALKWINNAMECLS")
 C("GUI", "ACTION", "TALKWIN", "MESSWIN")
 while C("GUI", "ISBUSY", "MESSWIN") do WAIT() end
+WAIT(60)  -- the scene is still fading in, and the box's own tiles arrive late
 for i = 1, #IDS, 2 do
   for id = IDS[i], IDS[i + 1] do
     for page = 1, C("MESS", "GETPAGECOUNT", id) or 0 do
       local text, lines = C("MESS", "GETMESSAGE", id, page)
       if text then
-        C("FONT", "SET", "TALKTEXT", text, 1, 0, "ALIGN", "CENTER", "OFFSETY", (lines - 3) * -8)
-        WAIT(3)
-        MSG(1073741824 + id * 64 + page)
-        WAIT(HOLD)
+        local y = lines < 4 and (lines - 3) * -8 or 0
+        for part = 0, lines < 4 and 0 or 1 do  -- the box holds 3 lines: letters (5) show the rest as page + 32
+          C("FONT", "SET", "TALKTEXT", text, 1, 0, "ALIGN", "CENTER", "OFFSETY", part == 0 and y or (lines - 3) * -16)
+          WAIT(3)
+          MSG(1073741824 + id * 64 + page + part * 32)
+          WAIT(HOLD)
+        end
       end
     end
   end

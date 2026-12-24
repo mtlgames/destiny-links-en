@@ -102,7 +102,7 @@
  {
   "id": "1E02",
   "jp": "カタツムリというのは\nたぶんアイススネイルのことだな{page}古いヒモノならあるぞ\nあんなもの　ほしければ\nいくらでもやろうではないか{page}大昔からある　ステラーのマジナイで\n雨を　ふらせるときに使うのだがな{page}おれたち　雨なんて　べつに\nふっても　ふらなくても　いいから\nいっぺんも使ったことがないのだ{page}でも　{FA80}は\nマジナイなんて　しないだろうし\nどうするのだ　こんなもの？{page}……食べる！？{page}それは思いつかなかった…\n…まあ　思いついても　やらんがな",
-  "en": "By snails, you must mean the Ice Snail.{page}I've got an old dried one! If you want a thing like that, why, I'll give you as many as you please!{page}It's for a Steller charm from the olden days. You use it to make it rain.{page}But we don't really care whether it rains or not, so we've never used it, not even once.{page}Still, {FA80}, I don't suppose you go in for charms. What do you want with a thing like this?{page}...EAT it!?{page}That never occurred to me... ...Well, even if it had, I wouldn't do it.",
+  "en": "By snails, you must mean the Ice Snail.{page}I've got an old dried one! If you want a thing like that, why, I'll give you as many as you please!{page}It's for a Steller charm from the olden days. You use it to make it rain.{page}But we don't really care whether it rains or not, so we've never used it, not even once.{page}Still, {FA80}, I don't suppose you go in for charms. What do you want with a thing like this?{page}...EAT it!?{page}That never occurred to me... Well,even if it had, I wouldn't do it.",
   "speaker": "リーダーのイポ",
   "box": "TALK",
   "note": "step 2"
@@ -124,7 +124,7 @@
  {
   "id": "1E0D",
   "jp": "ありがと～！\nへえ…　北に住んでる人たちは\nヒモノにして食べるのね？{page}よしよし…　これで\nきょだいエスカルゴ料理ができるわ！{page}おいしかったら　もちろん\n{FA80}にも\n食べさせてあげるから{page}……あれ？　なんで\nそんな　ビミョーな顔してるの？",
-  "en": "Thank yooou! Ohhh, so the people who live up north dry them before they eat them?{page}Good, good... Now I can make a giant escargot dish!{page}If it's tasty, I'll let you have some too, {FA80}, of course.{page}...Huh? Why are you making that vaguely disgusted face?",
+  "en": "Thank yooou! Ohhh, so the people who live up north dry them before they eat them?{page}Good, good... Now I can make a giant escargot dish!{page}If it's tasty, I'll let you have some too, {FA80}, of course.{page}...Huh? Why are you giving me that vaguely disgusted look?",
   "speaker": "料理研究家のミメット",
   "box": "TALK",
   "note": "step 3"

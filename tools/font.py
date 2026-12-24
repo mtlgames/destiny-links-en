@@ -27,6 +27,13 @@ def proportional(d):
     """`d` with each ASCII glyph flush left and one pixel of space after it. The ink stays as drawn."""
     d = bytearray(d)
     table, chars = widths(d)
+    # The game's j hooks 3 px to the left, on the baseline: "Sandjaw" read as "Sand.jaw". This one ends like the y.
+    q = d.index(b"PLGC")
+    cw, _, size = struct.unpack_from("<BBH", d, q + 8)
+    rows = ["", "001", "", *["001"] * 7, "110"]
+    bits = "".join(r.ljust(cw, "0") for r in rows).ljust(size * 8, "0")
+    d[q + 16 + chars["j"] * size:q + 16 + (chars["j"] + 1) * size] = int(bits, 2).to_bytes(size, "big")
+    struct.pack_into("<bBb", d, table + 3 * chars["j"], 0, 3, 4)
     for c, g in chars.items():
         _, ink, _ = struct.unpack_from("<bBb", d, table + 3 * g)
         struct.pack_into("<bBb", d, table + 3 * g, 0, ink, ink + 1 if ink else SPACE)

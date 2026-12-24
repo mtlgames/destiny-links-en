@@ -1,0 +1,23 @@
+# name<TAB>scene<TAB>frames<TAB>route once the scene is up. Screens that need something to have happened first (tools/tour.py --routes).
+lottery_win	flow_lottery_win	1500	30 -;6 down;60 -;6 a;120 -;6 a;120 -;6 a;120 -;6 a;60 -
+lottery_two	flow_lottery_two	1500	30 -;6 down;60 -;6 a;120 -;6 a;120 -;6 a;120 -;6 a;60 -
+challenge_won	flow_challenge_won	1500	60 -;6 a;120 -;6 a;120 -;6 a;120 -;6 a;60 -
+odds1	flow_odds1	1000	30 -;6 a;120 -;6 a;120 -
+odds2	flow_odds2	1000	30 -;6 a;120 -;6 a;120 -
+odds3	flow_odds3	1000	30 -;6 a;120 -;6 a;120 -
+sale1	flow_sale1	1000	30 -;6 a;120 -;6 a;120 -
+sale2	flow_sale2	1000	30 -;6 a;120 -;6 a;120 -
+sale3	flow_sale3	1000	30 -;6 a;120 -;6 a;120 -
+classes	charamake	1600	90 -;6 right;80 -;6 right;80 -;6 right;80 -;6 right;80 -;6 right;80 -;6 right;80 -;6 right;80 -;6 right;80 -
+name_tabs	charamake	2200	90 -;6 a;100 -;6 a;140 -;6 r;60 -;6 r;60 -;6 r;60 -;6 r;60 -;6 x;60 -;6 x;60 -
+name_typed	charamake	2600	90 -;6 a;100 -;6 a;140 -;6 down;20 -;6 a;20 -;6 a;20 -;6 a;20 -;6 a;20 -;6 a;20 -;6 a;20 -;6 a;20 -;6 a;60 -;6 start;60 -;6 a;120 -;6 a;120 -;6 a;120 -
+network_guest	shop_network	1500	150 -;6 a;120 -;6 down;60 -;6 a;200 -;6 a;120 -
+network_delete	shop_network	1300	150 -;6 y;120 -;6 a;100 -;6 a;100 -
+network_code	shop_network	1500	150 -;6 down;60 -;6 a;150 -;6 down;60 -;6 a;150 -;6 a;60 -
+network_input	shop_network	1500	150 -;6 down;60 -;6 a;150 -;6 down;40 -;6 down;60 -;6 a;150 -;6 a;60 -;6 a;60 -
+shipsale	flow_shipsale	1000	30 -;6 a;120 -;6 a;120 -
+credits_all	staffroll	8800	60 -
+item_get	item_get	700	60 -
+pause	pause	700	60 -
+go_home	go_home	900	60 -
+defeat	defeat	900	60 -

@@ -147,7 +147,7 @@
  {
   "id": "2244",
   "jp": "どうもありがとう{page}{FA80}が　いなかったら\nいまごろトリエルモンは\nコウモリのエサになってたね{page}なにからなにまで\nおせわになってばかりだけど\nほんとうに　かんしゃしてるよ{page}これ　おれいに　うけとってくれる？\n「発条ユニット」っていうんだ{page}なににつかうのかは　しらないけど\n{FA80}が　しらべてる\nハツジョーと　おなじものだよ{page}ふしぎなのは　これを…\n…モンスターが　おとしたって\nことなんだけどね{page}まぁとにかく　トリエルモンが\nしょうきにもどったから\nとなりのシマへは　いけるようになったよ{page}きをつけてね　{FA80}",
-  "en": "Thank you so much.{page}If it weren't for you, {FA80}, Trielmon would be bat food by now.{page}You're always doing one thing after another for us, and I truly am grateful.{page}Will you take this as a thank-you? It's called a Clockwork Unit.{page}I don't know what it's used for, but it's the same sort of thing as the Klokwurk you're looking into, {FA80}.{page}The curious thing is that this was... ...well, that it was dropped by a monster, you see.{page}Anyway, now that Trielmon's back to his senses, you can get across to the next island.{page}Take care, {FA80}.",
+  "en": "Thank you so much.{page}If it weren't for you, {FA80}, Trielmon would be bat food by now.{page}You're always doing one thing after another for us, and I truly am grateful.{page}Will you take this as a thank-you? It's called a Clockwork Unit.{page}I don't know what it's used for, but it's the same sort of thing as the Klokwurk you're looking into, {FA80}.{page}The curious thing is that this was, well, that it was dropped by a monster, you see.{page}Anyway, now that Trielmon's back to his senses, you can get across to the next island.{page}Take care, {FA80}.",
   "speaker": "実直なシュメールモン",
   "box": "TALK",
   "note": "step 2"
@@ -237,7 +237,7 @@
  {
   "id": "2963",
   "jp": "これで　プシュクロンにいけますね～{page}シュメールモンが　わたしたいものが\nあるそうなので　いくまえに\nひとこえ　かけてくださいな～{page}おさがしのものが　みつかったら\nまた　おいでくださいね～♪",
-  "en": "So now you can go to Psychron, can't youuu?{page}Shumermon says he has something to give you, so do pleeease have a word with him before you go.{page}And once you find what you're looking for, come and see us again, won't you♪",
+  "en": "So now you can go to Psychron, can't youuu?{page}Shumermon says he has something to give you, so do pleeease have a word with him before you go.{page}And once you find what you're looking for, come and see us again, won't you?♪",
   "speaker": "おっとりアンセルモン",
   "box": "TALK",
   "note": "step 2"

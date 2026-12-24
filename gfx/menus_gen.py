@@ -36,25 +36,27 @@ r(t, 2, 68, 12, 88, 19, 'right', 'menus_title', 'r Enter a Name')
 r(t, 3, 40, 12, 116, 19, 'right', 'menus_title', 'r Confirm Settings')
 
 for c, name in enumerate('Captain Explorer Soldier Boy Blacksmith Doctor Chemist Musician'.split()):
-    r(M + 'charamake:VISUALLIST_A.NCER', c, 6, 1, 108, 30, 0, 'menus_plate', 'c ' + name)
+    r(M + 'charamake:VISUALLIST_A.NCER', c, 6, 1, 108, 30, 0,
+      'menus_plate_n' if name == 'Blacksmith' else 'menus_plate', 'c+4,0 ' + name)
 
 keys = ' '.join(f'{M}keyboard:KEYBRD{k}.NCGR' for k in (10, 15, 20, 25, 30, 35, 40))
-r(keys, 0, 7, 7, 40, 9, 8, 'menus_tab', 'c Hiragana')
+r(keys, 0, 7, 7, 40, 9, 8, 'menus_tab', 'c-2,0 Hiragana')
 clear(keys, 3, 7, 4, 9, 8)
 clear(keys, 8, 16, 1, 1, 8)
-clear(keys, 9, 16, 37, 2, 8)
-r(keys, 0, 52, 7, 42, 9, 8, 'menus_tab', 'c Katakana')
+clear(keys, 9, 16, 42, 2, 8)
+r(keys, 0, 52, 7, 42, 9, 8, 'menus_tab', 'c-1,-1 Katakana')
 clear(keys, 51, 7, 1, 9, 8)
 clear(keys, 51, 16, 5, 2, 8)
 clear(keys, 72, 16, 22, 2, 8)
-r(keys, 0, 99, 7, 43, 9, 8, 'menus_tab', 'c Letters')
-clear(keys, 99, 16, 20, 2, 8)
-clear(keys, 136, 16, 6, 2, 8)
+r(keys, 0, 99, 7, 43, 9, 8, 'menus_tab', 'c-1,-1 Letters')
+clear(keys, 97, 16, 22, 2, 8)
+clear(keys, 136, 16, 11, 2, 8)
 r(keys, 0, 149, 7, 38, 9, 8, 'menus_tab', 'c Symbols')
 clear(keys, 147, 16, 36, 2, 8)
 clear(keys, 147, 7, 2, 9, 8)
+clear(keys, 212, 16, 24, 2, 8)  # the tabs of the other pages end in these tiles
 r(M + 'keyboard:KEYBOARD.NSCR', 0, '-', '-', '-', '-', 'shared', '-', '-')
-r(M + 'keyboard:KEYBRDCUS.NCER', '0,1,2,3,5,6', '-', '-', '-', '-', 'shared', '-', '-')
+r(M + 'keyboard:KEYBRDCUS.NCER', '0,1,2,3,5,6,7,8', '-', '-', '-', '-', 'shared', '-', '-')
 
 for p in ('menu1status', 'menu2warehouse'):
     r(f'{M}{p}:HAVEDATAWIN.NCER', 0, 4, 3, 34, 15, 'right', 'menus_frame', 'l Owned')

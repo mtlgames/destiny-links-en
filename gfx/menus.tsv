@@ -8,30 +8,31 @@ menu/charamake:TITLEWIN_B.NCER	0	110	12	142	19	right	menus_title	r Choose a Char
 menu/charamake:TITLEWIN_B.NCER	1	80	12	116	19	right	menus_title	r Choose Colors
 menu/charamake:TITLEWIN_B.NCER	2	68	12	88	19	right	menus_title	r Enter a Name
 menu/charamake:TITLEWIN_B.NCER	3	40	12	116	19	right	menus_title	r Confirm Settings
-menu/charamake:VISUALLIST_A.NCER	0	6	1	108	30	0	menus_plate	c Captain
-menu/charamake:VISUALLIST_A.NCER	1	6	1	108	30	0	menus_plate	c Explorer
-menu/charamake:VISUALLIST_A.NCER	2	6	1	108	30	0	menus_plate	c Soldier
-menu/charamake:VISUALLIST_A.NCER	3	6	1	108	30	0	menus_plate	c Boy
-menu/charamake:VISUALLIST_A.NCER	4	6	1	108	30	0	menus_plate	c Blacksmith
-menu/charamake:VISUALLIST_A.NCER	5	6	1	108	30	0	menus_plate	c Doctor
-menu/charamake:VISUALLIST_A.NCER	6	6	1	108	30	0	menus_plate	c Chemist
-menu/charamake:VISUALLIST_A.NCER	7	6	1	108	30	0	menus_plate	c Musician
-menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	7	7	40	9	8	menus_tab	c Hiragana
+menu/charamake:VISUALLIST_A.NCER	0	6	1	108	30	0	menus_plate	c+4,0 Captain
+menu/charamake:VISUALLIST_A.NCER	1	6	1	108	30	0	menus_plate	c+4,0 Explorer
+menu/charamake:VISUALLIST_A.NCER	2	6	1	108	30	0	menus_plate	c+4,0 Soldier
+menu/charamake:VISUALLIST_A.NCER	3	6	1	108	30	0	menus_plate	c+4,0 Boy
+menu/charamake:VISUALLIST_A.NCER	4	6	1	108	30	0	menus_plate_n	c+4,0 Blacksmith
+menu/charamake:VISUALLIST_A.NCER	5	6	1	108	30	0	menus_plate	c+4,0 Doctor
+menu/charamake:VISUALLIST_A.NCER	6	6	1	108	30	0	menus_plate	c+4,0 Chemist
+menu/charamake:VISUALLIST_A.NCER	7	6	1	108	30	0	menus_plate	c+4,0 Musician
+menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	7	7	40	9	8	menus_tab	c-2,0 Hiragana
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	3	7	4	9	8	menus_tab	c
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	8	16	1	1	8	menus_tab	c
-menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	9	16	37	2	8	menus_tab	c
-menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	52	7	42	9	8	menus_tab	c Katakana
+menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	9	16	42	2	8	menus_tab	c
+menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	52	7	42	9	8	menus_tab	c-1,-1 Katakana
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	51	7	1	9	8	menus_tab	c
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	51	16	5	2	8	menus_tab	c
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	72	16	22	2	8	menus_tab	c
-menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	99	7	43	9	8	menus_tab	c Letters
-menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	99	16	20	2	8	menus_tab	c
-menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	136	16	6	2	8	menus_tab	c
+menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	99	7	43	9	8	menus_tab	c-1,-1 Letters
+menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	97	16	22	2	8	menus_tab	c
+menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	136	16	11	2	8	menus_tab	c
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	149	7	38	9	8	menus_tab	c Symbols
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	147	16	36	2	8	menus_tab	c
 menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	147	7	2	9	8	menus_tab	c
+menu/keyboard:KEYBRD10.NCGR menu/keyboard:KEYBRD15.NCGR menu/keyboard:KEYBRD20.NCGR menu/keyboard:KEYBRD25.NCGR menu/keyboard:KEYBRD30.NCGR menu/keyboard:KEYBRD35.NCGR menu/keyboard:KEYBRD40.NCGR	0	212	16	24	2	8	menus_tab	c
 menu/keyboard:KEYBOARD.NSCR	0	-	-	-	-	shared	-	-
-menu/keyboard:KEYBRDCUS.NCER	0,1,2,3,5,6	-	-	-	-	shared	-	-
+menu/keyboard:KEYBRDCUS.NCER	0,1,2,3,5,6,7,8	-	-	-	-	shared	-	-
 menu/menu1status:HAVEDATAWIN.NCER	0	4	3	34	15	right	menus_frame	l Owned
 menu/menu1status:HAVEDATAWIN.NCER	0	69	3	36	15	right	menus_frame	l Money
 menu/menu2warehouse:HAVEDATAWIN.NCER	0	4	3	34	15	right	menus_frame	l Owned

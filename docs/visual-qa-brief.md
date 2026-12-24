@@ -41,7 +41,27 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - text still typing out, a box mid-fade or mid-scroll, a cursor caught mid-blink;
 - a map or scene still loading after a warp;
 - anything identical in the original's sheet.
-- <game-specific: e.g. "the double cursor in the shop is the original's">
+- the unreadable brown marks on the parchment map behind the title screen, and the squiggles on shop notice boards;
+- the plain black bar under "Links" in the logo (the kana reading that stood on it was removed, the logo itself is
+  English), and the opening movie (`movie*`), where the logo keeps its small kana line: the video is not re-encoded;
+- `wifi_setup`: Nintendo's own Wi-Fi setup program, which stays Japanese;
+- "One-Handed Weapons" / "Two-Handed Weapons" on shop buttons: "Make" does not fit;
+- a big place or boss title that ends close to the right screen edge, as the original's do, when no letter is cut;
+- the first or last frame of a cursor sweep or of a menu sliding in or out (a bar across a label, a label partly off
+  screen while its whole row moves);
+- list screens on which no entry is opened: other scenes of the tour open one of every kind (quest_detail, letter_*,
+  monster_detail, achieve_list, status_item, stress_weapons / materials / accessories / items / keyitems,
+  stress_shop_*, stress_sell_*);
+- `text_*` sheets: every string of the game shown in the dialogue box by a debug viewer, equal pictures once. Item
+  names, menu labels, credits and other short strings are centred there although the game draws them elsewhere, and tiles
+  next to each other need not belong together. A page that ends mid-sentence goes on in the next tile (next page of the
+  same id). Name plates and "OK" buttons there are left over from the debug scene and never match the speaker. The crew
+  members' lines have a broken box in the viewer only (map showing through, black band; the real one is in `crew_list`).
+  "@" in quotes is where the game inserts a quest or record title, an empty box is a string that holds only an
+  insert (a friend's name or message) the debug scene has no value for, and "UU" is an unused label. Judge the letters, spelling, line breaks, clipping and names;
+- wording that is the original's own: Basking Wood and Bashing Wood are two items, Burrowfish Soil comes from rockfish,
+  Grass Ratmeat comes from the Meadow Rat, the Momes say "Klokwurk" and "Survay Party", the quest "Flowerz";
+- "テスト" (the debug tool's player name) and the made-up shop, friend and crew data of the debug tool.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:
