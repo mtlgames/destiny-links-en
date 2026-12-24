@@ -26,6 +26,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Next:** player bug reports (GitHub issues).
   A change to the build needs a new QA round (`docs/re/debug.md` §QA round) and a new version.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking. `docs/screenshots/` has no project-page images yet (up to 4).
+- **Waiting on the user:** nothing blocking. `tools/clean.py --yes` ran after the release: redo the Setup commands in `AGENTS.md`, fetch the emulator
+  and xdelta3 again (the skill's `fetch_emu.py`) and build before the next fix.
   Not reached by any playtester: the fight of quest 97 and the rewards of quests 79, 80, 92 and 97. For information:
   `dwc/utility.bin`, Nintendo's own Wi-Fi setup program, stays Japanese; D9 to D11 in `docs/decisions.md` are the agent's calls.
