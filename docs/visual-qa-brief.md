@@ -74,7 +74,11 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - `staffroll` without names (`credits_all*` shows them);
 - the first sheets of a scene that show only the map, or only the main menu: the screen opens on the scene's later sheets
   (`_2`, `_3`..), which you may not have;
-- `staffroll*`, `credits*`: 1 to 3 black rows at the bottom edge of the top screen while the picture scrolls, in the original too;
+- `staffroll*`, `credits*`: 1 to 4 black rows at the bottom edge of either screen while the picture scrolls, in the original too
+  (bottom screen: its `credits_all_8` and `_21`);
+- the pale blue description window of items, weapons, skills and monsters: a full line runs over the zigzag at both sides, as
+  a third of the original's own lines do (its `stress_materials_4` and `_6`); an `issue` only if a letter is cut or unreadable;
+- "p", "g", "q", "y" with a tail of only 1 or 2 px below the line: the small font draws them so everywhere;
 - `crew_call*`: attack banners cut after 20 letters while they type out (the next frame has them whole);
 - the green HP gauge of a dungeon beside the first letter of a full line: it covers the box's frame, not the letter;
 - `stress_*`: the name "WWWWWWWW", eight of the widest letter with 1 px between them;

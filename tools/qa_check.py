@@ -20,6 +20,7 @@ if __name__ == "__main__":
     roll = ROOT / "work/qa/strings_en/credits_all"
     roll.mkdir(parents=True, exist_ok=True)
     shutil.copy(ROOT / "work/qa/frames/en/credits_all/log.txt", roll)
-    bad = [" ".join(g[:3]) for g in GATES if subprocess.run([sys.executable, "-X", "utf8", *g], cwd=ROOT).returncode]
+    runs = [(g, subprocess.Popen([sys.executable, "-X", "utf8", *g], cwd=ROOT)) for g in GATES]  # they only read the build
+    bad = [" ".join(g[:3]) for g, p in runs if p.wait()]
     print("failed: " + ", ".join(bad) if bad else "phase 8 gates pass")
     sys.exit(bool(bad))
