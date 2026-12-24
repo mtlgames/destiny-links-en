@@ -20,11 +20,11 @@ menu/shopnetwork:MINIMENU.NCER	7	11	8	137	16	14	network_plate	l Check Friend Cod
 menu/shopnetwork:MINIMENU.NCER	8	11	8	137	16	14	network_plate	l Enter Friend Code
 menu/shopnetwork:MODEWIN.NCER	0	64	4	128	24	3	network_mode	c Connecting as Host
 menu/shopnetwork:MODEWIN.NCER	1	64	4	128	24	3	network_mode	c Connecting as Guest
-menu/shopnetwork:STATUSWIN.NCER	1	64	8	128	17	row	network_white	c Waiting for a guest
-menu/shopnetwork:STATUSWIN.NCER	2	64	8	128	17	row	network_white	c A guest was found
-menu/shopnetwork:STATUSWIN.NCER	3	64	8	128	17	row	network_white	c Starting communication
-menu/shopnetwork:STATUSWIN.NCER	4	64	8	128	17	row	network_white	c Choose a host
-menu/shopnetwork:STATUSWIN.NCER	5	64	8	128	17	row	network_white	c Waiting for the host's OK
+menu/shopnetwork:STATUSWIN.NCER	1	64	8	128	17	row	network_white	c+0,-1 Waiting for a guest
+menu/shopnetwork:STATUSWIN.NCER	2	64	8	128	17	row	network_white	c+0,-1 A guest was found
+menu/shopnetwork:STATUSWIN.NCER	3	64	8	128	17	row	network_white_n	c+0,-1 Starting communication
+menu/shopnetwork:STATUSWIN.NCER	4	64	8	128	17	row	network_white	c+0,-2 Choose a host
+menu/shopnetwork:STATUSWIN.NCER	5	64	8	128	17	row	network_white_n	c+0,-1 Waiting for the host's OK
 menu/shopnetwork:SHIPWIN.NCER	1,2,3	36	26	9	12	5	-	l
 menu/shopnetwork:SHIPWIN.NCER	1,2,3	38	38	7	1	5	-	l
 menu/shopnetwork:SHIPWIN.NCER	1,2,3	45	26	87	14	right	network_report	r-24,0 Updated
@@ -34,8 +34,8 @@ menu/shopnetwork:TOPMENU.NCER	1	22	2	164	26	row	network_button	c+0,1 Wi-Fi Conne
 menu/shopnetwork:WIFISTATUS.NCER	0	5	3	83	11	6	network_ok	c Wi-Fi Connection OK
 menu/shopscoreboard:RESULTWIN.NCER	1	17	0	40	14	right	network_who	l You
 menu/shopscoreboard:RESULTWIN.NCER	1	17	47	56	14	right	network_who	l Friends
-menu/shopscoreboard:RESULTWIN.NCER	2	18	4	62	4	right	-	l
-menu/shopscoreboard:RESULTWIN.NCER	2	18	8	100	16	right	network_who	l+1,0 Everyone's Total
+# "Everyone's Total" is wider than the label object, which stands across the frame's edge like the two above
+menu/shopscoreboard:RESULTWIN.NCER	2	18	4	62	14	right	network_who	l Total
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	0	12	6	168	20	7	network_score	c Monsters Defeated
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	1	12	6	168	20	7	network_score_n	c Exploration Record Points
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	2	12	6	168	20	7	network_score	c Quests Cleared
@@ -46,5 +46,5 @@ menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	6	30	6	134
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	7	30	6	134	20	5^1	network_score_off	c Total Materials
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	8	30	6	134	20	5^1	network_score_off	c Total Money
 menu/shopscoreboard:TOPMENU_A.NCER menu/shopscoreboard:TOPMENU_B.NCER	9	30	6	134	20	5^1	network_score_off	c Total Play Time
-menu/title:FIRSTMENU.NCER	5	8	4	160	22	0	network_title	r Wi-Fi Connection Settings
+menu/title:FIRSTMENU.NCER	5	8	4	160	22	0	network_title	r+0,2 Wi-Fi Connection Settings
 menu/title:FIRSTMENU.NCER	0	-	-	-	-	shared	-	-

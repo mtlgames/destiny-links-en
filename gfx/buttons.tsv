@@ -12,6 +12,6 @@ interface/interfacebutton:BTNSTMENU.NCGR@interface/interfacecommon:BUTTON_B.NCER
 interface/interfacebutton:BTNSTPAUSE.NCGR@interface/interfacecommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Pause
 menu/menubutton:BTNSLCURSOR.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Cursor
 menu/menubutton:BTNSLFAC.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c View Shops
-menu/menubutton:BTNSLHELP.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Help
+menu/menubutton:BTNSLHELP.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c+1,0 Help
 menu/menubutton:BTNSLMATE.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c Materials
 menu/menubutton:BTNSLSKILL.NCGR@menu/menucommon:BUTTON_B.NCER	2	4	9	54	11	right	hint_low	c View Skills

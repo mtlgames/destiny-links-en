@@ -23,6 +23,13 @@ def widths(d):
     return table, chars
 
 
+def listed(d, code):
+    """Glyph index of a character of the font's last map, a list of (code, glyph) pairs."""
+    p = d.index(struct.pack("<HHI", 0, 0xFFFF, 2)) + 12
+    pairs = struct.iter_unpack("<HH", d[p + 2:p + 2 + 4 * struct.unpack_from("<H", d, p)[0]])
+    return next(g for c, g in pairs if c == code)
+
+
 def proportional(d):
     """`d` with each ASCII glyph flush left and one pixel of space after it. The ink stays as drawn."""
     d = bytearray(d)
@@ -37,6 +44,9 @@ def proportional(d):
     for c, g in chars.items():
         _, ink, _ = struct.unpack_from("<bBb", d, table + 3 * g)
         struct.pack_into("<bBb", d, table + 3 * g, 0, ink, ink + 1 if ink else SPACE)
+    # The full-width brackets ＜ ＞ (81 83, 81 84): 2 px to the word on both sides, they stood 1 and 3 px off.
+    struct.pack_into("<bBb", d, table + 3 * listed(d, 0x8183), 0, 9, 11)
+    struct.pack_into("<bBb", d, table + 3 * listed(d, 0x8184), 1, 9, 11)
     # The name keyboard types full-width letters: draw them with the ASCII glyphs, so a name looks like the text around it.
     at = d.index(struct.pack("<HHI", 0x824F, 0x829A, 1)) + 12  # the character map from full-width 0 to z
     for full, half in ((0x8260, "A"), (0x8281, "a")):

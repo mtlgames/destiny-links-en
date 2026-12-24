@@ -1,16 +1,16 @@
 # name	font	size	xscale	fill	outlines	shadow
 # area banners: the island's colour sits at other palette indices on some islands (grey where areawin1 has colour)
 cards_area_big2	LilitaOne-Regular.ttf	27	100	3,3,3,3,3,2,2	15,11,1	-
-cards_area_small2	LilitaOne-Regular.ttf	14	100	3,3,2,2	15,1	-
+cards_area_small2	MPLUSRounded1c-ExtraBold.ttf	13	100	3,3,2,2	15,1	-
 cards_area_big3	LilitaOne-Regular.ttf	27	100	2	15,11,1	-
-# 13 px: a descender is one pixel too tall for the 16 px strip at 14
-cards_area_small3	LilitaOne-Regular.ttf	13	100	2	15,1	-
-cards_area_small5	LilitaOne-Regular.ttf	13	100	5,5,3,3	15,1	-
+# 12 px: a descender is one pixel too tall for the 16 px strip at 13
+cards_area_small3	MPLUSRounded1c-ExtraBold.ttf	12	100	2	15,1	-
+cards_area_small5	MPLUSRounded1c-ExtraBold.ttf	12	100	5,5,3,3	15,1	-
 cards_area_big5	LilitaOne-Regular.ttf	27	100	5,5,5,5,3,3,3	15,11,1	-
 cards_area_big6	LilitaOne-Regular.ttf	27	100	4,4,4,3,3,2,2	15,11,1	-
-cards_area_small6	LilitaOne-Regular.ttf	14	100	4,4,3,2	15,1	-
+cards_area_small6	MPLUSRounded1c-ExtraBold.ttf	13	100	4,4,3,2	15,1	-
 cards_area_big7	LilitaOne-Regular.ttf	27	100	4,4,4,4,4,2,2	15,11,1	-
-cards_area_small7	LilitaOne-Regular.ttf	14	100	4,4,4,2	15,1	-
+cards_area_small7	MPLUSRounded1c-ExtraBold.ttf	13	100	4,4,4,2	15,1	-
 # dungeon title card: orange face, dark ring, white rim
 cards_title	LilitaOne-Regular.ttf	34	100	13,11,9,7,5,7,10,13,14,13,11,9,7,5,3	1,1,1,15,15	-
 cards_pause	MPLUSRounded1c-ExtraBold.ttf	16	100	12,12,11,10	-	-

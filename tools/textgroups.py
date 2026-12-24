@@ -103,7 +103,7 @@ def main():
             g = {"ELEMENT"}
         if e["box"] == "SHOPSCOREBOARD" and "WINDOW" in g:
             g = {"SCORE"}  # one row of the score window, with its number on the same row
-        if e["box"] == "SHOPNETWORK" and (rows > 3 or rows > 1 and "HELPLINE" in g):  # its own taller windows
+        if e["box"] == "SHOPNETWORK" and (g == {"WINDOW"} or rows > 3 or rows > 1 and "HELPLINE" in g):  # its own windows
             g = {"NETWINDOW" if "WINDOW" in g else "NETNOTICE"}
         lines.append(f"{e['id']}\t{' '.join(sorted(g))}\n")
     OUT.write_text("# id<TAB>groups (tools/textgroups.py)\n" + "".join(lines), encoding="utf-8", newline="\n")

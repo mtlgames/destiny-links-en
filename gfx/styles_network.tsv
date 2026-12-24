@@ -2,7 +2,8 @@
 network_gear	MPLUSRounded1c-ExtraBold.ttf	13	100	2	-	-
 network_plate	MPLUSRounded1c-ExtraBold.ttf	13	95	2	-	-
 network_mode	MPLUSRounded1c-ExtraBold.ttf	14	85	15	1,1	-
-network_white	MPLUSRounded1c-ExtraBold.ttf	12	80	15	1	-
+network_white	MPLUSRounded1c-ExtraBold.ttf	12	103	15	1	-
+network_white_n	MPLUSRounded1c-ExtraBold.ttf	12	80	15	1	-
 network_report	MPLUSRounded1c-ExtraBold.ttf	12	90	15	1	-
 network_code	MPLUSRounded1c-ExtraBold.ttf	13	95	15	3	-
 network_button	MPLUSRounded1c-ExtraBold.ttf	17	92	1	15,9	-

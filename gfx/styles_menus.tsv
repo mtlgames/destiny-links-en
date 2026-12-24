@@ -16,5 +16,7 @@ menus_title	MPLUSRounded1c-ExtraBold.ttf	15	85	11,11,11,9	1,1	-
 menus_plate	LilitaOne-Regular.ttf	22	100	5	1,6,6	-
 menus_plate_n	LilitaOne-Regular.ttf	22	86	5	1,6,6	-
 menus_tab	MPLUSRounded1c-ExtraBold.ttf	9	88	1	-	-
+menus_tabw	MPLUSRounded1c-ExtraBold.ttf	9	100	1	-	-
+menus_frame9	MPLUSRounded1c-ExtraBold.ttf	9	100	3	15	-
 menus_hard9	MPLUSRounded1c-ExtraBold.ttf	9	90	3	15	-
 menus_hard10	MPLUSRounded1c-ExtraBold.ttf	10	90	3	15	-

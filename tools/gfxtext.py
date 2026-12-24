@@ -18,7 +18,7 @@ gfx/GROUP.tsv, one label a row (# starts a comment):
                 banner, which fly in one by one), so their change is expected. x y w h, style and text are then -
     style       a row of gfx/styles.tsv
     align       l c r, and an optional pixel nudge: c+1,-2
-    text        the English; / starts a new line
+    text        the English; / starts a new line, _ is a narrow space (where a glow breaks between two words)
 
 gfx/styles.tsv and gfx/styles_GROUP.tsv: name, font (a file in fonts/, or `game` for the game's own), size px, xscale %, fill (palette index, or
 several from top to bottom: 3,3,4,5), outlines (from the inside out, e.g. 1,1,15; - for none), shadow (dx:dy:index or -).
@@ -102,8 +102,10 @@ class Pack:
         return bytes(f)
 
 
-def layout_cells(cer, sheet):
-    """[(positions, palette rows)] per cell: for every pixel of the picture the index of its byte in the sheet, or -1."""
+def layout_cells(cer, sheet, letters=False):
+    """[(positions, palette rows)] per cell: for every pixel of the picture the index of its byte in the sheet, or -1.
+    letters: the objects of a line overlap and fly in one by one, any of them on top: a pixel belongs to the rightmost
+    object that covers it, and gfx/cards.tsv clears the right halves this leaves out."""
     b, bpp, _, _, _, linear = sheet
     s = gfx.section(cer, b"KBEC")
     n, attr, off, mapping = struct.unpack_from("<HHII", s, 0)
@@ -134,7 +136,7 @@ def layout_cells(cer, sheet):
         x0, y0 = min(o[0] for o in objs), min(o[1] for o in objs)
         w, h = max(o[0] + o[2] for o in objs) - x0, max(o[1] + o[3] for o in objs) - y0
         pos, row = np.full((h, w), -1, np.int64), np.zeros((h, w), np.int64)
-        for x, y, ow, oh, flip, tile, pl, eight in reversed(objs):
+        for x, y, ow, oh, flip, tile, pl, eight in sorted(objs) if letters else reversed(objs):
             start = (tile << shift) * (64 if not eight else 32) - before
             if start < 0:
                 continue
@@ -145,7 +147,7 @@ def layout_cells(cer, sheet):
             p = p[::-1] if flip & 2 else p
             here = pos[y - y0:y - y0 + oh, x - x0:x - x0 + ow]
             rows = row[y - y0:y - y0 + oh, x - x0:x - x0 + ow]
-            top = (b[p] > 0) | (here < 0)  # a see-through pixel shows the object below it
+            top = (b[p] > 0) | (here < 0) | letters  # a see-through pixel shows the object below it
             here[top], rows[top] = p[top], 0 if eight else pl
         out.append((pos, row))
     return out
@@ -212,7 +214,7 @@ class Packs:
             return pack, sheet, layout_sheet(s)
         else:
             f = pack.files[nm]
-        return pack, sheet, layout_cells(f, s) if f[:4] == b"RECN" else layout_screen(f, s)
+        return pack, sheet, layout_cells(f, s, nm == "AREANAME.NCER") if f[:4] == b"RECN" else layout_screen(f, s)
 
     def changed(self):
         out = {}
@@ -290,6 +292,7 @@ def line_mask(text, font, size, xscale):
         if size == 22:
             m = m.repeat(2, 0).repeat(2, 1)
     else:
+        text = text.replace("_", "\u2005")
         f = ImageFont.truetype(str(FONTS / font), size)
         up, down = f.getmetrics()
         k = 4  # drawn four times as big, shrunk, then cut at half ink
@@ -370,6 +373,9 @@ def background(img, x, y, w, h, back):
 
 def rows_of(group):
     out = []
+    for n, line in enumerate((GFX / f"{group}.tsv").read_text(encoding="utf-8").splitlines(), 1):
+        if line.startswith("#") and "\t" in line:  # its label would stay Japanese without a word
+            raise ValueError(f"{group}.tsv:{n}: a row behind a #, probably glued to the comment above it")
     for n, r in table(GFX / f"{group}.tsv"):
         if len(r) != 9:
             raise ValueError(f"{group}.tsv:{n}: {len(r)} columns, 9 expected")
@@ -423,7 +429,7 @@ def draw(packs, group):
                 clash = 0
                 for p, v in zip(part[part >= 0].tolist(), new[part >= 0].tolist()):
                     if want.setdefault(p, (v, at))[0] != v:
-                        clash += 1
+                        clash += fill != "keep"
                         want[p] = (v, at)
                 if clash:
                     bad.append(f"{at}: {clash} pixels of {pic} cell {c} are wanted twice, with different colours")

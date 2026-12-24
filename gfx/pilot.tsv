@@ -1,11 +1,14 @@
 # One picture of each kind; the other groups copy these rows.
+# A button label with a descender (p, y, g) is nudged 1 px down, all its 26 px allow: centred, its capitals stand 2 px higher than on the
+# other buttons.
 interface/areawin1:AREANAME.NCER	0	0	0	256	16	0	area_small	l+8,0 Leion Island
 interface/areawin1:AREANAME.NCER	0	0	16	256	32	0	area_big	r Pioneer Camp
+interface/areawin1:AREANAME.NCER	2,3,4,5,6,7,8	16	0	16	16	0	-	l
 interface/areawin1:AREANAME.NCER	*	-	-	-	-	shared	-	-
 interface/bosswin1:BOSSNAME.NSCR	0	48	124	208	34	0	boss_small	l Clockwork Beetle
 interface/bosswin1:BOSSNAME.NSCR	0	48	158	208	34	0	boss_big	c Jewel Longhorn
 menu/menu2warehouse:TOPMENU.NCER	*	16	2	160	26	row	menu_button	c View Materials
-menu/menu2warehouse:TOPMENU.NCER	*	32	32	160	26	row	menu_button	c View Weapons
+menu/menu2warehouse:TOPMENU.NCER	*	32	32	160	26	row	menu_button	c+0,1 View Weapons
 menu/menu2warehouse:TOPMENU.NCER	*	16	62	160	26	row	menu_button	c View Accessories
 menu/menu2warehouse:TOPMENU.NCER	*	32	92	160	26	row	menu_button	c View Tools
-menu/menu2warehouse:TOPMENU.NCER	*	16	122	160	26	row	menu_button	c View Key Items
+menu/menu2warehouse:TOPMENU.NCER	*	16	122	160	26	row	menu_button	c+0,1 View Key Items

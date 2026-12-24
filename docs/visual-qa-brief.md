@@ -61,6 +61,16 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   insert (a friend's name or message) the debug scene has no value for, and "UU" is an unused label. Judge the letters, spelling, line breaks, clipping and names;
 - wording that is the original's own: Basking Wood and Bashing Wood are two items, Burrowfish Soil comes from rockfish,
   Grass Ratmeat comes from the Meadow Rat, the Momes say "Klokwurk" and "Survay Party", the quest "Flowerz";
+- names spelled as the original's Latin letters have them ("Kenji Nakumura");
+- place titles that fly in piece by piece: the pieces are 16 px wide, so one can cut a letter until all have landed;
+- weather (`field*`, `town*`): speckles, brighter or darker ground, light and rain come and go at random, in the original too;
+- "& more" in four "Found:" lines, where "& elsewhere" is wider than the box; "Steller Meal", an item of its own beside
+  "Steller Medal"; "KiLLeD", a child's muddled spelling in the original too;
+- credits names in capitals with the family name first (ONISHI TOSHIFUMI): the original writes them so in Latin letters;
+- on `text_*` sheets, a tile that starts with the last line of the tile before it (longer windows are shown in two parts);
+- the green selection cursor that touches the "Reward" label in the challenge list, as it does in the original;
+- `lottery_*`: the line under the row won changes between thin red and thick orange, in the original too;
+- `staffroll` without names (`credits_all*` shows them);
 - "テスト" (the debug tool's player name) and the made-up shop, friend and crew data of the debug tool.
 
 ## Verdicts

@@ -93,6 +93,8 @@ def fit(entry, en=None):
         return en
     if measures()[2][entry["id"]] == ["FACILITY"]:
         return " " + en  # the list's cursor covers the first 2 px
+    if measures()[2][entry["id"]] == ["SELECT"] and width(" " + en) <= size[0]:
+        return " " + en  # the cursor touches the first letter
     if size[1] == 1:
         return en
     px, lines, paged = size

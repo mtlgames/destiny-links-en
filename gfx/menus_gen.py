@@ -40,8 +40,7 @@ for c, name in enumerate('Captain Explorer Soldier Boy Blacksmith Doctor Chemist
       'menus_plate_n' if name == 'Blacksmith' else 'menus_plate', 'c+4,0 ' + name)
 
 keys = ' '.join(f'{M}keyboard:KEYBRD{k}.NCGR' for k in (10, 15, 20, 25, 30, 35, 40))
-r(keys, 0, 7, 7, 40, 9, 8, 'menus_tab', 'c-2,0 Hiragana')
-clear(keys, 3, 7, 4, 9, 8)
+r(keys, 0, 3, 7, 44, 9, 8, 'menus_tabw', 'c Hiragana')  # at 88 % the H reads as an N
 clear(keys, 8, 16, 1, 1, 8)
 clear(keys, 9, 16, 42, 2, 8)
 r(keys, 0, 52, 7, 42, 9, 8, 'menus_tab', 'c-1,-1 Katakana')
@@ -88,7 +87,7 @@ sil(p, 2, 0, 2, 40, 16, [('menus_list', 'You')])
 sil(p, 2, 0, 47, 52, 16, [('menus_list', 'Friends')])
 
 r(M + 'menu5achieve:SCOREWIN.NCER', 0, 24, 2, 88, 15, 0, 'menus_score', 'r Total Points')
-r(M + 'menuitemparam:EQUIPDATAWIN.NCER', 0, 10, 1, 104, 17, 'right', 'menus_frameb', 'l Current Equipment')
+r(M + 'menuitemparam:EQUIPDATAWIN.NCER', 0, 11, 1, 103, 12, 'right', 'menus_frame9', 'l+0,1 Current Equipment')
 r(M + 'menuitemparam:HAVEMATEWIN.NCER', 0, 27, 72, 33, 14, 'row', 'menus_frameb', 'r Owned')
 sil(M + 'menuitemparam:TEXTWIN.NCER', 14, 6, 3, 106, 17, [('menus_kills', 'Monsters Defeated')])
 

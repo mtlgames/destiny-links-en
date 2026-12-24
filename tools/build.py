@@ -26,6 +26,8 @@ LUA = [  # (script, file offset, original instruction, new one)
     # keybrdmode = 1 -> 3: the name and message keyboards open on Letters instead of Hiragana
     ("lua/menu/charamake.lua", 0xCA4, 0x00004001, 0x000DC001),
     ("lua/menu/shopmessageinput.lua", 0x14EC, 0x00004001, 0x002D8001),
+    # the string "  " before each row -> one full-width space: it keeps its 12 px, ASCII spaces are 3 px now
+    ("lua/menu/shopscoreboard.lua", 0x40A8, 0x00202000, 0x00408100),
 ]
 
 
