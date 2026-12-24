@@ -6,5 +6,7 @@ L.on_exec(0x02066D50, function()
   if not seen[id] then
     seen[id] = true
     L.log(string.format("TEXT %04X frame %d", id, L.frame))
+  elseif L.text then  -- humanqa.py only: a line shown again gets a fresh frame
+    L.text(id)
   end
 end)
