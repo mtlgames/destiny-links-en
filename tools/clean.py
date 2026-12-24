@@ -18,7 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 KEEP = ("states", "saves", "tl", "exe", "qa/verdicts", "qa/story", "qa/review", "qa/plog2", "qa/manifest.tsv",
         "qa/manifest.tsv.build", "qa/manifest.tsv.waive",
-        "qa/human", "qa/strings_en", "qa/frames/en/credits_all/log.txt")  # the user's play saves; the logs qa_check.py reads
+        # this repo's: the user's play saves, and what width_gate.py and qa_check.py read
+        "qa/human", "qa/shots", "qa/text", "qa/text_gate", "qa/strings_en", "qa/frames/en/credits_all/log.txt")
 SAVES = {".sav", ".srm", ".state", ".mss", ".sstate", ".ppst", *(f".ds{i}" for i in range(10))}  # as in .gitignore
 
 
@@ -64,7 +65,7 @@ def candidates(repo):
         if "__pycache__" in dirs:
             picked.append(Path(dirpath, "__pycache__"))
         dirs[:] = [d for d in dirs if d != "__pycache__" and Path(dirpath, d) not in skip]
-    return [p for p in picked if p.exists()
+    return [p for p in dict.fromkeys(picked) if p.exists()  # the walk finds work/__pycache__ a second time
             and git(repo, "check-ignore", "-q", str(p)).returncode == 0
             and not git(repo, "ls-files", "--", str(p)).stdout]
 
