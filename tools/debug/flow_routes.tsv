@@ -66,3 +66,6 @@ crew42	flow_crew42	400	30 -;6 a;60 -
 talk_info	flow_talk_info	500	60 -;6 a;60 -;6 a;60 -
 talk_lottery	flow_talk_lottery	500	60 -;6 a;60 -;6 a;60 -
 talk_common	flow_talk_common	500	60 -;6 a;60 -;6 a;60 -
+crew_poor	flow_crew_poor	900	30 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -
+crew_full	flow_crew_full	1500	30 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -
+crew_help	shop_crew	1700	30 -;6 a;80 -;6 select;90 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -;6 a;80 -

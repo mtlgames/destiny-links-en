@@ -42,7 +42,7 @@ menu/menu4monster:KILLNUMWIN.NCER	0	14	2	56	15	right	menus_frame	l Defeated
 menu/menu5achieve:ACHIEVETITLEWIN.NCER	5	154	25	42	14	right	menus_point	c Points
 menu/menu5achieve:ACHIEVETITLEWIN.NCER	4	-	-	-	-	shared	-	-
 menu/menu5achieve:SCOREWIN.NCER	0	24	2	88	15	0	menus_score	r Total Points
-menu/menuitemparam:EQUIPDATAWIN.NCER	0	11	1	103	12	right	menus_frame9	l+0,1 Current Equipment
+menu/menuitemparam:EQUIPDATAWIN.NCER	0	11	0	110	13	right	menus_frame1	l Current Equipment
 menu/menuitemparam:HAVEMATEWIN.NCER	0	27	72	33	14	row	menus_frameb	r Owned
 menu/menuitemparam:ACCYWIN.NCER	0,1,2,3,4,5,6,7,8,9,11,14,17	20	2	46	13	right	menus_switch	c Switch
 menu/menuitemparam:ACCYWIN.NCER	12,15,18	31	2	46	13	right	menus_switch	c Switch

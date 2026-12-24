@@ -110,6 +110,8 @@ for name, v in pairs {
   flow_sale1 = { "shop_accessory", "GAME('CREW1', 23)" },
   flow_sale2 = { "shop_accessory", "GAME('CREW1', 24)" },
   flow_sale3 = { "shop_accessory", "GAME('CREW1', 23) GAME('CREW2', 24) GAME('CREW3', 24) GAME('CREW4', 19) GAME('CREW5', 20)" },
+  flow_crew_poor = { "shop_crew", "GAME('MONEY', 1)" },
+  flow_crew_full = { "shop_crew", "GAME('CREW1', 1) GAME('CREW2', 2) GAME('CREW3', 3) GAME('CREW4', 4)" },
   flow_shipsale = { "shop_buildship", "GAME('CREW1', 13) GAME('CREW2', 14) GAME('CREW3', 14)" },
 } do
   local s = {}

@@ -72,6 +72,14 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - `lottery_*`: the line under the row won changes between thin red and thick orange, in the original too;
 - `talk_info`, `talk_lottery`, `talk_common`: shopkeepers' lines spoken by a lost villager, a choice of the debug scene;
 - `staffroll` without names (`credits_all*` shows them);
+- the first sheets of a scene that show only the map, or only the main menu: the screen opens on the scene's later sheets
+  (`_2`, `_3`..), which you may not have;
+- `staffroll*`, `credits*`: 1 to 3 black rows at the bottom edge of the top screen while the picture scrolls, in the original too;
+- `crew_call*`: attack banners cut after 20 letters while they type out (the next frame has them whole);
+- the green HP gauge of a dungeon beside the first letter of a full line: it covers the box's frame, not the letter;
+- `stress_*`: the name "WWWWWWWW", eight of the widest letter with 1 px between them;
+- "Klokwurk" for ハツジョー and "clockwork" for 発条; "Dragonoboar Cub" (the item) beside "baby Dragonoboar" (in talk); "Fladal's Ship"
+  (the place) beside "the Fladal" (the ship's name);
 - "テスト" (the debug tool's player name) and the made-up shop, friend and crew data of the debug tool.
 
 ## Verdicts

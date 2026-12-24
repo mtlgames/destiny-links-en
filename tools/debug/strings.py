@@ -74,7 +74,8 @@ def show(a, emu, entry, name, ids, texts):
     host = stage and stage[1].upper()
     if host and re.fullmatch(r"BLOCK0[1-8]93", host):  # the arrival events' stages never open the box: a small stage does
         stage, host = None, "BLOCK1080"
-    load = "nil" if stage else repr(name.rpartition("/")[0] + ".bxi")  # the game's name for a folder's merged file
+    loaded = stage or name.startswith("stagebaseinfo/port/")  # the viewer's own stage is a port: a second copy blacks it out
+    load = "nil" if loaded else repr(name.rpartition("/")[0] + ".bxi")  # the game's name for a folder's merged file
     view.write_text(f"FILE={load} MENU={str(name.startswith('menu/')).lower()} IDS={{{','.join(map(str, ranges(ids)))}}}", encoding="ascii")
     r =subprocess.run([sys.executable, "-X", "utf8", emu, a.rom, "--out", str(out), "--script", "tools/debug/warp.lua",
                         "--var", f"VIEW='{view.relative_to(ROOT).as_posix()}'", "--var", f"HOLD={a.hold}",

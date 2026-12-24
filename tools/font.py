@@ -44,9 +44,9 @@ def proportional(d):
     for c, g in chars.items():
         _, ink, _ = struct.unpack_from("<bBb", d, table + 3 * g)
         struct.pack_into("<bBb", d, table + 3 * g, 0, ink, ink + 1 if ink else SPACE)
-    # The full-width brackets ＜ ＞ (81 83, 81 84): 2 px to the word on both sides, they stood 1 and 3 px off.
-    struct.pack_into("<bBb", d, table + 3 * listed(d, 0x8183), 0, 9, 11)
-    struct.pack_into("<bBb", d, table + 3 * listed(d, 0x8184), 1, 9, 11)
+    # The full-width brackets ＜ ＞ (81 83, 81 84): 3 px to the word on both sides, as at 2 px their outlines run together.
+    struct.pack_into("<bBb", d, table + 3 * listed(d, 0x8183), 0, 9, 12)
+    struct.pack_into("<bBb", d, table + 3 * listed(d, 0x8184), 2, 9, 12)
     # The name keyboard types full-width letters: draw them with the ASCII glyphs, so a name looks like the text around it.
     at = d.index(struct.pack("<HHI", 0x824F, 0x829A, 1)) + 12  # the character map from full-width 0 to z
     for full, half in ((0x8260, "A"), (0x8281, "a")):

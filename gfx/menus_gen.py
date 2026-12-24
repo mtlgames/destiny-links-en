@@ -87,7 +87,7 @@ sil(p, 2, 0, 2, 40, 16, [('menus_list', 'You')])
 sil(p, 2, 0, 47, 52, 16, [('menus_list', 'Friends')])
 
 r(M + 'menu5achieve:SCOREWIN.NCER', 0, 24, 2, 88, 15, 0, 'menus_score', 'r Total Points')
-r(M + 'menuitemparam:EQUIPDATAWIN.NCER', 0, 11, 1, 103, 12, 'right', 'menus_frame9', 'l+0,1 Current Equipment')
+r(M + 'menuitemparam:EQUIPDATAWIN.NCER', 0, 11, 0, 110, 13, 'right', 'menus_frame1', 'l Current Equipment')
 r(M + 'menuitemparam:HAVEMATEWIN.NCER', 0, 27, 72, 33, 14, 'row', 'menus_frameb', 'r Owned')
 sil(M + 'menuitemparam:TEXTWIN.NCER', 14, 6, 3, 106, 17, [('menus_kills', 'Monsters Defeated')])
 

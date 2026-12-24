@@ -247,7 +247,7 @@
  {
   "id": "2598",
   "jp": "探検には　キケンがつきものデス\nたおれた時は　お助けしますデス",
-  "en": "Exploring is DEATH-initely dangerous. Should you fall, I will DEATH-initely save you.",
+  "en": "Exploring is DEATH-initely risky. Should you fall, I'll DEATH-initely save you.",
   "speaker": "きゅうじょ隊隊長",
   "box": "CREWMESS"
  },
@@ -275,7 +275,7 @@
  {
   "id": "259C",
   "jp": "武器・アクセサリ・道具を\n高くかいとるぞ！",
-  "en": "Weapons, accessories, tools! I shall buy the lot at a handsome price, oh yes, I shall!",
+  "en": "Weapons, accessories, tools! I shall buy the lot at a handsome price!",
   "speaker": "大ふごうパパ",
   "box": "CREWMESS"
  },
@@ -415,7 +415,7 @@
  {
   "id": "25B0",
   "jp": "ゆたかな土　持ってね～か？\nどこ探しても　見つかんね～んだ",
-  "en": "Ain'tcha got any Fertile Earth? I've looked all over, an' there's none to be found.",
+  "en": "Ain'tcha got any Fertile Earth? Looked all over, an' I can't find none.",
   "speaker": "土商人",
   "box": "CREWMESS"
  },

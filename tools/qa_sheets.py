@@ -21,6 +21,8 @@ from check_rom import ROOT
 TEXTBOX = (0, 118, 256, 184)
 SHEET = 1, 2  # columns, frames: vqa.py pairs it with the original and zooms to 2x; a pair over 900 px wide gets halved
 GAP = (64, 0, 64)
+# The string viewer has no box for these; the tour shows them in their own: crew1 to crew42 and crew_*, talk_*, talk_choice, demo_0897.
+ELSEWHERE = {*range(0x256F, 0x25C9), 0x273D, *range(0x2753, 0x275D), 0x2774, 0x2A5C, 0x2BB8, 0x2D81, 0x05B1, 0x0F6D}
 
 
 def write(images, cols, path):
@@ -85,10 +87,14 @@ def main():
     with ProcessPoolExecutor(8) as ex:
         if a.strings:
             unused = {e["id"].lower() for e in json.loads((ROOT / "script/unused.json").read_text(encoding="utf-8"))}
-            shots = [p for p in a.frames.glob("*/t*.png") if p.stem[1:5] not in unused]
-            seen = {}
+            shots = [p for p in a.frames.glob("*/t*.png") if p.stem[1:5] not in unused and int(p.stem[1:5], 16) not in ELSEWHERE]
+            seen, bare = {}, []
             for stem, paper, data in sorted(ex.map(box, shots, chunksize=64)):
                 seen.setdefault(paper, (stem, data))
+                if sum(v > 225 for v in paper[1::3]) * 6 < len(paper):  # under half of it paper-coloured
+                    bare.append(stem)
+            if bare:  # the id was looked up, but nobody can read it
+                raise SystemExit(f"{len(bare)} pages without a text box: {' '.join(bare[:20])}")
             parts = {}  # by id, so that a text that grows a page does not move the pictures of every later sheet
             for stem, data in seen.values():
                 parts.setdefault(int(stem[1:5], 16) // 40, []).append((stem, data))
