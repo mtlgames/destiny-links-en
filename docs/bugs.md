@@ -62,7 +62,7 @@ Agent playtests on the release candidates. Ticked = fixed, or ruled with the rea
 - [x] staff roll (wave 1): ragged gold edge under the logo, thin black lines over the gears (rc1_ch15_16e 0003) - ruled: the original's. The
   gold is there behind the kana, and the lines are in 62 of 122 frames of the original against 131 of 298 of ours
 - [x] wording - Perpetuum "How do you start them?" (1053, rc2_crisalide 0020) - "them" has no referent when the menu opens - fixed:
-  "How to run Clockworks?", which the four copies in quests 85 and 95 share
+  "Great Clockwork how-to", as quest 95 already had it, which the four copies in quests 85 and 95 share
 - [x] wording - Stobo "Where're Ecumeneans?" (12F4, rc2_crisalide 0015) - fixed: "Where are Ecumeneans?"
 - [x] text - Perpetuum's pages cut in mid-sentence (1054, 209D, rc2_crisalide 0022, 0025) - fixed with the other cut pages
 - Not reached by any tester: the fight of quest 97 (Chiocciola) and the rewards of quests 79, 80, 92 and 97, which need people on other

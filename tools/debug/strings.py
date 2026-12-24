@@ -68,6 +68,8 @@ def show(a, emu, entry, name, ids, texts):
     """One run; returns a problem or None."""
     out = Path(a.out).resolve() / f"{entry:04d}"
     out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("t*.png"):  # a text with fewer pages than before kept its old last page
+        old.unlink()
     view = out / "view.lua"
     # A stage's text shows on that stage, which has it loaded: two big stage files at once hang the game.
     stage = re.fullmatch(r"stageinfo/(block\d{4})/INTEGRATE\.bxi", name)
