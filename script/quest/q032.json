@@ -58,7 +58,7 @@
  {
   "id": "1FC6",
   "jp": "{FA80}さん\nおめでとうございますッ！{page}あなたは　このレイオン島で発生した\nたくさんの　むずかしい　おねがいを\nすべて　かなえてくださいましたので…{page}わが王国開拓局アメイジア調査団\n装備開発部から　お礼の品が\n用意されるそうですッ！{page}……とは申し上げたものの\nどなたが装備開発部の方なのか\nわたしは聞いていないのですが…{page}ちょっと　みなさんに\n聞いてみていただけます？{page}合言葉は「心の友よ！」だそうです",
-  "en": "{FA80}-san, congratulations!{page}You have granted every one of the many difficult wishes that came up here on Leion Island, and so...{page}...I hear that the Equipment Development Department of our Royal Pioneer Bureau's Amazia Survey Team is preparing a gift of thanks for you!{page}...Having said that, nobody has told me who actually belongs to the Equipment Development Department...{page}Would you mind asking around a little?{page}The password is \"Friend of my heart!\", apparently.",
+  "en": "{FA80}-san, congratulations!{page}You have granted every one of the many difficult wishes that came up here on Leion Island, and so...{page}...I hear that a gift of thanks is being prepared for you! It's from the Equipment Development Department of our Royal Pioneer Bureau's Amazia Survey Team.{page}...Having said that, nobody has told me who actually belongs to the Equipment Development Department...{page}Would you mind asking around a little?{page}The password is \"Friend of my heart!\", apparently.",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
@@ -80,7 +80,7 @@
  {
   "id": "2051",
   "jp": "おめでとうございます！{page}{FA80}さんなら\nきっと　やりとげていただけると\n思っておりました{page}王国開拓局アメイジア調査団\n装備開発部の　わたくしパーリエが\n代表して　お礼の品をおおくりします{page}アメイジア調査団に加わった\nすべての人と　{FA80}さんの\n友情のしるしとして　おおさめください{page}それと…　装備開発部と同じく\n素材採掘部からも　お礼の品を\n用意したと聞いております{page}わたされるのが　どなたなのかは\n聞かされていないのですが…{page}合言葉は「友情マックス！」\n…だそうです",
-  "en": "Congratulations!{page}I just knew you would see it through to the end, {FA80}-san.{page}On behalf of the Equipment Development Department of the Royal Pioneer Bureau's Amazia Survey Team, I, Pearlie, present you with this gift of thanks.{page}Please accept it as a token of the friendship between you, {FA80}-san, and everyone who has joined the Amazia Survey Team.{page}Oh, and... I hear that the Materials Digging Department has prepared a gift of thanks as well, just like Equipment Development.{page}I haven't been told who will be handing it over, I'm afraid...{page}The password is \"Friendship to the Max!\" ...or so they say.",
+  "en": "Congratulations!{page}I just knew you would see it through to the end, {FA80}-san.{page}On behalf of the Royal Pioneer Bureau's Amazia Survey Team, I present you with this gift of thanks. I am Pearlie, of the Equipment Development Department.{page}Please accept it as a token of the friendship between you, {FA80}-san, and everyone who has joined the Amazia Survey Team.{page}Oh, and... I hear that the Materials Digging Department has prepared a gift of thanks as well, just like Equipment Development.{page}I haven't been told who will be handing it over, I'm afraid...{page}The password is \"Friendship to the Max!\" ...or so they say.",
   "speaker": "パーリエ先生",
   "box": "TALK",
   "note": "step 1"

@@ -2,14 +2,14 @@
 
     python -X utf8 tools/story_recheck.py COMMIT > work/recheck.md
 
-COMMIT is the script the last story pass read. Reads work/qa/story/chapters (`batches.py chapters` writes it).
+COMMIT is the script the last story pass read. Writes work/qa/story/chapters afresh (as `batches.py chapters` does) and reads it.
 A reviewer rereads this instead of the whole chapter; its verdicts go into work/qa/story/verdicts/."""
 import json
 import re
 import subprocess
 import sys
 
-from batches import ROOT, docs, escaped
+from batches import ROOT, chapters, docs, escaped
 
 AROUND = 7
 
@@ -31,6 +31,7 @@ def main(commit):
     old = before(commit)
     changed = {e["id"]: old.get(e["id"], "") for _, _, entries in docs() for e in entries
                if e["en"] != old.get(e["id"], "")}
+    chapters(ROOT / "docs/synopsis.md", ROOT / "work/qa/story/chapters")  # else the reviewer reads an older English
     seen = set()
     for path in sorted((ROOT / "work/qa/story/chapters").glob("*.txt")):
         blocks = [b.rstrip() for b in re.split(r"(?m)^(?=>> )", path.read_text(encoding="utf-8"))]

@@ -224,7 +224,7 @@
  {
   "id": "07B7",
   "jp": "キャンサークラブ",
-  "en": "Cancer Club",
+  "en": "Crab Club",
   "box": "WEAPONNAME"
  },
  {
@@ -848,7 +848,7 @@
  {
   "id": "0887",
   "jp": "ミルクメディカル",
-  "en": "Milk Medical",
+  "en": "Milk Medicine",
   "box": "WEAPONNAME"
  },
  {
@@ -884,7 +884,7 @@
  {
   "id": "0893",
   "jp": "スキンメディカル",
-  "en": "Skin Medical",
+  "en": "Skin Medicine",
   "box": "WEAPONNAME"
  },
  {
@@ -956,7 +956,7 @@
  {
   "id": "08AB",
   "jp": "メタルメディカル",
-  "en": "Metal Medical",
+  "en": "Metal Medicine",
   "box": "WEAPONNAME"
  },
  {
@@ -974,13 +974,13 @@
  {
   "id": "08B1",
   "jp": "エレキメディカル",
-  "en": "Electro Medical",
+  "en": "Electro Medicine",
   "box": "WEAPONNAME"
  },
  {
   "id": "08B3",
   "jp": "タスクメディカル",
-  "en": "Tusk Medical",
+  "en": "Tusk Medicine",
   "box": "WEAPONNAME"
  },
  {

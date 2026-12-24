@@ -8,6 +8,12 @@ import batches
 JP = "アィディオンって？"
 
 
+def test_a_missing_space_after_a_comma_is_a_problem():
+    entry = {"id": "misc1", "jp": "あ", "en": ""}
+    assert any("no space" in p for p in batches.problems(entry, "Well,even if it had", []))
+    assert not any("no space" in p for p in batches.problems(entry, "Well, even at 10,800 rend!{page}Hm?!", []))
+
+
 def test_fix_lists_the_copies_it_makes(monkeypatch, capsys):
     script = [{"id": "A", "jp": JP, "en": "Where?"}, {"id": "B", "jp": JP, "en": "What does it mean?"}]
     written = []

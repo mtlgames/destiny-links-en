@@ -4090,14 +4090,14 @@
  {
   "id": "1053",
   "jp": "大発条の動かし方は？",
-  "en": "How do you start them?",
+  "en": "How to run Clockworks?",
   "box": "SELECT",
   "note": "choice when talking to ペルペトゥム研究員"
  },
  {
   "id": "1054",
   "jp": "もう起動はさせてありますよ{page}アイドリング状態ですから\n「大ぞうふく石」を持って\n島に入れば通常運転を開始します{page}７つある大発条のうち　４つ…{page}ここ　エクメーネの　８号大発条\nクセロン島の遺跡にある　４号大発条\nヘーシュコン島にある　５号大発条{page}そして　もうひとつはプランタの島\nアィディオンにある　７号大発条{page}これは　動作確認も　すんで\n調子も　カンペキです{page}しかし　モニモン島の　２号大発条\nプシュクロン島の　３号大発条\nステノン島の　６号大発条は…{page}出力と立地と　ほぞん状態を考えると\n今後は「動けば幸い」というくらいに\n考えた方がよさそうですね",
-  "en": "Oh, they have already been started.{page}They are idling at present. Carry a \"Great Amplifier Stone\" onto an island, and normal operation will begin there.{page}Of the seven Great Clockworks, four...{page}Great Clockwork No. 8, here in Ecumene. No. 4, in the ruins on Xeron Island. No. 5, on Hesychon Island.{page}And one more, No. 7, in Aidion, the island of the Planta.{page}These have all passed their operation checks and are in perfect condition.{page}However, No. 2 on Monimon Island, No. 3 on Psychron Island and No. 6 on Stenon Island...{page}Considering their output, their location and their state of preservation, it would be best to think of it as \"lucky if they run at all\" from now on.",
+  "en": "Oh, they have already been started.{page}They are idling at present. Carry a \"Great Amplifier Stone\" onto an island, and normal operation will begin there.{page}Of the seven Great Clockworks, four...{page}Great Clockwork No. 8, here in Ecumene. No. 4, in the ruins on Xeron Island. No. 5, on Hesychon Island.{page}And one more, No. 7, in Aidion, the island of the Planta.{page}These have all passed their operation checks and are in perfect condition.{page}However, No. 2 on Monimon Island, No. 3 on Psychron Island and No. 6 on Stenon Island...{page}Given their output, location and state of preservation, it would be best to think of it as \"lucky if they run at all\".",
   "speaker": "ペルペトゥム研究員",
   "box": "TALK"
  },
@@ -5098,7 +5098,7 @@
  {
   "id": "12F4",
   "jp": "エクメーネ人はどこ？",
-  "en": "Where're Ecumeneans?",
+  "en": "Where are Ecumeneans?",
   "box": "SELECT",
   "note": "choice when talking to ストボー研究員"
  },
@@ -6925,7 +6925,7 @@
  {
   "id": "1602",
   "jp": "プランタにとっては\n墓石みたいなものですね{page}命を終えたプランタが　うめられている\nアィディオンの　おく深くには　たくさんの\nぞうふく石が　ならんでいるらしいです",
-  "en": "To us Planta, they're something like gravestones, you see.{page}Deep, deep within Aidion, where Planta who have reached the end of their lives are buried, a great many Amplifier Stones are said to stand in rows.",
+  "en": "To us Planta, they're something like gravestones, you see.{page}Deep, deep within Aidion lies the burial ground of Planta who have reached the end of their lives. A great many Amplifier Stones are said to stand there in rows.",
   "speaker": "アミエーラ研究員",
   "box": "TALK"
  },
@@ -6953,7 +6953,7 @@
  {
   "id": "206E",
   "jp": "王国では　だれでもしっている\n「時計じかけの夢の島」ですね{page}…あくまでも「作り話として」ですが{page}今回　ぐうぜんに発見された　この\nアメイジアも　王国の船乗りには\n１００年ほど前から　しられていたようです{page}ただ　このあたりの海は荒くてキケンなため\n船を近づけたがらなかったと聞いています",
-  "en": "The \"Clockwork Dream Islands\", as everyone in the Kingdom knows.{page}...Strictly as a made-up story, mind you.{page}Amazia has now been discovered by pure chance, but it seems the Kingdom's sailors have known about it for about a hundred years.{page}Only, the seas around here are so rough and dangerous that they didn't care to bring their ships close, or so I've heard.",
+  "en": "It's the \"Clockwork Dream Islands\" that everyone in the Kingdom knows of.{page}...Strictly as a made-up story, mind you.{page}Amazia has now been discovered by pure chance, but it seems the Kingdom's sailors have known about it for about a hundred years.{page}Only, the seas around here are so rough and dangerous that they didn't care to bring their ships close, or so I've heard.",
   "speaker": "コーディエル",
   "box": "TALK"
  },
@@ -7037,7 +7037,7 @@
  {
   "id": "209D",
   "jp": "アメイジアの首都メガニアで起きた\n「大発条のバクハツじこ」と\nいわれているものですね{page}正確にいうと　ぜんぜんちがいますが{page}もともと　何万年でも動きつづけるよう\n作られた物ですから　大発条の\n仕組みは　ほぼカンペキだったんです{page}でも　そこに使われていた\nぞうふく石のことは　だれも\nくわしく調べようとしませんでした{page}昔は　そのへんに転がっていた物ですし\nただ「機械の動きをなめらかにする石」\nくらいに思っていたようですね{page}でも　あれは大発条と同じように\n「いつまでも動きつづける力」を\nひめた石だったんです{page}その石は　取りこんだタンパクしつを\nとかしてネツにして　それを\n力におきかえるようにできていました{page}…ようするに\n生き物を食べるんですね{page}われわれのせんぞが\nそれに　気づいたのは……{page}すべてが終わった後でした",
-  "en": "The one that happened in Megania, the capital of Amazia. It's known as the \"Great Clockwork Explosion\".{page}Strictly speaking, that's not what it was at all.{page}The Great Clockworks were built to keep running for tens of thousands of years, so their mechanism was very nearly perfect to begin with.{page}But no one ever tried to look closely into the Amplifier Stones used inside them.{page}In the old days, they were just lying around all over the place. It seems people thought of them as no more than \"stones that make machines run smoothly\".{page}But those stones, just like the Great Clockworks, held within them the power to keep running forever.{page}They were made in such a way that they take in protein, melt it down into heat, and turn that heat into power.{page}...In short, they eat living things.{page}And when our ancestors realized that...{page}it was after everything had ended.",
+  "en": "The one that happened in Megania, the capital of Amazia. It's known as the \"Great Clockwork Explosion\".{page}Strictly speaking, that's not what it was at all.{page}The Great Clockworks were built to keep running for tens of thousands of years. Their mechanism was very nearly perfect to begin with.{page}But no one ever tried to look closely into the Amplifier Stones used inside them.{page}In the old days, they were just lying around all over the place. It seems people thought of them as no more than \"stones that make machines run smoothly\".{page}But those stones, just like the Great Clockworks, held within them the power to keep running forever.{page}They were made in such a way that they take in protein, melt it down into heat, and turn that heat into power.{page}...In short, they eat living things.{page}And when our ancestors realized that...{page}it was after everything had ended.",
   "speaker": "ペルペトゥム研究員",
   "box": "TALK"
  },
@@ -7268,7 +7268,7 @@
  {
   "id": "20C0",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to 図書館長のマル"
  },
@@ -7289,7 +7289,7 @@
  {
   "id": "20C3",
   "jp": "コーリニだ{page}はるか昔には　首都メガニアで\n人間のなかまに　かこまれながら\n大発条の機能向上について研究していた{page}……このわたしが{page}文明をキラい人間をキラい大発条をキラい\nへんかと　ミライと　発展をおそれる\nミジメなコシぬけのオイボレがだ{page}あのエクメーネ…\n「生きられる場所」とやらは{page}かつて　わたしたちが作りたかったもの\n作り上げるハズのものだったのだ{page}今のような「えらばれた者」だけが\n立てこもる砦などではなく　すべての\nアメイジアの民が　生きられる場所をな{page}その夢がついえ　われわれ\nアメイジアに住む者には　もう\n行くところも　帰るところもない{page}そして　ここで生きていくには\n大発条の他に　すがるものはないんだ{page}それが　かつて　すべてを消し去った\nいまわしい機械だとしてもな{page}……{FA80}\n力を　かしてくれないだろうか",
-  "en": "I am Korni.{page}Long, long ago, in the capital, Megania, surrounded by human companions, I studied how to improve the workings of the Great Clockwork.{page}...I, of all people.{page}This wretched, spineless old relic, who hates civilization, hates humans, hates the Great Clockwork, and fears change, the future and progress.{page}That Ecumene of theirs... that so-called \"place where one can live\"...{page}It was once the very thing we wished to build. The thing we were meant to complete.{page}Not a fortress like today's, where only the \"chosen\" shut themselves away, but a place where all the people of Amazia could live.{page}That dream came to nothing. And we who live in Amazia no longer have anywhere to go, nor anywhere to return to.{page}And if we are to live on here, there is nothing for us to cling to but the Great Clockwork.{page}Even if it is the abominable machine that once wiped everything away.{page}...{FA80}. Will you not help us?",
+  "en": "I am Korni.{page}Long, long ago, I lived in the capital, Megania, surrounded by human companions. I studied how to improve the workings of the Great Clockwork.{page}...I, of all people.{page}This wretched, spineless old relic, who hates civilization, hates humans, hates the Great Clockwork...{page}And who fears change, the future and progress.{page}That Ecumene of theirs... that so-called \"place where one can live\"...{page}It was once the very thing we wished to build. The thing we were meant to complete.{page}Not a fortress like today's, where only the \"chosen\" shut themselves away, but a place where all the people of Amazia could live.{page}That dream came to nothing. And we who live in Amazia no longer have anywhere to go, nor anywhere to return to.{page}And if we are to live on here, there is nothing for us to cling to but the Great Clockwork.{page}Even if it is the abominable machine that once wiped everything away.{page}...{FA80}. Will you not help us?",
   "speaker": "大木長老コーリニ",
   "box": "TALK"
  },
@@ -7373,7 +7373,7 @@
  {
   "id": "20D5",
   "jp": "なぜ　その名前をしってるの？\nそれは　わたしの兄の名前だったの{page}そう　とっても悲しい思い出だわ\nあの人は　モンスターのむれに\nおそわれて死んでしまったんだもの{page}……そう　２年前のあの日{page}フラれたくらいで　死ぬの生きるの\nヒトサマのカネやらフネやら\n手当たりしだいにパクッたあげくにね！{page}死ぬときくらいキレイに死んどけっての\nあンのハジしらずのボケが…！{page}そのバカゼッカが持ち出した小船に\nモンスターが　むらがってるのを\n見たってウワサがあるの{page}それは北の外れにある\nプシュクロン島の近くだったらしいわ",
-  "en": "How do you know that name? That was my elder brother's name.{page}Yes, it's such a sad, sad memory. He was attacked by a pack of monsters, and he died.{page}...Yes, on that day, two years ago...{page}Just because he got DUMPED, it was all \"I'll die, I can't go on\", and he swiped other people's money and boats and whatever he could get his hands on!{page}If you're gonna die, then at least die CLEAN! That shameless, no-good, blithering IDIOT...!{page}There's a rumor that somebody saw monsters swarming around the little boat that idiot Zecca took.{page}They say it was near Psychron Island, on the far northern edge.",
+  "en": "How do you know that name? That was my elder brother's name.{page}Yes, it's such a sad, sad memory. He was attacked by a pack of monsters, and he died.{page}...Yes, on that day, two years ago...{page}Just because he got DUMPED, it was all \"I'll die, I can't go on\"! And he swiped other people's money and boats and whatever he could get his hands on!{page}If you're gonna die, then at least die CLEAN! That shameless, no-good, blithering IDIOT...!{page}There's a rumor that somebody saw monsters swarming around the little boat that idiot Zecca took.{page}They say it was near Psychron Island, on the far northern edge.",
   "speaker": "いかりのファルファラ",
   "box": "TALK"
  },
@@ -7513,7 +7513,7 @@
  {
   "id": "21AF",
   "jp": "カンタンにいえば　石化したまま\nいつまでも活性化した状態にある\nとくしゅな鉱石です{page}死んでるのに生きてる化石…\nといったところでしょうか{page}大発条を動かせるほど　大きなものは\n「小さなぞうふく石と一体になった植物」\nが石化したものと思われています",
-  "en": "Put simply, they're a special kind of ore that has turned to stone, yet stays active forever and ever!{page}Fossils that are dead and yet alive... I suppose you could call them that!{page}The ones big enough to run a Great Clockwork are thought to be \"plants that became one with small Amplifier Stones\" and then turned to stone.",
+  "en": "Put simply, they're a special kind of ore that has turned to stone, yet stays active forever and ever!{page}Fossils that are dead and yet alive... I suppose you could call them that!{page}The ones big enough to run a Great Clockwork? They're thought to be \"plants that became one with small Amplifier Stones\" and then turned to stone.",
   "speaker": "ウルティムム研究員",
   "box": "TALK"
  },
@@ -7800,7 +7800,7 @@
  {
   "id": "263A",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to 大木長老コーリニ"
  },
@@ -10124,7 +10124,7 @@
  {
   "id": "2CAE",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to ちびっこチェルモン"
  },
@@ -10138,7 +10138,7 @@
  {
   "id": "2CB0",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to ちびっこチェルモン"
  },
@@ -10180,7 +10180,7 @@
  {
   "id": "2CB6",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to こまっしゃくれのメレ"
  },
@@ -10208,7 +10208,7 @@
  {
   "id": "2CBA",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to ナゾの遊牧民"
  },
@@ -10222,7 +10222,7 @@
  {
   "id": "2CBC",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to まいごのアルン"
  },
@@ -10236,7 +10236,7 @@
  {
   "id": "2CBE",
   "jp": "元気でやってる？",
-  "en": "How have you been?",
+  "en": "Have you been well?",
   "box": "SELECT",
   "note": "choice when talking to おっとりアンセルモン"
  },

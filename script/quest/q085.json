@@ -80,14 +80,14 @@
  {
   "id": "2199",
   "jp": "大発条の動かし方は？",
-  "en": "How do you start it?",
+  "en": "How to run Clockworks?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 穴掘りメインゼル"
  },
  {
   "id": "219A",
   "jp": "おめさん……\nそれは　だれにいわれただ？\nまあ　聞くまでもないだども{page}今でも動くんか　どうやったら動くんか\n動かすべきなんか　動けばなにが起こるんか\nだれにもわからんから　こまっとるのに…{page}だいたい　動かし方をしりたいとかいうて\n自分では探しも調べもせんようなヤツに\nだれが教えると思うだ？{page}大発条が動いていた大陸時代の\n「いい部分」は　しっとっても\n「わるい部分」は考えんだかな？{page}世の中は　なんもかんも\nみんな　かわっちまったっちゅうのに{page}大発条が回っただけで　アメイジア文明が\n丸ごと　もどってくと思っとるんだったら\nそら　よっぽど　めでたいアタマだなや{page}シュタプにいってくれんだかな\nバカな夢見てないで大人になれってな",
-  "en": "Friend... Who put ya up to this? Well, I reckon I needn't ask.{page}Does it still run? How d'ya start it? Should it be started? What happens if it does? Nobody knows, and that's the whole trouble...{page}And besides, a fella says he wants to know how to start it, but won't do a lick o' lookin' or studyin' himself. Who does he think's gonna teach him?{page}He knows all about the \"good parts\" o' the days when Amazia was one continent and the Great Clockwork was runnin'. Don't he ever think about the \"bad parts\"?{page}The world's changed. Everything in it, every last bit...{page}If he figures the whole Amazian civilization's gonna come back just 'cause a Great Clockwork goes round, well, he must be mighty soft in the head.{page}Would ya tell Stap somethin' for me? Tell him to quit dreamin' fool dreams and grow up.",
+  "en": "Friend... Who put ya up to this? Well, I reckon I needn't ask.{page}Does it still run? How d'ya start it? Should it be started? What happens if it does? Nobody knows, and that's the whole trouble...{page}And besides, a fella says he wants to know how to start it, but won't do a lick o' lookin' or studyin' himself. Who does he think's gonna teach him?{page}He knows all about the \"good parts\" o' the days when Amazia was one continent and the Great Clockwork was runnin'. Don't he ever think about the \"bad parts\"?{page}The world's changed. Everything in it, every last bit...{page}So he figures the whole Amazian civilization's gonna come back just 'cause a Great Clockwork goes round? Well, he must be mighty soft in the head.{page}Would ya tell Stap somethin' for me? Tell him to quit dreamin' fool dreams and grow up.",
   "speaker": "穴掘りメインゼル",
   "box": "TALK",
   "note": "step 1"
@@ -125,7 +125,7 @@
  {
   "id": "277A",
   "jp": "大発条の動かし方は？",
-  "en": "How do you start it?",
+  "en": "How to run Clockworks?",
   "box": "SELECT",
   "note": "step 1, choice when talking to 図書館長のマル"
  },
@@ -140,7 +140,7 @@
  {
   "id": "277C",
   "jp": "大発条の動かし方は？",
-  "en": "How do you start it?",
+  "en": "How to run Clockworks?",
   "box": "SELECT",
   "note": "step 1, choice when talking to ふきげん長老のビン"
  },

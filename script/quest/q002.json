@@ -110,7 +110,7 @@
  {
   "id": "212A",
   "jp": "スコップの作り方は　もう\nおぼえていただけましたか？{page}「骨クズ」「皮のきれはし」を\nそれぞれ１コずつ　船内の\n道具屋さんに持っていくだけです{page}では　スコップを作ってから　もういちど\nわたしに話しかけていただけますか？",
-  "en": "Have you learned how to make a Shovel yet?{page}Just take one each of Bone Scraps and Hide Scrap to the Tool Shop aboard your ship. That's all there is to it.{page}Could you make the Shovel and then speak to me again?",
+  "en": "Have you learned how to make a Shovel yet?{page}Just take one set of Bone Scraps and one Hide Scrap to the Tool Shop aboard your ship. That's all there is to it.{page}Could you make the Shovel and then speak to me again?",
   "speaker": "コーディエル",
   "box": "TALK",
   "note": "step 0"
